@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T16:10:24.507420+00:00",
+  "finished_at_utc": "2026-12-03T16:10:52.787864+00:00",
+  "total_duration_seconds": 28.281,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-router-snippets",
+      "name": "Inspect target route and common template logic",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 28.267,
+      "started_at_utc": "2026-12-03T16:10:24.519262+00:00",
+      "finished_at_utc": "2026-12-03T16:10:52.787864+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-snippets\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-router-snippets/workspace",
+      "stdout": "tasks/soft-blind-area-router-snippets/stdout.log",
+      "stderr": "tasks/soft-blind-area-router-snippets/stderr.log",
+      "artifacts": [
+        "tasks/soft-blind-area-router-snippets/artifacts/soft-blind-area-router-snippets.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
