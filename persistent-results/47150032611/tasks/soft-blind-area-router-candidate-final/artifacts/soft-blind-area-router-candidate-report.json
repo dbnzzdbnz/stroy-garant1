@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "mode": "prepared_candidate_only",
+  "production_written": false,
+  "target_file": "site-page-router.php",
+  "live_sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+  "candidate_sha256": "af3dfc5fbc158e9cad524b0caeffe25f0f4f08178eb8f9c4f83775eef00c9776",
+  "candidate_size_bytes": 1793981,
+  "diff_size_bytes": 12070,
+  "changes": [
+    "Route existing page content through $main, the variable consumed by the service wrapper, rather than the overwritten $pageBodyHtml.",
+    "Set page-specific hero eyebrow, introductory copy, image, title and description.",
+    "Add four independent static square images in the existing service-gallery component.",
+    "Explain decorative gravel, membrane drainage and hidden lawn variants.",
+    "Add cost factors without unverified numerical pricing."
+  ],
+  "qa": {
+    "h2_count": 10,
+    "faq_count": 8,
+    "image_count": 4,
+    "images_static_not_linked": true,
+    "dimensions": [
+      512,
+      512
+    ],
+    "robots_changed": false,
+    "sitemap_changed": false,
+    "php_lint": {
+      "available": true,
+      "status": "success",
+      "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-candidate-final\\artifacts\\site-page-router-candidate.php\n",
+      "stderr": ""
+    }
+  },
+  "required_assets": [
+    "/assets/soft-blind-area-gravel-finish.webp",
+    "/assets/soft-blind-area-membrane-installation.webp",
+    "/assets/soft-blind-area-layer-cutaway.webp",
+    "/assets/soft-blind-area-lawn-finish.webp"
+  ],
+  "deployment_requirements": [
+    "Use the approved Cloud Agent ЛАНШАФТ stream and sbx.files_v2 to back up the live router, upload four image assets and update only the intended target branch.",
+    "After deployment, verify server SHA-256, HTTP 200 on assets, rendered metadata, H1/H2/FAQ, canonical, robots, internal links, desktop/mobile layout and CTA.",
+    "No production write or sitemap/robots change was performed in this preparation task."
+  ]
+}

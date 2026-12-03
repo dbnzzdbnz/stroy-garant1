@@ -1,0 +1,26 @@
+{
+  "id": "soft-blind-area-router-candidate-final",
+  "name": "Prepare final targeted PHP router candidate and validate invariants",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 16.025,
+  "started_at_utc": "2026-12-03T16:24:15.812955+00:00",
+  "finished_at_utc": "2026-12-03T16:24:31.839115+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-candidate-final\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-router-candidate-final/workspace",
+  "stdout": "tasks/soft-blind-area-router-candidate-final/stdout.log",
+  "stderr": "tasks/soft-blind-area-router-candidate-final/stderr.log",
+  "artifacts": [
+    "tasks/soft-blind-area-router-candidate-final/artifacts/site-page-router-candidate.php",
+    "tasks/soft-blind-area-router-candidate-final/artifacts/soft-blind-area-router-candidate-report.json",
+    "tasks/soft-blind-area-router-candidate-final/artifacts/soft-blind-area-router.patch.txt"
+  ],
+  "error": null
+}

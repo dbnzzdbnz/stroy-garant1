@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47150032611",
+  "run_attempt": 1,
+  "source_commit": "9abf12ab46a3f54d5e7fd55aa3ba0b590414855f",
+  "results_branch": "sandbox-results/run-47150032611-attempt-1",
+  "published_at_utc": "2026-12-03T16:24:33.959105+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 1825611,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "e2194971254d290ad17383181fd6d10a173a58f545e799b10cb4fe576c740961"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1704,
+      "sha256": "095d1f1da8ffc189a46d37913b17181f9bfb6411448d9add8ca99621210e3e38"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1031,
+      "sha256": "3196b68a5f00534e3698df5def7bd20a32a882857567083bf21f616d80b57ea2"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/artifacts/site-page-router-candidate.php",
+      "size_bytes": 1793981,
+      "sha256": "af3dfc5fbc158e9cad524b0caeffe25f0f4f08178eb8f9c4f83775eef00c9776"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/artifacts/soft-blind-area-router-candidate-report.json",
+      "size_bytes": 2106,
+      "sha256": "f7e0a0a30c26992e3841cee3d4059fc3af9e454024d41161e08ccfdea4e80d8b"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/artifacts/soft-blind-area-router.patch.txt",
+      "size_bytes": 12121,
+      "sha256": "2ca14482f2d2cda8103a5180c1683844f6d578fb4f1a70ec9862fc930d106438"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/result.json",
+      "size_bytes": 1192,
+      "sha256": "4f45784e01966c52b8a8b97934ea5415ba7e3a5b5114bf60ce02544e7209498c"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/stdout.log",
+      "size_bytes": 272,
+      "sha256": "9c7cc1b4661c4a1a5d0640f8bda1c9eb59f8c76825ec6bcb4160df173c76f559"
+    },
+    {
+      "path": "tasks/soft-blind-area-router-candidate-final/workspace/_cloud_task.py",
+      "size_bytes": 12686,
+      "sha256": "3ca37a074d0fbde9cdc08c3688601155868924fad5d9bba5c44c6d8318c6b10b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47150032611"
+}
