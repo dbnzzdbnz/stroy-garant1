@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "unique_page_urls": 203,
+  "discovery": {
+    "checklist": {
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 81722
+    },
+    "checklist_discovery": {
+      "anchor_count": 0,
+      "unique_internal_urls_from_anchors_and_text": 202,
+      "title": "Реестр страниц — Строй Гарант"
+    },
+    "https://stroy-garant1.ru/robots.txt": {
+      "status": 200,
+      "content_type": "text/plain"
+    },
+    "https://stroy-garant1.ru/sitemap.xml": {
+      "status": 200,
+      "content_type": "application/xml"
+    },
+    "sitemap_loc_count": 139
+  },
+  "classification_counts": {
+    "content_substantive": 160,
+    "content_partial": 43
+  },
+  "robots_counts": {
+    "index,follow,max-image-preview:large": 129,
+    "noindex,follow": 72,
+    "(missing)": 1,
+    "index,follow": 1
+  },
+  "placeholders": [],
+  "partial_count": 43,
+  "artifact_names": [
+    "sitewide-pages-audit-corrected.json",
+    "sitewide-pages-audit-corrected.csv",
+    "sitewide-pages-audit-corrected-summary.md"
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false
+}

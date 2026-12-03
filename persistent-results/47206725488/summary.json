@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T21:27:29.853272+00:00",
+  "finished_at_utc": "2026-12-03T21:28:11.709697+00:00",
+  "total_duration_seconds": 41.856,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "final-sitewide-pages-audit-filtered",
+      "name": "Audit valid checklist and sitemap URLs, filtering non-URL markup tokens",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 41.847,
+      "started_at_utc": "2026-12-03T21:27:29.860807+00:00",
+      "finished_at_utc": "2026-12-03T21:28:11.707676+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\final-sitewide-pages-audit-filtered\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/final-sitewide-pages-audit-filtered/workspace",
+      "stdout": "tasks/final-sitewide-pages-audit-filtered/stdout.log",
+      "stderr": "tasks/final-sitewide-pages-audit-filtered/stderr.log",
+      "artifacts": [
+        "tasks/final-sitewide-pages-audit-filtered/artifacts/sitewide-pages-audit-corrected-summary.md",
+        "tasks/final-sitewide-pages-audit-filtered/artifacts/sitewide-pages-audit-corrected.csv",
+        "tasks/final-sitewide-pages-audit-filtered/artifacts/sitewide-pages-audit-corrected.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
