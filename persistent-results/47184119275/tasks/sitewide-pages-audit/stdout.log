@@ -1,0 +1,119 @@
+{
+  "status": "success",
+  "discovered_url_count": 139,
+  "classification_counts": {
+    "substantive": 64,
+    "thin_or_partial": 66,
+    "placeholder": 9
+  },
+  "robots_counts": {
+    "index,follow,max-image-preview:large": 137,
+    "(missing)": 1,
+    "index,follow": 1
+  },
+  "source_status": {
+    "https://stroy-garant1.ru/page-checklist.html": {
+      "status": 200,
+      "content_type": "text/html"
+    },
+    "https://stroy-garant1.ru/sitemap.xml": {
+      "status": 200,
+      "content_type": "application/xml"
+    },
+    "https://stroy-garant1.ru/sitemap_index.xml": {
+      "status": null,
+      "error": "HTTPError"
+    },
+    "https://stroy-garant1.ru/robots.txt": {
+      "status": 200,
+      "content_type": "text/plain"
+    }
+  },
+  "placeholder_urls": [
+    "https://stroy-garant1.ru/sitemap.xml",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/"
+  ],
+  "thin_urls": [
+    "https://stroy-garant1.ru/kontakty/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/",
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/"
+  ],
+  "artifacts": [
+    "sitewide-pages-audit.json",
+    "sitewide-pages-audit.csv",
+    "sitewide-pages-audit-summary.md"
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false
+}

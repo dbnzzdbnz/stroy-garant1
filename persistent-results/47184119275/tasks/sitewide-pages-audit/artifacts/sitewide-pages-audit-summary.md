@@ -1,0 +1,85 @@
+# Общий аудит страниц сайта
+
+- Найдено URL: 139
+- HTTP/classification: {"substantive": 64, "thin_or_partial": 66, "placeholder": 9}
+
+## Страницы-заглушки
+- 0 слов; H2 0; изображений 0 — https://stroy-garant1.ru/sitemap.xml
+- 154 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/
+- 154 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/
+- 154 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/
+- 154 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/
+- 154 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/
+- 153 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/
+- 152 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/
+- 152 слов; H2 3; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/
+
+## Тонкие или частично заполненные страницы
+- 359 слов; H2 9; изображений 0 — https://stroy-garant1.ru/kontakty/
+- 653 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/
+- 727 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/
+- 663 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/
+- 725 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/
+- 669 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/
+- 676 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/
+- 662 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/
+- 726 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/
+- 634 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/
+- 669 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/
+- 606 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/
+- 707 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/
+- 751 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/
+- 764 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/
+- 715 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/
+- 766 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/
+- 780 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/
+- 767 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/
+- 770 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/
+- 804 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/
+- 724 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/
+- 739 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/
+- 705 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/
+- 727 слов; H2 14; изображений 0 — https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/
+- 667 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/
+- 643 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/
+- 671 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/
+- 851 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/
+- 641 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/
+- 605 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/
+- 614 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/
+- 597 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/
+- 743 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/
+- 623 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/
+- 783 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/
+- 741 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/
+- 664 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/
+- 732 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/
+- 693 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/
+- 670 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/
+- 671 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/
+- 673 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/
+- 674 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/
+- 694 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/
+- 730 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/
+- 721 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/
+- 837 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/
+- 845 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/
+- 862 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/
+- 776 слов; H2 10; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/
+- 950 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/
+- 923 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/
+- 786 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/
+- 853 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/
+- 1237 слов; H2 12; изображений 1 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/
+- 936 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/
+- 1028 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/
+- 954 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/
+- 919 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/
+- 994 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/
+- 909 слов; H2 12; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/
+- 863 слов; H2 11; изображений 0 — https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/
+- 646 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/
+- 663 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/
+- 648 слов; H2 13; изображений 0 — https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/
+
+Была только проверка чтением HTTP-страниц. Изменений сайта, базы данных и sitemap не выполнялось. Классификация является предварительным фильтром по объёму текста, заголовкам и изображениям; перед подготовкой контента нужно проверить назначение каждой страницы и исключить архивные/служебные URL.

@@ -1,0 +1,26 @@
+{
+  "id": "sitewide-pages-audit",
+  "name": "Crawl all checklist and sitemap URLs and classify content completeness; no site writes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 34.345,
+  "started_at_utc": "2026-12-03T19:22:03.107752+00:00",
+  "finished_at_utc": "2026-12-03T19:22:37.452834+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sitewide-pages-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/sitewide-pages-audit/workspace",
+  "stdout": "tasks/sitewide-pages-audit/stdout.log",
+  "stderr": "tasks/sitewide-pages-audit/stderr.log",
+  "artifacts": [
+    "tasks/sitewide-pages-audit/artifacts/sitewide-pages-audit-summary.md",
+    "tasks/sitewide-pages-audit/artifacts/sitewide-pages-audit.csv",
+    "tasks/sitewide-pages-audit/artifacts/sitewide-pages-audit.json"
+  ],
+  "error": null
+}
