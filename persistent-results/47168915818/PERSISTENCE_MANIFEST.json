@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47168915818",
+  "run_attempt": 1,
+  "source_commit": "233bddb5d8eee43ad7b5e3829f32300d5243b49f",
+  "results_branch": "sandbox-results/run-47168915818-attempt-1",
+  "published_at_utc": "2026-12-03T18:03:26.344735+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 9948403,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "014c70e8356e5752f7445bad42ef4dccbb9d766f005c5e4947d39ecbe0999d56"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2116,
+      "sha256": "32be253d1a7ced8b68b0b8ae093cebb3cd010b32f26df29f820c079086618e5c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1388,
+      "sha256": "7730ccedebd6d56177e58501d6a40a606c461e0440cfae00e9f306899a94b9e2"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/site-page-router-wood-fence-candidate.php",
+      "size_bytes": 1844406,
+      "sha256": "8b2b0e8c5f74210f44b60010a8e71b1a83d8dc22dba5df1e4461dc12a7ee8c10"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-board-removal.webp",
+      "size_bytes": 49244,
+      "sha256": "7b04a462282d8de56d8f56b5c811c89080afdcf7a5e2cd83fdbffb7da5f5ac6c"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-contact-sheet.png",
+      "size_bytes": 2115814,
+      "sha256": "b25e3a38a24af05bc7ecc997c2897d6df23340f4c806047e0df8cfcab1a543db"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-deployment-report.json",
+      "size_bytes": 11824,
+      "sha256": "11c482a41ede695ed84ed8f343e38f4c7d8a5a550a508d176cc7c87b718b9da3"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-desktop.png",
+      "size_bytes": 3601092,
+      "sha256": "3d0400b792f2efd8663add6892696a1c4d2a50ac245a4116c3c7f0ff473f10e9"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-mobile.png",
+      "size_bytes": 1993522,
+      "sha256": "280566ffb004f611914922b5452dc88de74b26bf54756adb0b7b15976299865e"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-overview.webp",
+      "size_bytes": 71462,
+      "sha256": "aed0deeef451f78cc21f0d5345aa90b0d21853d818faf1750a435b2d33918c86"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-posts.webp",
+      "size_bytes": 106716,
+      "sha256": "f86c2f4145f147ae420cbb4cdc45a0f7ef611125ebb6de6e61ad698920997716"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/artifacts/wood-fence-sorted-materials.webp",
+      "size_bytes": 102630,
+      "sha256": "75b0986698fe509cca61017139c4db3406ec0c24d8ba3ec69a1d4889089510f6"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/result.json",
+      "size_bytes": 1580,
+      "sha256": "0999a186fd3d13f33cfbcf2a8e26f3fedbd41aab13212290cfee09941982c92b"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/stdout.log",
+      "size_bytes": 562,
+      "sha256": "c8b904c649b03c1f2d658d5a5505d684f73054ef2c604bed5612132ae1a7b246"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 45532,
+      "sha256": "4d156b2c9aab61dfab0f4ff06bb5a560bac099aeaa74ea580e6817caec3fbb72"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47168915818"
+}
