@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47167728588",
+  "run_attempt": 1,
+  "source_commit": "a5f2cb8a905f419e2050c9fc8cd4ca0d8b5e9301",
+  "results_branch": "sandbox-results/run-47167728588-attempt-1",
+  "published_at_utc": "2026-12-03T17:56:59.500720+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 9792514,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "e0e0d9cb9653b7e9ce33b2c52789acc53d2f19a3f314a8a675f182fe099dbe53"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2171,
+      "sha256": "3a01c2834b51f6aeeb67b63a3cb3996d27db84382a2caaf6cf29423c33b71335"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1443,
+      "sha256": "a6a7dd99f641d35acd8b66543b2c7114a8e3892a7a6c747c59c01a33642e00cb"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-contact-sheet.png",
+      "size_bytes": 2080770,
+      "sha256": "6f7c5543c252541d77c91795c896ed5e39c2ce949b4f39a449884185beaf8ee4"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-deployment-report.json",
+      "size_bytes": 12412,
+      "sha256": "1e60cf2fdebc614168e00f5fab05c23b662a5484f3e867fad3b85c393f83d6df"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-desktop.png",
+      "size_bytes": 3535164,
+      "sha256": "8f0e87cfc90e5c2d04a8545245688a12bf6da4ea0296be915755305ffba8d8c4"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-mobile.png",
+      "size_bytes": 1968114,
+      "sha256": "bb5a5fe8bfa7bbd1f8b081c9c46c8f17aef46a658676ac2ec5f8494f04ec7edb"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-overview.webp",
+      "size_bytes": 76720,
+      "sha256": "4ebd483b20ef24cac3fb058dccb476be4149ea87dbaa689b1c1dfd69fea54b68"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-posts-foundation.webp",
+      "size_bytes": 100688,
+      "sha256": "80007c69a4207769b82333d29c157a21ca64606ee98094b99ba0b1125838d035"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-sheet-removal.webp",
+      "size_bytes": 41868,
+      "sha256": "6b9a377bc07ce0860a50f3537e6401681343f7661fc48adba13bf2a9b4cdeeb9"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/fence-profile-sorted-materials.webp",
+      "size_bytes": 99042,
+      "sha256": "6d79daf146aca1b1799d4dc05357dae14670d2008b7b59b320e156f5b6138404"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/artifacts/site-page-router-fence-profile-candidate.php",
+      "size_bytes": 1825745,
+      "sha256": "0d9bfcf45556f78293f4cbb0f4f64264140a93bb1f008d2d892b3672a38aac35"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/result.json",
+      "size_bytes": 1634,
+      "sha256": "8633f6d6c6f26ffbdb2ce83f0a9116389748a8c39d122bffa45c635a921ca087"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/stdout.log",
+      "size_bytes": 565,
+      "sha256": "4e91b3b993509a31b3eb56c778d2738b16fe2dc6682e8193afba9fce61f5f9c5"
+    },
+    {
+      "path": "tasks/fence-profile-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 45670,
+      "sha256": "e70ab3fa7002459a8b13cff09410eb964173a78b393fbf7f56ec9aecf5efaefe"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47167728588"
+}

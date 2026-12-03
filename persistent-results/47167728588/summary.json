@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T17:54:52.365796+00:00",
+  "finished_at_utc": "2026-12-03T17:56:58.140706+00:00",
+  "total_duration_seconds": 125.777,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fence-profile-page-publish",
+      "name": "Generate page-specific Crazyrouter imagery, add profiled steel fence demolition route, publish and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 125.723,
+      "started_at_utc": "2026-12-03T17:54:52.415377+00:00",
+      "finished_at_utc": "2026-12-03T17:56:58.140706+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fence-profile-page-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fence-profile-page-publish/workspace",
+      "stdout": "tasks/fence-profile-page-publish/stdout.log",
+      "stderr": "tasks/fence-profile-page-publish/stderr.log",
+      "artifacts": [
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-contact-sheet.png",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-deployment-report.json",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-desktop.png",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-mobile.png",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-overview.webp",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-posts-foundation.webp",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-sheet-removal.webp",
+        "tasks/fence-profile-page-publish/artifacts/fence-profile-sorted-materials.webp",
+        "tasks/fence-profile-page-publish/artifacts/site-page-router-fence-profile-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

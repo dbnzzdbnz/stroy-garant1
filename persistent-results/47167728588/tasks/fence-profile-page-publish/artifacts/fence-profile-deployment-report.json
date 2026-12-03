@@ -1,0 +1,313 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "6f7c5543c252541d77c91795c896ed5e39c2ce949b4f39a449884185beaf8ee4"
+  },
+  "images": [
+    {
+      "filename": "fence-profile-overview.webp",
+      "path": "assets/fence-profile-overview.webp",
+      "alt": "Забор из профилированного металлического листа на участке перед демонтажом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 76720,
+      "sha256": "4ebd483b20ef24cac3fb058dccb476be4149ea87dbaa689b1c1dfd69fea54b68"
+    },
+    {
+      "filename": "fence-profile-sheet-removal.webp",
+      "path": "assets/fence-profile-sheet-removal.webp",
+      "alt": "Аккуратное снятие профилированных листов с горизонтальных лаг ограждения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 41868,
+      "sha256": "6b9a377bc07ce0860a50f3537e6401681343f7661fc48adba13bf2a9b4cdeeb9"
+    },
+    {
+      "filename": "fence-profile-posts-foundation.webp",
+      "path": "assets/fence-profile-posts-foundation.webp",
+      "alt": "Демонтаж опорного столба и бетонного основания ограждения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 100688,
+      "sha256": "80007c69a4207769b82333d29c157a21ca64606ee98094b99ba0b1125838d035"
+    },
+    {
+      "filename": "fence-profile-sorted-materials.webp",
+      "path": "assets/fence-profile-sorted-materials.webp",
+      "alt": "Разобранные листы профнастила, металлические лаги и элементы ограждения, отсортированные на площадке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 99042,
+      "sha256": "6d79daf146aca1b1799d4dc05357dae14670d2008b7b59b320e156f5b6138404"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_205641.b08932b9.php.bak",
+  "router_before_sha256": "cc8aa01744e2415a387624eb0689a12469cf4b6e2d0f8fc26d25ab0cb4d22978",
+  "router_after_sha256": "0d9bfcf45556f78293f4cbb0f4f64264140a93bb1f008d2d892b3672a38aac35",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж забора из профлиста — разборка ограждения | Строй Гарант",
+      "description": "Демонтаж забора из профлиста: снятие листов и крепежа, разборка лаг, извлечение опор и удаление основания по необходимости. Состав работ определяют после осмотра участка.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+      "h1": [
+        "Демонтаж забора из профлиста"
+      ],
+      "h2": [
+        "Когда демонтируют забор из профлиста",
+        "Из чего состоит конструкция ограждения",
+        "Что может входить в демонтаж",
+        "Как проходит снятие листов и лаг",
+        "Извлечение опор и демонтаж основания",
+        "Полный или частичный демонтаж",
+        "Сортировка материалов и вывоз",
+        "От чего зависит стоимость демонтажа",
+        "Что подготовить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "gallery": [
+        {
+          "src": "/assets/fence-profile-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Забор из профилированного металлического листа на участке перед демонтажом"
+        },
+        {
+          "src": "/assets/fence-profile-sheet-removal.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Аккуратное снятие профилированных листов с горизонтальных лаг ограждения"
+        },
+        {
+          "src": "/assets/fence-profile-posts-foundation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Демонтаж опорного столба и бетонного основания ограждения"
+        },
+        {
+          "src": "/assets/fence-profile-sorted-materials.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Разобранные листы профнастила, металлические лаги и элементы ограждения, отсортированные на площадке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/fence-profile-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/fence-profile-sheet-removal.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/fence-profile-posts-foundation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/fence-profile-sorted-materials.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж забора из профлиста",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+      "label": "Демонтаж деревянного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "label": "Демонтаж железобетонного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+      "label": "Демонтаж забора из сетки рабицы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+      "label": "Демонтаж кирпичного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+      "label": "Демонтаж металлического штакетника"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fence-profile-page-publish\\artifacts\\site-page-router-fence-profile-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/fence-profile-overview.webp",
+      "state": "missing",
+      "sha256": "4ebd483b20ef24cac3fb058dccb476be4149ea87dbaa689b1c1dfd69fea54b68",
+      "write_result": {
+        "written": true,
+        "bytes": 76720,
+        "sha256": "4ebd483b20ef24cac3fb058dccb476be4149ea87dbaa689b1c1dfd69fea54b68",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/fence-profile-sheet-removal.webp",
+      "state": "missing",
+      "sha256": "6b9a377bc07ce0860a50f3537e6401681343f7661fc48adba13bf2a9b4cdeeb9",
+      "write_result": {
+        "written": true,
+        "bytes": 41868,
+        "sha256": "6b9a377bc07ce0860a50f3537e6401681343f7661fc48adba13bf2a9b4cdeeb9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/fence-profile-posts-foundation.webp",
+      "state": "missing",
+      "sha256": "80007c69a4207769b82333d29c157a21ca64606ee98094b99ba0b1125838d035",
+      "write_result": {
+        "written": true,
+        "bytes": 100688,
+        "sha256": "80007c69a4207769b82333d29c157a21ca64606ee98094b99ba0b1125838d035",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/fence-profile-sorted-materials.webp",
+      "state": "missing",
+      "sha256": "6d79daf146aca1b1799d4dc05357dae14670d2008b7b59b320e156f5b6138404",
+      "write_result": {
+        "written": true,
+        "bytes": 99042,
+        "sha256": "6d79daf146aca1b1799d4dc05357dae14670d2008b7b59b320e156f5b6138404",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1825745,
+    "sha256": "0d9bfcf45556f78293f4cbb0f4f64264140a93bb1f008d2d892b3672a38aac35",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/fence-profile-overview.webp",
+    "assets/fence-profile-sheet-removal.webp",
+    "assets/fence-profile-posts-foundation.webp",
+    "assets/fence-profile-sorted-materials.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
