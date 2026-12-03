@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47131403311",
+  "run_attempt": 1,
+  "source_commit": "9ac8e8e72009c0889691367b058941de30a45f0f",
+  "results_branch": "sandbox-results/run-47131403311-attempt-1",
+  "published_at_utc": "2026-12-03T14:51:36.497051+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 41425,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "a2260ff6e37edc32fb4cf948eb32a55146ff8f739cf6a31524e613c6475eee44"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1392,
+      "sha256": "3addebdd56a5f310122724bd83a264fc4c638bd72286939884694959c727b899"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 752,
+      "sha256": "171fb7af6966793f8301bde092064dc2576ac6dd98355bbb2e9c3ecbbe08600f"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/artifacts/soft-blind-area-body.html",
+      "size_bytes": 18539,
+      "sha256": "95b242f244869a6910c6cd404e60b7f1835dc13eb6bf70c42c23d92f9c1c3cea"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/result.json",
+      "size_bytes": 889,
+      "sha256": "1fadbee8bcb88240e801cce2bd4da53a626c1db711039def71d6c4b3d8051910"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/stdout.log",
+      "size_bytes": 102,
+      "sha256": "595a5df0f0d07ca2d4b0c61cb664274a89c71b75f6f3375a7c406ced09964a2a"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/workspace/_cloud_task.py",
+      "size_bytes": 1729,
+      "sha256": "d8d5a164849c264f1f4148fa9b376e6b850d6bc59b21765e98885c3efb127c60"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft-links/workspace/input/body.html",
+      "size_bytes": 17520,
+      "sha256": "bf26f07fb553cd76215625391f28feaa22aa77e7b225b022758d753ca4ba9dc2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47131403311"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:51:34.766605+00:00",
+  "finished_at_utc": "2026-12-03T14:51:34.837313+00:00",
+  "total_duration_seconds": 0.071,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-draft-links",
+      "name": "Add contextual links to sibling services",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 0.045,
+      "started_at_utc": "2026-12-03T14:51:34.791530+00:00",
+      "finished_at_utc": "2026-12-03T14:51:34.837313+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-draft-links\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-draft-links/workspace",
+      "stdout": "tasks/soft-blind-area-draft-links/stdout.log",
+      "stderr": "tasks/soft-blind-area-draft-links/stderr.log",
+      "artifacts": [
+        "tasks/soft-blind-area-draft-links/artifacts/soft-blind-area-body.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
