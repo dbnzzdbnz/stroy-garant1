@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:47:25.830484+00:00",
+  "finished_at_utc": "2026-12-03T14:47:31.467759+00:00",
+  "total_duration_seconds": 5.636,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "target-page-state",
+      "name": "Read target page metadata, parent page and service route data",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 5.516,
+      "started_at_utc": "2026-12-03T14:47:25.949718+00:00",
+      "finished_at_utc": "2026-12-03T14:47:31.465737+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\target-page-state\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/target-page-state/workspace",
+      "stdout": "tasks/target-page-state/stdout.log",
+      "stderr": "tasks/target-page-state/stderr.log",
+      "artifacts": [
+        "tasks/target-page-state/artifacts/target-page-current-state.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

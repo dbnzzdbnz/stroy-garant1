@@ -1,0 +1,41 @@
+{
+  "status": "success",
+  "read_only": true,
+  "site_files_modified": false,
+  "database_modified": false,
+  "registry_matches": [
+    {
+      "ancestors": [
+        {
+          "key": "categories",
+          "title": null,
+          "slug": null
+        },
+        {
+          "index": 4
+        },
+        {
+          "key": "groups",
+          "title": "Благоустройство",
+          "slug": "blagoustroystvo"
+        },
+        {
+          "index": 1
+        },
+        {
+          "key": "services",
+          "title": "Отмостка вокруг дома",
+          "slug": "otmostka-vokrug-doma"
+        },
+        {
+          "index": 8
+        }
+      ],
+      "item": {
+        "title": "Мягкая отмостка вокруг дома",
+        "slug": "myagkaya-otmostka-vokrug-doma",
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+      }
+    }
+  ]
+}
