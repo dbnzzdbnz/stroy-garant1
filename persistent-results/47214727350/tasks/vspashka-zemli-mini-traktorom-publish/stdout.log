@@ -1,0 +1,120 @@
+FOUNDATION_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "9c028a849b7dd6ffae814f01b955a430294688c370b9682e741a4396d8421a2d"
+  },
+  "images": [
+    {
+      "filename": "vspashka-zemli-mini-traktorom-overview.webp",
+      "path": "assets/vspashka-zemli-mini-traktorom-overview.webp",
+      "alt": "Небольшой участок перед обработкой мини-трактором",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 98844,
+      "sha256": "af78fa3ae47da9fe95f25a2d4e88610b3dcd0e69c1d3177b4d163573eb39cfa9"
+    },
+    {
+      "filename": "vspashka-zemli-mini-traktorom-compact-tractor.webp",
+      "path": "assets/vspashka-zemli-mini-traktorom-compact-tractor.webp",
+      "alt": "Компактный мини-трактор с почвообрабатывающим оборудованием на дачном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 98172,
+      "sha256": "b1c8f664f3aa6edcea404c03c856a8117eed0995d5e28d3d7af665559011dea1"
+    },
+    {
+      "filename": "vspashka-zemli-mini-traktorom-soil-cultivation.webp",
+      "path": "assets/vspashka-zemli-mini-traktorom-soil-cultivation.webp",
+      "alt": "Рыхление верхнего слоя земли компактной сельскохозяйственной техникой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 91508,
+      "sha256": "a985d5cb3b846caad81bf333724cfb8cee8bd3a6ee7673a0afda9427c5894b29"
+    },
+    {
+      "filename": "vspashka-zemli-mini-traktorom-finished.webp",
+      "path": "assets/vspashka-zemli-mini-traktorom-finished.webp",
+      "alt": "Обработанный участок с рыхлой почвой после работы мини-трактора",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106566,
+      "sha256": "5c3576fe9c210a7fb48d29257a224f12e47a3a0f589581c1be43a58ffcbdc5e9"
+    }
+  ],
+  "router_backup": null,
+  "router_before_sha256": "354e2695473cc2681aa569a0ea4079d8281323c22cd1cd3b42862a8c1dc9c6a4",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Вспашка земли мини-трактором",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+      "label": "Вспашка земли трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+      "label": "Вспашка земли мотоблоком"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+      "label": "Вспашка с выравниванием земли"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+      "label": "Культивация земли"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+      "label": "Вспашка под огород"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+      "label": "Вспашка участка под газон"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-mini-traktorom-publish\\artifacts\\site-page-router-vspashka-zemli-mini-traktorom-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Existing asset has different content: assets/vspashka-zemli-mini-traktorom-overview.webp",
+  "site_files_modified": []
+}

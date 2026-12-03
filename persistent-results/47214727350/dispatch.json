@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fb460d2849ae1187d5a7c61064dca759c1f0f187",
+  "run_id": "47214727350",
+  "manifests": [
+    {
+      "path": "inbox/vspashka-zemli-mini-traktorom-publish-20261204-48.json",
+      "name": "Publish mini-tractor plowing service page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

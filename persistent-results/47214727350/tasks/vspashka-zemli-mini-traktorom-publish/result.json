@@ -1,0 +1,30 @@
+{
+  "id": "vspashka-zemli-mini-traktorom-publish",
+  "name": "Replace mini-tractor plowing placeholder with unique service copy, images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 83.116,
+  "started_at_utc": "2026-12-03T22:12:09.981667+00:00",
+  "finished_at_utc": "2026-12-03T22:13:33.099171+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-mini-traktorom-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-zemli-mini-traktorom-publish/workspace",
+  "stdout": "tasks/vspashka-zemli-mini-traktorom-publish/stdout.log",
+  "stderr": "tasks/vspashka-zemli-mini-traktorom-publish/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/site-page-router-vspashka-zemli-mini-traktorom-candidate.php",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-compact-tractor.webp",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-contact-sheet.png",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-deployment-report.json",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-finished.webp",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-overview.webp",
+    "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-soil-cultivation.webp"
+  ],
+  "error": "Task process exited with code 1."
+}
