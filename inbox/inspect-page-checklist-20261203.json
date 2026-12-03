@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect hosting documentation for page creation checklist",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-page-checklist-20261203",
+      "name": "Read-only search of site documentation",
+      "code": "from __future__ import annotations\nimport json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npaths=['seo_standard_stroy_garant.md','README.md','page-template.php']\nout={}\npatterns=[r'чек.?лист',r'создани[ея].{0,80}страниц',r'новой страниц',r'страниц.{0,80}создан',r'перед публикац',r'публикац']\nfor p in paths:\n    try:\n        raw=api.read_bytes(p)\n        txt=raw.decode('utf-8-sig',errors='replace')\n        lines=txt.splitlines()\n        hits=[]\n        for i,line in enumerate(lines):\n            if any(re.search(pat,line,re.I) for pat in patterns):\n                lo=max(0,i-3); hi=min(len(lines),i+5)\n                hits.append({'line':i+1,'context':'\\n'.join(f'{j+1}: {lines[j]}' for j in range(lo,hi))})\n        out[p]={'bytes':len(raw),'lines':len(lines),'hits':hits[:150]}\n    except Exception as e: out[p]={'error':type(e).__name__+': '+str(e)}\ndest=Path(os.environ['CLOUD_TASK_ARTIFACTS']); dest.mkdir(parents=True,exist_ok=True)\n(dest/'checklist-content-search.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(out,ensure_ascii=False,indent=2))",
+      "timeout_seconds": 300
+    }
+  ]
+}
