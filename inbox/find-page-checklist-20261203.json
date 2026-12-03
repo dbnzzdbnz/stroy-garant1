@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Search hosting for page-creation checklist",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "find-page-checklist-20261203",
+      "name": "Read-only recursive inventory and checklist filename search",
+      "code": "from __future__ import annotations\nimport json, os\nfrom pathlib import Path\nimport sys\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nitems = api.walk_all('', max_depth=12, max_entries=100000, include_hidden=False)\ndef pick(x):\n    if not isinstance(x, dict): return x\n    return {k:x.get(k) for k in ('path','name','type','kind','size','is_dir','mime_type') if k in x}\nfiles = [pick(x) for x in items]\nmatches = [x for x in files if any(w in str(x.get('path','')).lower() for w in ('check','чек','страниц','page','создан'))]\ndocs = [x for x in files if str(x.get('path','')).lower().endswith(('.md','.txt','.doc','.docx','.pdf','.xlsx'))]\nresult = {'status':'success','total_entries':len(items),'matches':matches[:300],'documentation_files':docs[:500]}\nout = Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\n(out/'site-file-search.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(result,ensure_ascii=False,indent=2))",
+      "timeout_seconds": 300
+    }
+  ]
+}
