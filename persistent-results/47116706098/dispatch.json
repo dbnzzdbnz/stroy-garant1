@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "cab16e5a4402f202b06820617e066604696634ce",
+  "run_id": "47116706098",
+  "manifests": [
+    {
+      "path": "inbox/find-page-checklist-20261203.json",
+      "name": "Search hosting for page-creation checklist",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
