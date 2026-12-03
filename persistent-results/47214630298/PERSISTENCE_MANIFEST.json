@@ -1,0 +1,245 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47214630298",
+  "run_attempt": 1,
+  "source_commit": "bd09f26ad6e54a3d362941dda3199f5764cb26df",
+  "results_branch": "sandbox-results/run-47214630298-attempt-1",
+  "published_at_utc": "2026-12-03T22:18:52.371617+00:00",
+  "persisted_file_count": 45,
+  "persisted_bytes": 35274240,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 503,
+      "sha256": "d039c1899401dd0a6f08421ca075478b35d4ae03313d4d43e992e587278877a7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6341,
+      "sha256": "d9b34ba176eacde653ca6204850fd141a7b6f496a96bca29beef30ccf523ad81"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4036,
+      "sha256": "d94127c9cc7dab423af649e9532f68e00ca2539c8084d4dec82f9d9168e939bb"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/site-page-router-vspashka-pod-ogorod-candidate.php",
+      "size_bytes": 2416490,
+      "sha256": "a24393703662a51f2c83909a62bc8e2713fbf730ae580f7173159ac3443b499e"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-contact-sheet.png",
+      "size_bytes": 2389013,
+      "sha256": "c8908298f50e69d2f6d11387ab285d662069120962dc5b19502f43b1462a57db"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-cultivation.webp",
+      "size_bytes": 106824,
+      "sha256": "7af4a1ab0f2bfdeede9b9fd607cea43659cecee5356742c99d14a587e37b634b"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-deployment-report.json",
+      "size_bytes": 12267,
+      "sha256": "60cc319fcc1f07a6cae88763977ed72bf41a0df817f4534da9b494b293bd59e0"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-desktop.png",
+      "size_bytes": 4320834,
+      "sha256": "dfd515a497219a3c7b2b3af0d4218ecbc5169febe8e587cffecea14da53b4fe2"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-garden-beds.webp",
+      "size_bytes": 114848,
+      "sha256": "93c308a1e1171383c8deaafffe86141b94e0e33b12b784618e0178f5d5c6af7b"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-mobile.png",
+      "size_bytes": 2013808,
+      "sha256": "6e05974fcd84c0c2f36ac70ddecc07bb8555f0c715a042f8a01322b9119f9118"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-overview.webp",
+      "size_bytes": 110796,
+      "sha256": "ac11c0ae981fa9412c3df6134d135bf4b608d94916e21f787237ec591980626b"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-soil-clearing.webp",
+      "size_bytes": 100392,
+      "sha256": "3be60c590c205abeb65d454e3d9404bded5c4ade7abea17541e7e1aa66148b69"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/result.json",
+      "size_bytes": 1672,
+      "sha256": "a479bfe28495e16d85b832c3cf1f55fee824e24ccd29720dff1b5160080e7c7f"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/stdout.log",
+      "size_bytes": 502,
+      "sha256": "926bbe3b6a720a7adbf50ccec82d1fb4e3def7779472026c9a22ba1d2430816e"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/workspace/_cloud_task.py",
+      "size_bytes": 25088,
+      "sha256": "ec4c401e12bbf0235c7d329e34019294a527c2ea6c4bfe2fee1f64b75268346c"
+    },
+    {
+      "path": "tasks/vspashka-pod-ogorod-publish/workspace/page.json",
+      "size_bytes": 18492,
+      "sha256": "d7aa9c6347adadb600119cf3343b077e67ecc872fab26cbaedaca4cf6a4c0818"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/site-page-router-vspashka-uchastka-pod-gazon-candidate.php",
+      "size_bytes": 2403140,
+      "sha256": "7024f0f0fe067df0ee63eb50aea315072ac39b6be6d7bfb4db86a7d2221a9a04"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-contact-sheet.png",
+      "size_bytes": 2366227,
+      "sha256": "3fbe625942718660bea187ae5035e281aeb17972ca4cef02c020c1fc74f695d1"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-deployment-report.json",
+      "size_bytes": 12673,
+      "sha256": "7775e0ff1647245ed588aa599627574afea062e993dcc744932c4c4feefbca64"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-desktop.png",
+      "size_bytes": 4271926,
+      "sha256": "57dd86b9120fa5d2778143b03a15d1f7be537d30b2f27c59ebb6a46082ee3c99"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-graded-base.webp",
+      "size_bytes": 92280,
+      "sha256": "a452e1fc1f1c97cf7be0f395f6db9a37be03881314ca606e26b94e940689acad"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-mobile.png",
+      "size_bytes": 2289120,
+      "sha256": "b8ce321fbefc728992506b9b3bf2ae1e648ffc7a0f8cd23b57775c2c2162add5"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-overview.webp",
+      "size_bytes": 108574,
+      "sha256": "3fca1583affa7b362b30c626c0ea6ed25b76d0619d99306256b249706a1e3cbe"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-soil-cultivation.webp",
+      "size_bytes": 109404,
+      "sha256": "d18b8e062ccd06d231929dc8a3dfdebd402771e48542d58369f9dcafef0701db"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-turf-removal.webp",
+      "size_bytes": 111640,
+      "sha256": "067f8b07f086e6506b0cc918b17a740eaf15c85eced9f5763ffe6fdc4c231638"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/result.json",
+      "size_bytes": 1860,
+      "sha256": "b3bdbce77b0b4d63ea7b0e15cf76dd4925388231fd422a9c88685b4021d846e7"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/stdout.log",
+      "size_bytes": 510,
+      "sha256": "8fa926cea0ec9ee5d2ef68d4a44a961e58764bcee367a7eecc6669433770f8b7"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/workspace/_cloud_task.py",
+      "size_bytes": 25124,
+      "sha256": "96c42e344fa425f8e41f8cf92e9d55f36dd4e6b22a0a8dd2940b86d2b1195c28"
+    },
+    {
+      "path": "tasks/vspashka-uchastka-pod-gazon-publish/workspace/page.json",
+      "size_bytes": 19141,
+      "sha256": "35744b3ef71f24bd3daccaade46aa16190c9c3fd2375ae32309cc1655d83aafd"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/site-page-router-vspashka-zemli-mini-traktorom-candidate.php",
+      "size_bytes": 2389033,
+      "sha256": "1976774ff54deb6c15a349fd16b4618dc444c8a73daf6d355abe7caee1b6ea5e"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-compact-tractor.webp",
+      "size_bytes": 97150,
+      "sha256": "c0d01e37de2e9c66913a41d484e045aac37ef82ab17483fa8ac6b58808a0c5cc"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-contact-sheet.png",
+      "size_bytes": 2313136,
+      "sha256": "ebd58751e93b57575f7dc1d7c2dbf4a55d7f65cfba613de3b1bf0493acbe911f"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-deployment-report.json",
+      "size_bytes": 12998,
+      "sha256": "19a3b6d365028180f05efa5ff8d86d9d1c67221be6193f2144ec6f7477ca3c92"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-desktop.png",
+      "size_bytes": 4327981,
+      "sha256": "71326bf0055abb4839d8f95405af3892474a1757146580e1dc3bb7a89ef5c66c"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-finished.webp",
+      "size_bytes": 112668,
+      "sha256": "5d31263efedc87f75acee6114e24dd11cadea084a4e1a5a2bf68aa0e0c1dc73f"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-mobile.png",
+      "size_bytes": 2318731,
+      "sha256": "e9a8bf1feae3e88d240ae6d14f837bf837059eebf24e85816d0aa288a929971b"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-overview.webp",
+      "size_bytes": 110400,
+      "sha256": "8a4ef680bd32c8dd4586f06b239e942809e6f9a791d42473da21bb48cecd6dad"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/artifacts/vspashka-zemli-mini-traktorom-soil-cultivation.webp",
+      "size_bytes": 92402,
+      "sha256": "877acc8cab984dc97e181c67fd13e935da8c5a0cd7af6b2c5ca0abb55f7748ae"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/result.json",
+      "size_bytes": 1906,
+      "sha256": "0c8b3af5738aadb65b8c807a63cd5d255101bf693a9ba433bb860162995c7d38"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/stdout.log",
+      "size_bytes": 512,
+      "sha256": "5f3d4855a37d0ccb9374557a2b9866043c4fbe278fc01b34fdb38f3d8baacf96"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/workspace/_cloud_task.py",
+      "size_bytes": 25140,
+      "sha256": "e79c1edf8dcb75a0ce32c4e8a3e69d157cf045dff88d78fcc06f42203d312b5e"
+    },
+    {
+      "path": "tasks/vspashka-zemli-mini-traktorom-publish/workspace/page.json",
+      "size_bytes": 18658,
+      "sha256": "bc404aa7711e178af36eb81212a0aa8c664d12bb519d39a66679b1e8b75d3319"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47214630298"
+}

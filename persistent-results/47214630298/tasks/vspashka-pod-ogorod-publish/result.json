@@ -1,0 +1,32 @@
+{
+  "id": "vspashka-pod-ogorod-publish",
+  "name": "Replace explicit page placeholder with unique tillage content, four images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 112.774,
+  "started_at_utc": "2026-12-03T22:16:57.802002+00:00",
+  "finished_at_utc": "2026-12-03T22:18:50.579503+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-pod-ogorod-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-pod-ogorod-publish/workspace",
+  "stdout": "tasks/vspashka-pod-ogorod-publish/stdout.log",
+  "stderr": "tasks/vspashka-pod-ogorod-publish/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-pod-ogorod-publish/artifacts/site-page-router-vspashka-pod-ogorod-candidate.php",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-contact-sheet.png",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-cultivation.webp",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-deployment-report.json",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-desktop.png",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-garden-beds.webp",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-mobile.png",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-overview.webp",
+    "tasks/vspashka-pod-ogorod-publish/artifacts/vspashka-pod-ogorod-soil-clearing.webp"
+  ],
+  "error": null
+}

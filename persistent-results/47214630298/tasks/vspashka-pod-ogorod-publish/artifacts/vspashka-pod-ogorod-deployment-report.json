@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "c8908298f50e69d2f6d11387ab285d662069120962dc5b19502f43b1462a57db"
+  },
+  "images": [
+    {
+      "filename": "vspashka-pod-ogorod-overview.webp",
+      "path": "assets/vspashka-pod-ogorod-overview.webp",
+      "alt": "Дачный огород перед подготовкой почвы к посадкам",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110796,
+      "sha256": "ac11c0ae981fa9412c3df6134d135bf4b608d94916e21f787237ec591980626b"
+    },
+    {
+      "filename": "vspashka-pod-ogorod-soil-clearing.webp",
+      "path": "assets/vspashka-pod-ogorod-soil-clearing.webp",
+      "alt": "Расчистка огородного участка перед механизированной обработкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 100392,
+      "sha256": "3be60c590c205abeb65d454e3d9404bded5c4ade7abea17541e7e1aa66148b69"
+    },
+    {
+      "filename": "vspashka-pod-ogorod-cultivation.webp",
+      "path": "assets/vspashka-pod-ogorod-cultivation.webp",
+      "alt": "Рыхление почвы и удаление крупных комьев на огородной зоне",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106824,
+      "sha256": "7af4a1ab0f2bfdeede9b9fd607cea43659cecee5356742c99d14a587e37b634b"
+    },
+    {
+      "filename": "vspashka-pod-ogorod-garden-beds.webp",
+      "path": "assets/vspashka-pod-ogorod-garden-beds.webp",
+      "alt": "Сформированные грядки и проходы после обработки земли",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 114848,
+      "sha256": "93c308a1e1171383c8deaafffe86141b94e0e33b12b784618e0178f5d5c6af7b"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_011838.cbe26032.php.bak",
+  "router_before_sha256": "7024f0f0fe067df0ee63eb50aea315072ac39b6be6d7bfb4db86a7d2221a9a04",
+  "router_after_sha256": "a24393703662a51f2c83909a62bc8e2713fbf730ae580f7173159ac3443b499e",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Вспашка под огород — обработка почвы и подготовка грядок | Строй Гарант",
+      "description": "Вспашка под огород: оценка влажности и структуры почвы, выбор техники, рыхление, удаление сорняков и подготовка земли к посадкам.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+      "h1": [
+        "Вспашка под огород"
+      ],
+      "h2": [
+        "Когда требуется вспашка под огород",
+        "Осмотр участка и планирование грядок",
+        "Оценка влажности и структуры почвы",
+        "Выбор техники для огородной зоны",
+        "Расчистка и подготовка территории",
+        "Обработка земли и глубина рыхления",
+        "Удаление корней и многолетних сорняков",
+        "Формирование грядок и проходов",
+        "Подготовка верхнего слоя к посадкам",
+        "Работа рядом с теплицами и деревьями",
+        "Уход за обработанной почвой",
+        "Что сообщить для оценки вспашки под огород",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1302,
+      "gallery": [
+        {
+          "src": "/assets/vspashka-pod-ogorod-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дачный огород перед подготовкой почвы к посадкам"
+        },
+        {
+          "src": "/assets/vspashka-pod-ogorod-soil-clearing.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчистка огородного участка перед механизированной обработкой"
+        },
+        {
+          "src": "/assets/vspashka-pod-ogorod-cultivation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Рыхление почвы и удаление крупных комьев на огородной зоне"
+        },
+        {
+          "src": "/assets/vspashka-pod-ogorod-garden-beds.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Сформированные грядки и проходы после обработки земли"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "/uslugi/ozelenenie/posadka-rasteniy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/vspashka-pod-ogorod-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vspashka-pod-ogorod-soil-clearing.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vspashka-pod-ogorod-cultivation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vspashka-pod-ogorod-garden-beds.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Вспашка под огород",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+      "label": "Вспашка земли трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "label": "Вспашка земли мини-трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+      "label": "Вспашка земли мотоблоком"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+      "label": "Культивация земли"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+      "label": "Вспашка участка под газон"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-pod-ogorod-publish\\artifacts\\site-page-router-vspashka-pod-ogorod-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/vspashka-pod-ogorod-overview.webp",
+      "state": "missing",
+      "sha256": "ac11c0ae981fa9412c3df6134d135bf4b608d94916e21f787237ec591980626b",
+      "write_result": {
+        "written": true,
+        "bytes": 110796,
+        "sha256": "ac11c0ae981fa9412c3df6134d135bf4b608d94916e21f787237ec591980626b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vspashka-pod-ogorod-soil-clearing.webp",
+      "state": "missing",
+      "sha256": "3be60c590c205abeb65d454e3d9404bded5c4ade7abea17541e7e1aa66148b69",
+      "write_result": {
+        "written": true,
+        "bytes": 100392,
+        "sha256": "3be60c590c205abeb65d454e3d9404bded5c4ade7abea17541e7e1aa66148b69",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vspashka-pod-ogorod-cultivation.webp",
+      "state": "missing",
+      "sha256": "7af4a1ab0f2bfdeede9b9fd607cea43659cecee5356742c99d14a587e37b634b",
+      "write_result": {
+        "written": true,
+        "bytes": 106824,
+        "sha256": "7af4a1ab0f2bfdeede9b9fd607cea43659cecee5356742c99d14a587e37b634b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vspashka-pod-ogorod-garden-beds.webp",
+      "state": "missing",
+      "sha256": "93c308a1e1171383c8deaafffe86141b94e0e33b12b784618e0178f5d5c6af7b",
+      "write_result": {
+        "written": true,
+        "bytes": 114848,
+        "sha256": "93c308a1e1171383c8deaafffe86141b94e0e33b12b784618e0178f5d5c6af7b",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2416490,
+    "sha256": "a24393703662a51f2c83909a62bc8e2713fbf730ae580f7173159ac3443b499e",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/vspashka-pod-ogorod-overview.webp",
+    "assets/vspashka-pod-ogorod-soil-clearing.webp",
+    "assets/vspashka-pod-ogorod-cultivation.webp",
+    "assets/vspashka-pod-ogorod-garden-beds.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

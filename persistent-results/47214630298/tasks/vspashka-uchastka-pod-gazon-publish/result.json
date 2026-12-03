@@ -1,0 +1,32 @@
+{
+  "id": "vspashka-uchastka-pod-gazon-publish",
+  "name": "Replace explicit page placeholder with unique tillage content, four images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 146.005,
+  "started_at_utc": "2026-12-03T22:14:31.791111+00:00",
+  "finished_at_utc": "2026-12-03T22:16:57.799980+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-uchastka-pod-gazon-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-uchastka-pod-gazon-publish/workspace",
+  "stdout": "tasks/vspashka-uchastka-pod-gazon-publish/stdout.log",
+  "stderr": "tasks/vspashka-uchastka-pod-gazon-publish/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/site-page-router-vspashka-uchastka-pod-gazon-candidate.php",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-contact-sheet.png",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-deployment-report.json",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-desktop.png",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-graded-base.webp",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-mobile.png",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-overview.webp",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-soil-cultivation.webp",
+    "tasks/vspashka-uchastka-pod-gazon-publish/artifacts/vspashka-uchastka-pod-gazon-turf-removal.webp"
+  ],
+  "error": null
+}
