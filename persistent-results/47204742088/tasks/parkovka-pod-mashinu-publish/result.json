@@ -1,0 +1,32 @@
+{
+  "id": "parkovka-pod-mashinu-publish",
+  "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 115.545,
+  "started_at_utc": "2026-12-03T21:18:29.879597+00:00",
+  "finished_at_utc": "2026-12-03T21:20:25.426099+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-pod-mashinu-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/parkovka-pod-mashinu-publish/workspace",
+  "stdout": "tasks/parkovka-pod-mashinu-publish/stdout.log",
+  "stderr": "tasks/parkovka-pod-mashinu-publish/stderr.log",
+  "artifacts": [
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-base-layers.webp",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-contact-sheet.png",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-deployment-report.json",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-desktop.png",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-finished.webp",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-ground-preparation.webp",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-mobile.png",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-overview.webp",
+    "tasks/parkovka-pod-mashinu-publish/artifacts/site-page-router-parkovka-pod-mashinu-candidate.php"
+  ],
+  "error": null
+}

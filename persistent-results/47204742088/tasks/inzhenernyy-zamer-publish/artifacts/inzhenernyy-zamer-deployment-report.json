@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "64021b292b3db70cbd523353f48aec2001ea1a6692ca47c82824256f784d859e"
+  },
+  "images": [
+    {
+      "filename": "inzhenernyy-zamer-overview.webp",
+      "path": "assets/inzhenernyy-zamer-overview.webp",
+      "alt": "Инженерный замер участка перед проектированием и строительными работами",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 73202,
+      "sha256": "9b9bc45bce48ca7c5e54eba970369f0dcda83ae3ec574941e00ce05149b6500b"
+    },
+    {
+      "filename": "inzhenernyy-zamer-total-station.webp",
+      "path": "assets/inzhenernyy-zamer-total-station.webp",
+      "alt": "Геодезист выполняет измерения электронным тахеометром на штативе",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 32276,
+      "sha256": "a14cfa3fae4c619bfc6882537afd33b63562f357b5c35bb287d2e4444a06fd3c"
+    },
+    {
+      "filename": "inzhenernyy-zamer-site-points.webp",
+      "path": "assets/inzhenernyy-zamer-site-points.webp",
+      "alt": "Съёмка характерных точек участка с измерительной рейкой и геодезическим оборудованием",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88352,
+      "sha256": "2356e969c9731a8fe5c54a91816026f6f761df9eb93c34427d756339ec12ed8d"
+    },
+    {
+      "filename": "inzhenernyy-zamer-measurement-plan.webp",
+      "path": "assets/inzhenernyy-zamer-measurement-plan.webp",
+      "alt": "Специалист фиксирует результаты инженерных замеров на плане участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 35926,
+      "sha256": "d0d8eeadd5a2ab569892fcb404f8771ebd445bab927bf2bec2884f8543c80aab"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_002353.bec228d5.php.bak",
+  "router_before_sha256": "40b4b05d4b01f1a7f17de779a58f61d187f111331e02047555248bb499b699c3",
+  "router_after_sha256": "9d21ccf2b869a58de6fd3dbf7573c0b7928b00b5f4d50e373aa544d6df56c8bf",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Инженерный замер на участке — размеры и исходные данные | Строй Гарант",
+      "description": "Инженерный замер участка и существующих объектов: фиксация размеров, отметок и особенностей площадки для подготовки расчёта и планирования работ.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+      "h1": [
+        "Инженерный замер"
+      ],
+      "h2": [
+        "Для чего проводят инженерный замер",
+        "Какие параметры можно зафиксировать",
+        "Осмотр участка и выбор точек измерения",
+        "Линейные размеры и площади",
+        "Высотные отметки и перепады рельефа",
+        "Замер для мощения и парковок",
+        "Замер для земляных работ и планировки",
+        "Замер для дренажа и водоотведения",
+        "Исходные планы и сведения заказчика",
+        "Формат результата и границы услуги",
+        "Подготовка участка к выезду",
+        "От чего зависит объём и стоимость замера",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1050,
+      "gallery": [
+        {
+          "src": "/assets/inzhenernyy-zamer-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Инженерный замер участка перед проектированием и строительными работами"
+        },
+        {
+          "src": "/assets/inzhenernyy-zamer-total-station.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Геодезист выполняет измерения электронным тахеометром на штативе"
+        },
+        {
+          "src": "/assets/inzhenernyy-zamer-site-points.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Съёмка характерных точек участка с измерительной рейкой и геодезическим оборудованием"
+        },
+        {
+          "src": "/assets/inzhenernyy-zamer-measurement-plan.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Специалист фиксирует результаты инженерных замеров на плане участка"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "/uslugi/inzhenernyy-zamer/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/inzhenernyy-zamer-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/inzhenernyy-zamer-total-station.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/inzhenernyy-zamer-site-points.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/inzhenernyy-zamer-measurement-plan.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Инженерный замер",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+      "label": "Геодезия и измерения"
+    },
+    {
+      "url": "/uslugi/inzhenernyy-zamer/",
+      "label": "Инженерный замер"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+      "label": "Дренажные системы"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+      "label": "Парковки и заезды"
+    }
+  ],
+  "route_update_mode": "insert_new",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernyy-zamer-publish\\artifacts\\site-page-router-inzhenernyy-zamer-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/inzhenernyy-zamer-overview.webp",
+      "state": "missing",
+      "sha256": "9b9bc45bce48ca7c5e54eba970369f0dcda83ae3ec574941e00ce05149b6500b",
+      "write_result": {
+        "written": true,
+        "bytes": 73202,
+        "sha256": "9b9bc45bce48ca7c5e54eba970369f0dcda83ae3ec574941e00ce05149b6500b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/inzhenernyy-zamer-total-station.webp",
+      "state": "missing",
+      "sha256": "a14cfa3fae4c619bfc6882537afd33b63562f357b5c35bb287d2e4444a06fd3c",
+      "write_result": {
+        "written": true,
+        "bytes": 32276,
+        "sha256": "a14cfa3fae4c619bfc6882537afd33b63562f357b5c35bb287d2e4444a06fd3c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/inzhenernyy-zamer-site-points.webp",
+      "state": "missing",
+      "sha256": "2356e969c9731a8fe5c54a91816026f6f761df9eb93c34427d756339ec12ed8d",
+      "write_result": {
+        "written": true,
+        "bytes": 88352,
+        "sha256": "2356e969c9731a8fe5c54a91816026f6f761df9eb93c34427d756339ec12ed8d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/inzhenernyy-zamer-measurement-plan.webp",
+      "state": "missing",
+      "sha256": "d0d8eeadd5a2ab569892fcb404f8771ebd445bab927bf2bec2884f8543c80aab",
+      "write_result": {
+        "written": true,
+        "bytes": 35926,
+        "sha256": "d0d8eeadd5a2ab569892fcb404f8771ebd445bab927bf2bec2884f8543c80aab",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2327109,
+    "sha256": "9d21ccf2b869a58de6fd3dbf7573c0b7928b00b5f4d50e373aa544d6df56c8bf",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/inzhenernyy-zamer-overview.webp",
+    "assets/inzhenernyy-zamer-total-station.webp",
+    "assets/inzhenernyy-zamer-site-points.webp",
+    "assets/inzhenernyy-zamer-measurement-plan.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

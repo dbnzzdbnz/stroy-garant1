@@ -1,0 +1,152 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T21:16:30.019926+00:00",
+  "finished_at_utc": "2026-12-03T21:24:04.755061+00:00",
+  "total_duration_seconds": 454.733,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "parkovka-iz-bu-dorozhnykh-plit-publish",
+      "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 119.838,
+      "started_at_utc": "2026-12-03T21:16:30.035377+00:00",
+      "finished_at_utc": "2026-12-03T21:18:29.876030+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-bu-dorozhnykh-plit-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/workspace",
+      "stdout": "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/stdout.log",
+      "stderr": "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/stderr.log",
+      "artifacts": [
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-base-layers.webp",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-contact-sheet.png",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-deployment-report.json",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-desktop.png",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-finished.webp",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-mobile.png",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-overview.webp",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/parkovka-iz-bu-dorozhnykh-plit-slab-installation.webp",
+        "tasks/parkovka-iz-bu-dorozhnykh-plit-publish/artifacts/site-page-router-parkovka-iz-bu-dorozhnykh-plit-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "parkovka-pod-mashinu-publish",
+      "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 115.545,
+      "started_at_utc": "2026-12-03T21:18:29.879597+00:00",
+      "finished_at_utc": "2026-12-03T21:20:25.426099+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-pod-mashinu-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovka-pod-mashinu-publish/workspace",
+      "stdout": "tasks/parkovka-pod-mashinu-publish/stdout.log",
+      "stderr": "tasks/parkovka-pod-mashinu-publish/stderr.log",
+      "artifacts": [
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-base-layers.webp",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-contact-sheet.png",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-deployment-report.json",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-desktop.png",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-finished.webp",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-ground-preparation.webp",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-mobile.png",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/parkovka-pod-mashinu-overview.webp",
+        "tasks/parkovka-pod-mashinu-publish/artifacts/site-page-router-parkovka-pod-mashinu-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "stoyanka-iz-shchebnya-publish",
+      "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 108.465,
+      "started_at_utc": "2026-12-03T21:20:25.430155+00:00",
+      "finished_at_utc": "2026-12-03T21:22:13.896786+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stoyanka-iz-shchebnya-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stoyanka-iz-shchebnya-publish/workspace",
+      "stdout": "tasks/stoyanka-iz-shchebnya-publish/stdout.log",
+      "stderr": "tasks/stoyanka-iz-shchebnya-publish/stderr.log",
+      "artifacts": [
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/site-page-router-stoyanka-iz-shchebnya-candidate.php",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-base-layers.webp",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-contact-sheet.png",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-deployment-report.json",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-desktop.png",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-finished.webp",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-grading.webp",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-mobile.png",
+        "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-overview.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "inzhenernyy-zamer-publish",
+      "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 110.844,
+      "started_at_utc": "2026-12-03T21:22:13.909182+00:00",
+      "finished_at_utc": "2026-12-03T21:24:04.755061+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernyy-zamer-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inzhenernyy-zamer-publish/workspace",
+      "stdout": "tasks/inzhenernyy-zamer-publish/stdout.log",
+      "stderr": "tasks/inzhenernyy-zamer-publish/stderr.log",
+      "artifacts": [
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-contact-sheet.png",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-deployment-report.json",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-desktop.png",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-measurement-plan.webp",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-mobile.png",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-overview.webp",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-site-points.webp",
+        "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-total-station.webp",
+        "tasks/inzhenernyy-zamer-publish/artifacts/site-page-router-inzhenernyy-zamer-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

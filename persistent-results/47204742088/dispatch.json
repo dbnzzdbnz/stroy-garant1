@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "99199d6938012ec6251f782ed467b5b427781372",
+  "run_id": "47204742088",
+  "manifests": [
+    {
+      "path": "inbox/parking-and-engineering-pages-publish-20261204-34.json",
+      "name": "Publish three parking service pages and engineering measurement page",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

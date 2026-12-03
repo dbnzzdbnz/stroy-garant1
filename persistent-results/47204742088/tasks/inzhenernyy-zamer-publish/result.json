@@ -1,0 +1,32 @@
+{
+  "id": "inzhenernyy-zamer-publish",
+  "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 110.844,
+  "started_at_utc": "2026-12-03T21:22:13.909182+00:00",
+  "finished_at_utc": "2026-12-03T21:24:04.755061+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernyy-zamer-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inzhenernyy-zamer-publish/workspace",
+  "stdout": "tasks/inzhenernyy-zamer-publish/stdout.log",
+  "stderr": "tasks/inzhenernyy-zamer-publish/stderr.log",
+  "artifacts": [
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-contact-sheet.png",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-deployment-report.json",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-desktop.png",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-measurement-plan.webp",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-mobile.png",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-overview.webp",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-site-points.webp",
+    "tasks/inzhenernyy-zamer-publish/artifacts/inzhenernyy-zamer-total-station.webp",
+    "tasks/inzhenernyy-zamer-publish/artifacts/site-page-router-inzhenernyy-zamer-candidate.php"
+  ],
+  "error": null
+}

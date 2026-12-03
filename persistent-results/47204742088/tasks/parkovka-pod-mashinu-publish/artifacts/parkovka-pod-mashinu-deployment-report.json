@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "3840e1140c1990888dd7232a87d034932f2d0061d328d17fffc7d7298e585680"
+  },
+  "images": [
+    {
+      "filename": "parkovka-pod-mashinu-overview.webp",
+      "path": "assets/parkovka-pod-mashinu-overview.webp",
+      "alt": "Площадка для одного легкового автомобиля на частном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 72326,
+      "sha256": "ae8507d903757d346009a8b8fa2c75bc2b42da34634fbf1b03b79b9bf1404d4a"
+    },
+    {
+      "filename": "parkovka-pod-mashinu-ground-preparation.webp",
+      "path": "assets/parkovka-pod-mashinu-ground-preparation.webp",
+      "alt": "Подготовка грунта и планировка площадки для парковки автомобиля",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87182,
+      "sha256": "813b8f7ccf639ac64aa4e84fcfa11b710d5aa99c36a590cdae5300a2d46e3228"
+    },
+    {
+      "filename": "parkovka-pod-mashinu-base-layers.webp",
+      "path": "assets/parkovka-pod-mashinu-base-layers.webp",
+      "alt": "Послойное щебёночное основание под парковочное покрытие",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 91382,
+      "sha256": "43b40cbc9baf200a92c5f4e343f21ddc635b99692e8c00de4f998facf6d845e8"
+    },
+    {
+      "filename": "parkovka-pod-mashinu-finished.webp",
+      "path": "assets/parkovka-pod-mashinu-finished.webp",
+      "alt": "Готовая парковка у дома с ровной площадкой и безопасным въездом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 70872,
+      "sha256": "5901e3da2b4537c9d27bdc0a616c4bee9e77782f9b8d53deb6ddd6b889669096"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_002015.ae1ad5ec.php.bak",
+  "router_before_sha256": "3961ac4f09314ab534c66ae4b5ec566b3f2323cb068d887730939810bfb535f6",
+  "router_after_sha256": "d9bc8f86e5b32c53f3a8344f15871f6943a2424ddacc50f5d477764d1bf638be",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Парковка под машину на участке — устройство площадки | Строй Гарант",
+      "description": "Устройство парковки для автомобиля на участке: планировка, грунт, основание, покрытие, въезд, водоотведение и сопряжение с дорожками.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+      "h1": [
+        "Парковка под машину на участке"
+      ],
+      "h2": [
+        "Выбор места для парковки",
+        "Размеры и сценарии использования",
+        "Обследование грунта и рельефа",
+        "Выбор покрытия",
+        "Подготовка основания",
+        "Бордюры и фиксация краёв",
+        "Уклоны и отвод дождевой воды",
+        "Въезд, ворота и манёвры",
+        "Освещение и инженерные элементы",
+        "Последовательность устройства парковки",
+        "Эксплуатация и обслуживание",
+        "Что влияет на стоимость устройства",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1035,
+      "gallery": [
+        {
+          "src": "/assets/parkovka-pod-mashinu-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Площадка для одного легкового автомобиля на частном участке"
+        },
+        {
+          "src": "/assets/parkovka-pod-mashinu-ground-preparation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовка грунта и планировка площадки для парковки автомобиля"
+        },
+        {
+          "src": "/assets/parkovka-pod-mashinu-base-layers.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Послойное щебёночное основание под парковочное покрытие"
+        },
+        {
+          "src": "/assets/parkovka-pod-mashinu-finished.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Готовая парковка у дома с ровной площадкой и безопасным въездом"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/blagoustroystvo/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/parkovka-pod-mashinu-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/parkovka-pod-mashinu-ground-preparation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/parkovka-pod-mashinu-base-layers.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/parkovka-pod-mashinu-finished.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Парковка под машину",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+      "label": "Парковки и заезды"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+      "label": "Парковка из б/у дорожных плит"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+      "label": "Стоянка из щебня"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+      "label": "Дорожки и покрытия"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/",
+      "label": "Благоустройство"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-pod-mashinu-publish\\artifacts\\site-page-router-parkovka-pod-mashinu-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/parkovka-pod-mashinu-overview.webp",
+      "state": "missing",
+      "sha256": "ae8507d903757d346009a8b8fa2c75bc2b42da34634fbf1b03b79b9bf1404d4a",
+      "write_result": {
+        "written": true,
+        "bytes": 72326,
+        "sha256": "ae8507d903757d346009a8b8fa2c75bc2b42da34634fbf1b03b79b9bf1404d4a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/parkovka-pod-mashinu-ground-preparation.webp",
+      "state": "missing",
+      "sha256": "813b8f7ccf639ac64aa4e84fcfa11b710d5aa99c36a590cdae5300a2d46e3228",
+      "write_result": {
+        "written": true,
+        "bytes": 87182,
+        "sha256": "813b8f7ccf639ac64aa4e84fcfa11b710d5aa99c36a590cdae5300a2d46e3228",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/parkovka-pod-mashinu-base-layers.webp",
+      "state": "missing",
+      "sha256": "43b40cbc9baf200a92c5f4e343f21ddc635b99692e8c00de4f998facf6d845e8",
+      "write_result": {
+        "written": true,
+        "bytes": 91382,
+        "sha256": "43b40cbc9baf200a92c5f4e343f21ddc635b99692e8c00de4f998facf6d845e8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/parkovka-pod-mashinu-finished.webp",
+      "state": "missing",
+      "sha256": "5901e3da2b4537c9d27bdc0a616c4bee9e77782f9b8d53deb6ddd6b889669096",
+      "write_result": {
+        "written": true,
+        "bytes": 70872,
+        "sha256": "5901e3da2b4537c9d27bdc0a616c4bee9e77782f9b8d53deb6ddd6b889669096",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2299524,
+    "sha256": "d9bc8f86e5b32c53f3a8344f15871f6943a2424ddacc50f5d477764d1bf638be",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/parkovka-pod-mashinu-overview.webp",
+    "assets/parkovka-pod-mashinu-ground-preparation.webp",
+    "assets/parkovka-pod-mashinu-base-layers.webp",
+    "assets/parkovka-pod-mashinu-finished.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

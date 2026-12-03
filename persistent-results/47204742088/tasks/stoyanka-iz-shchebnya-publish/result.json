@@ -1,0 +1,32 @@
+{
+  "id": "stoyanka-iz-shchebnya-publish",
+  "name": "Replace or add the dedicated service route, generate four unique images and run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 108.465,
+  "started_at_utc": "2026-12-03T21:20:25.430155+00:00",
+  "finished_at_utc": "2026-12-03T21:22:13.896786+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stoyanka-iz-shchebnya-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/stoyanka-iz-shchebnya-publish/workspace",
+  "stdout": "tasks/stoyanka-iz-shchebnya-publish/stdout.log",
+  "stderr": "tasks/stoyanka-iz-shchebnya-publish/stderr.log",
+  "artifacts": [
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/site-page-router-stoyanka-iz-shchebnya-candidate.php",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-base-layers.webp",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-contact-sheet.png",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-deployment-report.json",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-desktop.png",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-finished.webp",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-grading.webp",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-mobile.png",
+    "tasks/stoyanka-iz-shchebnya-publish/artifacts/stoyanka-iz-shchebnya-overview.webp"
+  ],
+  "error": null
+}

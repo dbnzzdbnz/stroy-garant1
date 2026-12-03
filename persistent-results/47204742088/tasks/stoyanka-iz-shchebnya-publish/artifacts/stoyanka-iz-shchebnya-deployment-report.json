@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "3abade577ca4d3e3aac5b306188bc0777135bc9176cfd55681b7c34a1ba55d6a"
+  },
+  "images": [
+    {
+      "filename": "stoyanka-iz-shchebnya-overview.webp",
+      "path": "assets/stoyanka-iz-shchebnya-overview.webp",
+      "alt": "Щебёночная стоянка для автомобиля на частном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 89884,
+      "sha256": "efe8ff10d101ec9b42df42c4c2ea904b485742731a7e8c3a430cc1c1a403a826"
+    },
+    {
+      "filename": "stoyanka-iz-shchebnya-grading.webp",
+      "path": "assets/stoyanka-iz-shchebnya-grading.webp",
+      "alt": "Планировка грунта и уплотнение основания под щебёночную стоянку",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88152,
+      "sha256": "5787139a3ea2c994dd02407c00a5a0504bdadfa4c30ce3be9f9be644347d3180"
+    },
+    {
+      "filename": "stoyanka-iz-shchebnya-base-layers.webp",
+      "path": "assets/stoyanka-iz-shchebnya-base-layers.webp",
+      "alt": "Разделительный геотекстиль и послойная подготовка щебёночного основания",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 104666,
+      "sha256": "b18bafa9ec8e7146b0af49aef6db9e5547bd8e42efe09f13e53ea07baf287f4a"
+    },
+    {
+      "filename": "stoyanka-iz-shchebnya-finished.webp",
+      "path": "assets/stoyanka-iz-shchebnya-finished.webp",
+      "alt": "Готовая щебёночная площадка для парковки с бортовым ограничением",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97508,
+      "sha256": "399c3b3b1e0072699179b5f22f77fc58d8337a56b103907821db5c44cc156668"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_002153.a9136e64.php.bak",
+  "router_before_sha256": "d9bc8f86e5b32c53f3a8344f15871f6943a2424ddacc50f5d477764d1bf638be",
+  "router_after_sha256": "40b4b05d4b01f1a7f17de779a58f61d187f111331e02047555248bb499b699c3",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Стоянка из щебня на участке — подготовка и устройство | Строй Гарант",
+      "description": "Щебёночная стоянка на участке: подготовка грунта, геотекстиль, фракции и уплотнение основания, бордюры, уклоны и уход за площадкой.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+      "h1": [
+        "Стоянка из щебня"
+      ],
+      "h2": [
+        "Когда выбирают щебёночную стоянку",
+        "Обследование участка и грунта",
+        "Разметка и размеры площадки",
+        "Снятие растительного слоя и подготовка грунта",
+        "Геотекстиль и разделение слоёв",
+        "Подбор щебня и слоёв основания",
+        "Уплотнение и формирование поверхности",
+        "Бордюры и удержание щебня",
+        "Водоотведение и уклоны",
+        "Въезд и переход к твёрдым покрытиям",
+        "Эксплуатация и обслуживание",
+        "От чего зависит стоимость устройства",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1028,
+      "gallery": [
+        {
+          "src": "/assets/stoyanka-iz-shchebnya-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Щебёночная стоянка для автомобиля на частном участке"
+        },
+        {
+          "src": "/assets/stoyanka-iz-shchebnya-grading.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Планировка грунта и уплотнение основания под щебёночную стоянку"
+        },
+        {
+          "src": "/assets/stoyanka-iz-shchebnya-base-layers.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Разделительный геотекстиль и послойная подготовка щебёночного основания"
+        },
+        {
+          "src": "/assets/stoyanka-iz-shchebnya-finished.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Готовая щебёночная площадка для парковки с бортовым ограничением"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/blagoustroystvo/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/stoyanka-iz-shchebnya-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/stoyanka-iz-shchebnya-grading.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/stoyanka-iz-shchebnya-base-layers.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/stoyanka-iz-shchebnya-finished.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Стоянка из щебня",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+      "label": "Парковки и заезды"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+      "label": "Парковка под машину на участке"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+      "label": "Парковка из б/у дорожных плит"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+      "label": "Дорожки и покрытия"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/",
+      "label": "Благоустройство"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stoyanka-iz-shchebnya-publish\\artifacts\\site-page-router-stoyanka-iz-shchebnya-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/stoyanka-iz-shchebnya-overview.webp",
+      "state": "missing",
+      "sha256": "efe8ff10d101ec9b42df42c4c2ea904b485742731a7e8c3a430cc1c1a403a826",
+      "write_result": {
+        "written": true,
+        "bytes": 89884,
+        "sha256": "efe8ff10d101ec9b42df42c4c2ea904b485742731a7e8c3a430cc1c1a403a826",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/stoyanka-iz-shchebnya-grading.webp",
+      "state": "missing",
+      "sha256": "5787139a3ea2c994dd02407c00a5a0504bdadfa4c30ce3be9f9be644347d3180",
+      "write_result": {
+        "written": true,
+        "bytes": 88152,
+        "sha256": "5787139a3ea2c994dd02407c00a5a0504bdadfa4c30ce3be9f9be644347d3180",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/stoyanka-iz-shchebnya-base-layers.webp",
+      "state": "missing",
+      "sha256": "b18bafa9ec8e7146b0af49aef6db9e5547bd8e42efe09f13e53ea07baf287f4a",
+      "write_result": {
+        "written": true,
+        "bytes": 104666,
+        "sha256": "b18bafa9ec8e7146b0af49aef6db9e5547bd8e42efe09f13e53ea07baf287f4a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/stoyanka-iz-shchebnya-finished.webp",
+      "state": "missing",
+      "sha256": "399c3b3b1e0072699179b5f22f77fc58d8337a56b103907821db5c44cc156668",
+      "write_result": {
+        "written": true,
+        "bytes": 97508,
+        "sha256": "399c3b3b1e0072699179b5f22f77fc58d8337a56b103907821db5c44cc156668",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2306694,
+    "sha256": "40b4b05d4b01f1a7f17de779a58f61d187f111331e02047555248bb499b699c3",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/stoyanka-iz-shchebnya-overview.webp",
+    "assets/stoyanka-iz-shchebnya-grading.webp",
+    "assets/stoyanka-iz-shchebnya-base-layers.webp",
+    "assets/stoyanka-iz-shchebnya-finished.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
