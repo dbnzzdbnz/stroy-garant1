@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d49d379dbd11e8053aa4a558400cae6519120a39",
+  "run_id": "47200606449",
+  "manifests": [
+    {
+      "path": "inbox/blind-area-service-pages-publish-20261203-27.json",
+      "name": "Publish five prepared blind-area service pages",
+      "task_count": 5
+    }
+  ],
+  "task_count": 5,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

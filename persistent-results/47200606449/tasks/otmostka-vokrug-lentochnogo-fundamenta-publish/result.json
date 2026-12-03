@@ -1,0 +1,24 @@
+{
+  "id": "otmostka-vokrug-lentochnogo-fundamenta-publish",
+  "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 8.394,
+  "started_at_utc": "2026-12-03T20:53:16.111662+00:00",
+  "finished_at_utc": "2026-12-03T20:53:24.506208+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-lentochnogo-fundamenta-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/workspace",
+  "stdout": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stdout.log",
+  "stderr": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stderr.log",
+  "artifacts": [
+    "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

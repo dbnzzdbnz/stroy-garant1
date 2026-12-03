@@ -1,0 +1,24 @@
+{
+  "id": "otmostka-iz-trotuarnoy-plitki-publish",
+  "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 10.134,
+  "started_at_utc": "2026-12-03T20:53:05.974056+00:00",
+  "finished_at_utc": "2026-12-03T20:53:16.109622+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-iz-trotuarnoy-plitki-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/otmostka-iz-trotuarnoy-plitki-publish/workspace",
+  "stdout": "tasks/otmostka-iz-trotuarnoy-plitki-publish/stdout.log",
+  "stderr": "tasks/otmostka-iz-trotuarnoy-plitki-publish/stderr.log",
+  "artifacts": [
+    "tasks/otmostka-iz-trotuarnoy-plitki-publish/artifacts/otmostka-iz-trotuarnoy-plitki-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

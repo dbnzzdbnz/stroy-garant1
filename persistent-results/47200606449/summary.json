@@ -1,0 +1,146 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T20:53:05.963132+00:00",
+  "finished_at_utc": "2026-12-03T20:53:46.553346+00:00",
+  "total_duration_seconds": 40.59,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 5,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "otmostka-iz-trotuarnoy-plitki-publish",
+      "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 10.134,
+      "started_at_utc": "2026-12-03T20:53:05.974056+00:00",
+      "finished_at_utc": "2026-12-03T20:53:16.109622+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-iz-trotuarnoy-plitki-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-iz-trotuarnoy-plitki-publish/workspace",
+      "stdout": "tasks/otmostka-iz-trotuarnoy-plitki-publish/stdout.log",
+      "stderr": "tasks/otmostka-iz-trotuarnoy-plitki-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-iz-trotuarnoy-plitki-publish/artifacts/otmostka-iz-trotuarnoy-plitki-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-lentochnogo-fundamenta-publish",
+      "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 8.394,
+      "started_at_utc": "2026-12-03T20:53:16.111662+00:00",
+      "finished_at_utc": "2026-12-03T20:53:24.506208+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-lentochnogo-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-plity-fundamenta-publish",
+      "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 7.523,
+      "started_at_utc": "2026-12-03T20:53:24.508239+00:00",
+      "finished_at_utc": "2026-12-03T20:53:32.031314+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-plity-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-plity-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-plity-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-plity-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-svayno-vintovogo-fundamenta-publish",
+      "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 7.846,
+      "started_at_utc": "2026-12-03T20:53:32.033330+00:00",
+      "finished_at_utc": "2026-12-03T20:53:39.879367+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-svayno-vintovogo-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-tsokolnogo-etazha-publish",
+      "name": "Generate page-specific imagery, publish service page and run full Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 6.669,
+      "started_at_utc": "2026-12-03T20:53:39.883463+00:00",
+      "finished_at_utc": "2026-12-03T20:53:46.551321+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-tsokolnogo-etazha-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
