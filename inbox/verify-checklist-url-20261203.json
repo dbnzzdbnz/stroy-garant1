@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Verify public URL of page checklist on hosting",
+  "workers": 1,
+  "timeout_seconds": 90,
+  "tasks": [
+    {
+      "id": "verify-checklist-url-20261203",
+      "name": "Read-only HTTP check of checklist document URL",
+      "code": "import json, urllib.request, urllib.error\nurls=['https://stroy-garant1.ru/seo_standard_stroy_garant.md','https://www.stroy-garant1.ru/seo_standard_stroy_garant.md']\nout=[]\nfor url in urls:\n try:\n  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'},method='GET')\n  with urllib.request.urlopen(req,timeout=20) as r:\n   body=r.read(4096)\n   out.append({'url':url,'status':r.status,'final_url':r.geturl(),'content_type':r.headers.get('Content-Type'),'sample_bytes':len(body),'looks_like_markdown':b'# ' in body or b'check' in body.lower()})\n except urllib.error.HTTPError as e: out.append({'url':url,'status':e.code})\n except Exception as e: out.append({'url':url,'error':type(e).__name__})\nprint(json.dumps(out,ensure_ascii=False,indent=2))",
+      "timeout_seconds": 90
+    }
+  ]
+}
