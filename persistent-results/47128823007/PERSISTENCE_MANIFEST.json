@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47128823007",
+  "run_attempt": 1,
+  "source_commit": "9c09382074f8c542c2d3d1d7f52f305eb3e8dc32",
+  "results_branch": "sandbox-results/run-47128823007-attempt-1",
+  "published_at_utc": "2026-12-03T14:38:16.505711+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 1038181,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 485,
+      "sha256": "234612dc918b64e20eb00c6c1a21fc111d72198295b2222173e53cae544af81c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1295,
+      "sha256": "6da437477f8606a0b86418fb525b5af9ceb1937647ec062034ddd0baf4cc678b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 669,
+      "sha256": "d2186802d1df1abcd3a00daf0e8b4b733e2bf4cb295379bf44cb9aa885c44e88"
+    },
+    {
+      "path": "tasks/page-guidance/artifacts/page-guidance-search.json",
+      "size_bytes": 1033040,
+      "sha256": "c8f02ba09447f863901411953e97f24604e808ef1637c0c6cbbb3a4ee4d08bda"
+    },
+    {
+      "path": "tasks/page-guidance/result.json",
+      "size_bytes": 792,
+      "sha256": "484014a21e49379cccb5906819de7176aee7e5f27cac2d79c262fa77a2b51e7c"
+    },
+    {
+      "path": "tasks/page-guidance/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/page-guidance/stdout.log",
+      "size_bytes": 277,
+      "sha256": "70a0b27fb216476b7952a99e0890af527fd7c368bcb996e183471b0138de2ab0"
+    },
+    {
+      "path": "tasks/page-guidance/workspace/_cloud_task.py",
+      "size_bytes": 1623,
+      "sha256": "0c8c53d4307403908f8612d66c2f33e63177ce5938722a5746c8ad5d751a3b6f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47128823007"
+}

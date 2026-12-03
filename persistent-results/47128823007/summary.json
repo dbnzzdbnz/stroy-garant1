@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:38:04.912253+00:00",
+  "finished_at_utc": "2026-12-03T14:38:14.823800+00:00",
+  "total_duration_seconds": 9.912,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "page-guidance",
+      "name": "Read hosting guidance files",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 9.899,
+      "started_at_utc": "2026-12-03T14:38:04.922350+00:00",
+      "finished_at_utc": "2026-12-03T14:38:14.821772+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\page-guidance\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/page-guidance/workspace",
+      "stdout": "tasks/page-guidance/stdout.log",
+      "stderr": "tasks/page-guidance/stderr.log",
+      "artifacts": [
+        "tasks/page-guidance/artifacts/page-guidance-search.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
