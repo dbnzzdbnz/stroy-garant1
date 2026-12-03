@@ -1,0 +1,316 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "65254c27674d2ced80662cf056d050aada1d0777b6e1c7408a91622d2ef7454d"
+  },
+  "images": [
+    {
+      "filename": "demontazh-styazhki-overview.webp",
+      "path": "assets/demontazh-styazhki-overview.webp",
+      "alt": "Бетонная стяжка пола в помещении до начала демонтажных работ",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 41372,
+      "sha256": "077cef43cf491170f6cdb006f4c8f6aa7ae7a291a9a85b2d93fb84baa3d8019e"
+    },
+    {
+      "filename": "demontazh-styazhki-breaker.webp",
+      "path": "assets/demontazh-styazhki-breaker.webp",
+      "alt": "Контролируемое удаление участка стяжки пола подходящим инструментом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 62772,
+      "sha256": "6d76f28ec7b8c371dd994d089a2b6eee7394037480b96a5f2615611c641bd725"
+    },
+    {
+      "filename": "demontazh-styazhki-rebar.webp",
+      "path": "assets/demontazh-styazhki-rebar.webp",
+      "alt": "Слои пола под стяжкой: армирующая сетка и коммуникации, выявленные при вскрытии",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88112,
+      "sha256": "6091667a32f6c1f931f1f79405877edf7dfaf7bc776de19fb85ddae9b6938ceb"
+    },
+    {
+      "filename": "demontazh-styazhki-cleared-site.webp",
+      "path": "assets/demontazh-styazhki-cleared-site.webp",
+      "alt": "Основание пола после удаления стяжки и строительных остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 54596,
+      "sha256": "e67f1e1859a47fb961b9ba2fc87b7f2ede38b6f52b33ab4a67953c3425cb5ba5"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_233648.d9a6eade.php.bak",
+  "router_before_sha256": "f5c2a044dde384a6b8bb516ac67497516fae87f4b8730e6a3c2f437fa0624c44",
+  "router_after_sha256": "8db5a8b238a81e74c22bebe7e8b34906e4f9b87ac38692a6d88aa6a0d4f4f428",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж стяжки пола — удаление бетонного основания | Строй Гарант",
+      "description": "Демонтаж стяжки пола: определение состава слоёв, оценка толщины, проверка тёплого пола и коммуникаций, удаление покрытия и вывоз строительных остатков.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/",
+      "h1": [
+        "Демонтаж стяжки"
+      ],
+      "h2": [
+        "Какая стяжка подлежит демонтажу",
+        "Определение границ и глубины удаления",
+        "Проверка тёплого пола и инженерных сетей",
+        "Выбор способа удаления",
+        "Демонтаж тонкой выравнивающей стяжки",
+        "Удаление толстой или армированной стяжки",
+        "Защита помещений и соседних конструкций",
+        "Погрузка и вывоз строительного материала",
+        "Подготовка основания после демонтажа",
+        "Особенности демонтажа в жилых и коммерческих помещениях",
+        "Что влияет на объём и сроки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1007,
+      "gallery": [
+        {
+          "src": "/assets/demontazh-styazhki-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Бетонная стяжка пола в помещении до начала демонтажных работ"
+        },
+        {
+          "src": "/assets/demontazh-styazhki-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемое удаление участка стяжки пола подходящим инструментом"
+        },
+        {
+          "src": "/assets/demontazh-styazhki-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Слои пола под стяжкой: армирующая сетка и коммуникации, выявленные при вскрытии"
+        },
+        {
+          "src": "/assets/demontazh-styazhki-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Основание пола после удаления стяжки и строительных остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-styazhki-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-styazhki-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-styazhki-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-styazhki-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж стяжки",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+      "label": "Вывоз бетонных плит с участка"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+      "label": "Демонтаж тротуарной плитки"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+      "label": "Демонтаж отмостки"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+      "label": "Разбор печи в доме"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-styazhki-publish\\artifacts\\site-page-router-demontazh-styazhki-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/demontazh-styazhki-overview.webp",
+      "state": "missing",
+      "sha256": "077cef43cf491170f6cdb006f4c8f6aa7ae7a291a9a85b2d93fb84baa3d8019e",
+      "write_result": {
+        "written": true,
+        "bytes": 41372,
+        "sha256": "077cef43cf491170f6cdb006f4c8f6aa7ae7a291a9a85b2d93fb84baa3d8019e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-styazhki-breaker.webp",
+      "state": "missing",
+      "sha256": "6d76f28ec7b8c371dd994d089a2b6eee7394037480b96a5f2615611c641bd725",
+      "write_result": {
+        "written": true,
+        "bytes": 62772,
+        "sha256": "6d76f28ec7b8c371dd994d089a2b6eee7394037480b96a5f2615611c641bd725",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-styazhki-rebar.webp",
+      "state": "missing",
+      "sha256": "6091667a32f6c1f931f1f79405877edf7dfaf7bc776de19fb85ddae9b6938ceb",
+      "write_result": {
+        "written": true,
+        "bytes": 88112,
+        "sha256": "6091667a32f6c1f931f1f79405877edf7dfaf7bc776de19fb85ddae9b6938ceb",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-styazhki-cleared-site.webp",
+      "state": "missing",
+      "sha256": "e67f1e1859a47fb961b9ba2fc87b7f2ede38b6f52b33ab4a67953c3425cb5ba5",
+      "write_result": {
+        "written": true,
+        "bytes": 54596,
+        "sha256": "e67f1e1859a47fb961b9ba2fc87b7f2ede38b6f52b33ab4a67953c3425cb5ba5",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2176310,
+    "sha256": "8db5a8b238a81e74c22bebe7e8b34906e4f9b87ac38692a6d88aa6a0d4f4f428",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/demontazh-styazhki-overview.webp",
+    "assets/demontazh-styazhki-breaker.webp",
+    "assets/demontazh-styazhki-rebar.webp",
+    "assets/demontazh-styazhki-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

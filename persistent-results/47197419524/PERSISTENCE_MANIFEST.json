@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47197419524",
+  "run_attempt": 1,
+  "source_commit": "68b995ccd0334b5ea246df9b69ea8ea4979e03e1",
+  "results_branch": "sandbox-results/run-47197419524-attempt-1",
+  "published_at_utc": "2026-12-03T20:37:32.306350+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 9375530,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 500,
+      "sha256": "5d75e6303e0229d93ae9ff591836a9fa4783497502bdab5c980ddd9597148741"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2156,
+      "sha256": "1f7ed3d95e0fe8c3802e9c2de70a2d6764797d4e779ca14885d35d2849fa33d1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1428,
+      "sha256": "0cfc4e7a42aceb2774ae2c6e9b9470551000ca83457162a8d79cbdd70eb070a3"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-breaker.webp",
+      "size_bytes": 62772,
+      "sha256": "6d76f28ec7b8c371dd994d089a2b6eee7394037480b96a5f2615611c641bd725"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-cleared-site.webp",
+      "size_bytes": 54596,
+      "sha256": "e67f1e1859a47fb961b9ba2fc87b7f2ede38b6f52b33ab4a67953c3425cb5ba5"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-contact-sheet.png",
+      "size_bytes": 1801005,
+      "sha256": "65254c27674d2ced80662cf056d050aada1d0777b6e1c7408a91622d2ef7454d"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-deployment-report.json",
+      "size_bytes": 12344,
+      "sha256": "44fc6fae73d48b19605a468c2115b2de8eb6b222493d29beb489f59657958029"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-desktop.png",
+      "size_bytes": 3243332,
+      "sha256": "8702737595377b9b78b4dd071f444bb85e95c71321f3e539ccb62fd50c5a238c"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-mobile.png",
+      "size_bytes": 1850158,
+      "sha256": "75c0b39ac5e22fabc8da7a6cc3e13a060b18575037f48e59f6467fb5a08fb408"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-overview.webp",
+      "size_bytes": 41372,
+      "sha256": "077cef43cf491170f6cdb006f4c8f6aa7ae7a291a9a85b2d93fb84baa3d8019e"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/demontazh-styazhki-rebar.webp",
+      "size_bytes": 88112,
+      "sha256": "6091667a32f6c1f931f1f79405877edf7dfaf7bc776de19fb85ddae9b6938ceb"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/artifacts/site-page-router-demontazh-styazhki-candidate.php",
+      "size_bytes": 2176310,
+      "sha256": "8db5a8b238a81e74c22bebe7e8b34906e4f9b87ac38692a6d88aa6a0d4f4f428"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/result.json",
+      "size_bytes": 1619,
+      "sha256": "213fa2c5cbfe3e7638a3dec00ba3313a2fdc511c4f82cf9020a9373db8191166"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/stdout.log",
+      "size_bytes": 493,
+      "sha256": "241646a0a3d13e6841d8de1affcc7b0a824be6b2105e50b3a4569c4a2b0f5982"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/workspace/_cloud_task.py",
+      "size_bytes": 25029,
+      "sha256": "28120be1fe883400643c69e80e5823c2d6c143d37c7de47701d55aac9c399ecf"
+    },
+    {
+      "path": "tasks/demontazh-styazhki-publish/workspace/page.json",
+      "size_bytes": 14304,
+      "sha256": "590e14dacc72b8331d255138de19965df4a273ef504941bf58be4cab1d48004c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47197419524"
+}
