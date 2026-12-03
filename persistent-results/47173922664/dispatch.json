@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "98308af54b7341e0f69a525a0275f4fa32e456f5",
+  "run_id": "47173922664",
+  "manifests": [
+    {
+      "path": "inbox/demolition-services-live-audit-20261203-01.json",
+      "name": "Audit current demolition services and select next unfinished page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

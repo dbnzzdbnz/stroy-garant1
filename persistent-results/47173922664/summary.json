@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:27:33.244578+00:00",
+  "finished_at_utc": "2026-12-03T18:27:59.737961+00:00",
+  "total_duration_seconds": 26.494,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demolition-services-live-audit",
+      "name": "Live audit every service under demolition category and identify remaining placeholders",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 850,
+      "duration_seconds": 26.464,
+      "started_at_utc": "2026-12-03T18:27:33.272405+00:00",
+      "finished_at_utc": "2026-12-03T18:27:59.735939+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demolition-services-live-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demolition-services-live-audit/workspace",
+      "stdout": "tasks/demolition-services-live-audit/stdout.log",
+      "stderr": "tasks/demolition-services-live-audit/stderr.log",
+      "artifacts": [
+        "tasks/demolition-services-live-audit/artifacts/demolition-services-live-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
