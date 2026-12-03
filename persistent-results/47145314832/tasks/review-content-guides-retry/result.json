@@ -1,0 +1,25 @@
+{
+  "id": "review-content-guides-retry",
+  "name": "Read checklist, SEO standard and sitemap through Site Handler",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 8.751,
+  "started_at_utc": "2026-12-03T16:00:30.058054+00:00",
+  "finished_at_utc": "2026-12-03T16:00:38.810314+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\review-content-guides-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/review-content-guides-retry/workspace",
+  "stdout": "tasks/review-content-guides-retry/stdout.log",
+  "stderr": "tasks/review-content-guides-retry/stderr.log",
+  "artifacts": [
+    "tasks/review-content-guides-retry/artifacts/content-guides-review.json",
+    "tasks/review-content-guides-retry/artifacts/content-guides-review.md"
+  ],
+  "error": null
+}

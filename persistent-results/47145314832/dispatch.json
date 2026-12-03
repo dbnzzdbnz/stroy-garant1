@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "10fd53c7c20a3c4a581cbf84f98f40a2599bd060",
+  "run_id": "47145314832",
+  "manifests": [
+    {
+      "path": "inbox/content-guides-review-retry-20261203.json",
+      "name": "Retry read-only review of page checklist and SEO content standard",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
