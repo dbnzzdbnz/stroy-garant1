@@ -1,0 +1,138 @@
+{
+  "status": "success",
+  "database_modified": false,
+  "site_files_modified": false,
+  "credentials_emitted": false,
+  "ping": {
+    "api": "deepseekchat-site-files",
+    "version": 2,
+    "backward_compatible": true,
+    "operations": [
+      "ping",
+      "capabilities",
+      "list",
+      "walk",
+      "walk_close",
+      "read",
+      "hash",
+      "write",
+      "upload_begin",
+      "upload_chunk",
+      "upload_status",
+      "upload_commit",
+      "upload_abort",
+      "zip_create",
+      "zip_list",
+      "zip_test",
+      "zip_extract",
+      "db_initialize",
+      "db_ping",
+      "db_schema",
+      "db_query",
+      "db_execute",
+      "db_export_create",
+      "db_export_read",
+      "db_export_delete",
+      "db_backup_list",
+      "db_backup_restore",
+      "db_backup_restore_group",
+      "db_backup_delete",
+      "backup_list",
+      "backup_restore",
+      "delete",
+      "mkdir",
+      "rmdir",
+      "copy",
+      "move",
+      "stat"
+    ]
+  },
+  "capabilities": {
+    "handler_version": "2.5.0",
+    "api_version": 2,
+    "php_version": "8.4.28",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "mysql",
+        "odbc",
+        "sqlite",
+        "pgsql"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": true,
+      "database_initialize": true,
+      "database_export": true,
+      "database_table_backups": true,
+      "database_write": true,
+      "database_group_restore": true,
+      "database_idempotency": true
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "router": {
+    "path": "site-page-router.php",
+    "size": 1923291,
+    "sha256": "ad56caa498f1e59e9f04bcae911006995fb07d02ad9e91761064bf2192d8cbc6"
+  },
+  "assets": [
+    {
+      "path": "assets/winter-demolition-site-overview.webp",
+      "exists": true,
+      "meta": {
+        "path": "assets/winter-demolition-site-overview.webp",
+        "size": 65660,
+        "sha256": "73b2b71facdcead72ac5a5ff1ca8594f26b89da078bd9ef8d05e06f7a2282cc9"
+      }
+    },
+    {
+      "path": "assets/winter-demolition-cleared-access.webp",
+      "exists": true,
+      "meta": {
+        "path": "assets/winter-demolition-cleared-access.webp",
+        "size": 49924,
+        "sha256": "8f721201af1c1457457c435146b88d31491a4a63173c0eda9127e28eddae0798"
+      }
+    },
+    {
+      "path": "assets/winter-demolition-disassembly.webp",
+      "exists": true,
+      "meta": {
+        "path": "assets/winter-demolition-disassembly.webp",
+        "size": 68198,
+        "sha256": "6bff4d243c96d6f51115300207f26075f17a03e8482980d382e8a303c3df3080"
+      }
+    },
+    {
+      "path": "assets/winter-demolition-debris-removal.webp",
+      "exists": true,
+      "meta": {
+        "path": "assets/winter-demolition-debris-removal.webp",
+        "size": 71954,
+        "sha256": "55e86760e0c0b3ae06bc124dc4e1e58093698f3bb66d5694dd49cc908a398d09"
+      }
+    }
+  ],
+  "previous_upload_error": "SiteHandlerError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+}
