@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47168629358",
+  "run_attempt": 1,
+  "source_commit": "f99f6d3b9b175857f6f372d4d603c0b682fc9ee5",
+  "results_branch": "sandbox-results/run-47168629358-attempt-1",
+  "published_at_utc": "2026-12-03T17:59:57.837161+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 51575,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 504,
+      "sha256": "b712d00d9717b710fa88fdc428c50cd0fe5fb8b2f90ed0fcc5b6097ac8a3c319"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1465,
+      "sha256": "0c68b230e13581eed915788b652fb00d06f22d9e61b92b0936db3fda598b1c22"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 842,
+      "sha256": "35600b9a78b5cfaabc7e85409bc9bae304d2051f24c7692cfb129c0a569543d8"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish/artifacts/wood-fence-deployment-report.json",
+      "size_bytes": 987,
+      "sha256": "124c50539002e28ea1f33e50362df7c0c17e3de5426a5d6041c976d5fc9d5109"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish/result.json",
+      "size_bytes": 963,
+      "sha256": "1e75b5ea03acfc97e8698e83e2368386adb160b1a32163c87716f8c081adb6db"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish/stderr.log",
+      "size_bytes": 367,
+      "sha256": "10ff369ad4b58349c07192af7cec69720efd0914de1620d35efef3f44aa12819"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish/stdout.log",
+      "size_bytes": 1019,
+      "sha256": "3304543aea894f99188887fef06f2834ef0f01b4404405c2f127baf182d3e8ab"
+    },
+    {
+      "path": "tasks/wood-fence-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 45428,
+      "sha256": "777e41436bf275b5b2ed30acb56f5c7df8c8b8a279a30307ecaf7121a3abe2b6"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47168629358"
+}
