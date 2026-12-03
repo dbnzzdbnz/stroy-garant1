@@ -1,0 +1,1527 @@
+{
+  "status": "success",
+  "mode": "read_only",
+  "root_names": [
+    ".htaccess",
+    "001.png",
+    "1",
+    "README.md",
+    "assets",
+    "cloud-agent",
+    "company-information.html",
+    "config",
+    "css",
+    "favicon.ico",
+    "form-handler.php",
+    "index.html",
+    "index.php",
+    "js",
+    "kontakty.php",
+    "page-checklist-before-sitemap-fix-20261203.html",
+    "page-checklist.html",
+    "page-template.php",
+    "personal-data-consent.html",
+    "privacy-policy.html",
+    "robots.txt",
+    "seo_standard_stroy_garant.md",
+    "service-pages.json",
+    "service-terms.html",
+    "site-footer.php",
+    "site-header.php",
+    "site-page-router.php",
+    "sitemap.xml",
+    "spasibo.php",
+    "styleguide.html",
+    "Логотип «Стройгарант» с экскаватором.png"
+  ],
+  "files": {
+    "service-pages.json": {
+      "size": 47433,
+      "sha256": "74fdbffd6da223e0e1b744dcff8f4349e91d88625a16cd179d5818af7c5345dd",
+      "modified": 1796023078
+    },
+    "site-page-router.php": {
+      "size": 1790295,
+      "sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+      "modified": 1796117575
+    },
+    "page-template.php": {
+      "size": 4933,
+      "sha256": "c84ab17adeac16bf5ca3f03779ac3f078db060fd4a2182da1068324cc869d44b",
+      "modified": 1796046160
+    },
+    "site-header.php": {
+      "size": 179221,
+      "sha256": "dc2b3fe80d14694d0c87954e32ba651824214f072c9d2a1609a77ebbcc6536ed",
+      "modified": 1796057138
+    },
+    "site-footer.php": {
+      "size": 14234,
+      "sha256": "e6c771fd6cd1bbac011360fc46d10687ffd022080dcc81b3e8377ed301ae30d5",
+      "modified": 1796046168
+    },
+    "css/service-pages.css": {
+      "size": 29406,
+      "sha256": "d239e92fc3ac58c2f49fe375a8e3f1602df12100c726ada02f335d9aa4e46086",
+      "modified": 1796044246
+    },
+    "js/contact-ui.js": {
+      "size": 16285,
+      "sha256": "693480c6d4e5bc9773131b865fac27f234c3fdc0085d182a540268b67584a497",
+      "modified": 1796046932
+    },
+    "robots.txt": {
+      "size": 113,
+      "sha256": "78906821d37a66245fb321686f4e315e8aa4c826191180db43ea54daac5c884c",
+      "modified": 1796046169
+    },
+    "sitemap.xml": {
+      "size": 19653,
+      "sha256": "c45c1d592f1262a508a9f24322e5fe16d3f9c2ba6d92ad4a5f933dd888295063",
+      "modified": 1796117578
+    }
+  },
+  "tree_entries": [
+    {
+      "walk_error": "SiteHandlerError:Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+    }
+  ],
+  "route_hits": [
+    {
+      "path": "$",
+      "record": {
+        "schema": "stroy-garant-service-pages/v1",
+        "categories": [
+          {
+            "title": "Ландшафтный дизайн",
+            "slug": "landshaftnyy-dizayn",
+            "groups": [
+              {
+                "title": "Проектирование ландшафта",
+                "slug": "proektirovanie-landshafta",
+                "services": [
+                  {
+                    "title": "Вертикальное проектирование",
+                    "slug": "vertikalnoe-proektirovanie",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/"
+                  },
+                  {
+                    "title": "Проектирование автополива",
+                    "slug": "proektirovanie-avtopoliva",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/"
+                  },
+                  {
+                    "title": "Проектирование лесных участков",
+                    "slug": "proektirovanie-lesnykh-uchastkov",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/"
+                  },
+                  {
+                    "title": "Эскизный проект",
+                    "slug": "eskiznyy-proekt",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/"
+                  },
+                  {
+                    "title": "Генеральный план",
+                    "slug": "generalnyy-plan",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/"
+                  },
+                  {
+                    "title": "Проектирование подпорных стенок",
+                    "slug": "proektirovanie-podpornykh-stenok",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/"
+                  },
+                  {
+                    "title": "Ландшафтное освещение",
+                    "slug": "landshaftnoe-osveshchenie",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/"
+                  },
+                  {
+                    "title": "План покрытий",
+                    "slug": "plan-pokrytiy",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/"
+                  },
+                  {
+                    "title": "Топографическая съёмка",
+                    "slug": "topograficheskaya-syomka",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/"
+                  },
+                  {
+                    "title": "Ландшафтный архитектор",
+                    "slug": "landshaftnyy-arkhitektor",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/"
+                  },
+                  {
+                    "title": "Проектирование ливневой канализации",
+                    "slug": "proektirovanie-livnevoy-kanalizatsii",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/"
+                  },
+                  {
+                    "title": "Дендроплан",
+                    "slug": "dendroplan",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/"
+                  },
+                  {
+                    "title": "Проектирование малых архитектурных форм",
+                    "slug": "proektirovanie-malykh-arkhitekturnykh-form",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/"
+                  },
+                  {
+                    "title": "Геопластика",
+                    "slug": "geoplastika",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/"
+                  },
+                  {
+                    "title": "3D-визуализация",
+                    "slug": "3d-vizualizatsiya",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/"
+                  },
+                  {
+                    "title": "Проектирование дренажных систем",
+                    "slug": "proektirovanie-drenazhnykh-sistem",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/"
+                  },
+                  {
+                    "title": "Технический проект благоустройства участка",
+                    "slug": "tekhnicheskiy-proekt-blagoustroystva-uchastka",
+                    "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+                  }
+                ],
+                "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/"
+              },
+              {
+                "title": "Другие услуги",
+                "slug": "drugie-uslugi",
+                "services": [
+                  {
+                    "title": "Цены на ландшафтный дизайн",
+                    "slug": "tseny-na-landshaftnyy-dizayn",
+                    "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/"
+                  },
+                  {
+                    "title": "Ландшафтное освещение участка",
+                    "slug": "landshaftnoe-osveshchenie-uchastka",
+                    "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/"
+                  }
+                ],
+                "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/"
+              }
+            ],
+            "url": "/uslugi/landshaftnyy-dizayn/"
+          },
+          {
+            "title": "Ландшафтные работы",
+            "slug": "landshaftnye-raboty",
+            "groups": [
+              {
+                "title": "Вспашка земли на дачном участке",
+                "slug": "vspashka-zemli-na-dachnom-uchastke",
+                "services": [
+                  {
+                    "title": "Вспашка земли трактором",
+                    "slug": "vspashka-zemli-traktorom",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/"
+                  },
+                  {
+                    "title": "Вспашка земли мини-трактором",
+                    "slug": "vspashka-zemli-mini-traktorom",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/"
+                  },
+                  {
+                    "title": "Вспашка участка под газон",
+                    "slug": "vspashka-uchastka-pod-gazon",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/"
+                  },
+                  {
+                    "title": "Вспашка под огород",
+                    "slug": "vspashka-pod-ogorod",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/"
+                  },
+                  {
+                    "title": "Вспашка с выравниванием земли",
+                    "slug": "vspashka-s-vyravnivaniem-zemli",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/"
+                  },
+                  {
+                    "title": "Культивация земли",
+                    "slug": "kultivatsiya-zemli",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/"
+                  },
+                  {
+                    "title": "Вспашка земли мотоблоком",
+                    "slug": "vspashka-zemli-motoblokom",
+                    "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/"
+                  }
+                ],
+                "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/"
+              },
+              {
+                "title": "Обустройство газона",
+                "slug": "obustroystvo-gazona",
+                "services": [
+                  {
+                    "title": "Устройство посевного газона",
+                    "slug": "ustroystvo-posevnogo-gazona",
+                    "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/"
+                  },
+                  {
+                    "title": "Укладка рулонного газона",
+                    "slug": "ukladka-rulonnogo-gazona",
+                    "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/"
+                  },
+                  {
+                    "title": "Уход за газоном",
+                    "slug": "ukhod-za-gazonom",
+                    "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/"
+                  },
+                  {
+                    "title": "Газон под ключ",
+                    "slug": "gazon-pod-klyuch",
+                    "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/"
+                  }
+                ],
+                "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/"
+              },
+              {
+                "title": "Земляные работы и планировка",
+                "slug": "zemlyanye-raboty-i-planirovka",
+                "services": [
+                  {
+                    "title": "Поднятие земельного участка",
+                    "slug": "podnyatie-zemelnogo-uchastka",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/"
+                  },
+                  {
+                    "title": "Отсыпка участка грунтом",
+                    "slug": "otsypka-uchastka-gruntom",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/"
+                  },
+                  {
+                    "title": "Рулонный газон",
+                    "slug": "rulonnyy-gazon",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/"
+                  },
+                  {
+                    "title": "Выравнивание участка",
+                    "slug": "vyravnivanie-uchastka",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/"
+                  },
+                  {
+                    "title": "Выравнивание земли мотоблоком",
+                    "slug": "vyravnivanie-zemli-motoblokom",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/"
+                  },
+                  {
+                    "title": "Выравнивание участка трактором",
+                    "slug": "vyravnivanie-uchastka-traktorom",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/"
+                  },
+                  {
+                    "title": "Цены на выравнивание участка",
+                    "slug": "tseny-na-vyravnivanie-uchastka",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/"
+                  },
+                  {
+                    "title": "Копка траншеи",
+                    "slug": "kopka-transhei",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/"
+                  },
+                  {
+                    "title": "Земляные работы вручную",
+                    "slug": "zemlyanye-raboty-vruchnuyu",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/"
+                  },
+                  {
+                    "title": "Подготовка почвы под газон",
+                    "slug": "podgotovka-pochvy-pod-gazon",
+                    "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/"
+                  }
+                ],
+                "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/"
+              }
+            ],
+            "url": "/uslugi/landshaftnye-raboty/"
+          },
+          {
+            "title": "Инженерные коммуникации",
+            "slug": "inzhenernye-kommunikatsii",
+            "groups": [
+              {
+                "title": "Дренажные системы",
+                "slug": "drenazhnye-sistemy",
+                "services": [
+                  {
+                    "title": "Устройство дренажа",
+                    "slug": "ustroystvo-drenazha",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/"
+                  },
+                  {
+                    "title": "Дренаж вокруг дома",
+                    "slug": "drenazh-vokrug-doma",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/"
+                  },
+                  {
+                    "title": "Осушение участка",
+                    "slug": "osushenie-uchastka",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/"
+                  },
+                  {
+                    "title": "Дренаж фундамента",
+                    "slug": "drenazh-fundamenta",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/"
+                  },
+                  {
+                    "title": "Кольцевой дренаж вокруг дома",
+                    "slug": "koltsevoy-drenazh-vokrug-doma",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/"
+                  }
+                ],
+                "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/"
+              },
+              {
+                "title": "Автоматический полив",
+                "slug": "avtomaticheskiy-poliv",
+                "services": [
+                  {
+                    "title": "Монтаж системы автополива",
+                    "slug": "montazh-sistemy-avtopoliva",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/"
+                  },
+                  {
+                    "title": "Автополив газона",
+                    "slug": "avtopoliv-gazona",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/"
+                  }
+                ],
+                "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/"
+              },
+              {
+                "title": "Ливневая канализация и водоотведение",
+                "slug": "livnevaya-kanalizatsiya-i-vodootvedenie",
+                "services": [
+                  {
+                    "title": "Монтаж ливневой канализации",
+                    "slug": "montazh-livnevoy-kanalizatsii",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/"
+                  },
+                  {
+                    "title": "Монтаж водостоков",
+                    "slug": "montazh-vodostokov",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/"
+                  },
+                  {
+                    "title": "Монтаж водоотводных лотков",
+                    "slug": "montazh-vodootvodnykh-lotkov",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/"
+                  },
+                  {
+                    "title": "Обустройство канавы",
+                    "slug": "obustroystvo-kanavy",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/"
+                  }
+                ],
+                "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/"
+              },
+              {
+                "title": "Дополнительные работы",
+                "slug": "dopolnitelnye-raboty",
+                "services": [
+                  {
+                    "title": "Новогоднее освещение загородного дома",
+                    "slug": "novogodnee-osveshchenie-zagorodnogo-doma",
+                    "url": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/"
+                  }
+                ],
+                "url": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/"
+              }
+            ],
+            "url": "/uslugi/inzhenernye-kommunikatsii/"
+          },
+          {
+            "title": "Озеленение",
+            "slug": "ozelenenie",
+            "groups": [
+              {
+                "title": "Посадка растений",
+                "slug": "posadka-rasteniy",
+                "services": [
+                  {
+                    "title": "Посадка деревьев",
+                    "slug": "posadka-derevev",
+                    "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/"
+                  },
+                  {
+                    "title": "Посадка крупномеров",
+                    "slug": "posadka-krupnomerov",
+                    "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/"
+                  },
+                  {
+                    "title": "Посадка хвойных растений",
+                    "slug": "posadka-khvoynykh-rasteniy",
+                    "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/"
+                  }
+                ],
+                "url": "/uslugi/ozelenenie/posadka-rasteniy/"
+              }
+            ],
+            "url": "/uslugi/ozelenenie/"
+          },
+          {
+            "title": "Благоустройство",
+            "slug": "blagoustroystvo",
+            "groups": [
+              {
+                "title": "Мощение и плитка",
+                "slug": "moshchenie-i-plitka",
+                "services": [
+                  {
+                    "title": "Мощение тротуарной плитки",
+                    "slug": "moshchenie-trotuarnoy-plitki",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/"
+                  },
+                  {
+                    "title": "Укладка тротуарной плитки на готовое основание",
+                    "slug": "ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/"
+                  },
+                  {
+                    "title": "Мощение дорожек с устройством песчаного основания",
+                    "slug": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/"
+                  },
+                  {
+                    "title": "Укладка плитки с нежёстким основанием",
+                    "slug": "ukladka-plitki-s-nezhyostkim-osnovaniem",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/"
+                  },
+                  {
+                    "title": "Укладка тротуарной плитки на бетонное основание",
+                    "slug": "ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/"
+                  },
+                  {
+                    "title": "Мощение парковки с подготовкой капитального основания",
+                    "slug": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/"
+                  },
+                  {
+                    "title": "Укладка бордюрного камня",
+                    "slug": "ukladka-bordyurnogo-kamnya",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/"
+                  },
+                  {
+                    "title": "Укладка дорожного бордюра",
+                    "slug": "ukladka-dorozhnogo-bordyura",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/"
+                  },
+                  {
+                    "title": "Цена укладки тротуарной плитки за м²",
+                    "slug": "tsena-ukladki-trotuarnoy-plitki-za-m2",
+                    "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/"
+                  }
+                ],
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/"
+              },
+              {
+                "title": "Отмостка вокруг дома",
+                "slug": "otmostka-vokrug-doma",
+                "services": [
+                  {
+                    "title": "Щебень и гравий",
+                    "slug": "shcheben-i-graviy",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/"
+                  },
+                  {
+                    "title": "Бетонная отмостка",
+                    "slug": "betonnaya-otmostka",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/"
+                  },
+                  {
+                    "title": "Устройство утеплённой отмостки",
+                    "slug": "ustroystvo-uteplyonnoy-otmostki",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/"
+                  },
+                  {
+                    "title": "Отмостка из тротуарной плитки",
+                    "slug": "otmostka-iz-trotuarnoy-plitki",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/"
+                  },
+                  {
+                    "title": "Отмостка вокруг ленточного фундамента",
+                    "slug": "otmostka-vokrug-lentochnogo-fundamenta",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/"
+                  },
+                  {
+                    "title": "Отмостка вокруг плиты фундамента",
+                    "slug": "otmostka-vokrug-plity-fundamenta",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/"
+                  },
+                  {
+                    "title": "Отмостка вокруг свайно-винтового фундамента",
+                    "slug": "otmostka-vokrug-svayno-vintovogo-fundamenta",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/"
+                  },
+                  {
+                    "title": "Отмостка вокруг цокольного этажа",
+                    "slug": "otmostka-vokrug-tsokolnogo-etazha",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/"
+                  },
+                  {
+                    "title": "Мягкая отмостка вокруг дома",
+                    "slug": "myagkaya-otmostka-vokrug-doma",
+                    "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+                  }
+                ],
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/"
+              },
+              {
+                "title": "Парковки и заезды",
+                "slug": "parkovki-i-zaezdy",
+                "services": [
+                  {
+                    "title": "Парковка под машину",
+                    "slug": "parkovka-pod-mashinu",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/"
+                  },
+                  {
+                    "title": "Парковка из б/у дорожных плит",
+                    "slug": "parkovka-iz-bu-dorozhnykh-plit",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/"
+                  },
+                  {
+                    "title": "Стоянка из щебня",
+                    "slug": "stoyanka-iz-shchebnya",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/"
+                  },
+                  {
+                    "title": "Парковка из бетона",
+                    "slug": "parkovka-iz-betona",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/"
+                  },
+                  {
+                    "title": "Площадка под автомобиль из тротуарной плитки",
+                    "slug": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/"
+                  },
+                  {
+                    "title": "Экопарковка из газонной решётки",
+                    "slug": "ekoparkovka-iz-gazonnoy-reshyotki",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/"
+                  },
+                  {
+                    "title": "Устройство заезда на участок",
+                    "slug": "ustroystvo-zaezda-na-uchastok",
+                    "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/"
+                  }
+                ],
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/"
+              },
+              {
+                "title": "Дорожки и покрытия",
+                "slug": "dorozhki-i-pokrytiya",
+                "services": [
+                  {
+                    "title": "Укладка дорожек на даче",
+                    "slug": "ukladka-dorozhek-na-dache",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/"
+                  },
+                  {
+                    "title": "Дорожки из щебня",
+                    "slug": "dorozhki-iz-shchebnya",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/"
+                  },
+                  {
+                    "title": "Дорожки из спилов дерева",
+                    "slug": "dorozhki-iz-spilov-dereva",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/"
+                  },
+                  {
+                    "title": "Дорожки из бетона",
+                    "slug": "dorozhki-iz-betona",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/"
+                  },
+                  {
+                    "title": "Дорожки из досок",
+                    "slug": "dorozhki-iz-dosok",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/"
+                  },
+                  {
+                    "title": "Садовые дорожки из брусчатки",
+                    "slug": "sadovye-dorozhki-iz-bruschatki",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/"
+                  },
+                  {
+                    "title": "Укладка дорожек из плитки",
+                    "slug": "ukladka-dorozhek-iz-plitki",
+                    "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/"
+                  }
+                ],
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/"
+              },
+              {
+                "title": "Другие работы",
+                "slug": "drugie-raboty",
+                "services": [
+                  {
+                    "title": "Установка заборов под ключ",
+                    "slug": "ustanovka-zaborov-pod-klyuch",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/"
+                  },
+                  {
+                    "title": "Заборы из профнастила",
+                    "slug": "zabory-iz-profnastila",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/"
+                  },
+                  {
+                    "title": "Кирпичные заборы",
+                    "slug": "kirpichnye-zabory",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/"
+                  },
+                  {
+                    "title": "Заборы из металлического штакетника",
+                    "slug": "zabory-iz-metallicheskogo-shtaketnika",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/"
+                  },
+                  {
+                    "title": "Укладка природного камня",
+                    "slug": "ukladka-prirodnogo-kamnya",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/"
+                  },
+                  {
+                    "title": "Укладка плитняка",
+                    "slug": "ukladka-plitnyaka",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/"
+                  },
+                  {
+                    "title": "Укладка тротуарной брусчатки",
+                    "slug": "ukladka-trotuarnoy-bruschatki",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/"
+                  },
+                  {
+                    "title": "Укладка гранитной брусчатки",
+                    "slug": "ukladka-granitnoy-bruschatki",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/"
+                  },
+                  {
+                    "title": "Устройство подпорных стенок",
+                    "slug": "ustroystvo-podpornykh-stenok",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/"
+                  },
+                  {
+                    "title": "Монолитный фундамент",
+                    "slug": "monolitnyy-fundament",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/"
+                  },
+                  {
+                    "title": "Фундаментная плита под гараж",
+                    "slug": "fundamentnaya-plita-pod-garazh",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/"
+                  },
+                  {
+                    "title": "Утепление фундамента дома",
+                    "slug": "uteplenie-fundamenta-doma",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/"
+                  },
+                  {
+                    "title": "Укладка георешётки",
+                    "slug": "ukladka-georeshyotki",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/"
+                  },
+                  {
+                    "title": "Укрепление откосов",
+                    "slug": "ukreplenie-otkosov",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/"
+                  },
+                  {
+                    "title": "Цены на благоустройство",
+                    "slug": "tseny-na-blagoustroystvo",
+                    "url": "/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/"
+                  }
+                ],
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/"
+          },
+          {
+            "title": "Уборка и расчистка",
+            "slug": "uborka-i-raschistka",
+            "groups": [
+              {
+                "title": "Обрезка деревьев и кустарников",
+                "slug": "obrezka-derevev-i-kustarnikov",
+                "services": [
+                  {
+                    "title": "Обрезка плодовых деревьев",
+                    "slug": "obrezka-plodovykh-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/"
+                  },
+                  {
+                    "title": "Обрезка яблонь",
+                    "slug": "obrezka-yablon",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/"
+                  },
+                  {
+                    "title": "Обрезка груш",
+                    "slug": "obrezka-grush",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/"
+                  },
+                  {
+                    "title": "Обрезка слив",
+                    "slug": "obrezka-sliv",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/"
+                  },
+                  {
+                    "title": "Обрезка ягодных кустарников",
+                    "slug": "obrezka-yagodnykh-kustarnikov",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/"
+                  },
+                  {
+                    "title": "Обрезка деревьев",
+                    "slug": "obrezka-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/"
+                  }
+                ],
+                "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/"
+              },
+              {
+                "title": "Корчёвка и удаление пней",
+                "slug": "korchyovka-i-udalenie-pney",
+                "services": [
+                  {
+                    "title": "Корчёвка пней экскаватором",
+                    "slug": "korchyovka-pney-ekskavatorom",
+                    "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/"
+                  },
+                  {
+                    "title": "Удаление корней пней",
+                    "slug": "udalenie-korney-pney",
+                    "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/"
+                  },
+                  {
+                    "title": "Удаление пней дроблением",
+                    "slug": "udalenie-pney-drobleniem",
+                    "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/"
+                  },
+                  {
+                    "title": "Химическое удаление пней",
+                    "slug": "khimicheskoe-udalenie-pney",
+                    "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/"
+                  },
+                  {
+                    "title": "Фрезерование пней",
+                    "slug": "frezerovanie-pney",
+                    "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/"
+                  }
+                ],
+                "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/"
+              },
+              {
+                "title": "Удаление деревьев",
+                "slug": "udalenie-derevev",
+                "services": [
+                  {
+                    "title": "Спил деревьев",
+                    "slug": "spil-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/"
+                  },
+                  {
+                    "title": "Валка деревьев",
+                    "slug": "valka-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/"
+                  },
+                  {
+                    "title": "Вывоз спиленных деревьев",
+                    "slug": "vyvoz-spilennykh-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/"
+                  },
+                  {
+                    "title": "Вырубка деревьев",
+                    "slug": "vyrubka-derevev",
+                    "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/"
+                  }
+                ],
+                "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/"
+              },
+              {
+                "title": "Расчистка территории",
+                "slug": "raschistka-territorii",
+                "services": [
+                  {
+                    "title": "Уборка и расчистка участка",
+                    "slug": "uborka-i-raschistka-uchastka",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/"
+                  },
+                  {
+                    "title": "Цены на расчистку участка",
+                    "slug": "tseny-na-raschistku-uchastka",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/"
+                  },
+                  {
+                    "title": "Покос травы",
+                    "slug": "pokos-travy",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/"
+                  },
+                  {
+                    "title": "Покос травы триммером",
+                    "slug": "pokos-travy-trimmerom",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/"
+                  },
+                  {
+                    "title": "Раскорчёвка участка",
+                    "slug": "raskorchyovka-uchastka",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/"
+                  },
+                  {
+                    "title": "Вырубка кустарников",
+                    "slug": "vyrubka-kustarnikov",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/"
+                  },
+                  {
+                    "title": "Измельчение веток в щепу",
+                    "slug": "izmelchenie-vetok-v-shchepu",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/"
+                  },
+                  {
+                    "title": "Вывоз мусора с дачного участка",
+                    "slug": "vyvoz-musora-s-dachnogo-uchastka",
+                    "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/"
+                  }
+                ],
+                "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/"
+              },
+              {
+                "title": "Уборка снега",
+                "slug": "uborka-snega",
+                "services": [
+                  {
+                    "title": "Уборка снега на участке",
+                    "slug": "uborka-snega-na-uchastke",
+                    "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/"
+                  },
+                  {
+                    "title": "Уборка снега вручную",
+                    "slug": "uborka-snega-vruchnuyu",
+                    "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/"
+                  },
+                  {
+                    "title": "Уборка снега в СНТ",
+                    "slug": "uborka-snega-v-snt",
+                    "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/"
+                  },
+                  {
+                    "title": "Уборка снега трактором",
+                    "slug": "uborka-snega-traktorom",
+                    "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/"
+                  },
+                  {
+                    "title": "Уборка снега мотоблоком",
+                    "slug": "uborka-snega-motoblokom",
+                    "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/"
+                  }
+                ],
+                "url": "/uslugi/uborka-i-raschistka/uborka-snega/"
+              }
+            ],
+            "url": "/uslugi/uborka-i-raschistka/"
+          },
+          {
+            "title": "Снос и демонтаж",
+            "slug": "snos-i-demontazh",
+            "groups": [
+              {
+                "title": "Демонтаж домов и сооружений",
+                "slug": "demontazh-domov-i-sooruzheniy",
+                "services": [
+                  {
+                    "title": "Снос старых домов",
+                    "slug": "snos-starykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/"
+                  },
+                  {
+                    "title": "Демонтаж щитовых домов",
+                    "slug": "demontazh-shchitovykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/"
+                  },
+                  {
+                    "title": "Снос частных домов",
+                    "slug": "snos-chastnykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/"
+                  },
+                  {
+                    "title": "Демонтаж кирпичных домов",
+                    "slug": "demontazh-kirpichnykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/"
+                  },
+                  {
+                    "title": "Демонтаж каркасных домов",
+                    "slug": "demontazh-karkasnykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/"
+                  },
+                  {
+                    "title": "Снос зданий и сооружений",
+                    "slug": "snos-zdaniy-i-sooruzheniy",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/"
+                  },
+                  {
+                    "title": "Демонтажные работы зимой",
+                    "slug": "demontazhnye-raboty-zimoy",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazhnye-raboty-zimoy/"
+                  }
+                ],
+                "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/"
+              },
+              {
+                "title": "Демонтаж фундамента",
+                "slug": "demontazh-fundamenta",
+                "services": [
+                  {
+                    "title": "Способы демонтажа фундамента",
+                    "slug": "sposoby-demontazha-fundamenta",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/"
+                  },
+                  {
+                    "title": "Демонтаж бетонного фундамента",
+                    "slug": "demontazh-betonnogo-fundamenta",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/"
+                  },
+                  {
+                    "title": "Демонтаж ленточного фундамента",
+                    "slug": "demontazh-lentochnogo-fundamenta",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/"
+                  },
+                  {
+                    "title": "Демонтаж кирпичного фундамента",
+                    "slug": "demontazh-kirpichnogo-fundamenta",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/"
+                  }
+                ],
+                "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/"
+              },
+              {
+                "title": "Демонтаж заборов",
+                "slug": "demontazh-zaborov",
+                "services": [
+                  {
+                    "title": "Демонтаж забора из сетки рабицы",
+                    "slug": "demontazh-zabora-iz-setki-rabitsy",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/"
+                  },
+                  {
+                    "title": "Демонтаж металлического штакетника",
+                    "slug": "demontazh-metallicheskogo-shtaketnika",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/"
+                  },
+                  {
+                    "title": "Демонтаж железобетонного забора",
+                    "slug": "demontazh-zhelezobetonnogo-zabora",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/"
+                  },
+                  {
+                    "title": "Демонтаж кирпичного забора",
+                    "slug": "demontazh-kirpichnogo-zabora",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/"
+                  },
+                  {
+                    "title": "Демонтаж забора из профлиста",
+                    "slug": "demontazh-zabora-iz-proflista",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/"
+                  },
+                  {
+                    "title": "Демонтаж деревянного забора",
+                    "slug": "demontazh-derevyannogo-zabora",
+                    "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/"
+                  }
+                ],
+                "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/"
+              },
+              {
+                "title": "Другие демонтажные работы",
+                "slug": "drugie-demontazhnye-raboty",
+                "services": [
+                  {
+                    "title": "Снос дачных домов",
+                    "slug": "snos-dachnykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/"
+                  },
+                  {
+                    "title": "Разбор деревянных домов",
+                    "slug": "razbor-derevyannykh-domov",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/"
+                  },
+                  {
+                    "title": "Разбор сгоревших домов",
+                    "slug": "razbor-sgorevshikh-domov",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/"
+                  },
+                  {
+                    "title": "Демонтаж бани",
+                    "slug": "demontazh-bani",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/"
+                  },
+                  {
+                    "title": "Снос сараев",
+                    "slug": "snos-saraev",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/"
+                  },
+                  {
+                    "title": "Демонтаж веранды",
+                    "slug": "demontazh-verandy",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/"
+                  },
+                  {
+                    "title": "Вывоз бетонных плит с участка",
+                    "slug": "vyvoz-betonnykh-plit-s-uchastka",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/"
+                  },
+                  {
+                    "title": "Демонтаж стяжки",
+                    "slug": "demontazh-styazhki",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/"
+                  },
+                  {
+                    "title": "Демонтаж тротуарной плитки",
+                    "slug": "demontazh-trotuarnoy-plitki",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/"
+                  },
+                  {
+                    "title": "Демонтаж отмостки",
+                    "slug": "demontazh-otmostki",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/"
+                  },
+                  {
+                    "title": "Разбор печи в доме",
+                    "slug": "razbor-pechi-v-dome",
+                    "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/"
+                  }
+                ],
+                "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/"
+              }
+            ],
+            "url": "/uslugi/snos-i-demontazh/"
+          },
+          {
+            "title": "Инженерный замер",
+            "slug": "inzhenernyy-zamer",
+            "groups": [
+              {
+                "title": "Геодезия и измерения",
+                "slug": "geodeziya-i-izmereniya",
+                "services": [
+                  {
+                    "title": "Инженерный замер",
+                    "slug": "inzhenernyy-zamer",
+                    "url": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/"
+                  }
+                ],
+                "url": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/"
+              }
+            ],
+            "url": "/uslugi/inzhenernyy-zamer/"
+          }
+        ],
+        "counts": {
+          "categories": 8,
+          "groups": 25,
+          "services": 159
+        }
+      }
+    },
+    {
+      "path": "$.categories[4]",
+      "record": {
+        "title": "Благоустройство",
+        "slug": "blagoustroystvo",
+        "groups": [
+          {
+            "title": "Мощение и плитка",
+            "slug": "moshchenie-i-plitka",
+            "services": [
+              {
+                "title": "Мощение тротуарной плитки",
+                "slug": "moshchenie-trotuarnoy-plitki",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/"
+              },
+              {
+                "title": "Укладка тротуарной плитки на готовое основание",
+                "slug": "ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/"
+              },
+              {
+                "title": "Мощение дорожек с устройством песчаного основания",
+                "slug": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/"
+              },
+              {
+                "title": "Укладка плитки с нежёстким основанием",
+                "slug": "ukladka-plitki-s-nezhyostkim-osnovaniem",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/"
+              },
+              {
+                "title": "Укладка тротуарной плитки на бетонное основание",
+                "slug": "ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/"
+              },
+              {
+                "title": "Мощение парковки с подготовкой капитального основания",
+                "slug": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/"
+              },
+              {
+                "title": "Укладка бордюрного камня",
+                "slug": "ukladka-bordyurnogo-kamnya",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/"
+              },
+              {
+                "title": "Укладка дорожного бордюра",
+                "slug": "ukladka-dorozhnogo-bordyura",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/"
+              },
+              {
+                "title": "Цена укладки тротуарной плитки за м²",
+                "slug": "tsena-ukladki-trotuarnoy-plitki-za-m2",
+                "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/"
+          },
+          {
+            "title": "Отмостка вокруг дома",
+            "slug": "otmostka-vokrug-doma",
+            "services": [
+              {
+                "title": "Щебень и гравий",
+                "slug": "shcheben-i-graviy",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/"
+              },
+              {
+                "title": "Бетонная отмостка",
+                "slug": "betonnaya-otmostka",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/"
+              },
+              {
+                "title": "Устройство утеплённой отмостки",
+                "slug": "ustroystvo-uteplyonnoy-otmostki",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/"
+              },
+              {
+                "title": "Отмостка из тротуарной плитки",
+                "slug": "otmostka-iz-trotuarnoy-plitki",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/"
+              },
+              {
+                "title": "Отмостка вокруг ленточного фундамента",
+                "slug": "otmostka-vokrug-lentochnogo-fundamenta",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/"
+              },
+              {
+                "title": "Отмостка вокруг плиты фундамента",
+                "slug": "otmostka-vokrug-plity-fundamenta",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/"
+              },
+              {
+                "title": "Отмостка вокруг свайно-винтового фундамента",
+                "slug": "otmostka-vokrug-svayno-vintovogo-fundamenta",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/"
+              },
+              {
+                "title": "Отмостка вокруг цокольного этажа",
+                "slug": "otmostka-vokrug-tsokolnogo-etazha",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/"
+              },
+              {
+                "title": "Мягкая отмостка вокруг дома",
+                "slug": "myagkaya-otmostka-vokrug-doma",
+                "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/"
+          },
+          {
+            "title": "Парковки и заезды",
+            "slug": "parkovki-i-zaezdy",
+            "services": [
+              {
+                "title": "Парковка под машину",
+                "slug": "parkovka-pod-mashinu",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/"
+              },
+              {
+                "title": "Парковка из б/у дорожных плит",
+                "slug": "parkovka-iz-bu-dorozhnykh-plit",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/"
+              },
+              {
+                "title": "Стоянка из щебня",
+                "slug": "stoyanka-iz-shchebnya",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/"
+              },
+              {
+                "title": "Парковка из бетона",
+                "slug": "parkovka-iz-betona",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/"
+              },
+              {
+                "title": "Площадка под автомобиль из тротуарной плитки",
+                "slug": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/"
+              },
+              {
+                "title": "Экопарковка из газонной решётки",
+                "slug": "ekoparkovka-iz-gazonnoy-reshyotki",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/"
+              },
+              {
+                "title": "Устройство заезда на участок",
+                "slug": "ustroystvo-zaezda-na-uchastok",
+                "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/"
+          },
+          {
+            "title": "Дорожки и покрытия",
+            "slug": "dorozhki-i-pokrytiya",
+            "services": [
+              {
+                "title": "Укладка дорожек на даче",
+                "slug": "ukladka-dorozhek-na-dache",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/"
+              },
+              {
+                "title": "Дорожки из щебня",
+                "slug": "dorozhki-iz-shchebnya",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/"
+              },
+              {
+                "title": "Дорожки из спилов дерева",
+                "slug": "dorozhki-iz-spilov-dereva",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/"
+              },
+              {
+                "title": "Дорожки из бетона",
+                "slug": "dorozhki-iz-betona",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/"
+              },
+              {
+                "title": "Дорожки из досок",
+                "slug": "dorozhki-iz-dosok",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/"
+              },
+              {
+                "title": "Садовые дорожки из брусчатки",
+                "slug": "sadovye-dorozhki-iz-bruschatki",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/"
+              },
+              {
+                "title": "Укладка дорожек из плитки",
+                "slug": "ukladka-dorozhek-iz-plitki",
+                "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/"
+          },
+          {
+            "title": "Другие работы",
+            "slug": "drugie-raboty",
+            "services": [
+              {
+                "title": "Установка заборов под ключ",
+                "slug": "ustanovka-zaborov-pod-klyuch",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/"
+              },
+              {
+                "title": "Заборы из профнастила",
+                "slug": "zabory-iz-profnastila",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/"
+              },
+              {
+                "title": "Кирпичные заборы",
+                "slug": "kirpichnye-zabory",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/"
+              },
+              {
+                "title": "Заборы из металлического штакетника",
+                "slug": "zabory-iz-metallicheskogo-shtaketnika",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/"
+              },
+              {
+                "title": "Укладка природного камня",
+                "slug": "ukladka-prirodnogo-kamnya",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/"
+              },
+              {
+                "title": "Укладка плитняка",
+                "slug": "ukladka-plitnyaka",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/"
+              },
+              {
+                "title": "Укладка тротуарной брусчатки",
+                "slug": "ukladka-trotuarnoy-bruschatki",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/"
+              },
+              {
+                "title": "Укладка гранитной брусчатки",
+                "slug": "ukladka-granitnoy-bruschatki",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/"
+              },
+              {
+                "title": "Устройство подпорных стенок",
+                "slug": "ustroystvo-podpornykh-stenok",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/"
+              },
+              {
+                "title": "Монолитный фундамент",
+                "slug": "monolitnyy-fundament",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/"
+              },
+              {
+                "title": "Фундаментная плита под гараж",
+                "slug": "fundamentnaya-plita-pod-garazh",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/"
+              },
+              {
+                "title": "Утепление фундамента дома",
+                "slug": "uteplenie-fundamenta-doma",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/"
+              },
+              {
+                "title": "Укладка георешётки",
+                "slug": "ukladka-georeshyotki",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/"
+              },
+              {
+                "title": "Укрепление откосов",
+                "slug": "ukreplenie-otkosov",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/"
+              },
+              {
+                "title": "Цены на благоустройство",
+                "slug": "tseny-na-blagoustroystvo",
+                "url": "/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/"
+              }
+            ],
+            "url": "/uslugi/blagoustroystvo/drugie-raboty/"
+          }
+        ],
+        "url": "/uslugi/blagoustroystvo/"
+      }
+    },
+    {
+      "path": "$.categories[4].groups[1]",
+      "record": {
+        "title": "Отмостка вокруг дома",
+        "slug": "otmostka-vokrug-doma",
+        "services": [
+          {
+            "title": "Щебень и гравий",
+            "slug": "shcheben-i-graviy",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/"
+          },
+          {
+            "title": "Бетонная отмостка",
+            "slug": "betonnaya-otmostka",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/"
+          },
+          {
+            "title": "Устройство утеплённой отмостки",
+            "slug": "ustroystvo-uteplyonnoy-otmostki",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/"
+          },
+          {
+            "title": "Отмостка из тротуарной плитки",
+            "slug": "otmostka-iz-trotuarnoy-plitki",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/"
+          },
+          {
+            "title": "Отмостка вокруг ленточного фундамента",
+            "slug": "otmostka-vokrug-lentochnogo-fundamenta",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/"
+          },
+          {
+            "title": "Отмостка вокруг плиты фундамента",
+            "slug": "otmostka-vokrug-plity-fundamenta",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/"
+          },
+          {
+            "title": "Отмостка вокруг свайно-винтового фундамента",
+            "slug": "otmostka-vokrug-svayno-vintovogo-fundamenta",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/"
+          },
+          {
+            "title": "Отмостка вокруг цокольного этажа",
+            "slug": "otmostka-vokrug-tsokolnogo-etazha",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/"
+          },
+          {
+            "title": "Мягкая отмостка вокруг дома",
+            "slug": "myagkaya-otmostka-vokrug-doma",
+            "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+          }
+        ],
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/"
+      }
+    },
+    {
+      "path": "$.categories[4].groups[1].services[8]",
+      "record": {
+        "title": "Мягкая отмостка вокруг дома",
+        "slug": "myagkaya-otmostka-vokrug-doma",
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+      }
+    }
+  ],
+  "router_excerpts": {
+    "site-page-router.php": {
+      "length": 1148193,
+      "matches": [
+        " . sgp_icon('arrow-right', 'sg-catalog-child-arrow') . '</span></a>';\r\n\r\n\r\n            }\r\n\r\n\r\n            $out .= '</div></section>';\r\n\r\n\r\n        }\r\n\r\n\r\n        return $out . '</div>';\r\n\r\n\r\n    }\r\n\r\n\r\n}\r\n\r\n\r\n\r\n\r\n\r\n$registryRaw = is_file(__DIR__ . '/service-pages.json') ? file_get_contents(__DIR__ . '/service-pages.json') : false;\r\n\r\n\r\n\r\n\r\n\r\n$registry = is_string($registryRaw) ? json_decode($registryRaw, true) : null;\r\n\r\n\r\n\r\n\r\n\r\nif (!is_array($registry) || !isset($registry['categories']) || !is_array($registry['categories'])) { http_response_code(500); exit('Не удалось загрузить каталог страниц.'); }\r\n\r\n\r\n",
+        ". '</span></a>';\r\n\r\n\r\n            }\r\n\r\n\r\n            $out .= '</div></section>';\r\n\r\n\r\n        }\r\n\r\n\r\n        return $out . '</div>';\r\n\r\n\r\n    }\r\n\r\n\r\n}\r\n\r\n\r\n\r\n\r\n\r\n$registryRaw = is_file(__DIR__ . '/service-pages.json') ? file_get_contents(__DIR__ . '/service-pages.json') : false;\r\n\r\n\r\n\r\n\r\n\r\n$registry = is_string($registryRaw) ? json_decode($registryRaw, true) : null;\r\n\r\n\r\n\r\n\r\n\r\nif (!is_array($registry) || !isset($registry['categories']) || !is_array($registry['categories'])) { http_response_code(500); exit('Не удалось загрузить каталог страниц.'); }\r\n\r\n\r\n\r\n\r\n\r\n$infoItems = ['o-kompanii'=>'О компании','rabot",
+        "on']) ? $_GET['section'] : '';\r\n\r\n\r\n\r\n\r\n\r\n$host = isset($_SERVER['HTTP_HOST']) ? preg_replace('/[^A-Za-z0-9.:-]/', '', (string)$_SERVER['HTTP_HOST']) : 'stroy-garant1.ru';\r\n\r\n\r\n\r\n\r\n\r\n$host = $host !== '' ? $host : 'stroy-garant1.ru';\r\n\r\n\r\n\r\n\r\n\r\n$pageRobots = 'noindex,follow';\r\n\r\n\r\n\r\n\r\n\r\n$pageHeroImage = '/assets/city-landscaping-hero.webp';\r\n\r\n\r\n\r\n\r\n\r\n$pageStylesheetUrl = '/css/internal-pages.css';\r\n\r\n\r\n\r\n\r\n\r\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';\r\n\r\n\r\n\r\n\r\n\r\n$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';\r\n\r\n\r\n\r\n\r\n\r\n$pageBodyHtml = '';\r\n\r\n\r\n\r\n\r\n\r\n$page",
+        "ug,$sslug);\r\n\r\n\r\n    if ($category===null) {\r\n\r\n\r\n\r\n\r\n\r\n        $pageTitle='Каталог услуг — Строй Гарант'; $pageHeroTitle='Каталог услуг';\r\n\r\n\r\n\r\n\r\n\r\n        $pageDescription='Все направления и услуги компании Строй Гарант.';\r\n\r\n\r\n\r\n\r\n\r\n        $pageCanonicalUrl='https://' . $host . '/uslugi/'; $pageBreadcrumbs[]=['label'=>'Услуги'];\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">НАПРАВЛЕНИЯ РАБОТ</p><h2>Выберите направление</h2><p>Выберите направление и перейдите к нужной категории работ.</p></div>' . sgp_service_catalog($registry) . sgp_place",
+        "{\r\n\r\n\r\n\r\n\r\n\r\n        $pageTitle=$category['title'] . ' — услуги Строй Гарант'; $pageHeroTitle=$category['title'];\r\n\r\n\r\n\r\n\r\n\r\n        $pageDescription='Направление «' . $category['title'] . '» — страницы подразделов и услуг.';\r\n\r\n\r\n\r\n\r\n\r\n        $pageCanonicalUrl='https://' . $host . $category['url'];\r\n\r\n\r\n\r\n\r\n\r\n        $pageBreadcrumbs[]=['label'=>'Услуги','url'=>'/uslugi/']; $pageBreadcrumbs[]=['label'=>$category['title']];\r\n\r\n\r\n\r\n\r\n\r\n        $cards=[]; foreach ($category['groups'] as $item) $cards[]=['title'=>$item['title'],'url'=>$item['url']];\r\n\r\n\r\n\r\n\r\n\r\n        $main='<div class=\"sg-service-page-i",
+        "ageTitle=$group['title'] . ' — ' . $category['title'] . ' | Строй Гарант'; $pageHeroTitle=$group['title'];\r\n\r\n\r\n\r\n\r\n\r\n        $pageDescription='Подраздел «' . $group['title'] . '» в направлении «' . $category['title'] . '».';\r\n\r\n\r\n\r\n\r\n\r\n        $pageCanonicalUrl='https://' . $host . $group['url'];\r\n\r\n\r\n\r\n\r\n\r\n        $pageBreadcrumbs[]=['label'=>'Услуги','url'=>'/uslugi/']; $pageBreadcrumbs[]=['label'=>$category['title'],'url'=>$category['url']]; $pageBreadcrumbs[]=['label'=>$group['title']];\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">ПОДРАЗ",
+        "но добавить позднее.</p></div>' . sgp_placeholder_section('Описание подраздела');\r\n\r\n\r\n    } else {\r\n\r\n\r\n\r\n\r\n\r\n        $pageTitle=$service['title'] . ' — ' . $category['title'] . ' | Строй Гарант'; $pageHeroTitle=$service['title'];\r\n\r\n\r\n        $pageCanonicalUrl='https://' . $host . $service['url'];\r\n\r\n\r\n\r\n\r\n\r\n        if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie') {\r\n\r\n\r\n            $pageTitle = 'Вертикальное проектирование участка — Строй Гарант';\r\n\r\n\r\n            $pageHeroTitle = 'Вертикальное проектирование участка';\r\n\r\n\r\n            $pageRobots = 'index,follow,max-image-preview:larg",
+        "      if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie') {\r\n\r\n\r\n            $pageTitle = 'Вертикальное проектирование участка — Строй Гарант';\r\n\r\n\r\n            $pageHeroTitle = 'Вертикальное проектирование участка';\r\n\r\n\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n\r\n\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n\r\n\r\n            $pageDescription = 'Проект вертикальной планировки участка: высотные отметки, уклоны и расчёт объёмов грунта. Стоимость — от 62 ₽/м²; минимальный заказ — 62 000 ₽.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n       ",
+        "\n\r\n\r\n            $pageTitle = 'Вертикальное проектирование участка — Строй Гарант';\r\n\r\n\r\n            $pageHeroTitle = 'Вертикальное проектирование участка';\r\n\r\n\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n\r\n\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n\r\n\r\n            $pageDescription = 'Проект вертикальной планировки участка: высотные отметки, уклоны и расчёт объёмов грунта. Стоимость — от 62 ₽/м²; минимальный заказ — 62 000 ₽.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                '@context' => 'https://schema.org',\r\n\r\n\r\n                '@type' ",
+        "асчёт объёмов грунта. Стоимость — от 62 ₽/м²; минимальный заказ — 62 000 ₽.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                '@context' => 'https://schema.org',\r\n\r\n\r\n                '@type' => 'Service',\r\n\r\n\r\n                '@id' => $pageCanonicalUrl . '#service',\r\n\r\n\r\n                'name' => 'Вертикальное проектирование участка',\r\n\r\n\r\n                'serviceType' => 'Проектирование вертикальной планировки территории',\r\n\r\n\r\n                'description' => $pageDescription,\r\n\r\n\r\n                'url' => $pageCanonicalUrl,\r\n\r\n\r\n                'provider' => [\r\n\r\n\r\n                    '@ty",
+        "\n\r\n                'name' => 'Вертикальное проектирование участка',\r\n\r\n\r\n                'serviceType' => 'Проектирование вертикальной планировки территории',\r\n\r\n\r\n                'description' => $pageDescription,\r\n\r\n\r\n                'url' => $pageCanonicalUrl,\r\n\r\n\r\n                'provider' => [\r\n\r\n\r\n                    '@type' => 'Organization',\r\n\r\n\r\n                    'name' => 'Строй Гарант',\r\n\r\n\r\n                    'url' => 'https://stroy-garant1.ru/'\r\n\r\n\r\n                ]\r\n\r\n\r\n            ];\r\n\r\n\r\n            $pageBreadcrumbs[] = ['label' => 'Услуги', 'url' => '/uslugi/'];\r\n\r\n\r\n            $",
+        "lseif (($service['slug'] ?? '') === 'proektirovanie-avtopoliva') {\r\n\r\n\r\n            $pageTitle = 'Проектирование автополива участка — Строй Гарант';\r\n\r\n\r\n            $pageHeroTitle = 'Проектирование системы автополива участка';\r\n\r\n\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n\r\n\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n\r\n\r\n            $pageDescription = 'Проект системы автополива участка: зонирование, размещение дождевателей и капельных линий, схема трубопроводов и подбор оборудования.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                '",
+        "\n            $pageTitle = 'Проектирование автополива участка — Строй Гарант';\r\n\r\n\r\n            $pageHeroTitle = 'Проектирование системы автополива участка';\r\n\r\n\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n\r\n\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n\r\n\r\n            $pageDescription = 'Проект системы автополива участка: зонирование, размещение дождевателей и капельных линий, схема трубопроводов и подбор оборудования.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                '@context' => 'https://schema.org',\r\n\r\n\r\n                '@type' => 'Servic",
+        " дождевателей и капельных линий, схема трубопроводов и подбор оборудования.';\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                '@context' => 'https://schema.org',\r\n\r\n\r\n                '@type' => 'Service',\r\n\r\n\r\n                '@id' => $pageCanonicalUrl . '#service',\r\n\r\n\r\n                'name' => 'Проектирование системы автополива участка',\r\n\r\n\r\n                'serviceType' => 'Проектирование систем автоматического полива территории',\r\n\r\n\r\n                'description' => $pageDescription,\r\n\r\n\r\n                'url' => $pageCanonicalUrl,\r\n\r\n\r\n                'provider' => [\r\n\r\n\r\n            ",
+        "       'name' => 'Проектирование системы автополива участка',\r\n\r\n\r\n                'serviceType' => 'Проектирование систем автоматического полива территории',\r\n\r\n\r\n                'description' => $pageDescription,\r\n\r\n\r\n                'url' => $pageCanonicalUrl,\r\n\r\n\r\n                'provider' => [\r\n\r\n\r\n                    '@type' => 'Organization',\r\n\r\n\r\n                    'name' => 'Строй Гарант',\r\n\r\n\r\n                    'url' => 'https://stroy-garant1.ru/'\r\n\r\n\r\n                ]\r\n\r\n\r\n            ];\r\n\r\n\r\n            $pageBreadcrumbs[] = ['label' => 'Услуги', 'url' => '/uslugi/'];\r\n\r\n\r\n            $",
+        "f (($service['slug'] ?? '') === 'eskiznyy-proekt') {\r\n\r\n\r\n            $pageTitle = \"Эскизный проект ландшафтного дизайна участка — Строй Гарант\";\r\n\r\n\r\n            $pageHeroTitle = \"Эскизный проект ландшафтного дизайна участка\";\r\n\r\n\r\n            $pageRobots = \"index,follow\";\r\n\r\n\r\n            $pageCanonicalUrl = \"https://\" . $host . $service[\"url\"];\r\n\r\n\r\n            $pageDescription = \"Эскизная концепция благоустройства участка: зонирование, дорожки, площадки, озеленение и места отдыха. Состав материалов согласуем по задаче.\";\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                \"@context\" => \"ht",
+        "t') {\r\n\r\n\r\n            $pageTitle = \"Эскизный проект ландшафтного дизайна участка — Строй Гарант\";\r\n\r\n\r\n            $pageHeroTitle = \"Эскизный проект ландшафтного дизайна участка\";\r\n\r\n\r\n            $pageRobots = \"index,follow\";\r\n\r\n\r\n            $pageCanonicalUrl = \"https://\" . $host . $service[\"url\"];\r\n\r\n\r\n            $pageDescription = \"Эскизная концепция благоустройства участка: зонирование, дорожки, площадки, озеленение и места отдыха. Состав материалов согласуем по задаче.\";\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                \"@context\" => \"https://schema.org\",\r\n\r\n\r\n                \"@type\" =>",
+        "площадки, озеленение и места отдыха. Состав материалов согласуем по задаче.\";\r\n\r\n\r\n            $pageSchemaData = [\r\n\r\n\r\n                \"@context\" => \"https://schema.org\",\r\n\r\n\r\n                \"@type\" => \"Service\",\r\n\r\n\r\n                \"@id\" => $pageCanonicalUrl . \"#service\",\r\n\r\n\r\n                \"name\" => \"Эскизный проект ландшафтного дизайна участка\",\r\n\r\n\r\n                \"serviceType\" => \"Эскизное проектирование ландшафтного дизайна участка\",\r\n\r\n\r\n                \"description\" => $pageDescription,\r\n\r\n\r\n                \"url\" => $pageCanonicalUrl,\r\n\r\n\r\n                \"provider\" => [\"@type\" => \"Organi",
+        "       \"name\" => \"Эскизный проект ландшафтного дизайна участка\",\r\n\r\n\r\n                \"serviceType\" => \"Эскизное проектирование ландшафтного дизайна участка\",\r\n\r\n\r\n                \"description\" => $pageDescription,\r\n\r\n\r\n                \"url\" => $pageCanonicalUrl,\r\n\r\n\r\n                \"provider\" => [\"@type\" => \"Organization\", \"name\" => \"Строй Гарант\", \"url\" => \"https://stroy-garant1.ru/\"]\r\n\r\n\r\n            ];\r\n\r\n\r\n            $pageBreadcrumbs[] = [\"label\" => \"Услуги\", \"url\" => \"/uslugi/\"];\r\n\r\n\r\n            $pageBreadcrumbs[] = [\"label\" => $category[\"title\"], \"url\" => $category[\"url\"]];\r\n\r\n\r\n            $",
+        "['slug'] ?? '') === 'proektirovanie-lesnykh-uchastkov') {\r\n            $pageTitle = 'Проектирование лесных участков — сохранение деревьев и планировка | Строй Гарант';\r\n            $pageHeroTitle = 'Проектирование лесных участков';\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n            $pageDescription = 'Проектирование лесного участка с учётом существующих деревьев, рельефа и природной среды. Инвентаризация, планировочные решения и состав проектных материалов по задаче.';\r\n            $pageSchemaData = [",
+        "    $pageTitle = 'Проектирование лесных участков — сохранение деревьев и планировка | Строй Гарант';\r\n            $pageHeroTitle = 'Проектирование лесных участков';\r\n            $pageRobots = 'index,follow,max-image-preview:large';\r\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n            $pageDescription = 'Проектирование лесного участка с учётом существующих деревьев, рельефа и природной среды. Инвентаризация, планировочные решения и состав проектных материалов по задаче.';\r\n            $pageSchemaData = ['@context'=>'https://schema.org','@type'=>'Service','@id'=>$pageCanoni",
+        "сного участка с учётом существующих деревьев, рельефа и природной среды. Инвентаризация, планировочные решения и состав проектных материалов по задаче.';\r\n            $pageSchemaData = ['@context'=>'https://schema.org','@type'=>'Service','@id'=>$pageCanonicalUrl.'#service','name'=>'Проектирование лесных участков','serviceType'=>'Ландшафтное проектирование участков с существующими деревьями','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\r\n            $pageBreadcrumbs[] = ['label'=>'Услуги','url'=>",
+        "context'=>'https://schema.org','@type'=>'Service','@id'=>$pageCanonicalUrl.'#service','name'=>'Проектирование лесных участков','serviceType'=>'Ландшафтное проектирование участков с существующими деревьями','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\r\n            $pageBreadcrumbs[] = ['label'=>'Услуги','url'=>'/uslugi/'];\r\n            $pageBreadcrumbs[] = ['label'=>$category['title'],'url'=>$category['url']];\r\n            $pageBreadcrumbs[] = ['label'=>$group['title'],'url'=>$group['url']];\r\n  ",
+        "   }\r\n\r\n\r\n\r\n\r\n\r\n    }\r\n\r\n\r\n\r\n\r\n\r\n\r\n    if (($service['slug'] ?? '') === 'generalnyy-plan') {\r\n        $pageTitle = 'Генеральный план участка — схема благоустройства | Строй Гарант';\r\n        $pageHeroTitle = 'Генеральный план участка';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Разработка генерального плана участка: размещение зданий, дорожек, площадок, озеленения и инженерных элементов с учётом рельефа и исходных данных.';\r\n        $main = <<<'SG_GENERAL_PLAN'\r\n<div class=\"sgv-page\">\r",
+        " '') === 'generalnyy-plan') {\r\n        $pageTitle = 'Генеральный план участка — схема благоустройства | Строй Гарант';\r\n        $pageHeroTitle = 'Генеральный план участка';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Разработка генерального плана участка: размещение зданий, дорожек, площадок, озеленения и инженерных элементов с учётом рельефа и исходных данных.';\r\n        $main = <<<'SG_GENERAL_PLAN'\r\n<div class=\"sgv-page\">\r\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПЛАНИРОВКА И БЛА",
+        "\r\n\r\n\r\n    if (($service['slug'] ?? '') === 'proektirovanie-podpornykh-stenok') {\r\n        $pageTitle = 'Проектирование подпорных стенок — расчёт и планировка | Строй Гарант';\r\n        $pageHeroTitle = 'Проектирование подпорных стенок';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Проектирование подпорных стенок для участка с перепадами высот: анализ рельефа, выбор конструктивной схемы, водоотведение и подготовка чертежей.';\r\n        $main = <<<'SG_RETAINING_WALL'\r\n<div class=\"sgv-page\">\r",
+        "ornykh-stenok') {\r\n        $pageTitle = 'Проектирование подпорных стенок — расчёт и планировка | Строй Гарант';\r\n        $pageHeroTitle = 'Проектирование подпорных стенок';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Проектирование подпорных стенок для участка с перепадами высот: анализ рельефа, выбор конструктивной схемы, водоотведение и подготовка чертежей.';\r\n        $main = <<<'SG_RETAINING_WALL'\r\n<div class=\"sgv-page\">\r\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ИНЖЕНЕРНОЕ ПРОЕК",
+        "INING_WALL;\r\n    }\r\n\r\n\r\n    if (($service['slug'] ?? '') === 'landshaftnoe-osveshchenie') {\r\n        $pageTitle = 'Ландшафтное освещение участка — проектирование света | Строй Гарант';\r\n        $pageHeroTitle = 'Ландшафтное освещение';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Проектирование ландшафтного освещения участка: световые сценарии, подсветка дорожек, фасада и растений, размещение светильников и схема электроснабжения.';\r\n        $main = <<<'SG_LIGHTING_PAGE'\r\n<div class=\"sgv",
+        "andshaftnoe-osveshchenie') {\r\n        $pageTitle = 'Ландшафтное освещение участка — проектирование света | Строй Гарант';\r\n        $pageHeroTitle = 'Ландшафтное освещение';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Проектирование ландшафтного освещения участка: световые сценарии, подсветка дорожек, фасада и растений, размещение светильников и схема электроснабжения.';\r\n        $main = <<<'SG_LIGHTING_PAGE'\r\n<div class=\"sgv-page\">\r\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">СВЕТ В Л",
+        ") . '</a></div>';\r\n\r\n\r\n\r\n\r\n\r\n\r\n    if (($service['slug'] ?? '') === 'plan-pokrytiy') {\r\n        $pageTitle = 'План покрытий участка — проектирование дорожек и площадок | Строй Гарант';\r\n        $pageHeroTitle = 'План покрытий участка';\r\n        $pageRobots = 'index,follow,max-image-preview:large';\r\n        $pageCanonicalUrl = 'https://' . $host . $service['url'];\r\n        $pageDescription = 'Разработка плана покрытий участка: схема дорожек, проездов и площадок, материалы, раскладка, высотные отметки, уклоны и отвод дождевой воды.';\r\n        $main = <<<'SG_COVERINGS_PAGE'\r\n<div class=\"sgv-page\">\r\n<se"
+      ]
+    },
+    "page-template.php": {
+      "length": 4805,
+      "matches": [
+        "et($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';\n$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;\n$sg",
+        "($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';\n$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;\n$sgHeroIntro = (isset($pageHer",
+        "рой Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';\n$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;\n$sgHeroIntro = (isset($pageHeroIntro) && is_string($pageHeroIn",
+        "ойство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';\n$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;\n$sgHeroIntro = (isset($pageHeroIntro) && is_string($pageHeroIntro)) ? $pageHeroIntro",
+        "ng($crumb['url']) && $crumb['url'] !== ''\n            ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))\n            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');\n        $sgBreadcrumbSchemaItems[] = [\n            '@type' => 'ListItem',\n            'position' => count($sgBreadcrumbSchemaItems) + 1,\n            'name' => $crumb['label'],\n            'item' => $itemUrl\n        ];\n    }\n}\nif (count($sgBreadcrumbSchemaItems)",
+        "'] !== ''\n            ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))\n            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');\n        $sgBreadcrumbSchemaItems[] = [\n            '@type' => 'ListItem',\n            'position' => count($sgBreadcrumbSchemaItems) + 1,\n            'name' => $crumb['label'],\n            'item' => $itemUrl\n        ];\n    }\n}\nif (count($sgBreadcrumbSchemaItems) >= 2) {\n    $sgBreadcrumbSchema",
+        " ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))\n            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');\n        $sgBreadcrumbSchemaItems[] = [\n            '@type' => 'ListItem',\n            'position' => count($sgBreadcrumbSchemaItems) + 1,\n            'name' => $crumb['label'],\n            'item' => $itemUrl\n        ];\n    }\n}\nif (count($sgBreadcrumbSchemaItems) >= 2) {\n    $sgBreadcrumbSchema = ['@context' => 'ht"
+      ]
+    },
+    "css/service-pages.css": {
+      "length": 29349,
+      "matches": []
+    }
+  },
+  "note": "No site files or database records were modified."
+}
