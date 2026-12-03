@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47199897840",
+  "run_attempt": 1,
+  "source_commit": "48e984a107457c6ecfa94f0e5a2c293888fdd063",
+  "results_branch": "sandbox-results/run-47199897840-attempt-1",
+  "published_at_utc": "2026-12-03T20:51:14.452393+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 9510447,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 503,
+      "sha256": "3eda8d1fa471aba8dcee1420599e04e75b72006d8c38898cb971b91f1cc0483f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2208,
+      "sha256": "b7b4cef752089d29ac3e82cd1e69920df6e38ba385d0887c195c76a69baf947c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1479,
+      "sha256": "8d4f524ade4f5ef06ab816d13199a522b862ecb9150f8db2bc6d953aba6f7793"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-chimney-flue.webp",
+      "size_bytes": 67402,
+      "sha256": "f8dbabda7e851b0221ebbe184b40d83301ed5d09a2425b62340f8d2bdc562a8e"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-cleared-room.webp",
+      "size_bytes": 55178,
+      "sha256": "4628092f8dd6dc4b46b8e86fee7de4ac5096e83891276a0c1db34a19ec8a1aef"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-contact-sheet.png",
+      "size_bytes": 1832835,
+      "sha256": "b83888ea4977e004784298be1813d934a25f04ff133d2f8ae40361cc8f982b70"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-deployment-report.json",
+      "size_bytes": 12025,
+      "sha256": "a6ea0b28b1d19f7b0510e3ff618407e05cd3535200f1856e1d10019ff9464e6f"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-desktop.png",
+      "size_bytes": 3455267,
+      "sha256": "6c5e8c45b091f2d80f8b41959ae432cdc79cca5ca8121e42ae3f68a4428dea04"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-masonry-disassembly.webp",
+      "size_bytes": 66098,
+      "sha256": "8c687bd785427f0a1543fd332700d38eb8acfbd66eb197e1a5efdb1da27a2beb"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-mobile.png",
+      "size_bytes": 1687944,
+      "sha256": "5f064132a92d8bba2bcff36dc88762ab537d89559a6329f264904a10c82ec0d2"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-overview.webp",
+      "size_bytes": 52716,
+      "sha256": "731e9393c4e79d1b4e3772e7a3b8431afef2a8b36c87f633d889cb56edb4b9b6"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/artifacts/site-page-router-razbor-pechi-v-dome-candidate.php",
+      "size_bytes": 2234269,
+      "sha256": "6fb68866df80173c59a4959dc479c9e008b6aa82b60832a08ec946efa01ee1d9"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/result.json",
+      "size_bytes": 1672,
+      "sha256": "effd7425710a025d22dc6961d47f413c522a580e9f53471dc319f82083254d59"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/stdout.log",
+      "size_bytes": 494,
+      "sha256": "4993c6721c0e9e9f9f060e71aa41a64f6b0dfb2390485a0bcc7c9a70746b120e"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/workspace/_cloud_task.py",
+      "size_bytes": 25363,
+      "sha256": "80947185244dbd830fc961b35ea05e0b0d1b4cacbe7feb9774e7e7c9c543f67a"
+    },
+    {
+      "path": "tasks/razbor-pechi-v-dome-publish/workspace/page.json",
+      "size_bytes": 14994,
+      "sha256": "7dad307f3dff629f86e072b24b0757b1bf7ad9f42e0d9182baa658bc39063581"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47199897840"
+}

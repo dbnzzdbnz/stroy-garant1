@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:49:07.161304+00:00",
+  "finished_at_utc": "2026-12-03T20:51:12.531072+00:00",
+  "total_duration_seconds": 125.37,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "razbor-pechi-v-dome-publish",
+      "name": "Generate stove-and-chimney-specific imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 125.356,
+      "started_at_utc": "2026-12-03T20:49:07.169381+00:00",
+      "finished_at_utc": "2026-12-03T20:51:12.529045+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\razbor-pechi-v-dome-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/razbor-pechi-v-dome-publish/workspace",
+      "stdout": "tasks/razbor-pechi-v-dome-publish/stdout.log",
+      "stderr": "tasks/razbor-pechi-v-dome-publish/stderr.log",
+      "artifacts": [
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-chimney-flue.webp",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-cleared-room.webp",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-contact-sheet.png",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-deployment-report.json",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-desktop.png",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-masonry-disassembly.webp",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-mobile.png",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/razbor-pechi-v-dome-overview.webp",
+        "tasks/razbor-pechi-v-dome-publish/artifacts/site-page-router-razbor-pechi-v-dome-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
