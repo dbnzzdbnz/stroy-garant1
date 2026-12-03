@@ -1,0 +1,45 @@
+{
+  "status": "drafts_prepared",
+  "mode": "content_only_preparation_no_site_write",
+  "site": "https://stroy-garant1.ru",
+  "indexing": "noindex,follow until publication QA and indexing approval",
+  "pages": [
+    {
+      "slug": "snos-dachnykh-domov",
+      "title": "Снос дачных домов",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "word_count": 1107,
+      "h2_count": 12,
+      "faq_count": 8,
+      "quality_gate": "passed",
+      "markdown": "snos-dachnykh-domov.md",
+      "json": "snos-dachnykh-domov.json"
+    },
+    {
+      "slug": "razbor-derevyannykh-domov",
+      "title": "Разбор деревянных домов",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "word_count": 1125,
+      "h2_count": 12,
+      "faq_count": 8,
+      "quality_gate": "passed",
+      "markdown": "razbor-derevyannykh-domov.md",
+      "json": "razbor-derevyannykh-domov.json"
+    },
+    {
+      "slug": "razbor-sgorevshikh-domov",
+      "title": "Разбор сгоревших домов",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "word_count": 1134,
+      "h2_count": 12,
+      "faq_count": 8,
+      "quality_gate": "passed",
+      "markdown": "razbor-sgorevshikh-domov.md",
+      "json": "razbor-sgorevshikh-domov.json"
+    }
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false,
+  "images_generated": false
+}

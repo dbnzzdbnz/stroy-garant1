@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47176817249",
+  "run_attempt": 1,
+  "source_commit": "80d97886b1751f88c522bea05abe5e2099e47f24",
+  "results_branch": "sandbox-results/run-47176817249-attempt-1",
+  "published_at_utc": "2026-12-03T18:42:58.310829+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 171375,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "229ebb5f58154fdf6b41f8e26a65c8a3c125ea3e3e5f55722b65e46228a5a4a8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2117,
+      "sha256": "1055b3f4901208a085b231ba825080da07cc0f12575c5f4c8094aa1634104cef"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1396,
+      "sha256": "c3a664b2e4227ba82d9e296149f9658a48ca38fcb5c5ed02262fb7f408d0c8dd"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/demolition-house-content-drafts-report.json",
+      "size_bytes": 1645,
+      "sha256": "da58b0bc54fd3d1912922e13e8003dc0233da9c9a231f7a8a1fa187ce893ae54"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/demolition-house-content-drafts-summary.md",
+      "size_bytes": 578,
+      "sha256": "4dc762d72b642074c54f5673cecd368083fc468ed9b7f5ff7ded1ccfd6525874"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/razbor-derevyannykh-domov.json",
+      "size_bytes": 17800,
+      "sha256": "415b77752a46e5e12fda84b10db4f53f1e09e9d41922faa3a4cc424754c847e5"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/razbor-derevyannykh-domov.md",
+      "size_bytes": 17627,
+      "sha256": "3c7216cf82b224424daa549d0ed90a68f36a0101b5a6bd1a5f11c29809f9d250"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/razbor-sgorevshikh-domov.json",
+      "size_bytes": 18412,
+      "sha256": "775ce085af7e6e844a91c231bd104907906e9bc5cc7fca95688d1862dbf38556"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/razbor-sgorevshikh-domov.md",
+      "size_bytes": 18240,
+      "sha256": "c01881ab5638df66325354720ad777442bd1975bc26bf954e5152b82cf98bb95"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/snos-dachnykh-domov.json",
+      "size_bytes": 17579,
+      "sha256": "33627e5093a0c7c873f815edd54dd6773c6a39ce2dcb3ed9b2b91a84aea59107"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/artifacts/snos-dachnykh-domov.md",
+      "size_bytes": 17412,
+      "sha256": "521c0082df4e32b23432ff0b24e1b03fcfa4bf1e8104b440b6721ddf058dec13"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/result.json",
+      "size_bytes": 1586,
+      "sha256": "5d2aff18ca87070bc1b31df6c41fa8c74b410f8645a0fc33dc4eea77a41ec1c1"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/stdout.log",
+      "size_bytes": 1647,
+      "sha256": "d7cb12ff1673d60a439332d60a6d2fca7c0ba8f654b3d7d7ab3268ed3c84dab6"
+    },
+    {
+      "path": "tasks/house-demolition-content-drafts/workspace/_cloud_task.py",
+      "size_bytes": 54831,
+      "sha256": "a38d2ab645b0feec06f68d1995f088a9585be68245d3f94b8985a0ad9199c0ac"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47176817249"
+}

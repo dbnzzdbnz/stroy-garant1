@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:42:56.314909+00:00",
+  "finished_at_utc": "2026-12-03T18:42:56.380661+00:00",
+  "total_duration_seconds": 0.065,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "house-demolition-content-drafts",
+      "name": "Prepare and quality-check three distinct house demolition page drafts without live site writes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 0.054,
+      "started_at_utc": "2026-12-03T18:42:56.322750+00:00",
+      "finished_at_utc": "2026-12-03T18:42:56.378641+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\house-demolition-content-drafts\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/house-demolition-content-drafts/workspace",
+      "stdout": "tasks/house-demolition-content-drafts/stdout.log",
+      "stderr": "tasks/house-demolition-content-drafts/stderr.log",
+      "artifacts": [
+        "tasks/house-demolition-content-drafts/artifacts/demolition-house-content-drafts-report.json",
+        "tasks/house-demolition-content-drafts/artifacts/demolition-house-content-drafts-summary.md",
+        "tasks/house-demolition-content-drafts/artifacts/razbor-derevyannykh-domov.json",
+        "tasks/house-demolition-content-drafts/artifacts/razbor-derevyannykh-domov.md",
+        "tasks/house-demolition-content-drafts/artifacts/razbor-sgorevshikh-domov.json",
+        "tasks/house-demolition-content-drafts/artifacts/razbor-sgorevshikh-domov.md",
+        "tasks/house-demolition-content-drafts/artifacts/snos-dachnykh-domov.json",
+        "tasks/house-demolition-content-drafts/artifacts/snos-dachnykh-domov.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
