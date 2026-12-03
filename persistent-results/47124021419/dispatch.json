@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "25cf6793c06ee7a6b8164f4b8ae61d792e9ae996",
+  "run_id": "47124021419",
+  "manifests": [
+    {
+      "path": "inbox/correct-checklist-sitemap-flags-20261203.json",
+      "name": "Correct sitemap flags in page checklist with backup",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
