@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47198062490",
+  "run_attempt": 1,
+  "source_commit": "1c91ff871ba9cebd320c3a087a14e3e43e565d60",
+  "results_branch": "sandbox-results/run-47198062490-attempt-1",
+  "published_at_utc": "2026-12-03T20:41:31.929688+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10610642,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "a2afebc614c989da80b6cef4a6812f1c57055e28fa1849b5d8da342db017aca9"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2371,
+      "sha256": "a510bf49a043c63eb16dc770b7e39f1622f1d38c78fe6fd121b63c41af7a03fd"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1634,
+      "sha256": "db9dc149ab01eaa67de36b8661dd9816d1b881e85a5c4e23b2bf7fc0d01f08b0"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-breaker.webp",
+      "size_bytes": 72590,
+      "sha256": "a61864529be5f652caaaf9fb61b78a4837945c3232be14823643bdeba85fcfde"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-cleared-site.webp",
+      "size_bytes": 94954,
+      "sha256": "8cbb0b51824ae773d20d05b042103a025457fe8acd1418ae8f3a8183a3e31bd6"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-contact-sheet.png",
+      "size_bytes": 1992784,
+      "sha256": "cba1b54d9e7e5c8523f0c9f44b3752b7402f11ca7bc10140c1d4ef008721b19e"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 12577,
+      "sha256": "5591c1528144e3d94473da1079d3da73ceefd1f21ce65685ba1ab35413f899e0"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-desktop.png",
+      "size_bytes": 3911174,
+      "sha256": "738397fc447cc4be9f4dab9e7d726c4172473d0d586d5a417e8683803866fbb5"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-mobile.png",
+      "size_bytes": 2105537,
+      "sha256": "0009a95f7cd969e1c7ba068a24508a919118a5ebdc18c57cd94fe3b94ab4c797"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-overview.webp",
+      "size_bytes": 76878,
+      "sha256": "ae52b5cfd9633b46338202bd61f211b280205ee32ae5bcdbf931502fc780f9cf"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/demontazh-trotuarnoy-plitki-rebar.webp",
+      "size_bytes": 103324,
+      "sha256": "84b314ac271fd58c8f728fc0a893e39c2490c88b064ba8baea6e72952c90bea4"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/artifacts/site-page-router-demontazh-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 2195224,
+      "sha256": "bb787974aa9d8caf9b9c2ac55650c173b7096c8f8d180dfe3a2f9612848a90b1"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/result.json",
+      "size_bytes": 1834,
+      "sha256": "abbe92d21970798a64461ea785fb8db3e78a9f415fdc76742d3b80dca740f8a8"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/stdout.log",
+      "size_bytes": 502,
+      "sha256": "ccd0f30ba95fdb0070697b84e7b84a4a96891bfc7cf9c3265bd4ad6f40565d5d"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/workspace/_cloud_task.py",
+      "size_bytes": 24710,
+      "sha256": "0bcc1a04ec68411ccfabf3f8df5e2b48f69972c321ed6a79666eb41dec862717"
+    },
+    {
+      "path": "tasks/demontazh-trotuarnoy-plitki-publish/workspace/page.json",
+      "size_bytes": 14041,
+      "sha256": "7f1bd8e8cee30d6ecbdc92ff867d1c839714e096db72807395951a5ba7b6ca6d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47198062490"
+}
