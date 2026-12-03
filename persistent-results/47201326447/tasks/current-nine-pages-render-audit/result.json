@@ -1,0 +1,22 @@
+{
+  "id": "current-nine-pages-render-audit",
+  "name": "Verify how existing page routes render and which body variable is consumed",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 5.498,
+  "started_at_utc": "2026-12-03T20:57:11.013451+00:00",
+  "finished_at_utc": "2026-12-03T20:57:16.511290+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\current-nine-pages-render-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/current-nine-pages-render-audit/workspace",
+  "stdout": "tasks/current-nine-pages-render-audit/stdout.log",
+  "stderr": "tasks/current-nine-pages-render-audit/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
