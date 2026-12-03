@@ -1,0 +1,22 @@
+{
+  "id": "list-pages-outside-sitemap-20261203",
+  "name": "Identify pages missing from sitemap",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 2.225,
+  "started_at_utc": "2026-12-03T14:27:21.595842+00:00",
+  "finished_at_utc": "2026-12-03T14:27:23.820025+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\list-pages-outside-sitemap-20261203\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/list-pages-outside-sitemap-20261203/workspace",
+  "stdout": "tasks/list-pages-outside-sitemap-20261203/stdout.log",
+  "stderr": "tasks/list-pages-outside-sitemap-20261203/stderr.log",
+  "artifacts": [],
+  "error": null
+}
