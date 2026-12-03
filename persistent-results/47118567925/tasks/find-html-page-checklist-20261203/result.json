@@ -1,0 +1,24 @@
+{
+  "id": "find-html-page-checklist-20261203",
+  "name": "Read-only search for HTML checklist",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 1.825,
+  "started_at_utc": "2026-12-03T13:43:07.488278+00:00",
+  "finished_at_utc": "2026-12-03T13:43:09.313583+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\find-html-page-checklist-20261203\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/find-html-page-checklist-20261203/workspace",
+  "stdout": "tasks/find-html-page-checklist-20261203/stdout.log",
+  "stderr": "tasks/find-html-page-checklist-20261203/stderr.log",
+  "artifacts": [
+    "tasks/find-html-page-checklist-20261203/artifacts/html-checklist-search.json"
+  ],
+  "error": null
+}
