@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T16:27:50.055356+00:00",
+  "finished_at_utc": "2026-12-03T16:27:54.483435+00:00",
+  "total_duration_seconds": 4.428,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-final-image-crops",
+      "name": "Remove 2x2 sheet dividers and produce four clean 512px WEBP assets",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 4.411,
+      "started_at_utc": "2026-12-03T16:27:50.070703+00:00",
+      "finished_at_utc": "2026-12-03T16:27:54.481368+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-final-image-crops\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-final-image-crops/workspace",
+      "stdout": "tasks/soft-blind-area-final-image-crops/stdout.log",
+      "stderr": "tasks/soft-blind-area-final-image-crops/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
