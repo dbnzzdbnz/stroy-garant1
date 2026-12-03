@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:48:36.243158+00:00",
+  "finished_at_utc": "2026-12-03T14:48:38.761174+00:00",
+  "total_duration_seconds": 2.518,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "source-and-link-map",
+      "name": "Extract source reuse rules and otmostka sibling URLs",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 2.508,
+      "started_at_utc": "2026-12-03T14:48:36.251235+00:00",
+      "finished_at_utc": "2026-12-03T14:48:38.759146+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\source-and-link-map\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/source-and-link-map/workspace",
+      "stdout": "tasks/source-and-link-map/stdout.log",
+      "stderr": "tasks/source-and-link-map/stderr.log",
+      "artifacts": [
+        "tasks/source-and-link-map/artifacts/page-source-and-link-map.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

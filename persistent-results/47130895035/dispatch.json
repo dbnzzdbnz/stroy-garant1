@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "e5818d4c0843e84b72db5ba3ecad1a13083c6a61",
+  "run_id": "47130895035",
+  "manifests": [
+    {
+      "path": "inbox/source-and-link-map-20261203-01.json",
+      "name": "Read-only extraction of source transfer rules and related service URLs",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
