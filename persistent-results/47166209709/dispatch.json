@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d66ee24a11605667529151e1232dd3a495952560",
+  "run_id": "47166209709",
+  "manifests": [
+    {
+      "path": "inbox/winter-demolition-recovery-publish-20261203-04.json",
+      "name": "Resume and publish winter demolition page using repository file inputs",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 2062713,
+  "worker_exit_code": 0,
+  "finished": true
+}

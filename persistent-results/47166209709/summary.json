@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T17:46:50.226828+00:00",
+  "finished_at_utc": "2026-12-03T17:47:32.019624+00:00",
+  "total_duration_seconds": 41.793,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "winter-demolition-recovery-publish-v3",
+      "name": "Load verified repository assets, resume Site Handler upload, publish winter demolition page and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 41.773,
+      "started_at_utc": "2026-12-03T17:46:50.244830+00:00",
+      "finished_at_utc": "2026-12-03T17:47:32.018502+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\winter-demolition-recovery-publish-v3\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/winter-demolition-recovery-publish-v3/workspace",
+      "stdout": "tasks/winter-demolition-recovery-publish-v3/stdout.log",
+      "stderr": "tasks/winter-demolition-recovery-publish-v3/stderr.log",
+      "artifacts": [
+        "tasks/winter-demolition-recovery-publish-v3/artifacts/site-page-router-winter-demolition-candidate.php",
+        "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-deployment-report.json",
+        "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-desktop.png",
+        "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-mobile.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

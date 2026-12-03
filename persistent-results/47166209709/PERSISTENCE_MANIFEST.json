@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47166209709",
+  "run_attempt": 1,
+  "source_commit": "d66ee24a11605667529151e1232dd3a495952560",
+  "results_branch": "sandbox-results/run-47166209709-attempt-1",
+  "published_at_utc": "2026-12-03T17:47:33.907196+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 9017946,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "ac2794c3f4e6779f999b76449410d5c037bad7a818aae446d838dfe3d0cc767e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1845,
+      "sha256": "d8d6c01e07b62e6151c682d24a36c9fbca83d5081e70001a5b434547823be883"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1161,
+      "sha256": "1f9eaa6732badd4d3dfcf51ee3a17e2d20036ba54b776d7e494bdc362cfee32e"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/artifacts/site-page-router-winter-demolition-candidate.php",
+      "size_bytes": 1806977,
+      "sha256": "cc8aa01744e2415a387624eb0689a12469cf4b6e2d0f8fc26d25ab0cb4d22978"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-deployment-report.json",
+      "size_bytes": 9582,
+      "sha256": "fa5391a6f3817abd2782c539e4056d35078ecc4219e6573812520b5264535ed4"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-desktop.png",
+      "size_bytes": 3327821,
+      "sha256": "33b4918aa813aa178f44b2bda4bc975f2979c592023e18e79f2750bff8a685e7"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/artifacts/winter-demolition-mobile.png",
+      "size_bytes": 1782513,
+      "sha256": "2688b17f97cf9a3b6ffbfa2b3eea6aa368ef3efbafc185aac75c4666116ce4c4"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/result.json",
+      "size_bytes": 1329,
+      "sha256": "c08481c187deea4711f4c736dd078d3d2b7fb2eeec9e5d010a663b748cc3c380"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/stdout.log",
+      "size_bytes": 577,
+      "sha256": "be508337571fe77d871c54187f23682304d580767babc28056903b04d415beb2"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/_cloud_task.py",
+      "size_bytes": 22893,
+      "sha256": "e3d2ef5f812628e64ba80a8b61c37e09ebedb3e27d2db92b70d9a0a7feff4c3b"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/input/site-page-router-candidate.php",
+      "size_bytes": 1806977,
+      "sha256": "cc8aa01744e2415a387624eb0689a12469cf4b6e2d0f8fc26d25ab0cb4d22978"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/input/winter-demolition-cleared-access.webp",
+      "size_bytes": 49924,
+      "sha256": "8f721201af1c1457457c435146b88d31491a4a63173c0eda9127e28eddae0798"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/input/winter-demolition-debris-removal.webp",
+      "size_bytes": 71954,
+      "sha256": "55e86760e0c0b3ae06bc124dc4e1e58093698f3bb66d5694dd49cc908a398d09"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/input/winter-demolition-disassembly.webp",
+      "size_bytes": 68198,
+      "sha256": "6bff4d243c96d6f51115300207f26075f17a03e8482980d382e8a303c3df3080"
+    },
+    {
+      "path": "tasks/winter-demolition-recovery-publish-v3/workspace/input/winter-demolition-site-overview.webp",
+      "size_bytes": 65660,
+      "sha256": "73b2b71facdcead72ac5a5ff1ca8594f26b89da078bd9ef8d05e06f7a2282cc9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47166209709"
+}
