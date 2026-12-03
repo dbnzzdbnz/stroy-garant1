@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:27:33.142310+00:00",
+  "finished_at_utc": "2026-12-03T20:29:32.671948+00:00",
+  "total_duration_seconds": 119.527,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demontazh-verandy-publish",
+      "name": "Generate veranda-specific imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 119.419,
+      "started_at_utc": "2026-12-03T20:27:33.248711+00:00",
+      "finished_at_utc": "2026-12-03T20:29:32.671948+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-verandy-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-verandy-publish/workspace",
+      "stdout": "tasks/demontazh-verandy-publish/stdout.log",
+      "stderr": "tasks/demontazh-verandy-publish/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-breaker.webp",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-cleared-site.webp",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-contact-sheet.png",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-deployment-report.json",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-desktop.png",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-mobile.png",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-overview.webp",
+        "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-rebar.webp",
+        "tasks/demontazh-verandy-publish/artifacts/site-page-router-demontazh-verandy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

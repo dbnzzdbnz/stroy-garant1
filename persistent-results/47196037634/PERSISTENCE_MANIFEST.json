@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47196037634",
+  "run_attempt": 1,
+  "source_commit": "51e9240ffa7c0f7a6980400c15c34957cf1fc251",
+  "results_branch": "sandbox-results/run-47196037634-attempt-1",
+  "published_at_utc": "2026-12-03T20:29:34.314645+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 9968075,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 494,
+      "sha256": "e05631aa50e2dad4a3d0cd0e8248def33ec325f8b67647119531715f6dcb075e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2134,
+      "sha256": "6d9199a8f83e567a79c50902e2237e192655f20450722c6aabe9625fd070ed49"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1407,
+      "sha256": "b5e2f72278580d7e76244d4fd65265ad3ad7f707ee3a4357e5fd90dd7c18e3bf"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-breaker.webp",
+      "size_bytes": 67764,
+      "sha256": "c172b05444041045ce29673acb573f4096a7ddcf4d68f28a3f5b44cc4d08267a"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-cleared-site.webp",
+      "size_bytes": 74094,
+      "sha256": "b565a880db3732a310ea51046207846032b5cc9ed1360c88faf63aab5f6ad354"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-contact-sheet.png",
+      "size_bytes": 1949050,
+      "sha256": "ce276dc261aa1849a0bb551dc6a6e11e41289add1f461c53a37bc24d6fc38e0f"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-deployment-report.json",
+      "size_bytes": 11936,
+      "sha256": "4569eaf7a730dc2aee6acb3f6c4a5838a4bee7296d0341553767ec16d74f52e1"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-desktop.png",
+      "size_bytes": 3584252,
+      "sha256": "5ac106bc0c0c79c6f001b0d0733e71967687a67223a018c7253f4fa2b1b4fd3b"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-mobile.png",
+      "size_bytes": 1965312,
+      "sha256": "d73bb97bef2b1e707da9ce0f6a9e78fdbc3570d5d6884d0308c417329926c31e"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-overview.webp",
+      "size_bytes": 76226,
+      "sha256": "de6a4f62d6b8dc091f841e30589ae4792d118502242a82aed3e4b0bc7d5c3b25"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/demontazh-verandy-rebar.webp",
+      "size_bytes": 56162,
+      "sha256": "88c3b49728be3328d717f23b7ac6dc618ccc1b70e853ded4cbadb2cc7745223d"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/artifacts/site-page-router-demontazh-verandy-candidate.php",
+      "size_bytes": 2137785,
+      "sha256": "5b01001e39993ccf97d2f0ecbe0955db2f73726447214cbef24c959ace0a22eb"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/result.json",
+      "size_bytes": 1597,
+      "sha256": "edf97856a0f85768db6304ab104f8ab645d2e8821dc19177829b1f2783239536"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/stdout.log",
+      "size_bytes": 492,
+      "sha256": "6a1cc24960705d55ecfd6ee4a001b205076087a61ca5a4564c3bed0f2f1913cb"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/workspace/_cloud_task.py",
+      "size_bytes": 24824,
+      "sha256": "86a3f609486660e193f12d6b6e6004020fb7997163ff0063669c940ad9e707f5"
+    },
+    {
+      "path": "tasks/demontazh-verandy-publish/workspace/page.json",
+      "size_bytes": 14546,
+      "sha256": "cd41e04744b22625043d61c4b62e79d4139e5a39c6784fe0e529e1a3c2eec09c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47196037634"
+}

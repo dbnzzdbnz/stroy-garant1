@@ -1,0 +1,317 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "ce276dc261aa1849a0bb551dc6a6e11e41289add1f461c53a37bc24d6fc38e0f"
+  },
+  "images": [
+    {
+      "filename": "demontazh-verandy-overview.webp",
+      "path": "assets/demontazh-verandy-overview.webp",
+      "alt": "Общий вид веранды или террасы, примыкающей к основному дому",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 76226,
+      "sha256": "de6a4f62d6b8dc091f841e30589ae4792d118502242a82aed3e4b0bc7d5c3b25"
+    },
+    {
+      "filename": "demontazh-verandy-breaker.webp",
+      "path": "assets/demontazh-verandy-breaker.webp",
+      "alt": "Контролируемая разборка элементов кровли и стен пристройки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 67764,
+      "sha256": "c172b05444041045ce29673acb573f4096a7ddcf4d68f28a3f5b44cc4d08267a"
+    },
+    {
+      "filename": "demontazh-verandy-rebar.webp",
+      "path": "assets/demontazh-verandy-rebar.webp",
+      "alt": "Узел примыкания веранды к фасаду и детали опорной конструкции",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 56162,
+      "sha256": "88c3b49728be3328d717f23b7ac6dc618ccc1b70e853ded4cbadb2cc7745223d"
+    },
+    {
+      "filename": "demontazh-verandy-cleared-site.webp",
+      "path": "assets/demontazh-verandy-cleared-site.webp",
+      "alt": "Фасад и площадка после демонтажа веранды",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 74094,
+      "sha256": "b565a880db3732a310ea51046207846032b5cc9ed1360c88faf63aab5f6ad354"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_232914.98e08294.php.bak",
+  "router_before_sha256": "f10c81f13b8bc197794e8dccfaf9022ffd9eeb00d304b83e915e5a812d208e86",
+  "router_after_sha256": "5b01001e39993ccf97d2f0ecbe0955db2f73726447214cbef24c959ace0a22eb",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж веранды — разборка пристройки к дому | Строй Гарант",
+      "description": "Демонтаж веранды или террасы: оценка примыкания к дому, разборка кровли, остекления, стен и пола, отделение конструкций и вывоз материалов.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "h1": [
+        "Демонтаж веранды"
+      ],
+      "h2": [
+        "Какие виды веранд демонтируют",
+        "Как устроено примыкание к основному дому",
+        "Сохранение фасада и соседних элементов",
+        "Остекление, двери и ограждения",
+        "Демонтаж кровли и навеса",
+        "Стены, стойки и каркас пристройки",
+        "Пол, настил и основание",
+        "Коммуникации и скрытые сети",
+        "Поэтапная организация демонтажа",
+        "Работа на высоте и ограниченный доступ",
+        "Сортировка и вывоз материалов",
+        "Что требуется после удаления веранды",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1057,
+      "gallery": [
+        {
+          "src": "/assets/demontazh-verandy-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид веранды или террасы, примыкающей к основному дому"
+        },
+        {
+          "src": "/assets/demontazh-verandy-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемая разборка элементов кровли и стен пристройки"
+        },
+        {
+          "src": "/assets/demontazh-verandy-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Узел примыкания веранды к фасаду и детали опорной конструкции"
+        },
+        {
+          "src": "/assets/demontazh-verandy-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Фасад и площадка после демонтажа веранды"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-verandy-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-verandy-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-verandy-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-verandy-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж веранды",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "label": "Демонтаж бани"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "label": "Снос сараев"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "label": "Снос дачных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "label": "Разбор деревянных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-verandy-publish\\artifacts\\site-page-router-demontazh-verandy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/demontazh-verandy-overview.webp",
+      "state": "missing",
+      "sha256": "de6a4f62d6b8dc091f841e30589ae4792d118502242a82aed3e4b0bc7d5c3b25",
+      "write_result": {
+        "written": true,
+        "bytes": 76226,
+        "sha256": "de6a4f62d6b8dc091f841e30589ae4792d118502242a82aed3e4b0bc7d5c3b25",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-verandy-breaker.webp",
+      "state": "missing",
+      "sha256": "c172b05444041045ce29673acb573f4096a7ddcf4d68f28a3f5b44cc4d08267a",
+      "write_result": {
+        "written": true,
+        "bytes": 67764,
+        "sha256": "c172b05444041045ce29673acb573f4096a7ddcf4d68f28a3f5b44cc4d08267a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-verandy-rebar.webp",
+      "state": "missing",
+      "sha256": "88c3b49728be3328d717f23b7ac6dc618ccc1b70e853ded4cbadb2cc7745223d",
+      "write_result": {
+        "written": true,
+        "bytes": 56162,
+        "sha256": "88c3b49728be3328d717f23b7ac6dc618ccc1b70e853ded4cbadb2cc7745223d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-verandy-cleared-site.webp",
+      "state": "missing",
+      "sha256": "b565a880db3732a310ea51046207846032b5cc9ed1360c88faf63aab5f6ad354",
+      "write_result": {
+        "written": true,
+        "bytes": 74094,
+        "sha256": "b565a880db3732a310ea51046207846032b5cc9ed1360c88faf63aab5f6ad354",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2137785,
+    "sha256": "5b01001e39993ccf97d2f0ecbe0955db2f73726447214cbef24c959ace0a22eb",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/demontazh-verandy-overview.webp",
+    "assets/demontazh-verandy-breaker.webp",
+    "assets/demontazh-verandy-rebar.webp",
+    "assets/demontazh-verandy-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
