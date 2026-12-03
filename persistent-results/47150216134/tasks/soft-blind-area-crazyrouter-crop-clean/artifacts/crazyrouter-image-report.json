@@ -1,0 +1,68 @@
+{
+  "status": "success",
+  "provider": "Crazyrouter",
+  "model": "gpt-image-2.5-flare",
+  "source_run_id": 47148551245,
+  "source_format": "JPEG",
+  "source_dimensions": [
+    1024,
+    1024
+  ],
+  "source_sha256": "df57114032699827951e67a1b63c4596df4b457800e16d35090fae7cc0cbd3f8",
+  "normalised_contact_sheet": "PNG 1024x1024",
+  "cell_dimensions": [
+    512,
+    512
+  ],
+  "files": [
+    {
+      "name": "soft-blind-area-gravel-finish",
+      "alt": "Мягкая отмостка с аккуратной гравийной засыпкой вдоль фасада частного дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 509743,
+      "webp_bytes": 81008,
+      "png_sha256": "f457cca1d6f55df1456e5c0f1939cceed016262b15e5af3800093a0140ae7cf1",
+      "webp_sha256": "2e619b81c0ee30a6f20c98b9d7a5de18c9717003dd1ce2730feb3cbb217b9851"
+    },
+    {
+      "name": "soft-blind-area-membrane-installation",
+      "alt": "Монтаж водоотводящей мембраны на подготовленное основание вокруг дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 533347,
+      "webp_bytes": 91920,
+      "png_sha256": "e0184db9e6741751b8f4fb6df8747e9638c4439edb8e06c4816386c34d1edfa8",
+      "webp_sha256": "18075ab6d5e16f48be51b133c0244d016718ce12705ae2832a7c4ddbd327f51c"
+    },
+    {
+      "name": "soft-blind-area-layer-cutaway",
+      "alt": "Послойная конструкция мягкой отмостки с мембраной и дренирующей засыпкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 586314,
+      "webp_bytes": 105054,
+      "png_sha256": "554b805602e884868534d273cb3af911f6d14ff8ede4441ffcad1ba415ef026a",
+      "webp_sha256": "13091d57cffdf8f579bd414705d00c45c3f35f089ae87e3279d57665ccd85ceb"
+    },
+    {
+      "name": "soft-blind-area-lawn-finish",
+      "alt": "Скрытая мягкая отмостка с газонным покрытием вокруг дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 520940,
+      "webp_bytes": 86032,
+      "png_sha256": "6a53672ea24f3cff38db10724e8bc4c631d4b6ace2a6fa45f45152216183e1ac",
+      "webp_sha256": "abed9c069943ebe16803c2b9b7552980978cb66ed7733c511d845d6a5dda6236"
+    }
+  ],
+  "api_key_value_logged": false
+}

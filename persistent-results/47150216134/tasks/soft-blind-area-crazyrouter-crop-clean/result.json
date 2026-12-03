@@ -1,0 +1,33 @@
+{
+  "id": "soft-blind-area-crazyrouter-crop-clean",
+  "name": "Convert generated contact sheet and crop four validated webp images",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 4.732,
+  "started_at_utc": "2026-12-03T16:24:59.805211+00:00",
+  "finished_at_utc": "2026-12-03T16:25:04.538202+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-crazyrouter-crop-clean\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-crazyrouter-crop-clean/workspace",
+  "stdout": "tasks/soft-blind-area-crazyrouter-crop-clean/stdout.log",
+  "stderr": "tasks/soft-blind-area-crazyrouter-crop-clean/stderr.log",
+  "artifacts": [
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/crazyrouter-image-report.json",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-contact-sheet.png",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-gravel-finish.png",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-gravel-finish.webp",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-lawn-finish.png",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-lawn-finish.webp",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-layer-cutaway.png",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-layer-cutaway.webp",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-membrane-installation.png",
+    "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-membrane-installation.webp"
+  ],
+  "error": null
+}

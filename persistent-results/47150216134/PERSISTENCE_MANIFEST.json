@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47150216134",
+  "run_attempt": 1,
+  "source_commit": "6e0c604f77509f8047851304d3fb033bdd4b93ed",
+  "results_branch": "sandbox-results/run-47150216134-attempt-1",
+  "published_at_utc": "2026-12-03T16:25:06.240672+00:00",
+  "persisted_file_count": 18,
+  "persisted_bytes": 5380831,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 525,
+      "sha256": "dea74a6b8eaf8cc9d6f78b2b44aa1cfad773656ad78c649b8421bd85422123c4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2414,
+      "sha256": "9e4f8f301201f58b1e3596200200c9b980bf5fc5e96278f13367c1f5af90d501"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1665,
+      "sha256": "eab0018fb42d3ae53e27a45c417e2b7456ed6f04b20a70f8a8d45f76d37880c4"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/crazyrouter-image-report.json",
+      "size_bytes": 2462,
+      "sha256": "96925c4866d196156310653b3f5a08f3a8f78ec5c17248d6a66f2307ae82a0e5"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-contact-sheet.png",
+      "size_bytes": 2165396,
+      "sha256": "de5e484336b078b9ff641388fe3ca0e1ee421a9365c02e0700676b7212025cd1"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-gravel-finish.png",
+      "size_bytes": 509743,
+      "sha256": "f457cca1d6f55df1456e5c0f1939cceed016262b15e5af3800093a0140ae7cf1"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-gravel-finish.webp",
+      "size_bytes": 81008,
+      "sha256": "2e619b81c0ee30a6f20c98b9d7a5de18c9717003dd1ce2730feb3cbb217b9851"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-lawn-finish.png",
+      "size_bytes": 520940,
+      "sha256": "6a53672ea24f3cff38db10724e8bc4c631d4b6ace2a6fa45f45152216183e1ac"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-lawn-finish.webp",
+      "size_bytes": 86032,
+      "sha256": "abed9c069943ebe16803c2b9b7552980978cb66ed7733c511d845d6a5dda6236"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-layer-cutaway.png",
+      "size_bytes": 586314,
+      "sha256": "554b805602e884868534d273cb3af911f6d14ff8ede4441ffcad1ba415ef026a"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-layer-cutaway.webp",
+      "size_bytes": 105054,
+      "sha256": "13091d57cffdf8f579bd414705d00c45c3f35f089ae87e3279d57665ccd85ceb"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-membrane-installation.png",
+      "size_bytes": 533347,
+      "sha256": "e0184db9e6741751b8f4fb6df8747e9638c4439edb8e06c4816386c34d1edfa8"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/artifacts/soft-blind-area-membrane-installation.webp",
+      "size_bytes": 91920,
+      "sha256": "18075ab6d5e16f48be51b133c0244d016718ce12705ae2832a7c4ddbd327f51c"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/result.json",
+      "size_bytes": 1875,
+      "sha256": "8ef0ba66ba235d9853c37815374da972d6ffdf512df2817e50a6ea6d5f1cddca"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/stdout.log",
+      "size_bytes": 314,
+      "sha256": "93818007d148faf3eadb6cd68f7435d9b1cca3e788e8806ccd5783f7db0425a1"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/workspace/_cloud_task.py",
+      "size_bytes": 2833,
+      "sha256": "2dec72ededc1391bd29a17fae21141c3aeb70ed0503bc6066636d70f4a08da18"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop-clean/workspace/input/contact-sheet.bin",
+      "size_bytes": 688989,
+      "sha256": "df57114032699827951e67a1b63c4596df4b457800e16d35090fae7cc0cbd3f8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47150216134"
+}
