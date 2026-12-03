@@ -1,0 +1,25 @@
+{
+  "id": "concrete-foundation-page-publish",
+  "name": "Generate Crazyrouter imagery, add dedicated concrete foundation page, publish and browser-test",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 11.155,
+  "started_at_utc": "2026-12-03T18:31:38.265289+00:00",
+  "finished_at_utc": "2026-12-03T18:31:49.420619+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\concrete-foundation-page-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/concrete-foundation-page-publish/workspace",
+  "stdout": "tasks/concrete-foundation-page-publish/stdout.log",
+  "stderr": "tasks/concrete-foundation-page-publish/stderr.log",
+  "artifacts": [
+    "tasks/concrete-foundation-page-publish/artifacts/concrete-foundation-deployment-report.json",
+    "tasks/concrete-foundation-page-publish/artifacts/site-page-router-concrete-foundation-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,61 @@
+CONCRETE_FOUNDATION_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "api_error",
+    "http_status": 403,
+    "response_body_logged": false
+  },
+  "images": [],
+  "router_backup": null,
+  "router_before_sha256": "ad56caa498f1e59e9f04bcae911006995fb07d02ad9e91761064bf2192d8cbc6",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж бетонного фундамента",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "label": "Способы демонтажа фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "label": "Демонтаж ленточного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "label": "Демонтаж кирпичного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\concrete-foundation-page-publish\\artifacts\\site-page-router-concrete-foundation-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Crazyrouter image request failed with HTTP 403.",
+  "site_files_modified": []
+}
