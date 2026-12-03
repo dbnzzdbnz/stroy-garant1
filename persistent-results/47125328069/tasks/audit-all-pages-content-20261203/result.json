@@ -1,0 +1,26 @@
+{
+  "id": "audit-all-pages-content-20261203",
+  "name": "Fetch and assess content quality for all registered pages",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 33.48,
+  "started_at_utc": "2026-12-03T14:19:49.610513+00:00",
+  "finished_at_utc": "2026-12-03T14:20:23.092176+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-all-pages-content-20261203\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit-all-pages-content-20261203/workspace",
+  "stdout": "tasks/audit-all-pages-content-20261203/stdout.log",
+  "stderr": "tasks/audit-all-pages-content-20261203/stderr.log",
+  "artifacts": [
+    "tasks/audit-all-pages-content-20261203/artifacts/content-audit-all-pages.csv",
+    "tasks/audit-all-pages-content-20261203/artifacts/content-audit-all-pages.json",
+    "tasks/audit-all-pages-content-20261203/artifacts/content-audit-summary.json"
+  ],
+  "error": null
+}
