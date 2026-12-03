@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T16:22:31.464984+00:00",
+  "finished_at_utc": "2026-12-03T16:22:34.678366+00:00",
+  "total_duration_seconds": 3.213,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-router-candidate-retry",
+      "name": "Prepare and validate targeted PHP router candidate without production writes",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 3.204,
+      "started_at_utc": "2026-12-03T16:22:31.472819+00:00",
+      "finished_at_utc": "2026-12-03T16:22:34.676349+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-candidate-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-router-candidate-retry/workspace",
+      "stdout": "tasks/soft-blind-area-router-candidate-retry/stdout.log",
+      "stderr": "tasks/soft-blind-area-router-candidate-retry/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

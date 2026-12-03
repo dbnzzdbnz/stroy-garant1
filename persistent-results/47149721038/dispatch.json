@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b4dc0e3374100930fa5f78c0b9181858a85ef57c",
+  "run_id": "47149721038",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-prepare-router-patch-retry-20261203.json",
+      "name": "Prepare soft blind area router patch with regex-safe line ending handling",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
