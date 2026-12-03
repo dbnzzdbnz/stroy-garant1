@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47209929324",
+  "run_attempt": 1,
+  "source_commit": "304c46daff1dd20d17746d3cc740c9529ed0e998",
+  "results_branch": "sandbox-results/run-47209929324-attempt-1",
+  "published_at_utc": "2026-12-03T21:45:48.698638+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 10294,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 539,
+      "sha256": "d60ada177aa2d995a263303dc236e759f94194178a0dd8ff473f99a6d7112e57"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1420,
+      "sha256": "5a05b573cccd322a22cc9fb141a637e999147b65a2654ea236093c6dabeaf4a9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 788,
+      "sha256": "02fc0948fb53faa7db678d603f2e4e6629ee43c283d428bcadb3c31eaf3226e7"
+    },
+    {
+      "path": "tasks/landscaping-groups-child-page-audit-v2/result.json",
+      "size_bytes": 925,
+      "sha256": "58e65162c18e44c6d6d2bf22f390bab8d4114f3bf4497a7adaf7e4d00187cd10"
+    },
+    {
+      "path": "tasks/landscaping-groups-child-page-audit-v2/stderr.log",
+      "size_bytes": 1370,
+      "sha256": "5ceee0bf3e2289e390db1c41d30696bfd401772f5b6a748ba1fa3b0876127249"
+    },
+    {
+      "path": "tasks/landscaping-groups-child-page-audit-v2/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscaping-groups-child-page-audit-v2/workspace/_cloud_task.py",
+      "size_bytes": 5252,
+      "sha256": "6349f69274fbc667e96a6385d376432b9f28a1ec43ff92be45eb04466da7e5c8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47209929324"
+}

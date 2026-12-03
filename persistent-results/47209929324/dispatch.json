@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "304c46daff1dd20d17746d3cc740c9529ed0e998",
+  "run_id": "47209929324",
+  "manifests": [
+    {
+      "path": "inbox/landscaping-groups-child-audit-20261204-40.json",
+      "name": "Read-only audit of child URLs under four landscaping service groups (syntax-corrected)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 360,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

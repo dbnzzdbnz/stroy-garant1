@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T21:45:22.112805+00:00",
+  "finished_at_utc": "2026-12-03T21:45:47.034280+00:00",
+  "total_duration_seconds": 24.922,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "landscaping-groups-child-page-audit-v2",
+      "name": "Read live registry and inspect group pages and actual child service URLs",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 24.913,
+      "started_at_utc": "2026-12-03T21:45:22.118861+00:00",
+      "finished_at_utc": "2026-12-03T21:45:47.032260+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscaping-groups-child-page-audit-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landscaping-groups-child-page-audit-v2/workspace",
+      "stdout": "tasks/landscaping-groups-child-page-audit-v2/stdout.log",
+      "stderr": "tasks/landscaping-groups-child-page-audit-v2/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
