@@ -1,0 +1,52 @@
+FOUNDATION_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {},
+  "images": [],
+  "router_backup": null,
+  "router_before_sha256": "e606c88a13b9a8b0b115ec5475090fd4b7119d4cbb99cf0d9a5197cd78b88da1",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж ленточного фундамента",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "label": "Способы демонтажа фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+      "label": "Демонтаж бетонного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "label": "Демонтаж кирпичного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "error": "RuntimeError: Candidate route validation failed.",
+  "site_files_modified": []
+}

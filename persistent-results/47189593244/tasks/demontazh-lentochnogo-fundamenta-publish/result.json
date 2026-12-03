@@ -1,0 +1,24 @@
+{
+  "id": "demontazh-lentochnogo-fundamenta-publish",
+  "name": "Generate dedicated strip-foundation imagery, publish page and run full Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 9.78,
+  "started_at_utc": "2026-12-03T19:51:58.238818+00:00",
+  "finished_at_utc": "2026-12-03T19:52:08.020704+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-lentochnogo-fundamenta-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/demontazh-lentochnogo-fundamenta-publish/workspace",
+  "stdout": "tasks/demontazh-lentochnogo-fundamenta-publish/stdout.log",
+  "stderr": "tasks/demontazh-lentochnogo-fundamenta-publish/stderr.log",
+  "artifacts": [
+    "tasks/demontazh-lentochnogo-fundamenta-publish/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}
