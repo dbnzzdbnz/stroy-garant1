@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "9c27587db25bd5a7e8565d4d88b1e218d00f2d12",
+  "run_id": "47123455972",
+  "manifests": [
+    {
+      "path": "inbox/create-html-page-checklist-20261203.json",
+      "name": "Create interactive HTML checklist of all site pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

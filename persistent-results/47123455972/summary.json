@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:09:47.094745+00:00",
+  "finished_at_utc": "2026-12-03T14:10:04.348712+00:00",
+  "total_duration_seconds": 17.253,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "create-html-page-checklist-20261203",
+      "name": "Create and verify page checklist on hosting",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 17.242,
+      "started_at_utc": "2026-12-03T14:09:47.104600+00:00",
+      "finished_at_utc": "2026-12-03T14:10:04.346687+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\create-html-page-checklist-20261203\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/create-html-page-checklist-20261203/workspace",
+      "stdout": "tasks/create-html-page-checklist-20261203/stdout.log",
+      "stderr": "tasks/create-html-page-checklist-20261203/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
