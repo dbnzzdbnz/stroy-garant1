@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "70833ad48e2c275e651c8d061975d38d60ed024a",
+  "run_id": "47117009755",
+  "manifests": [
+    {
+      "path": "inbox/verify-checklist-url-20261203.json",
+      "name": "Verify public URL of page checklist on hosting",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
