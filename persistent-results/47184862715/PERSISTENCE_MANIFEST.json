@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47184862715",
+  "run_attempt": 1,
+  "source_commit": "d98d3a22efc17c8fba483b81ccf24d41b6e5ae1c",
+  "results_branch": "sandbox-results/run-47184862715-attempt-1",
+  "published_at_utc": "2026-12-03T19:26:11.407543+00:00",
+  "persisted_file_count": 19,
+  "persisted_bytes": 242606,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 501,
+      "sha256": "1d7e25c8375e6b4fefba88e70cfd45741df7c7810f913470885a7ac2ab4d116d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2494,
+      "sha256": "462a7d6e138020a505fa88d07b580c874f5e0860c95dd6108b95d472115696f9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1736,
+      "sha256": "9247c9d2933230339046b6a0505ac09e1436b348f4fb6f2cf9f7bb86dbefce8a"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/blind-area-content-drafts-report.json",
+      "size_bytes": 2256,
+      "sha256": "d915087238c6f2c6e29dee3a6537c0f68e9b23888248e1e93aed2a42401f2a8a"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/blind-area-content-drafts-summary.md",
+      "size_bytes": 869,
+      "sha256": "bc80d02ec23944a41ed396cbb79c9224c5649de06710c77e71a18db98bc3c76a"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-iz-trotuarnoy-plitki.json",
+      "size_bytes": 15647,
+      "sha256": "4fd6e538cbcf3edccdcf4040451b3cdfd3592a93be3706151bbd99cda1965a0d"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-iz-trotuarnoy-plitki.md",
+      "size_bytes": 15339,
+      "sha256": "2448c09fca8387bd6e03d668ece7714922c170d3acf5247043702c0131d71090"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-lentochnogo-fundamenta.json",
+      "size_bytes": 15735,
+      "sha256": "f3d1c76dc963822acd086d8018cca546569502ebe116da5849153f8a6206a4c1"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-lentochnogo-fundamenta.md",
+      "size_bytes": 15418,
+      "sha256": "5d114548fda7e8bc00be948516225a7c59fedfabd561022372383f860a515fa4"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-plity-fundamenta.json",
+      "size_bytes": 15557,
+      "sha256": "363e080d2a825024e70e2708d9726647ae12a6afe557854d64a8eb35c0eee72e"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-plity-fundamenta.md",
+      "size_bytes": 15246,
+      "sha256": "34a5d145b114d30fb428dbbb23f8a7980799613240b1bce57f3554a74f916b62"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta.json",
+      "size_bytes": 15503,
+      "sha256": "3874fd81d4b8f6ec1e4e70bf36b5918c73e515d68909b61fff8c922c345f6e65"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta.md",
+      "size_bytes": 15181,
+      "sha256": "e95dd7c44b0096b8636706d7b06175209cb30a1e04cfa7aa45396722607f1656"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-tsokolnogo-etazha.json",
+      "size_bytes": 15037,
+      "sha256": "7ecb487c78571adc77acfd4f60d4a0af247b53872e40d2a819383409f3f6ec39"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/artifacts/otmostka-vokrug-tsokolnogo-etazha.md",
+      "size_bytes": 14725,
+      "sha256": "e13f55212064de1a8a11950f56ae16dd8f0dbb106388e68b0621847773819305"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/result.json",
+      "size_bytes": 1948,
+      "sha256": "d8c9cd7284d2fa747702f5d6d17c9c7788131e064fece5cc9c261e6715776a40"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/stdout.log",
+      "size_bytes": 2258,
+      "sha256": "45bfa0890397d00030e7b45d36ed40c3484a62e9b76cbed0ec8d3c676f64627d"
+    },
+    {
+      "path": "tasks/blind-area-content-drafts/workspace/_cloud_task.py",
+      "size_bytes": 77156,
+      "sha256": "b7b0128cf7b07e51b916ec85d6192f2a39e663e173ac7cdd211c90747f41df5c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47184862715"
+}
