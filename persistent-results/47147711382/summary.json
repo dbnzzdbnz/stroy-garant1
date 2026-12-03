@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T16:12:25.940196+00:00",
+  "finished_at_utc": "2026-12-03T16:12:30.674929+00:00",
+  "total_duration_seconds": 4.736,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-router-variable-trace",
+      "name": "Trace page body assignment and template output path",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 4.725,
+      "started_at_utc": "2026-12-03T16:12:25.948242+00:00",
+      "finished_at_utc": "2026-12-03T16:12:30.674429+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-variable-trace\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-router-variable-trace/workspace",
+      "stdout": "tasks/soft-blind-area-router-variable-trace/stdout.log",
+      "stderr": "tasks/soft-blind-area-router-variable-trace/stderr.log",
+      "artifacts": [
+        "tasks/soft-blind-area-router-variable-trace/artifacts/soft-blind-area-router-variable-trace.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
