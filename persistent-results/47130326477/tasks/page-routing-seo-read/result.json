@@ -1,0 +1,24 @@
+{
+  "id": "page-routing-seo-read",
+  "name": "Inspect service route data and required SEO standard sections",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 540,
+  "duration_seconds": 8.928,
+  "started_at_utc": "2026-12-03T14:45:45.759757+00:00",
+  "finished_at_utc": "2026-12-03T14:45:54.689570+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\page-routing-seo-read\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/page-routing-seo-read/workspace",
+  "stdout": "tasks/page-routing-seo-read/stdout.log",
+  "stderr": "tasks/page-routing-seo-read/stderr.log",
+  "artifacts": [
+    "tasks/page-routing-seo-read/artifacts/page-routing-and-seo-standard.json"
+  ],
+  "error": null
+}

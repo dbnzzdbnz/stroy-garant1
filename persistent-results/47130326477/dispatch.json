@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "4cecedb6e3aa7985d2c00c0dbccf890b8ad1bc04",
+  "run_id": "47130326477",
+  "manifests": [
+    {
+      "path": "inbox/page-routing-seo-read-20261203-01.json",
+      "name": "Read-only page routing and SEO standard extraction",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

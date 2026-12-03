@@ -1,0 +1,233 @@
+{
+  "status": "success",
+  "read_only": true,
+  "site_files_modified": false,
+  "database_modified": false,
+  "root_listing": {
+    "keys": [
+      "path",
+      "items",
+      "count",
+      "total",
+      "limit",
+      "cursor",
+      "next_cursor",
+      "has_more"
+    ],
+    "count": 31,
+    "sample": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size": 2023,
+        "modified": 1796023084
+      },
+      {
+        "name": "001.png",
+        "path": "001.png",
+        "type": "file",
+        "size": 2473566,
+        "modified": 1795862802
+      },
+      {
+        "name": "1",
+        "path": "1",
+        "type": "directory",
+        "size": null,
+        "modified": 1793008675
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 157,
+        "modified": 1793000903
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size": null,
+        "modified": 1796117571
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796130243
+      },
+      {
+        "name": "company-information.html",
+        "path": "company-information.html",
+        "type": "file",
+        "size": 9325,
+        "modified": 1795956645
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796127213
+      },
+      {
+        "name": "css",
+        "path": "css",
+        "type": "directory",
+        "size": null,
+        "modified": 1796044246
+      },
+      {
+        "name": "favicon.ico",
+        "path": "favicon.ico",
+        "type": "file",
+        "size": 123058,
+        "modified": 1795961165
+      },
+      {
+        "name": "form-handler.php",
+        "path": "form-handler.php",
+        "type": "file",
+        "size": 9126,
+        "modified": 1796046166
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size": 171504,
+        "modified": 1795972460
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 44129,
+        "modified": 1796024886
+      },
+      {
+        "name": "js",
+        "path": "js",
+        "type": "directory",
+        "size": null,
+        "modified": 1796046932
+      },
+      {
+        "name": "kontakty.php",
+        "path": "kontakty.php",
+        "type": "file",
+        "size": 20447,
+        "modified": 1796024776
+      }
+    ]
+  },
+  "root_paths": [
+    ".htaccess",
+    "001.png",
+    "1",
+    "README.md",
+    "assets",
+    "cloud-agent",
+    "company-information.html",
+    "config",
+    "css",
+    "favicon.ico",
+    "form-handler.php",
+    "index.html",
+    "index.php",
+    "js",
+    "kontakty.php",
+    "page-checklist-before-sitemap-fix-20261203.html",
+    "page-checklist.html",
+    "page-template.php",
+    "personal-data-consent.html",
+    "privacy-policy.html",
+    "robots.txt",
+    "seo_standard_stroy_garant.md",
+    "service-pages.json",
+    "service-terms.html",
+    "site-footer.php",
+    "site-header.php",
+    "site-page-router.php",
+    "sitemap.xml",
+    "spasibo.php",
+    "styleguide.html",
+    "Логотип «Стройгарант» с экскаватором.png"
+  ],
+  "standard_headings": [
+    "## 0. Главная задача и приоритеты новой редакции",
+    "## 1. Итог аудита эталонной страницы",
+    "## 2. Данные проекта и ограничения, обязательные для следующего ИИ",
+    "## 3. Цель SEO для каждой следующей страницы",
+    "## 4. Порядок работы ИИ над каждой новой страницей",
+    "## 5. Критерии готовности страницы к индексации",
+    "## 6. Готовый блок-инструкция для передачи другому ИИ",
+    "## 7. Официальные справочные материалы Яндекса",
+    "## 8. Перенос содержания со старого сайта",
+    "## 9. Экономный стандарт генерации фотографий",
+    "## 10. Реестр всех страниц и сохранение чек-листа",
+    "## 11. Ускоренный рабочий цикл — одна страница за один проход",
+    "## Поточный процесс наполнения и публикации страниц"
+  ],
+  "service_registry_hits": [
+    {
+      "line": 434,
+      "text": "          \"title\": \"Отмостка вокруг дома\","
+    },
+    {
+      "line": 443,
+      "text": "              \"title\": \"Бетонная отмостка\","
+    },
+    {
+      "line": 453,
+      "text": "              \"title\": \"Отмостка из тротуарной плитки\","
+    },
+    {
+      "line": 458,
+      "text": "              \"title\": \"Отмостка вокруг ленточного фундамента\","
+    },
+    {
+      "line": 463,
+      "text": "              \"title\": \"Отмостка вокруг плиты фундамента\","
+    },
+    {
+      "line": 468,
+      "text": "              \"title\": \"Отмостка вокруг свайно-винтового фундамента\","
+    },
+    {
+      "line": 473,
+      "text": "              \"title\": \"Отмостка вокруг цокольного этажа\","
+    },
+    {
+      "line": 478,
+      "text": "              \"title\": \"Мягкая отмостка вокруг дома\","
+    },
+    {
+      "line": 479,
+      "text": "              \"slug\": \"myagkaya-otmostka-vokrug-doma\","
+    },
+    {
+      "line": 480,
+      "text": "              \"url\": \"/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/\""
+    }
+  ],
+  "documents_meta": {
+    "seo_standard_stroy_garant.md": {
+      "bytes": 78270
+    },
+    "page-checklist.html": {
+      "bytes": 95086
+    },
+    "page-template.php": {
+      "bytes": 4933
+    },
+    "service-pages.json": {
+      "bytes": 47433
+    },
+    "site-page-router.php": {
+      "bytes": 1790295
+    }
+  }
+}
