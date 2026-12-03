@@ -1,0 +1,2125 @@
+TOTAL_ENTRIES 334
+WANTED_PATHS ["page-template.php", "robots.txt", "service-pages.json", "site-page-router.php", "sitemap.xml"]
+\n===== FILE: page-template.php =====\n
+<?php
+// Общий шаблон внутренних страниц.
+if (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {
+    http_response_code(404);
+    exit;
+}
+$pageTitle = (isset($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';
+$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';
+$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';
+$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';
+$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;
+$sgHeroIntro = (isset($pageHeroIntro) && is_string($pageHeroIntro)) ? $pageHeroIntro : '';
+$sgHeroEyebrow = (isset($pageHeroEyebrow) && is_string($pageHeroEyebrow)) ? $pageHeroEyebrow : 'СТРОЙ ГАРАНТ';
+$sgHeroImage = (isset($pageHeroImage) && is_string($pageHeroImage) && preg_match('~^/assets/[A-Za-z0-9._/-]+$~', $pageHeroImage)) ? $pageHeroImage : '/assets/city-landscaping-hero.webp';
+$sgBreadcrumbs = (isset($pageBreadcrumbs) && is_array($pageBreadcrumbs)) ? $pageBreadcrumbs : [];
+$sgBodyHtml = (isset($pageBodyHtml) && is_string($pageBodyHtml)) ? $pageBodyHtml : '';
+require __DIR__ . '/site-header.php';
+
+$sgBreadcrumbSchemaItems = [];
+if (!empty($sgBreadcrumbs) && is_array($sgBreadcrumbs)) {
+    foreach (array_values($sgBreadcrumbs) as $crumb) {
+        if (!is_array($crumb) || !isset($crumb['label']) || !is_string($crumb['label']) || $crumb['label'] === '') continue;
+        $itemUrl = isset($crumb['url']) && is_string($crumb['url']) && $crumb['url'] !== ''
+            ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))
+            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');
+        $sgBreadcrumbSchemaItems[] = [
+            '@type' => 'ListItem',
+            'position' => count($sgBreadcrumbSchemaItems) + 1,
+            'name' => $crumb['label'],
+            'item' => $itemUrl
+        ];
+    }
+}
+if (count($sgBreadcrumbSchemaItems) >= 2) {
+    $sgBreadcrumbSchema = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $sgBreadcrumbSchemaItems];
+    echo "\n<script type=\"application/ld+json\">" . json_encode($sgBreadcrumbSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) . "</script>\n";
+}
+if (isset($pageSchemaData) && is_array($pageSchemaData)) {
+    echo "\n<script type=\"application/ld+json\">" . json_encode($pageSchemaData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) . "</script>\n";
+}
+?>
+<main id="main" class="sg-internal-page">
+  <section class="sg-interior-hero" style="--sg-interior-hero-image: url('<?= htmlspecialchars($sgHeroImage, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>')" aria-labelledby="sg-interior-title">
+    <div class="sg-container sg-interior-hero__inner">
+      <div class="sg-interior-hero__copy">
+        <p class="sg-eyebrow"><?= htmlspecialchars($sgHeroEyebrow, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>
+        <h1 id="sg-interior-title"><?= htmlspecialchars($sgHeroTitle, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h1>
+        <?php if ($sgHeroIntro !== ''): ?>
+          <p class="sg-interior-hero__lead"><?= htmlspecialchars($sgHeroIntro, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>
+        <?php endif; ?>
+      </div>
+    </div>
+  </section>
+  <?php if ($sgBreadcrumbs): ?>
+    <nav class="sg-breadcrumbs sg-container" aria-label="Хлебные крошки">
+      <ol>
+        <?php foreach ($sgBreadcrumbs as $index => $crumb):
+          if (!is_array($crumb) || !isset($crumb['label'])) continue;
+          $label = is_string($crumb['label']) ? $crumb['label'] : '';
+          $url = isset($crumb['url']) && is_string($crumb['url']) ? $crumb['url'] : '';
+        ?>
+          <li>
+            <?php if ($url !== '' && $index < count($sgBreadcrumbs) - 1): ?>
+              <a href="<?= htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></a>
+            <?php else: ?>
+              <span aria-current="page"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>
+            <?php endif; ?>
+          </li>
+        <?php endforeach; ?>
+      </ol>
+    </nav>
+  <?php endif; ?>
+  <div class="sg-container sg-internal-content"><?= $sgBodyHtml ?></div>
+</main>
+<?php require __DIR__ . '/site-footer.php'; ?>
+
+\n===== FILE: robots.txt =====\n
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /cloud-agent/
+
+Sitemap: https://stroy-garant1.ru/sitemap.xml
+
+\n===== FILE: service-pages.json =====\n
+{
+  "schema": "stroy-garant-service-pages/v1",
+  "categories": [
+    {
+      "title": "Ландшафтный дизайн",
+      "slug": "landshaftnyy-dizayn",
+      "groups": [
+        {
+          "title": "Проектирование ландшафта",
+          "slug": "proektirovanie-landshafta",
+          "services": [
+            {
+              "title": "Вертикальное проектирование",
+              "slug": "vertikalnoe-proektirovanie",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/"
+            },
+            {
+              "title": "Проектирование автополива",
+              "slug": "proektirovanie-avtopoliva",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/"
+            },
+            {
+              "title": "Проектирование лесных участков",
+              "slug": "proektirovanie-lesnykh-uchastkov",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/"
+            },
+            {
+              "title": "Эскизный проект",
+              "slug": "eskiznyy-proekt",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/"
+            },
+            {
+              "title": "Генеральный план",
+              "slug": "generalnyy-plan",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/"
+            },
+            {
+              "title": "Проектирование подпорных стенок",
+              "slug": "proektirovanie-podpornykh-stenok",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/"
+            },
+            {
+              "title": "Ландшафтное освещение",
+              "slug": "landshaftnoe-osveshchenie",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/"
+            },
+            {
+              "title": "План покрытий",
+              "slug": "plan-pokrytiy",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/"
+            },
+            {
+              "title": "Топографическая съёмка",
+              "slug": "topograficheskaya-syomka",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/"
+            },
+            {
+              "title": "Ландшафтный архитектор",
+              "slug": "landshaftnyy-arkhitektor",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/"
+            },
+            {
+              "title": "Проектирование ливневой канализации",
+              "slug": "proektirovanie-livnevoy-kanalizatsii",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/"
+            },
+            {
+              "title": "Дендроплан",
+              "slug": "dendroplan",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/"
+            },
+            {
+              "title": "Проектирование малых архитектурных форм",
+              "slug": "proektirovanie-malykh-arkhitekturnykh-form",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/"
+            },
+            {
+              "title": "Геопластика",
+              "slug": "geoplastika",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/"
+            },
+            {
+              "title": "3D-визуализация",
+              "slug": "3d-vizualizatsiya",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/"
+            },
+            {
+              "title": "Проектирование дренажных систем",
+              "slug": "proektirovanie-drenazhnykh-sistem",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/"
+            },
+            {
+              "title": "Технический проект благоустройства участка",
+              "slug": "tekhnicheskiy-proekt-blagoustroystva-uchastka",
+              "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+            }
+          ],
+          "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/"
+        },
+        {
+          "title": "Другие услуги",
+          "slug": "drugie-uslugi",
+          "services": [
+            {
+              "title": "Цены на ландшафтный дизайн",
+              "slug": "tseny-na-landshaftnyy-dizayn",
+              "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/"
+            },
+            {
+              "title": "Ландшафтное освещение участка",
+              "slug": "landshaftnoe-osveshchenie-uchastka",
+              "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/"
+            }
+          ],
+          "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/"
+        }
+      ],
+      "url": "/uslugi/landshaftnyy-dizayn/"
+    },
+    {
+      "title": "Ландшафтные работы",
+      "slug": "landshaftnye-raboty",
+      "groups": [
+        {
+          "title": "Вспашка земли на дачном участке",
+          "slug": "vspashka-zemli-na-dachnom-uchastke",
+          "services": [
+            {
+              "title": "Вспашка земли трактором",
+              "slug": "vspashka-zemli-traktorom",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/"
+            },
+            {
+              "title": "Вспашка земли мини-трактором",
+              "slug": "vspashka-zemli-mini-traktorom",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/"
+            },
+            {
+              "title": "Вспашка участка под газон",
+              "slug": "vspashka-uchastka-pod-gazon",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/"
+            },
+            {
+              "title": "Вспашка под огород",
+              "slug": "vspashka-pod-ogorod",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/"
+            },
+            {
+              "title": "Вспашка с выравниванием земли",
+              "slug": "vspashka-s-vyravnivaniem-zemli",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/"
+            },
+            {
+              "title": "Культивация земли",
+              "slug": "kultivatsiya-zemli",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/"
+            },
+            {
+              "title": "Вспашка земли мотоблоком",
+              "slug": "vspashka-zemli-motoblokom",
+              "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/"
+            }
+          ],
+          "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/"
+        },
+        {
+          "title": "Обустройство газона",
+          "slug": "obustroystvo-gazona",
+          "services": [
+            {
+              "title": "Устройство посевного газона",
+              "slug": "ustroystvo-posevnogo-gazona",
+              "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/"
+            },
+            {
+              "title": "Укладка рулонного газона",
+              "slug": "ukladka-rulonnogo-gazona",
+              "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/"
+            },
+            {
+              "title": "Уход за газоном",
+              "slug": "ukhod-za-gazonom",
+              "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/"
+            },
+            {
+              "title": "Газон под ключ",
+              "slug": "gazon-pod-klyuch",
+              "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/"
+            }
+          ],
+          "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/"
+        },
+        {
+          "title": "Земляные работы и планировка",
+          "slug": "zemlyanye-raboty-i-planirovka",
+          "services": [
+            {
+              "title": "Поднятие земельного участка",
+              "slug": "podnyatie-zemelnogo-uchastka",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/"
+            },
+            {
+              "title": "Отсыпка участка грунтом",
+              "slug": "otsypka-uchastka-gruntom",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/"
+            },
+            {
+              "title": "Рулонный газон",
+              "slug": "rulonnyy-gazon",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/"
+            },
+            {
+              "title": "Выравнивание участка",
+              "slug": "vyravnivanie-uchastka",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/"
+            },
+            {
+              "title": "Выравнивание земли мотоблоком",
+              "slug": "vyravnivanie-zemli-motoblokom",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/"
+            },
+            {
+              "title": "Выравнивание участка трактором",
+              "slug": "vyravnivanie-uchastka-traktorom",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/"
+            },
+            {
+              "title": "Цены на выравнивание участка",
+              "slug": "tseny-na-vyravnivanie-uchastka",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/"
+            },
+            {
+              "title": "Копка траншеи",
+              "slug": "kopka-transhei",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/"
+            },
+            {
+              "title": "Земляные работы вручную",
+              "slug": "zemlyanye-raboty-vruchnuyu",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/"
+            },
+            {
+              "title": "Подготовка почвы под газон",
+              "slug": "podgotovka-pochvy-pod-gazon",
+              "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/"
+            }
+          ],
+          "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/"
+        }
+      ],
+      "url": "/uslugi/landshaftnye-raboty/"
+    },
+    {
+      "title": "Инженерные коммуникации",
+      "slug": "inzhenernye-kommunikatsii",
+      "groups": [
+        {
+          "title": "Дренажные системы",
+          "slug": "drenazhnye-sistemy",
+          "services": [
+            {
+              "title": "Устройство дренажа",
+              "slug": "ustroystvo-drenazha",
+              "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/"
+            },
+            {
+              "title": "Дренаж вокруг дома",
+              "slug": "drenazh-vokrug-doma",
+              "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/"
+            },
+            {
+              "title": "Осушение участка",
+              "slug": "osushenie-uchastka",
+              "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/"
+            },
+            {
+              "title": "Дренаж фундамента",
+              "slug": "drenazh-fundamenta",
+              "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/"
+            },
+            {
+              "title": "Кольцевой дренаж вокруг дома",
+              "slug": "koltsevoy-drenazh-vokrug-doma",
+              "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/"
+            }
+          ],
+          "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/"
+        },
+        {
+          "title": "Автоматический полив",
+          "slug": "avtomaticheskiy-poliv",
+          "services": [
+            {
+              "title": "Монтаж системы автополива",
+              "slug": "montazh-sistemy-avtopoliva",
+              "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/"
+            },
+            {
+              "title": "Автополив газона",
+              "slug": "avtopoliv-gazona",
+              "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/"
+            }
+          ],
+          "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/"
+        },
+        {
+          "title": "Ливневая канализация и водоотведение",
+          "slug": "livnevaya-kanalizatsiya-i-vodootvedenie",
+          "services": [
+            {
+              "title": "Монтаж ливневой канализации",
+              "slug": "montazh-livnevoy-kanalizatsii",
+              "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/"
+            },
+            {
+              "title": "Монтаж водостоков",
+              "slug": "montazh-vodostokov",
+              "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/"
+            },
+            {
+              "title": "Монтаж водоотводных лотков",
+              "slug": "montazh-vodootvodnykh-lotkov",
+              "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/"
+            },
+            {
+              "title": "Обустройство канавы",
+              "slug": "obustroystvo-kanavy",
+              "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/"
+            }
+          ],
+          "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/"
+        },
+        {
+          "title": "Дополнительные работы",
+          "slug": "dopolnitelnye-raboty",
+          "services": [
+            {
+              "title": "Новогоднее освещение загородного дома",
+              "slug": "novogodnee-osveshchenie-zagorodnogo-doma",
+              "url": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/"
+            }
+          ],
+          "url": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/"
+        }
+      ],
+      "url": "/uslugi/inzhenernye-kommunikatsii/"
+    },
+    {
+      "title": "Озеленение",
+      "slug": "ozelenenie",
+      "groups": [
+        {
+          "title": "Посадка растений",
+          "slug": "posadka-rasteniy",
+          "services": [
+            {
+              "title": "Посадка деревьев",
+              "slug": "posadka-derevev",
+              "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/"
+            },
+            {
+              "title": "Посадка крупномеров",
+              "slug": "posadka-krupnomerov",
+              "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/"
+            },
+            {
+              "title": "Посадка хвойных растений",
+              "slug": "posadka-khvoynykh-rasteniy",
+              "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/"
+            }
+          ],
+          "url": "/uslugi/ozelenenie/posadka-rasteniy/"
+        }
+      ],
+      "url": "/uslugi/ozelenenie/"
+    },
+    {
+      "title": "Благоустройство",
+      "slug": "blagoustroystvo",
+      "groups": [
+        {
+          "title": "Мощение и плитка",
+          "slug": "moshchenie-i-plitka",
+          "services": [
+            {
+              "title": "Мощение тротуарной плитки",
+              "slug": "moshchenie-trotuarnoy-plitki",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/"
+            },
+            {
+              "title": "Укладка тротуарной плитки на готовое основание",
+              "slug": "ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/"
+            },
+            {
+              "title": "Мощение дорожек с устройством песчаного основания",
+              "slug": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/"
+            },
+            {
+              "title": "Укладка плитки с нежёстким основанием",
+              "slug": "ukladka-plitki-s-nezhyostkim-osnovaniem",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/"
+            },
+            {
+              "title": "Укладка тротуарной плитки на бетонное основание",
+              "slug": "ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/"
+            },
+            {
+              "title": "Мощение парковки с подготовкой капитального основания",
+              "slug": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/"
+            },
+            {
+              "title": "Укладка бордюрного камня",
+              "slug": "ukladka-bordyurnogo-kamnya",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/"
+            },
+            {
+              "title": "Укладка дорожного бордюра",
+              "slug": "ukladka-dorozhnogo-bordyura",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/"
+            },
+            {
+              "title": "Цена укладки тротуарной плитки за м²",
+              "slug": "tsena-ukladki-trotuarnoy-plitki-za-m2",
+              "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/"
+            }
+          ],
+          "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/"
+        },
+        {
+          "title": "Отмостка вокруг дома",
+          "slug": "otmostka-vokrug-doma",
+          "services": [
+            {
+              "title": "Щебень и гравий",
+              "slug": "shcheben-i-graviy",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/"
+            },
+            {
+              "title": "Бетонная отмостка",
+              "slug": "betonnaya-otmostka",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/"
+            },
+            {
+              "title": "Устройство утеплённой отмостки",
+              "slug": "ustroystvo-uteplyonnoy-otmostki",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/"
+            },
+            {
+              "title": "Отмостка из тротуарной плитки",
+              "slug": "otmostka-iz-trotuarnoy-plitki",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/"
+            },
+            {
+              "title": "Отмостка вокруг ленточного фундамента",
+              "slug": "otmostka-vokrug-lentochnogo-fundamenta",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/"
+            },
+            {
+              "title": "Отмостка вокруг плиты фундамента",
+              "slug": "otmostka-vokrug-plity-fundamenta",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/"
+            },
+            {
+              "title": "Отмостка вокруг свайно-винтового фундамента",
+              "slug": "otmostka-vokrug-svayno-vintovogo-fundamenta",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/"
+            },
+            {
+              "title": "Отмостка вокруг цокольного этажа",
+              "slug": "otmostka-vokrug-tsokolnogo-etazha",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/"
+            },
+            {
+              "title": "Мягкая отмостка вокруг дома",
+              "slug": "myagkaya-otmostka-vokrug-doma",
+              "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/"
+            }
+          ],
+          "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/"
+        },
+        {
+          "title": "Парковки и заезды",
+          "slug": "parkovki-i-zaezdy",
+          "services": [
+            {
+              "title": "Парковка под машину",
+              "slug": "parkovka-pod-mashinu",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/"
+            },
+            {
+              "title": "Парковка из б/у дорожных плит",
+              "slug": "parkovka-iz-bu-dorozhnykh-plit",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/"
+            },
+            {
+              "title": "Стоянка из щебня",
+              "slug": "stoyanka-iz-shchebnya",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/"
+            },
+            {
+              "title": "Парковка из бетона",
+              "slug": "parkovka-iz-betona",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/"
+            },
+            {
+              "title": "Площадка под автомобиль из тротуарной плитки",
+              "slug": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/"
+            },
+            {
+              "title": "Экопарковка из газонной решётки",
+              "slug": "ekoparkovka-iz-gazonnoy-reshyotki",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/"
+            },
+            {
+              "title": "Устройство заезда на участок",
+              "slug": "ustroystvo-zaezda-na-uchastok",
+              "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/"
+            }
+          ],
+          "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/"
+        },
+        {
+          "title": "Дорожки и покрытия",
+          "slug": "dorozhki-i-pokrytiya",
+          "services": [
+            {
+              "title": "Укладка дорожек на даче",
+              "slug": "ukladka-dorozhek-na-dache",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/"
+            },
+            {
+              "title": "Дорожки из щебня",
+              "slug": "dorozhki-iz-shchebnya",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/"
+            },
+            {
+              "title": "Дорожки из спилов дерева",
+              "slug": "dorozhki-iz-spilov-dereva",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/"
+            },
+            {
+              "title": "Дорожки из бетона",
+              "slug": "dorozhki-iz-betona",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/"
+            },
+            {
+              "title": "Дорожки из досок",
+              "slug": "dorozhki-iz-dosok",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/"
+            },
+            {
+              "title": "Садовые дорожки из брусчатки",
+              "slug": "sadovye-dorozhki-iz-bruschatki",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/"
+            },
+            {
+              "title": "Укладка дорожек из плитки",
+              "slug": "ukladka-dorozhek-iz-plitki",
+              "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/"
+            }
+          ],
+          "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/"
+        },
+        {
+          "title": "Другие работы",
+          "slug": "drugie-raboty",
+          "services": [
+            {
+              "title": "Установка заборов под ключ",
+              "slug": "ustanovka-zaborov-pod-klyuch",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/"
+            },
+            {
+              "title": "Заборы из профнастила",
+              "slug": "zabory-iz-profnastila",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/"
+            },
+            {
+              "title": "Кирпичные заборы",
+              "slug": "kirpichnye-zabory",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/"
+            },
+            {
+              "title": "Заборы из металлического штакетника",
+              "slug": "zabory-iz-metallicheskogo-shtaketnika",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/"
+            },
+            {
+              "title": "Укладка природного камня",
+              "slug": "ukladka-prirodnogo-kamnya",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/"
+            },
+            {
+              "title": "Укладка плитняка",
+              "slug": "ukladka-plitnyaka",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/"
+            },
+            {
+              "title": "Укладка тротуарной брусчатки",
+              "slug": "ukladka-trotuarnoy-bruschatki",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/"
+            },
+            {
+              "title": "Укладка гранитной брусчатки",
+              "slug": "ukladka-granitnoy-bruschatki",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/"
+            },
+            {
+              "title": "Устройство подпорных стенок",
+              "slug": "ustroystvo-podpornykh-stenok",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/"
+            },
+            {
+              "title": "Монолитный фундамент",
+              "slug": "monolitnyy-fundament",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/"
+            },
+            {
+              "title": "Фундаментная плита под гараж",
+              "slug": "fundamentnaya-plita-pod-garazh",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/"
+            },
+            {
+              "title": "Утепление фундамента дома",
+              "slug": "uteplenie-fundamenta-doma",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/"
+            },
+            {
+              "title": "Укладка георешётки",
+              "slug": "ukladka-georeshyotki",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/"
+            },
+            {
+              "title": "Укрепление откосов",
+              "slug": "ukreplenie-otkosov",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/"
+            },
+            {
+              "title": "Цены на благоустройство",
+              "slug": "tseny-na-blagoustroystvo",
+              "url": "/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/"
+            }
+          ],
+          "url": "/uslugi/blagoustroystvo/drugie-raboty/"
+        }
+      ],
+      "url": "/uslugi/blagoustroystvo/"
+    },
+    {
+      "title": "Уборка и расчистка",
+      "slug": "uborka-i-raschistka",
+      "groups": [
+        {
+          "title": "Обрезка деревьев и кустарников",
+          "slug": "obrezka-derevev-i-kustarnikov",
+          "services": [
+            {
+              "title": "Обрезка плодовых деревьев",
+              "slug": "obrezka-plodovykh-derevev",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/"
+            },
+            {
+              "title": "Обрезка яблонь",
+              "slug": "obrezka-yablon",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/"
+            },
+            {
+              "title": "Обрезка груш",
+              "slug": "obrezka-grush",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/"
+            },
+            {
+              "title": "Обрезка слив",
+              "slug": "obrezka-sliv",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/"
+            },
+            {
+              "title": "Обрезка ягодных кустарников",
+              "slug": "obrezka-yagodnykh-kustarnikov",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/"
+            },
+            {
+              "title": "Обрезка деревьев",
+              "slug": "obrezka-derevev",
+              "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/"
+            }
+          ],
+          "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/"
+        },
+        {
+          "title": "Корчёвка и удаление пней",
+          "slug": "korchyovka-i-udalenie-pney",
+          "services": [
+            {
+              "title": "Корчёвка пней экскаватором",
+              "slug": "korchyovka-pney-ekskavatorom",
+              "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/"
+            },
+            {
+              "title": "Удаление корней пней",
+             
+\n===== FILE: site-page-router.php =====\n
+<?php
+
+
+
+
+
+declare(strict_types=1);
+
+
+
+
+
+if (!function_exists('sgp_escape')) {
+
+
+
+
+
+    function sgp_escape(string $value): string { return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
+
+
+
+
+
+}
+
+
+
+
+
+if (!function_exists('sgp_icon')) {
+
+
+
+
+
+    function sgp_icon(string $name, string $class = ''): string {
+
+
+
+
+
+        $paths = [
+
+
+
+
+
+            'toggle' => '<path class="sg-toggle-icon__vertical" d="M12 5v14"/><path d="M5 12h14"/>',
+
+
+
+
+
+            'plus' => '<path d="M12 5v14M5 12h14"/>',
+
+
+
+
+
+            'external' => '<path d="M13 5h6v6"/><path d="m19 5-9 9"/><path d="M17 13v6H5V7h6"/>',
+
+
+
+
+
+            'arrow-right' => '<path d="M4 12h16"/><path d="m13 5 7 7-7 7"/>'
+
+
+
+
+
+        ];
+
+
+
+
+
+        if (!isset($paths[$name])) return '';
+
+
+
+
+
+        return '<svg class="sg-svg-icon ' . sgp_escape($class) . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $paths[$name] . '</svg>';
+
+
+
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+if (!function_exists('sgp_service_sidebar')) {
+
+
+    function sgp_service_sidebar(array $registry, ?string $currentCategory, ?string $currentGroup, ?string $currentService): string {
+
+
+        $out = '<aside class="sg-service-sidebar" aria-label="Навигация по направлениям и дочерним категориям"><div class="sg-service-sidebar__heading"><span class="sg-eyebrow sg-eyebrow--dark">КАТАЛОГ</span><a href="/uslugi/" class="sg-service-sidebar__all">К каталогу ' . sgp_icon('external', 'sg-external-icon') . '</a></div><nav class="sg-service-sidebar__nav">';
+
+
+        foreach ($registry['categories'] as $category) {
+
+
+            $catOpen = $category['slug'] === $currentCategory ? ' open' : '';
+
+
+            $out .= '<section class="sg-service-side-category"><details class="sg-service-side-category__accordion"' . $catOpen . '><summary class="sg-service-side-category__summary"><span>' . sgp_escape($category['title']) . '</span><span class="sg-service-side-category__toggle">' . sgp_icon('toggle', 'sg-toggle-icon') . '</span></summary><div class="sg-service-side-category__children">';
+
+
+            foreach ($category['groups'] as $group) {
+
+
+                $active = ($category['slug'] === $currentCategory && $group['slug'] === $currentGroup);
+
+
+                $activeClass = $active ? ' is-active' : '';
+
+
+                $current = ($active && $currentService === null) ? ' aria-current="page"' : '';
+
+
+                $out .= '<div class="sg-service-side-group"><a class="sg-service-side-group__title' . $activeClass . '" href="' . sgp_escape($group['url']) . '"' . $current . '><span class="sg-service-side-group__icon">' . sgp_icon('arrow-right', 'sg-side-child-arrow') . '</span><span>' . sgp_escape(sgp_service_nav_label($group)) . '</span></a>';
+
+
+                if ($active && !empty($group['services'])) {
+
+
+                    $out .= '<ul class="sg-service-side-service-list">';
+
+
+                    foreach ($group['services'] as $service) {
+
+
+                        $serviceCurrent = ($service['slug'] === $currentService) ? ' aria-current="page"' : '';
+
+
+                        $out .= '<li><a href="' . sgp_escape($service['url']) . '"' . $serviceCurrent . '>' . sgp_escape($service['title']) . '</a></li>';
+
+
+                    }
+
+
+                    $out .= '</ul>';
+
+
+                }
+
+
+                $out .= '</div>';
+
+
+            }
+
+
+            $out .= '</div></details></section>';
+
+
+        }
+
+
+        $out .= '</nav><div class="sg-service-sidebar__extra"><a href="/o-kompanii/">О компании</a><a href="/raboty/">Примеры работ</a><a href="/otzyvy/">Отзывы</a><a href="/faq/">Вопросы и ответы</a><a href="/kontakty/">Контакты</a></div></aside>';
+
+
+        return $out;
+
+
+    }
+
+
+}
+
+
+
+
+
+if (!function_exists('sgp_info_sidebar')) {
+
+
+
+
+
+    function sgp_info_sidebar(array $items): string {
+
+
+
+
+
+        $out = '<aside class="sg-service-sidebar sg-service-sidebar--info" aria-label="Навигация по сайту"><div class="sg-service-sidebar__heading"><span class="sg-eyebrow sg-eyebrow--dark">РАЗДЕЛЫ САЙТА</span></div><nav class="sg-service-sidebar__nav" aria-label="Информационные разделы"><ul class="sg-info-side-links">';
+
+
+
+
+
+        foreach ($items as $slug => $title) $out .= '<li><a href="/' . sgp_escape($slug) . '/">' . sgp_escape($title) . '</a></li>';
+
+
+
+
+
+        $out .= '<li><a href="/uslugi/">Каталог услуг</a></li><li><a href="/kontakty/">Контакты</a></li></ul></nav><div class="sg-service-sidebar__extra"><a href="/company-information/">Сведения об исполнителе</a><a href="/privacy-policy/">Политика обработки персональных данных</a><a href="/personal-data-consent/">Согласие на обработку персональных данных</a><a href="/service-terms/">Условия оказания услуг</a></div></aside>';
+
+
+
+
+
+        return $out;
+
+
+
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+if (!function_exists('sgp_placeholder_section')) {
+
+
+
+
+
+    function sgp_placeholder_section(string $title, string $kind = 'text'): string {
+
+
+
+
+
+        return '<section class="sg-fillable-slot sg-fillable-slot--' . sgp_escape($kind) . '"><div class="sg-fillable-slot__heading"><span class="sg-fillable-slot__marker">' . sgp_icon('plus', 'sg-plus-icon') . '</span><h2>' . sgp_escape($title) . '</h2></div><p>Раздел подготовлен к наполнению.</p><div class="sg-fillable-placeholder" aria-label="Место для будущего содержимого"></div></section>';
+
+
+
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+if (!function_exists('sgp_service_cards')) {
+
+
+
+
+
+    function sgp_service_cards(array $items): string {
+
+
+
+
+
+        $out = '<div class="sg-service-card-grid">';
+
+
+
+
+
+        foreach ($items as $item) $out .= '<a class="sg-service-card" href="' . sgp_escape($item['url']) . '"><span class="sg-service-card__eyebrow">СТРОЙ ГАРАНТ</span><strong>' . sgp_escape($item['title']) . '</strong><span class="sg-service-card__arrow" aria-hidden="true">' . sgp_icon('external', 'sg-external-icon') . '</span></a>';
+
+
+
+
+
+        return $out . '</div>';
+
+
+
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+if (!function_exists('sgp_service_nav_label')) {
+
+
+    function sgp_service_nav_label(array $item): string {
+
+
+        if (($item['slug'] ?? '') === 'livnevaya-kanalizatsiya-i-vodootvedenie') return 'Ливневая канализация';
+
+
+        return isset($item['title']) && is_string($item['title']) ? $item['title'] : '';
+
+
+    }
+
+
+}
+
+
+if (!function_exists('sgp_category_icon')) {
+
+
+    function sgp_category_icon(string $slug): string {
+
+
+        $paths = [
+
+
+            'landshaftnyy-dizayn' => '<path d="M12 21v-8"/><path d="M12 13c-4.5 0-7-2.6-7-6 4.5 0 7 2.2 7 6Z"/><path d="M12 10c0-3.8 2.6-6 7-6 0 3.8-2.6 6-7 6Z"/>',
+
+
+            'landshaftnye-raboty' => '<path d="M12 3v10"/><path d="m8 7 4-4 4 4"/><path d="m6 13 6 8 6-8Z"/>',
+
+
+            'inzhenernye-kommunikatsii' => '<path d="M12 3 6.5 10.5a6.5 6.5 0 1 0 11 0L12 3Z"/><path d="M9 13c.3 1.7 1.3 2.6 3 2.8"/>',
+
+
+            'ozelenenie' => '<path d="M12 21v-8"/><path d="M12 13C6 13 4 9 4 5c5.5 0 8 3.1 8 8Z"/><path d="M12 10c0-4 2.5-6 8-6 0 4-2 8-8 8"/>',
+
+
+            'blagoustroystvo' => '<path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+
+
+            'uborka-i-raschistka' => '<path d="m14 4 6 6"/><path d="m12 6 6 6"/><path d="M4 20 15 9"/><path d="m2 17 5 5"/>',
+
+
+            'snos-i-demontazh' => '<path d="m14 5 5 5"/><path d="m12 7 4-4 5 5-4 4"/><path d="m3 21 10-10"/>',
+
+
+            'inzhenernyy-zamer' => '<path d="M4 6h16v12H4z"/><path d="M8 6v5M12 6v3M16 6v5"/>'
+
+
+        ];
+
+
+        $path = $paths[$slug] ?? '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>';
+
+
+        return '<svg class="sg-svg-icon sg-service-category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $path . '</svg>';
+
+
+    }
+
+
+}
+
+
+if (!function_exists('sgp_service_catalog')) {
+
+
+    function sgp_service_catalog(array $registry): string {
+
+
+        $out = '<div class="sg-service-catalog">';
+
+
+        foreach ($registry['categories'] as $category) {
+
+
+            $out .= '<section class="sg-service-catalog__category"><a class="sg-service-catalog__parent" href="' . sgp_escape($category['url']) . '"><span class="sg-service-catalog__parent-icon">' . sgp_category_icon($category['slug']) . '</span><strong>' . sgp_escape($category['title']) . '</strong><span class="sg-service-catalog__parent-arrow">' . sgp_icon('arrow-right', 'sg-catalog-arrow') . '</span></a><div class="sg-service-catalog__children">';
+
+
+            foreach ($category['groups'] as $group) {
+
+
+                $out .= '<a class="sg-service-catalog__child" href="' . sgp_escape($group['url']) . '"><span class="sg-service-catalog__child-title">' . sgp_escape(sgp_service_nav_label($group)) . '</span><span class="sg-service-catalog__child-icon">' . sgp_icon('arrow-right', 'sg-catalog-child-arrow') . '</span></a>';
+
+
+            }
+
+
+            $out .= '</div></section>';
+
+
+        }
+
+
+        return $out . '</div>';
+
+
+    }
+
+
+}
+
+
+
+
+
+$registryRaw = is_file(__DIR__ . '/service-pages.json') ? file_get_contents(__DIR__ . '/service-pages.json') : false;
+
+
+
+
+
+$registry = is_string($registryRaw) ? json_decode($registryRaw, true) : null;
+
+
+
+
+
+if (!is_array($registry) || !isset($registry['categories']) || !is_array($registry['categories'])) { http_response_code(500); exit('Не удалось загрузить каталог страниц.'); }
+
+
+
+
+
+$infoItems = ['o-kompanii'=>'О компании','raboty'=>'Примеры работ','proekty'=>'Проекты','otzyvy'=>'Отзывы','faq'=>'Вопросы и ответы'];
+
+
+
+
+
+$section = isset($_GET['section']) && is_string($_GET['section']) ? $_GET['section'] : '';
+
+
+
+
+
+$host = isset($_SERVER['HTTP_HOST']) ? preg_replace('/[^A-Za-z0-9.:-]/', '', (string)$_SERVER['HTTP_HOST']) : 'stroy-garant1.ru';
+
+
+
+
+
+$host = $host !== '' ? $host : 'stroy-garant1.ru';
+
+
+
+
+
+$pageRobots = 'noindex,follow';
+
+
+
+
+
+$pageHeroImage = '/assets/city-landscaping-hero.webp';
+
+
+
+
+
+$pageStylesheetUrl = '/css/internal-pages.css';
+
+
+
+
+
+$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';
+
+
+
+
+
+$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';
+
+
+
+
+
+$pageBodyHtml = '';
+
+
+
+
+
+$pageBreadcrumbs = [['label'=>'Главная','url'=>'/']];
+
+
+
+
+
+if ($section === 'services') {
+
+
+
+
+
+    $rawPath = isset($_GET['path']) && is_string($_GET['path']) ? trim($_GET['path'],'/') : '';
+
+
+
+
+
+    $parts = $rawPath === '' ? [] : explode('/',$rawPath);
+
+
+
+
+
+    if (count($parts)>3 || ($rawPath!=='' && preg_match('~^[a-z0-9-]+(?:/[a-z0-9-]+){0,2}$~',$rawPath)!==1)) { http_response_code(404); exit('Страница не найдена.'); }
+
+
+
+
+
+    $category = null; $group = null; $service = null;
+
+
+
+
+
+    if (count($parts)>=1) {
+
+
+
+
+
+        foreach ($registry['categories'] as $candidate) if ($candidate['slug']===$parts[0]) { $category=$candidate; break; }
+
+
+
+
+
+        if ($category===null) { http_response_code(404); exit('Страница не найдена.'); }
+
+
+
+
+
+    }
+
+
+
+
+
+    if (count($parts)>=2) {
+
+
+
+
+
+        foreach ($category['groups'] as $candidate) if ($candidate['slug']===$parts[1]) { $group=$candidate; break; }
+
+
+
+
+
+        if ($group===null) { http_response_code(404); exit('Страница не найдена.'); }
+
+
+
+
+
+    }
+
+
+
+
+
+    if (count($parts)===3) {
+
+
+
+
+
+        foreach ($group['services'] as $candidate) if ($candidate['slug']===$parts[2]) { $service=$candidate; break; }
+
+
+
+
+
+        if ($service===null) { http_response_code(404); exit('Страница не найдена.'); }
+
+
+
+
+
+    }
+
+
+
+
+
+    $cslug = $category['slug'] ?? null; $gslug = $group['slug'] ?? null; $sslug = $service['slug'] ?? null;
+
+
+
+
+
+    $sidebar = $category === null ? '' : sgp_service_sidebar($registry,$cslug,$gslug,$sslug);
+
+
+    if ($category===null) {
+
+
+
+
+
+        $pageTitle='Каталог услуг — Строй Гарант'; $pageHeroTitle='Каталог услуг';
+
+
+
+
+
+        $pageDescription='Все направления и услуги компании Строй Гарант.';
+
+
+
+
+
+        $pageCanonicalUrl='https://' . $host . '/uslugi/'; $pageBreadcrumbs[]=['label'=>'Услуги'];
+
+
+
+
+
+
+
+
+        $main='<div class="sg-service-page-intro"><p class="sg-eyebrow sg-eyebrow--dark">НАПРАВЛЕНИЯ РАБОТ</p><h2>Выберите направление</h2><p>Выберите направление и перейдите к нужной категории работ.</p></div>' . sgp_service_catalog($registry) . sgp_placeholder_section('Дополнительная информация о каталоге');
+
+
+    } elseif ($group===null) {
+
+
+
+
+
+        $pageTitle=$category['title'] . ' — услуги Строй Гарант'; $pageHeroTitle=$category['title'];
+
+
+
+
+
+        $pageDescription='Направление «' . $category['title'] . '» — страницы подразделов и услуг.';
+
+
+
+
+
+        $pageCanonicalUrl='https://' . $host . $category['url'];
+
+
+
+
+
+        $pageBreadcrumbs[]=['label'=>'Услуги','url'=>'/uslugi/']; $pageBreadcrumbs[]=['label'=>$category['title']];
+
+
+
+
+
+        $cards=[]; foreach ($category['groups'] as $item) $cards[]=['title'=>$item['title'],'url'=>$item['url']];
+
+
+
+
+
+        $main='<div class="sg-service-page-intro"><p class="sg-eyebrow sg-eyebrow--dark">НАПРАВЛЕНИЕ</p><h2>' . sgp_escape($category['title']) . '</h2><p>Страница направления подготовлена к наполнению. Здесь будут собраны подразделы и материалы.</p></div>' . sgp_service_cards($cards) . sgp_placeholder_section('Описание направления');
+
+
+
+
+
+    } elseif ($service===null) {
+
+
+
+
+
+        $pageTitle=$group['title'] . ' — ' . $category['title'] . ' | Строй Гарант'; $pageHeroTitle=$group['title'];
+
+
+
+
+
+        $pageDescription='Подраздел «' . $group['title'] . '» в направлении «' . $category['title'] . '».';
+
+
+
+
+
+        $pageCanonicalUrl='https://' . $host . $group['url'];
+
+
+
+
+
+        $pageBreadcrumbs[]=['label'=>'Услуги','url'=>'/uslugi/']; $pageBreadcrumbs[]=['label'=>$category['title'],'url'=>$category['url']]; $pageBreadcrumbs[]=['label'=>$group['title']];
+
+
+
+
+
+
+
+
+        $main='<div class="sg-service-page-intro"><p class="sg-eyebrow sg-eyebrow--dark">ПОДРАЗДЕЛ УСЛУГ</p><h2>' . sgp_escape($group['title']) . '</h2><p>Страницы отдельных услуг уже подготовлены. Их содержание можно добавить позднее.</p></div>' . sgp_placeholder_section('Описание подраздела');
+
+
+    } else {
+
+
+
+
+
+        $pageTitle=$service['title'] . ' — ' . $category['title'] . ' | Строй Гарант'; $pageHeroTitle=$service['title'];
+
+
+        $pageCanonicalUrl='https://' . $host . $service['url'];
+
+
+
+
+
+        if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie') {
+
+
+            $pageTitle = 'Вертикальное проектирование участка — Строй Гарант';
+
+
+            $pageHeroTitle = 'Вертикальное проектирование участка';
+
+
+            $pageRobots = 'index,follow,max-image-preview:large';
+
+
+            $pageCanonicalUrl = 'https://' . $host . $service['url'];
+
+
+            $pageDescription = 'Проект вертикальной планировки участка: высотные отметки, уклоны и расчёт объёмов грунта. Стоимость — от 62 ₽/м²; минимальный заказ — 62 000 ₽.';
+
+
+            $pageSchemaData = [
+
+
+                '@context' => 'https://schema.org',
+
+
+                '@type' => 'Service',
+
+
+                '@id' => $pageCanonicalUrl . '#service',
+
+
+                'name' => 'Вертикальное проектирование участка',
+
+
+                'serviceType' => 'Проектирование вертикальной планировки территории',
+
+
+                'description' => $pageDescription,
+
+
+                'url' => $pageCanonicalUrl,
+
+
+                'provider' => [
+
+
+                    '@type' => 'Organization',
+
+
+                    'name' => 'Строй Гарант',
+
+
+                    'url' => 'https://stroy-garant1.ru/'
+
+
+                ]
+
+
+            ];
+
+
+            $pageBreadcrumbs[] = ['label' => 'Услуги', 'url' => '/uslugi/'];
+
+
+            $pageBreadcrumbs[] = ['label' => $category['title'], 'url' => $category['url']];
+
+
+            $pageBreadcrumbs[] = ['label' => $group['title'], 'url' => $group['url']];
+
+
+            $pageBreadcrumbs[] = ['label' => 'Вертикальное проектирование участка'];
+
+
+            $pageHeroImage = '/assets/home-hero-landscape-2026.png';
+
+
+            $pageSocialImage = '/assets/home-hero-landscape-2026.png';
+
+
+            $pageHeroEyebrow = 'ПРОЕКТИРОВАНИЕ РЕЛЬЕФА · СТРОЙ ГАРАНТ';
+
+
+            $pageHeroIntro = 'Подготовим высотный план и продуманную схему земляных работ — чтобы заранее понимать отметки, объёмы грунта и логику будущего благоустройства.';
+
+
+            $main = <<<'SG_VERTICAL_PAGE'
+
+
+<div class="sgv-page">
+
+
+  <section class="sgv-intro" aria-labelledby="sgv-intro-title">
+
+
+    <p class="sgv-kicker">ТОЧНЫЕ ОТМЕТКИ · ПОНЯТНЫЙ ОБЪЁМ РАБОТ</p>
+
+
+    <h2 id="sgv-intro-title">Рельеф, который работает на ваш участок</h2>
+
+
+    <p class="sgv-lead">Вертикальное проектирование помогает заранее задать нужные высоты и уклоны территории. На плане видно, где поверхность нужно поднять, где аккуратно срезать грунт, как связать площадки между собой и куда направить дождевую и талую воду.</p>
+
+
+    <div class="sgv-pill-row">
+
+
+      <span class="sgv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19 10 7l4 7 2-3 4 8H4Z"/><path d="M4 19h16"/></svg> Высотные отметки</span>
+
+
+      <span class="sgv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><path d="m16 10 4 2-4 2"/></svg> Баланс грунта</span>
+
+
+      <span class="sgv-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3 4-6 7-6 11a6 6 0 0 0 12 0c0-4-3-7-6-11Z"/><path d="M9 15c.5 1.4 1.5 2 3 2"/></svg> Поверхностный сток</span>
+
+
+    </div>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-compare" aria-label="Разница между проектом и земляными работами">
+
+
+    <article class="sgv-compare-card sgv-compare-card--project">
+
+
+      <span class="sgv-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5l8-2 8 2v14l-8 2-8-2Z"/><path d="M4 5l8 2 8-2M12 7v14M7 11l2 1m6 2 2 1"/></svg></span>
+
+
+      <div><span class="sgv-card-label">Сначала — проект</span><h3>Высотный план</h3><p>Показывает существующие и проектные высоты, характер уклонов и важные точки рельефа. По нему рассчитывают, сколько грунта предстоит переместить.</p></div>
+
+
+    </article>
+
+
+    <article class="sgv-compare-card sgv-compare-card--earth">
+
+
+      <span class="sgv-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18M5 17l3-6 3 3 3-7 5 10"/><path d="M4 20h16M7 8l2-2 2 2"/></svg></span>
+
+
+      <div><span class="sgv-card-label">Затем — выполнение</span><h3>Земляные работы</h3><p>Это уже изменение поверхности на участке: выемка, перемещение, подсыпка и уплотнение грунта в соответствии с согласованными отметками.</p></div>
+
+
+    </article>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-section" aria-labelledby="sgv-docs-title">
+
+
+    <div class="sgv-section-head"><p class="sgv-kicker">ЧТО ПОЛУЧАЕТ ЗАКАЗЧИК</p><h2 id="sgv-docs-title">Состав проекта вертикальной планировки</h2><p>Комплект помогает перевести особенности рельефа в конкретные решения и расчёты, по которым можно планировать следующий этап.</p></div>
+
+
+    <div class="sgv-deliverables">
+
+
+      <article class="sgv-deliverable">
+
+
+        <span class="sgv-number">01</span><span class="sgv-line-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 9 4l6 16M6 14h10M8 8h6M15 5l4 2-4 2"/></svg></span>
+
+
+        <h3>Высотный план</h3><p>Схема территории с существующими и проектными отметками, уклонами и характерными точками поверхности.</p>
+
+
+      </article>
+
+
+      <article class="sgv-deliverable">
+
+
+        <span class="sgv-number">02</span><span class="sgv-line-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h6v6H4zM14 12h6v6h-6z"/><path d="M10 9h4v6M12 13l2 2 2-2"/></svg></span>
+
+
+        <h3>Картограмма земляных масс</h3><p>Наглядное распределение зон выемки и насыпи, чтобы понимать направление перемещения грунта по площадке.</p>
+
+
+      </article>
+
+
+      <article class="sgv-deliverable">
+
+
+        <span class="sgv-number">03</span><span class="sgv-line-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v5h4M9 12h7M9 16h7"/></svg></span>
+
+
+        <h3>Ведомость объёмов</h3><p>Расчётные объёмы грунта для предварительной оценки ресурсов, логистики и стоимости земляных работ.</p>
+
+
+      </article>
+
+
+    </div>
+
+
+    <p class="sgv-note">Точный состав исходных данных и проектных материалов зависит от задачи, площади, рельефа и того, какие работы запланированы на территории.</p>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-section sgv-section--soft" aria-labelledby="sgv-when-title">
+
+
+    <div class="sgv-section-head"><p class="sgv-kicker">КОГДА ЭТО НУЖНО</p><h2 id="sgv-when-title">Когда участку необходим высотный проект</h2><p>План особенно полезен, когда природный рельеф влияет на строительство, движение по территории или отвод воды.</p></div>
+
+
+    <div class="sgv-use-grid">
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 19 6-8 4 4 4-8 4 12H3Z"/></svg></span><h3>Есть уклон или перепад высот</h3><p>Нужно связать разные уровни, определить площадки и безопасные переходы между ними.</p></article>
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3 4-6 7-6 11a6 6 0 0 0 12 0c0-4-3-7-6-11Z"/><path d="M8 16h8"/></svg></span><h3>Застаивается вода</h3><p>Важно сформировать уклоны поверхности и заранее продумать направление поверхностного стока.</p></article>
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M2 20h20"/></svg></span><h3>Планируется строительство</h3><p>Нужно подготовить площадку под дом, хозяйственные постройки, беседку или другие сооружения.</p></article>
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 19v-4h12v4M8 15V9h8v6M10 9V5h4v4"/></svg></span><h3>Будут дорожки и парковка</h3><p>Высоты покрытий согласуют с входами, въездом, площадками и прилегающей территорией.</p></article>
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M5 18v-4h4v4m2 0V9h4v9m2 0V5h2v13"/></svg></span><h3>Нужно террасирование</h3><p>На склоне можно запроектировать несколько уровней, откосы и места под подпорные стены или лестницы.</p></article>
+
+
+      <article class="sgv-use"><span class="sgv-use-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-8M12 13C6 13 4 9 4 5c5.5 0 8 3.1 8 8Zm0-3c0-4 2.5-6 8-6 0 4-2 8-8 8"/></svg></span><h3>Готовится сад или газон</h3><p>Поверхность подстраивают под посадки, газон, клумбы и другие элементы благоустройства.</p></article>
+
+
+    </div>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-section" aria-labelledby="sgv-tasks-title">
+
+
+    <div class="sgv-section-head"><p class="sgv-kicker">ЗАДАЧИ ПРОЕКТА</p><h2 id="sgv-tasks-title">Инженерная точность и выразительный рельеф</h2></div>
+
+
+    <div class="sgv-task-grid">
+
+
+      <article class="sgv-task-card"><div class="sgv-task-top"><span class="sgv-task-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18M5 19v-5l4-3 3 2 4-7 3 13"/></svg></span><span>ТЕХНИЧЕСКИЕ РЕШЕНИЯ</span></div><h3>Подготовка территории к эксплуатации</h3><ul><li>площадки под фундаменты и постройки;</li><li>уклоны для организованного поверхностного стока;</li><li>основания под дороги, дорожки, парковки и площадки;</li><li>сопряжение проектных высот с существующими отметками.</li></ul></article>
+
+
+      <article class="sgv-task-card sgv-task-card--visual"><div class="sgv-task-top"><span class="sgv-task-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18M4 17l5-6 4 3 4-7 3 2"/></svg></span><span>ЛАНДШАФТНЫЕ РЕШЕНИЯ</span></div><h3>Формирование композиции участка</h3><ul><li>террасы, склоны и уровни сада;</li><li>площадки под лестницы и подпорные стенки;</li><li>понижения, холмы, валы и декоративные формы;</li><li>выемки под водоёмы, ручьи и элементы ландшафта.</li></ul></article>
+
+
+    </div>
+
+
+    <div class="sgv-engineering-note"><strong>Важно:</strong> вертикальная планировка задаёт высотную логику поверхности. Проектирование отдельных систем дренажа и ливневой канализации, конструктивные расчёты подпорных стен и другие специализированные разделы согласовываются отдельно, если они нужны объекту.</div>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-order-panel" aria-labelledby="sgv-order-title">
+
+
+    <div class="sgv-order-panel__media">
+
+
+      <img src="/assets/urban-service-parent-08-engineering-survey-2026.png" alt="Специалист выполняет инженерное обследование участка и измерение рельефа" loading="lazy" decoding="async" width="1024" height="1536">
+
+
+      <div class="sgv-order-panel__media-caption"><span>СЪЁМКА · ОТМЕТКИ · ПРОЕКТ</span><strong>Начинаем с понимания рельефа</strong></div>
+
+
+    </div>
+
+
+    <div class="sgv-order-panel__content">
+
+
+      <p class="sgv-kicker">ОБСУДИМ ВАШ УЧАСТОК</p>
+
+
+      <h2 id="sgv-order-title">Нужен понятный план до начала земляных работ?</h2>
+
+
+      <p class="sgv-order-lead">Оставьте контакты — уточним площадь и особенности территории, подскажем, какие исходные данные потребуются для вертикального проектирования.</p>
+
+
+      <form class="sgv-order-form" id="sgv-vertical-order-form" action="/form-handler.php" method="post" data-sg-mail-form>
+
+
+        <input type="hidden" name="form_name" value="Заявка на вертикальное проектирование">
+
+
+        <input type="hidden" name="page_url" value="https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/">
+
+
+        <div class="sg-form-honeypot" aria-hidden="true"><label>Оставьте поле пустым<input type="text" name="website" value="" tabindex="-1" autocomplete="off"></label></div>
+
+
+        <label>Ваше имя
+
+
+          <input type="text" name="name" autocomplete="name" maxlength="100" placeholder="Как к вам обращаться" required>
+
+
+        </label>
+
+
+        <label>Телефон
+
+
+          <input type="tel" name="phone" inputmode="tel" autocomplete="tel" maxlength="18" pattern="\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}" title="Введите номер в формате +7 (999) 999-99-99" placeholder="+7 (___) ___-__-__" required>
+
+
+        </label>
+
+
+        <label class="sgv-order-consent">
+
+
+          <input type="checkbox" name="personal_data_consent" value="yes" required>
+
+
+          <span>Я даю согласие на обработку персональных данных и подтверждаю, что ознакомился(лась) с <a href="/privacy-policy/" target="_blank" rel="noopener noreferrer">политикой конфиденциальности</a> и <a href="/personal-data-consent/" target="_blank" rel="noopener noreferrer">согласием на обработку персональных данных</a>.</span>
+
+
+        </label>
+
+
+        <button class="sgv-order-submit" type="submit"><span data-sg-submit-label>Заказать консультацию</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+
+
+        <p class="sgv-order-status" data-sg-form-status data-state="" role="status" aria-live="polite" hidden><span data-sg-status-message></span></p>
+
+
+      </form>
+
+
+    </div>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-section sgv-section--soft" aria-labelledby="sgv-process-title">
+
+
+    <div class="sgv-section-head"><p class="sgv-kicker">ПОРЯДОК РАБОТЫ</p><h2 id="sgv-process-title">От обследования участка до готового плана</h2><p>Последовательность помогает согласовать будущий рельеф и рассчитать объёмы до начала основных земляных работ.</p></div>
+
+
+    <ol class="sgv-process">
+
+
+      <li><span class="sgv-step">01</span><div><h3>Знакомство с участком</h3><p>Обсуждаем ваши планы, осматриваем территорию и уточняем, какие зоны и отметки особенно важны.</p><small>Ориентир — 1 день на выезд</small></div></li>
+
+
+      <li><span class="sgv-step">02</span><div><h3>Техническое задание и предварительная смета</h3><p>Фиксируем состав проектирования, исходные данные и предварительную оценку работ.</p><small>Ориентир — до 5 дней</small></div></li>
+
+
+      <li><span class="sgv-step">03</span><div><h3>Геодезическая основа</h3><p>Выполняем топографическую съёмку: определяем размеры и высоты, оцифровываем особенности рельефа.</p><small>Ориентир — до 2 недель</small></div></li>
+
+
+      <li><span class="sgv-step">04</span><div><h3>Разработка высотного проекта</h3><p>Проектировщик назначает проектные отметки, прорабатывает уклоны и рассчитывает объёмы перемещения грунта.</p><small>Ориентир — 2–3 недели</small></div></li>
+
+
+      <li><span class="sgv-step">05</span><div><h3>Переход к земляным работам</h3><p>После согласования проекта можно организовать выемку, перемещение, подсыпку и планировку грунта по утверждённым решениям.</p><small>Срок зависит от объёма и условий объекта</small></div></li>
+
+
+    </ol>
+
+
+    <p class="sgv-note">Сроки приведены как ориентиры. Фактический календарный план зависит от готовности исходных данных, погодных условий, площади и сложности рельефа.</p>
+
+
+  </section>
+
+
+
+
+
+  <section class="sgv-section" aria-labelledby="sgv-machinery-title">
+
+
+    <div class="sgv-section-head"><p class="sgv-kicker">ТЕХНИКА И ОРГАНИЗАЦИЯ</p><h2 id="sgv-machinery-title">Техника подбирается под рельеф и доступ<
+\n===== FILE: sitemap.xml =====\n
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+
+
+
+  <url><loc>https://stroy-garant1.ru/</loc></url>
+
+
+
+
+  <url><loc>https://stroy-garant1.ru/kontakty/</loc></url>
+
+
+
+
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/</loc><lastmod>2026-11-30</lastmod></url>
+
+
+
+
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/</loc><lastmod>2026-11-30</lastmod></url>
+
+
+
+
+
+
+
+
+
+  <url>
+
+
+
+
+    <loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/</loc>
+
+
+
+
+  </url>
+
+
+
+
+<url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/</loc></url><url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/</loc></url><url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/</loc></url><url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/</loc></url>  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/</loc><lastmod>2026-12-01</lastmod></url><url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/</loc><lastmod>2026-12-01</lastmod></url><url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/</loc><lastmod>2026-12-01</lastmod></url>  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/</loc></url>
+<url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/</loc></url><url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/</loc></url><url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/</loc></url>
+
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/</loc></url>
+  <url><loc>https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/</loc></url>
+</urlset>
+TASK_FINISHED
