@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47177081422",
+  "run_attempt": 1,
+  "source_commit": "7b0861998f79da42fcc21c5813d2a4d9bcfed324",
+  "results_branch": "sandbox-results/run-47177081422-attempt-1",
+  "published_at_utc": "2026-12-03T18:44:23.870631+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 147131,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "d261865b35b9acb2e0882a2c90abba1ca280eec03b329a1e0fcee1d4cf952699"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2055,
+      "sha256": "26415299ed27b3a10c96aaddeb56eb3eae4991029db71241dd832aea70e1cf6b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1334,
+      "sha256": "76560dab34658ed7ef9fb2e6c196b48c4708d32b96e28b98c2fb039e1a92e7c1"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/demontazh-bani.json",
+      "size_bytes": 15293,
+      "sha256": "d72cd1c1e242b89b98ff1aa701c9636b745483f196efb2a1c6d31581244cbb79"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/demontazh-bani.md",
+      "size_bytes": 15000,
+      "sha256": "3187e91ef86a84f2dcf92c12bad8d5cf24626d80cfb1b4fa709a7e691e2a5963"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/demontazh-verandy.json",
+      "size_bytes": 15156,
+      "sha256": "bedca24d4b16efeb5e85b63a33f25f49e278a42029352a921642a50f26a294e4"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/demontazh-verandy.md",
+      "size_bytes": 14860,
+      "sha256": "5a9b1a8540c07c3c5e5007255208a277b88542d4ba50579b1b84c1c4cee1858e"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/small-structures-content-drafts-report.json",
+      "size_bytes": 1263,
+      "sha256": "8bca4d037327f677c6e0f0fe00c4fb04af37e9d1586a53839d26352a9f39b4f5"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/small-structures-content-drafts-summary.md",
+      "size_bytes": 570,
+      "sha256": "f960986fc75f8cb269a86366f538fc42bb75a6c47faf57707d621b913a881816"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/snos-saraev.json",
+      "size_bytes": 15756,
+      "sha256": "bc15e89827c7386661194646330e20412be0694e49d9e135af3146b749d93b0a"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/artifacts/snos-saraev.md",
+      "size_bytes": 15466,
+      "sha256": "eefd5af06eef3238062054e13993a5d113f2641ddc092432da53d35fb4984f46"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/result.json",
+      "size_bytes": 1524,
+      "sha256": "bc886c6eb94e0bd6347e266dae78058ebf4e38a02f2faa15eca13f06260d5542"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/stdout.log",
+      "size_bytes": 1265,
+      "sha256": "6c9be797ced6c34fb681e52cf533fce160c5cdc266a94f0a3843bd79a7b3070c"
+    },
+    {
+      "path": "tasks/small-structures-content-drafts/workspace/_cloud_task.py",
+      "size_bytes": 47074,
+      "sha256": "2c2b5e4331de0741f20f6644a9e39eec4164d40024d55d2b7d0ea8af919c25ba"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47177081422"
+}

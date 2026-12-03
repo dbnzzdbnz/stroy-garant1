@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:44:20.793905+00:00",
+  "finished_at_utc": "2026-12-03T18:44:20.970395+00:00",
+  "total_duration_seconds": 0.176,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "small-structures-content-drafts",
+      "name": "Prepare distinct demolition drafts for a bathhouse, shed and veranda; no live writes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 0.058,
+      "started_at_utc": "2026-12-03T18:44:20.909775+00:00",
+      "finished_at_utc": "2026-12-03T18:44:20.968372+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\small-structures-content-drafts\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/small-structures-content-drafts/workspace",
+      "stdout": "tasks/small-structures-content-drafts/stdout.log",
+      "stderr": "tasks/small-structures-content-drafts/stderr.log",
+      "artifacts": [
+        "tasks/small-structures-content-drafts/artifacts/demontazh-bani.json",
+        "tasks/small-structures-content-drafts/artifacts/demontazh-bani.md",
+        "tasks/small-structures-content-drafts/artifacts/demontazh-verandy.json",
+        "tasks/small-structures-content-drafts/artifacts/demontazh-verandy.md",
+        "tasks/small-structures-content-drafts/artifacts/small-structures-content-drafts-report.json",
+        "tasks/small-structures-content-drafts/artifacts/small-structures-content-drafts-summary.md",
+        "tasks/small-structures-content-drafts/artifacts/snos-saraev.json",
+        "tasks/small-structures-content-drafts/artifacts/snos-saraev.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
