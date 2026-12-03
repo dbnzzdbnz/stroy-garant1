@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "64bfb8da6843cd79e9ad441bd34b5d876cce92fd",
+  "run_id": "47165819018",
+  "manifests": [
+    {
+      "path": "inbox/winter-demolition-recovery-publish-20261203-03.json",
+      "name": "Resume and publish winter demolition service page with safe upload recovery",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

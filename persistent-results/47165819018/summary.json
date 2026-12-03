@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T17:44:49.579184+00:00",
+  "finished_at_utc": "2026-12-03T17:44:49.589279+00:00",
+  "total_duration_seconds": 0.01,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 0,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "winter-demolition-recovery-publish-v2",
+      "name": "Validate prepared winter-demolition page, resume interrupted Site Handler upload, publish and browser-test",
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1100,
+      "duration_seconds": 0,
+      "started_at_utc": null,
+      "finished_at_utc": "2026-12-03T17:44:49.589279+00:00",
+      "command": [],
+      "workspace": "",
+      "stdout": "",
+      "stderr": "",
+      "artifacts": [],
+      "error": "ValueError: Invalid base64 input file: 'input/site-page-router-candidate.php'"
+    }
+  ]
+}
