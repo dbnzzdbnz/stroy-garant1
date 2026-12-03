@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only extraction of source transfer rules and related service URLs",
+  "workers": 1,
+  "timeout_seconds": 600,
+  "tasks": [
+    {
+      "id": "source-and-link-map",
+      "name": "Extract source reuse rules and otmostka sibling URLs",
+      "code": "from __future__ import annotations\nimport json, os, sys, re\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);out.mkdir(parents=True,exist_ok=True)\nstandard=api.read_bytes(\"seo_standard_stroy_garant.md\").decode(\"utf-8-sig\",errors=\"replace\")\nlines=standard.splitlines()\nsections={}\nfor i,line in enumerate(lines):\n    m=re.match(r\"^##\\s+(8|9|11)\\.\",line)\n    if m:\n        start=i; end=next((j for j in range(i+1,len(lines)) if re.match(r\"^##\\s+\",lines[j])),len(lines))\n        sections[m.group(1)]=\"\\n\".join(lines[start:end])\nregistry=json.loads(api.read_bytes(\"service-pages.json\").decode(\"utf-8-sig\"))\ngroups=[]\ndef scan(node, ancestors=None):\n    ancestors=ancestors or []\n    if isinstance(node,dict):\n        if node.get(\"title\")==\"Отмостка вокруг дома\" and isinstance(node.get(\"services\"),list):\n            groups.append({\"ancestors\":ancestors,\"group\":node})\n        for k,v in node.items():\n            if isinstance(v,(dict,list)): scan(v,ancestors+[{\"key\":k,\"title\":node.get(\"title\")}])\n    elif isinstance(node,list):\n        for v in node: scan(v,ancestors)\nscan(registry)\nres={\"status\":\"success\",\"read_only\":True,\"site_files_modified\":False,\"database_modified\":False,\"standard_sections\":sections,\"otmostka_groups\":groups}\n(out/\"page-source-and-link-map.json\").write_text(json.dumps(res,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps({\"status\":res[\"status\"],\"section_lengths\":{k:len(v) for k,v in sections.items()},\"group_count\":len(groups),\"sibling_pages\":[{\"title\":s.get(\"title\"),\"slug\":s.get(\"slug\"),\"url\":s.get(\"url\")} for g in groups for s in g[\"group\"].get(\"services\",[])]},ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 540
+    }
+  ]
+}
