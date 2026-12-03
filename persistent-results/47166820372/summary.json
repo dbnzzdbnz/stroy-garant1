@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T17:50:08.388587+00:00",
+  "finished_at_utc": "2026-12-03T17:50:22.441654+00:00",
+  "total_duration_seconds": 14.053,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fence-demolition-page-audit",
+      "name": "Check six fence-demolition service pages for placeholders and dedicated content",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 280,
+      "duration_seconds": 14.042,
+      "started_at_utc": "2026-12-03T17:50:08.397703+00:00",
+      "finished_at_utc": "2026-12-03T17:50:22.441654+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fence-demolition-page-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fence-demolition-page-audit/workspace",
+      "stdout": "tasks/fence-demolition-page-audit/stdout.log",
+      "stderr": "tasks/fence-demolition-page-audit/stderr.log",
+      "artifacts": [
+        "tasks/fence-demolition-page-audit/artifacts/fence-demolition-page-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
