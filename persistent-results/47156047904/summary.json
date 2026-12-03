@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T16:54:17.297763+00:00",
+  "finished_at_utc": "2026-12-03T16:54:17.438970+00:00",
+  "total_duration_seconds": 0.14,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-deploy",
+      "name": "Back up router, upload assets, deploy PHP page and run browser checks",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.122,
+      "started_at_utc": "2026-12-03T16:54:17.314160+00:00",
+      "finished_at_utc": "2026-12-03T16:54:17.436184+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-deploy\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-deploy/workspace",
+      "stdout": "tasks/soft-blind-area-deploy/stdout.log",
+      "stderr": "tasks/soft-blind-area-deploy/stderr.log",
+      "artifacts": [
+        "tasks/soft-blind-area-deploy/artifacts/soft-blind-area-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

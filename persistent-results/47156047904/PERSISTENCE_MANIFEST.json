@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47156047904",
+  "run_attempt": 1,
+  "source_commit": "21bc6b8e644f8c6844ea2e4a5c62baa984cd0fad",
+  "results_branch": "sandbox-results/run-47156047904-attempt-1",
+  "published_at_utc": "2026-12-03T16:54:19.083455+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 2159979,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 483,
+      "sha256": "4dc7a7a11a10f6abd794d9b20d596d4b818c2d892ccd0e932260025868d19959"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1432,
+      "sha256": "21b2b475b0fb5d36f23957470a22c0093ed20e6c67e30ded2c721af05b8df2d8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 810,
+      "sha256": "82ea7abce8f36e94d20a8c9465f5f99c59e44d66ec626369e77215f251d1472a"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/artifacts/soft-blind-area-deployment-report.json",
+      "size_bytes": 770,
+      "sha256": "974afe2daf80ac34261a68f6847332039e51700cf1dbd8b4a6f6a031f7b0f7b6"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/result.json",
+      "size_bytes": 931,
+      "sha256": "1ed862cc4e92adb7eac3f6e43e45a718e0784280a5a2aa8224bb293d4b2a73b4"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/stderr.log",
+      "size_bytes": 356,
+      "sha256": "4fa66e4ac89ac89d92d050afe3990e4d4940b71246651fd0619504dce2efaa3d"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/stdout.log",
+      "size_bytes": 807,
+      "sha256": "eeeec0b9601567c510e6956d080a4d0fd457740e25d65d5f367e1db063977ee8"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/_cloud_task.py",
+      "size_bytes": 15650,
+      "sha256": "44f524ee710d6ecb0a00603919abd5818b7e7aa8e1d8bc5d808478e4334962ed"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/input/site-page-router-candidate.php",
+      "size_bytes": 1787362,
+      "sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/input/soft-blind-area-gravel-finish.webp",
+      "size_bytes": 79208,
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/input/soft-blind-area-lawn-finish.webp",
+      "size_bytes": 81174,
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/input/soft-blind-area-layer-cutaway.webp",
+      "size_bytes": 103062,
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19"
+    },
+    {
+      "path": "tasks/soft-blind-area-deploy/workspace/input/soft-blind-area-membrane-installation.webp",
+      "size_bytes": 87934,
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47156047904"
+}

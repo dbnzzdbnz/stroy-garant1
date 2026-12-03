@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "target_file": "site-page-router.php",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+  "assets": [],
+  "router_backup": null,
+  "router_before_sha256": null,
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "candidate_sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+  "candidate_bytes": 1787362,
+  "error": "RuntimeError: Candidate PHP SHA-256 does not match the reviewed, linted candidate.",
+  "site_files_modified": []
+}
