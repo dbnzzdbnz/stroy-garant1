@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "83e74acb7c9a105ef6ae81d3d10237dced555fc9",
+  "run_id": "47202858053",
+  "manifests": [
+    {
+      "path": "inbox/four-blind-area-pages-publish-20261203-33.json",
+      "name": "Publish four remaining foundation-specific blind-area pages",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,152 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T21:05:45.076228+00:00",
+  "finished_at_utc": "2026-12-03T21:14:19.700618+00:00",
+  "total_duration_seconds": 514.619,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "otmostka-vokrug-lentochnogo-fundamenta-publish",
+      "name": "Replace existing route with full unique content and four images, then run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 156.11,
+      "started_at_utc": "2026-12-03T21:05:45.086337+00:00",
+      "finished_at_utc": "2026-12-03T21:08:21.200559+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-lentochnogo-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-contact-sheet.png",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-desktop.png",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-finished.webp",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-layers.webp",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-mobile.png",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-overview.webp",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-preparation.webp",
+        "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-lentochnogo-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-plity-fundamenta-publish",
+      "name": "Replace existing route with full unique content and four images, then run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 104.455,
+      "started_at_utc": "2026-12-03T21:08:21.204134+00:00",
+      "finished_at_utc": "2026-12-03T21:10:05.661047+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-plity-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-plity-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-plity-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-plity-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-contact-sheet.png",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-desktop.png",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-edge-preparation.webp",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-finished.webp",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-layers.webp",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-mobile.png",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-overview.webp",
+        "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-plity-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-svayno-vintovogo-fundamenta-publish",
+      "name": "Replace existing route with full unique content and four images, then run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 137.364,
+      "started_at_utc": "2026-12-03T21:10:05.663784+00:00",
+      "finished_at_utc": "2026-12-03T21:12:23.029693+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-svayno-vintovogo-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-contact-sheet.png",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop.png",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-finished.webp",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-layers.webp",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile.png",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-overview.webp",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-preparation.webp",
+        "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-tsokolnogo-etazha-publish",
+      "name": "Replace existing route with full unique content and four images, then run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 116.659,
+      "started_at_utc": "2026-12-03T21:12:23.033484+00:00",
+      "finished_at_utc": "2026-12-03T21:14:19.698651+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-tsokolnogo-etazha-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/workspace",
+      "stdout": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-contact-sheet.png",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-deployment-report.json",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-desktop.png",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-finished.webp",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-layers.webp",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-mobile.png",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-overview.webp",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-preparation.webp",
+        "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/site-page-router-otmostka-vokrug-tsokolnogo-etazha-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

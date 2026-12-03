@@ -1,0 +1,315 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47202858053",
+  "run_attempt": 1,
+  "source_commit": "83e74acb7c9a105ef6ae81d3d10237dced555fc9",
+  "results_branch": "sandbox-results/run-47202858053-attempt-1",
+  "published_at_utc": "2026-12-03T21:14:24.742419+00:00",
+  "persisted_file_count": 59,
+  "persisted_bytes": 42176173,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "8f0e981301bc181e0f43846c74ceb23d96bc49ab718fad34140a36a114085bfe"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 9328,
+      "sha256": "a29c036b4a3929a2c4480e524fbdb886fdfdb1ac538abefba614dbddfeefca7d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 6192,
+      "sha256": "ae4b66e7d355b7115d77119991146ba542c2e50f9d10474c63eb5934e79a87cb"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-contact-sheet.png",
+      "size_bytes": 2062764,
+      "sha256": "800cc1a21a31ce607a63bf86c6686893285f89f8606728da3285457f83067a13"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json",
+      "size_bytes": 12936,
+      "sha256": "ba4434af234d1e706fe8e63c438e96e6c99cd857f3d3968b12262d58523a65a5"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-desktop.png",
+      "size_bytes": 3719695,
+      "sha256": "7f3a23a83e51769fea2b40acaea11c7a021747ce70a150c7a30d10af5768a972"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-finished.webp",
+      "size_bytes": 71332,
+      "sha256": "238dbb149bb35aa75479a968b8edc5a57ef9b1055cbbb8c557378a62f73e787d"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-layers.webp",
+      "size_bytes": 96072,
+      "sha256": "d515afc8b92219a4e25ae6bef8f16ce19c92e075807e1d782dcff0295f4839fd"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-mobile.png",
+      "size_bytes": 2019921,
+      "sha256": "297e36503c992ac3d7c9a46c2ef4c5c6ba95aeb95a99e799d63f56e4f1993c12"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-overview.webp",
+      "size_bytes": 65792,
+      "sha256": "78d65efb0104a249f4dbde8add22b1fefb23ef5c1167315b7030718a854c86e1"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/otmostka-vokrug-lentochnogo-fundamenta-preparation.webp",
+      "size_bytes": 82702,
+      "sha256": "b63e8c5928155b2345f018be96031268f2ce47a63131cd03d06fd3278c4006f1"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-lentochnogo-fundamenta-candidate.php",
+      "size_bytes": 2254327,
+      "sha256": "016e4952dbba90febdc8600fca9ddc849d004e9d17ded2d195c104af0e6b5e1d"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/result.json",
+      "size_bytes": 2093,
+      "sha256": "6c092c15844451dfc7911b10a143489899413768520d51c3db5589bff0c78d8e"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/stdout.log",
+      "size_bytes": 503,
+      "sha256": "4adc1f41eedcb66baff2c64b2fe8b27f47d2dbdbc34e18103521db11ff9c6c4c"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/workspace/_cloud_task.py",
+      "size_bytes": 25779,
+      "sha256": "546d7131b5c9276f56935c5b0c18277f998ce19d238127f076f003fb451ff7fe"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-lentochnogo-fundamenta-publish/workspace/page.json",
+      "size_bytes": 15125,
+      "sha256": "6027553cac2e9dd4f468d2713c23227749f31785f60083df84c7842f597d925c"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-contact-sheet.png",
+      "size_bytes": 2024590,
+      "sha256": "8c577f8c55ffccce9d17ff3d1c7906d326eaf5052f88ebd1af42b0e8d460dc63"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json",
+      "size_bytes": 12692,
+      "sha256": "6c2012270b6e53102c61a2f5a57a514b2da764e44f432c1bd5fbb1651f2a2839"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-desktop.png",
+      "size_bytes": 3635144,
+      "sha256": "2e9593bf61103f4b810f6701b423891f065040fad85a4166b3f99172658eacfd"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-edge-preparation.webp",
+      "size_bytes": 72880,
+      "sha256": "01df4b98bcd5e22e49e886b056827e740118684afbca534a58e7181811520fa6"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-finished.webp",
+      "size_bytes": 68404,
+      "sha256": "5e1a7d365b2cef89e834bec332f652d94282725419c4076d64f4f7923881e0f3"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-layers.webp",
+      "size_bytes": 91534,
+      "sha256": "c3fdc55b2a36e58d806389f8b453373d3d9e12b31b4a91d06c42612645e24692"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-mobile.png",
+      "size_bytes": 2003589,
+      "sha256": "214a9ec2400d4c24fb6946e5d93cd612056bbdcafe91518f8f5cefe04af4c3f7"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/otmostka-vokrug-plity-fundamenta-overview.webp",
+      "size_bytes": 72404,
+      "sha256": "34dbe8ffb69d0cfb827a8529b6b2f8a9247ac7162f5b61dd54c9abc2c1c70bc6"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-plity-fundamenta-candidate.php",
+      "size_bytes": 2263164,
+      "sha256": "63349776466b20cb23b91dcc58d3b57933df7e23a02c5bd03bc1c3ac82bdb550"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/result.json",
+      "size_bytes": 1961,
+      "sha256": "ae5f9922d90581b16312aee92471ce9a4ca89e82180b8dd8d2fd27d44d3b3cad"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/stdout.log",
+      "size_bytes": 497,
+      "sha256": "3b50d54afb268b74010b02cb5a9c9cca95a408fc2cfdb6e9740aaba26bce9766"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/workspace/_cloud_task.py",
+      "size_bytes": 25599,
+      "sha256": "1ab8de2a09390255359965fb96543fa88342a6154ad39509c66450cff31c410c"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-plity-fundamenta-publish/workspace/page.json",
+      "size_bytes": 14947,
+      "sha256": "fb8fdb2ccd9fc5e57b13c0f3bacf41c6dfbaa4b93e0cb9b3b4c16de50815107c"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-contact-sheet.png",
+      "size_bytes": 2138950,
+      "sha256": "f365f7b183634c2759e2bef0dd42138e459fec6be93b615bfde528f0355ad8ef"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+      "size_bytes": 13130,
+      "sha256": "d2a2db13c988d76289451fec6e146ac3c1d59dc08783f01ebb75ecded143692a"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop.png",
+      "size_bytes": 4121532,
+      "sha256": "9e24f06c1ed919569928d5dbda8821e729699afa313fa11ffb5a6ebf22520ef6"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-finished.webp",
+      "size_bytes": 85186,
+      "sha256": "a61a627c36bf1d1959a0ad5684505ef87f214e5c33d70d78f87b7c10972ae495"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-layers.webp",
+      "size_bytes": 91012,
+      "sha256": "9e3f85e64560efe3b3d997d3d049b5646cd87ce3c60df911d1b45dac4d778de9"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile.png",
+      "size_bytes": 2131729,
+      "sha256": "6296b9f3afdd00c0f4bdda742c09db059aaf0b760a12713aa4d95802b65919f7"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-overview.webp",
+      "size_bytes": 81938,
+      "sha256": "0b5d2b5ec34fe08f8b791cceec8fb68369d6311bff5d4c7e898ba227945c97b3"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-preparation.webp",
+      "size_bytes": 101168,
+      "sha256": "25c75aa9fd8508a2c9f3556ee19f84f4a127ad3d27d8a47ba1baa2e3b52df196"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php",
+      "size_bytes": 2273022,
+      "sha256": "5f83c6808e27f17c6b95945a30b4c70d23f8b3751f7a13595430bce228317853"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/result.json",
+      "size_bytes": 2209,
+      "sha256": "6d92487826aec9862f9c5b44a2013d46bbef8cd6070048d0f7f0ce53825b816d"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stdout.log",
+      "size_bytes": 508,
+      "sha256": "a261c0e2f62bc42af0ed3f65d034062d899cf985e77db90691f58ffcb2502dce"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/workspace/_cloud_task.py",
+      "size_bytes": 25889,
+      "sha256": "7ddc5c58ef2452594e92e300f06247e8f4d32f15f8dda56c181f640da0e96a09"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/workspace/page.json",
+      "size_bytes": 14893,
+      "sha256": "c4a54359e4e4095d3cd05383e64fc9e17624f8abe5132ab1160493fa0e0cc076"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-contact-sheet.png",
+      "size_bytes": 2094982,
+      "sha256": "e0f91e2de2208f2047d36bcea9023d6573409a34b8032cf60c12af1cccbf8afd"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-deployment-report.json",
+      "size_bytes": 12818,
+      "sha256": "1c281b4dc3ba0615505435638882d47220e5c0eef66f17d43b6517aab259e13e"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-desktop.png",
+      "size_bytes": 3637136,
+      "sha256": "7c3c622495809d1de59a7c7e3f624ee1ea6d0dfd4ed664fca13e9f03854a3eec"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-finished.webp",
+      "size_bytes": 66416,
+      "sha256": "5689abdecd680f79ef76ff030bc8cdaf4ce03c09be6df2d4aee813d45c4df65e"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-layers.webp",
+      "size_bytes": 100460,
+      "sha256": "32b2d51b2316c637807f4310cbe0c3cd44e103e6d2ef7389c9f406cb8764e4b8"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-mobile.png",
+      "size_bytes": 1975572,
+      "sha256": "fe32231b50801af3779b7143dfda595994b96c552ebae0431c78d3f6583def2a"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-overview.webp",
+      "size_bytes": 60404,
+      "sha256": "12122743cf4436f8a43edd1e1c9055c7c138967c3ef8ab7f8506e3ae04482f09"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/otmostka-vokrug-tsokolnogo-etazha-preparation.webp",
+      "size_bytes": 89306,
+      "sha256": "690c29e7041722203f9a731761a5130dab6ad0176f2c5c300984fe2a26a3ff48"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/artifacts/site-page-router-otmostka-vokrug-tsokolnogo-etazha-candidate.php",
+      "size_bytes": 2282727,
+      "sha256": "bfd4e551cac6d0fd9915ba1ed110c681c59b40fb794ea3f76b40256edc37d3e2"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/result.json",
+      "size_bytes": 1979,
+      "sha256": "f08ccd49651cc7373c0b9ed67aa4e5033c4b660003538f30742832ad17698d9d"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/stdout.log",
+      "size_bytes": 498,
+      "sha256": "6caa465db8aa64d9df1f7a4842c632ed4b3d5374a81a6ac6de64815a24d4ff3d"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/workspace/_cloud_task.py",
+      "size_bytes": 25803,
+      "sha256": "eafbee6295d2c4d8d5c5894522564c2f6143dc0c88724db8ba9aa708e27a1ab1"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-tsokolnogo-etazha-publish/workspace/page.json",
+      "size_bytes": 14427,
+      "sha256": "6070ebfb417dbed577e39e1a242805bc71fb1954939f326875b686c8ba94279b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47202858053"
+}

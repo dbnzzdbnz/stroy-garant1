@@ -1,0 +1,32 @@
+{
+  "id": "otmostka-vokrug-svayno-vintovogo-fundamenta-publish",
+  "name": "Replace existing route with full unique content and four images, then run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 137.364,
+  "started_at_utc": "2026-12-03T21:10:05.663784+00:00",
+  "finished_at_utc": "2026-12-03T21:12:23.029693+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-svayno-vintovogo-fundamenta-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/workspace",
+  "stdout": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stdout.log",
+  "stderr": "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/stderr.log",
+  "artifacts": [
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-contact-sheet.png",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop.png",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-finished.webp",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-layers.webp",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile.png",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-overview.webp",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-preparation.webp",
+    "tasks/otmostka-vokrug-svayno-vintovogo-fundamenta-publish/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php"
+  ],
+  "error": null
+}
