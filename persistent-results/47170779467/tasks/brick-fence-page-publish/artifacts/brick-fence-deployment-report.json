@@ -1,0 +1,313 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "9fb5611db75cdd798b7d9ab261599a6b982657b740af24d7cc40f3de4cbe9237"
+  },
+  "images": [
+    {
+      "filename": "brick-fence-overview.webp",
+      "path": "assets/brick-fence-overview.webp",
+      "alt": "Кирпичный забор с кладочными пролётами и опорными столбами перед демонтажом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94162,
+      "sha256": "12ca0fe35a56e619ebd951f3a46d44a5b68206796caa521c070e1202640bb275"
+    },
+    {
+      "filename": "brick-fence-masonry-removal.webp",
+      "path": "assets/brick-fence-masonry-removal.webp",
+      "alt": "Контролируемая разборка кирпичной кладки ограждения сверху вниз",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88010,
+      "sha256": "834dda60e8fdf477eb08577205ae7dac552dfa33f7830a69e1d9820714ce711e"
+    },
+    {
+      "filename": "brick-fence-columns-foundation.webp",
+      "path": "assets/brick-fence-columns-foundation.webp",
+      "alt": "Кирпичный столб ограждения и бетонное основание после снятия части кладки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 108802,
+      "sha256": "0ed105a342a86687a4ae2cbd4b1c233bd3b20d5d8656f1bb3c860278e60e9a20"
+    },
+    {
+      "filename": "brick-fence-rubble-sorting.webp",
+      "path": "assets/brick-fence-rubble-sorting.webp",
+      "alt": "Кирпичный бой и бетонные фрагменты, собранные отдельно на площадке после демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 113188,
+      "sha256": "cfa9d8dcb68ff164d222d5cb98bc002c22be6c89a0b07e6e4df46bac8ada2c26"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_211412.17fce58b.php.bak",
+  "router_before_sha256": "af39e4fb536aab0a18c24249b46930c57bb62caa5a6e28b017a33f1a5b6b74ea",
+  "router_after_sha256": "3878028151b95b62dbdb84ce14ef04cc199baa26b3995a2f140217bd3a6e4f7c",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж кирпичного забора — разборка кладки и основания | Строй Гарант",
+      "description": "Демонтаж кирпичного забора: разборка кладки и столбов, оценка фундамента, ручной или механизированный способ и подготовка площадки. Объём определяют после осмотра конструкции.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+      "h1": [
+        "Демонтаж кирпичного забора"
+      ],
+      "h2": [
+        "Когда демонтируют кирпичное ограждение",
+        "Какие конструкции встречаются",
+        "Что может входить в демонтаж",
+        "Ручная и механизированная разборка кладки",
+        "Разборка пролётов и кирпичных столбов",
+        "Демонтаж бетонного фундамента",
+        "Полный или частичный демонтаж",
+        "Сбор кирпичного боя и вывоз материалов",
+        "От чего зависит стоимость демонтажа кирпичного забора",
+        "Что подготовить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "gallery": [
+        {
+          "src": "/assets/brick-fence-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Кирпичный забор с кладочными пролётами и опорными столбами перед демонтажом"
+        },
+        {
+          "src": "/assets/brick-fence-masonry-removal.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемая разборка кирпичной кладки ограждения сверху вниз"
+        },
+        {
+          "src": "/assets/brick-fence-columns-foundation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Кирпичный столб ограждения и бетонное основание после снятия части кладки"
+        },
+        {
+          "src": "/assets/brick-fence-rubble-sorting.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Кирпичный бой и бетонные фрагменты, собранные отдельно на площадке после демонтажа"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/brick-fence-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/brick-fence-masonry-removal.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/brick-fence-columns-foundation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/brick-fence-rubble-sorting.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж кирпичного забора",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "label": "Демонтаж железобетонного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+      "label": "Демонтаж деревянного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+      "label": "Демонтаж забора из профлиста"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+      "label": "Демонтаж металлического штакетника"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fence-page-publish\\artifacts\\site-page-router-brick-fence-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/brick-fence-overview.webp",
+      "state": "missing",
+      "sha256": "12ca0fe35a56e619ebd951f3a46d44a5b68206796caa521c070e1202640bb275",
+      "write_result": {
+        "written": true,
+        "bytes": 94162,
+        "sha256": "12ca0fe35a56e619ebd951f3a46d44a5b68206796caa521c070e1202640bb275",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/brick-fence-masonry-removal.webp",
+      "state": "missing",
+      "sha256": "834dda60e8fdf477eb08577205ae7dac552dfa33f7830a69e1d9820714ce711e",
+      "write_result": {
+        "written": true,
+        "bytes": 88010,
+        "sha256": "834dda60e8fdf477eb08577205ae7dac552dfa33f7830a69e1d9820714ce711e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/brick-fence-columns-foundation.webp",
+      "state": "missing",
+      "sha256": "0ed105a342a86687a4ae2cbd4b1c233bd3b20d5d8656f1bb3c860278e60e9a20",
+      "write_result": {
+        "written": true,
+        "bytes": 108802,
+        "sha256": "0ed105a342a86687a4ae2cbd4b1c233bd3b20d5d8656f1bb3c860278e60e9a20",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/brick-fence-rubble-sorting.webp",
+      "state": "missing",
+      "sha256": "cfa9d8dcb68ff164d222d5cb98bc002c22be6c89a0b07e6e4df46bac8ada2c26",
+      "write_result": {
+        "written": true,
+        "bytes": 113188,
+        "sha256": "cfa9d8dcb68ff164d222d5cb98bc002c22be6c89a0b07e6e4df46bac8ada2c26",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "upload_id": "4c675e05483cb52b2c3f6fa5c70da332",
+  "resume_attempts": [
+    {
+      "attempt": 1,
+      "received_bytes": 0,
+      "error_type": "SiteUploadInterruptedError"
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1882016,
+    "sha256": "3878028151b95b62dbdb84ce14ef04cc199baa26b3995a2f140217bd3a6e4f7c",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/brick-fence-overview.webp",
+    "assets/brick-fence-masonry-removal.webp",
+    "assets/brick-fence-columns-foundation.webp",
+    "assets/brick-fence-rubble-sorting.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

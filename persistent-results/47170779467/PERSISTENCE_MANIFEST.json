@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47170779467",
+  "run_attempt": 1,
+  "source_commit": "9bc0183f22237127d1000492dbea6a0693b0036d",
+  "results_branch": "sandbox-results/run-47170779467-attempt-1",
+  "published_at_utc": "2026-12-03T18:14:33.450301+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 10694035,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "3daf9ba7c79d923fdf69a59eaad5059cacfa58ecb9817035ab8fde82814537d3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2118,
+      "sha256": "46fb0e650ec9db279efc8d74ca831fb1ffa16631132b7e67c3c05480d58cd8d9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1392,
+      "sha256": "53b745036e3f3fd44f5692fb67e8f63ede4340e6821ea07d44527f15a6214e67"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-columns-foundation.webp",
+      "size_bytes": 108802,
+      "sha256": "0ed105a342a86687a4ae2cbd4b1c233bd3b20d5d8656f1bb3c860278e60e9a20"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-contact-sheet.png",
+      "size_bytes": 2263064,
+      "sha256": "9fb5611db75cdd798b7d9ab261599a6b982657b740af24d7cc40f3de4cbe9237"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-deployment-report.json",
+      "size_bytes": 12258,
+      "sha256": "23435841c2488b6861bad2d6ac65b33737e495072184e5c9cb9bf260aaf1aea5"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-desktop.png",
+      "size_bytes": 3957451,
+      "sha256": "651dcdf31903ff11053d375e7116ecdfbaabe88c980192c98500a109631b9ce9"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-masonry-removal.webp",
+      "size_bytes": 88010,
+      "sha256": "834dda60e8fdf477eb08577205ae7dac552dfa33f7830a69e1d9820714ce711e"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-mobile.png",
+      "size_bytes": 2123331,
+      "sha256": "1bbe50e06db55fbea4b9bf3edeecfe723fe06cd0559dfa5e45e64434be9d9363"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-overview.webp",
+      "size_bytes": 94162,
+      "sha256": "12ca0fe35a56e619ebd951f3a46d44a5b68206796caa521c070e1202640bb275"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/brick-fence-rubble-sorting.webp",
+      "size_bytes": 113188,
+      "sha256": "cfa9d8dcb68ff164d222d5cb98bc002c22be6c89a0b07e6e4df46bac8ada2c26"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/artifacts/site-page-router-brick-fence-candidate.php",
+      "size_bytes": 1882016,
+      "sha256": "3878028151b95b62dbdb84ce14ef04cc199baa26b3995a2f140217bd3a6e4f7c"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/result.json",
+      "size_bytes": 1581,
+      "sha256": "1f67fa857a51adb77b1e9ccdb9a00bb0c9830d8fd47b4fdcaf5c309891808e29"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/stdout.log",
+      "size_bytes": 562,
+      "sha256": "9e5c526c2fde2eeb720c8342cbbca5b30cbf9e4ffe7eee6b685a2fb8fc136893"
+    },
+    {
+      "path": "tasks/brick-fence-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 45595,
+      "sha256": "30aa6055a6ad23e21bfda4bb1e9014e812cf2ecb7872c852dc3e26ef39dc2145"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47170779467"
+}

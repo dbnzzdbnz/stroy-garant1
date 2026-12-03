@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:10:58.168745+00:00",
+  "finished_at_utc": "2026-12-03T18:14:32.131858+00:00",
+  "total_duration_seconds": 213.962,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "brick-fence-page-publish",
+      "name": "Generate page-specific Crazyrouter imagery, add brick fence demolition route, publish and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 213.951,
+      "started_at_utc": "2026-12-03T18:10:58.176292+00:00",
+      "finished_at_utc": "2026-12-03T18:14:32.129845+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fence-page-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/brick-fence-page-publish/workspace",
+      "stdout": "tasks/brick-fence-page-publish/stdout.log",
+      "stderr": "tasks/brick-fence-page-publish/stderr.log",
+      "artifacts": [
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-columns-foundation.webp",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-contact-sheet.png",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-deployment-report.json",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-desktop.png",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-masonry-removal.webp",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-mobile.png",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-overview.webp",
+        "tasks/brick-fence-page-publish/artifacts/brick-fence-rubble-sorting.webp",
+        "tasks/brick-fence-page-publish/artifacts/site-page-router-brick-fence-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
