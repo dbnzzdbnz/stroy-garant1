@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T21:42:30.982922+00:00",
+  "finished_at_utc": "2026-12-03T21:42:37.789569+00:00",
+  "total_duration_seconds": 6.807,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "pending-landscaping-live-registry-read",
+      "name": "Read-only lookup of exact live URL and category/group for four service slugs",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 6.796,
+      "started_at_utc": "2026-12-03T21:42:30.990491+00:00",
+      "finished_at_utc": "2026-12-03T21:42:37.787550+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pending-landscaping-live-registry-read\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/pending-landscaping-live-registry-read/workspace",
+      "stdout": "tasks/pending-landscaping-live-registry-read/stdout.log",
+      "stderr": "tasks/pending-landscaping-live-registry-read/stderr.log",
+      "artifacts": [
+        "tasks/pending-landscaping-live-registry-read/artifacts/live-service-registry-targets.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

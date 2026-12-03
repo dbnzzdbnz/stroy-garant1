@@ -1,0 +1,160 @@
+{
+  "status": "success",
+  "service_registry_sha256": "74fdbffd6da223e0e1b744dcff8f4349e91d88625a16cd179d5818af7c5345dd",
+  "router_sha256": "9d21ccf2b869a58de6fd3dbf7573c0b7928b00b5f4d50e373aa544d6df56c8bf",
+  "registry_top_keys": [
+    "schema",
+    "categories",
+    "counts"
+  ],
+  "matches": [
+    {
+      "slug": "vspashka-zemli-na-dachnom-uchastke",
+      "path": [
+        "categories",
+        1,
+        "groups",
+        0
+      ],
+      "record": {
+        "title": "Вспашка земли на дачном участке",
+        "slug": "vspashka-zemli-na-dachnom-uchastke",
+        "services": [
+          {
+            "title": "Вспашка земли трактором",
+            "slug": "vspashka-zemli-traktorom",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/"
+          },
+          {
+            "title": "Вспашка земли мини-трактором",
+            "slug": "vspashka-zemli-mini-traktorom",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/"
+          },
+          {
+            "title": "Вспашка участка под газон",
+            "slug": "vspashka-uchastka-pod-gazon",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/"
+          },
+          {
+            "title": "Вспашка под огород",
+            "slug": "vspashka-pod-ogorod",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/"
+          },
+          {
+            "title": "Вспашка с выравниванием земли",
+            "slug": "vspashka-s-vyravnivaniem-zemli",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/"
+          },
+          {
+            "title": "Культивация земли",
+            "slug": "kultivatsiya-zemli",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/"
+          },
+          {
+            "title": "Вспашка земли мотоблоком",
+            "slug": "vspashka-zemli-motoblokom",
+            "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/"
+          }
+        ],
+        "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/"
+      }
+    },
+    {
+      "slug": "obustroystvo-gazona",
+      "path": [
+        "categories",
+        1,
+        "groups",
+        1
+      ],
+      "record": {
+        "title": "Обустройство газона",
+        "slug": "obustroystvo-gazona",
+        "services": [
+          {
+            "title": "Устройство посевного газона",
+            "slug": "ustroystvo-posevnogo-gazona",
+            "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/"
+          },
+          {
+            "title": "Укладка рулонного газона",
+            "slug": "ukladka-rulonnogo-gazona",
+            "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/"
+          },
+          {
+            "title": "Уход за газоном",
+            "slug": "ukhod-za-gazonom",
+            "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/"
+          },
+          {
+            "title": "Газон под ключ",
+            "slug": "gazon-pod-klyuch",
+            "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/"
+          }
+        ],
+        "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/"
+      }
+    },
+    {
+      "slug": "avtomaticheskiy-poliv",
+      "path": [
+        "categories",
+        2,
+        "groups",
+        1
+      ],
+      "record": {
+        "title": "Автоматический полив",
+        "slug": "avtomaticheskiy-poliv",
+        "services": [
+          {
+            "title": "Монтаж системы автополива",
+            "slug": "montazh-sistemy-avtopoliva",
+            "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/"
+          },
+          {
+            "title": "Автополив газона",
+            "slug": "avtopoliv-gazona",
+            "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/"
+          }
+        ],
+        "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/"
+      }
+    },
+    {
+      "slug": "posadka-rasteniy",
+      "path": [
+        "categories",
+        3,
+        "groups",
+        0
+      ],
+      "record": {
+        "title": "Посадка растений",
+        "slug": "posadka-rasteniy",
+        "services": [
+          {
+            "title": "Посадка деревьев",
+            "slug": "posadka-derevev",
+            "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/"
+          },
+          {
+            "title": "Посадка крупномеров",
+            "slug": "posadka-krupnomerov",
+            "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/"
+          },
+          {
+            "title": "Посадка хвойных растений",
+            "slug": "posadka-khvoynykh-rasteniy",
+            "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/"
+          }
+        ],
+        "url": "/uslugi/ozelenenie/posadka-rasteniy/"
+      }
+    }
+  ],
+  "matched_count": 4,
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false
+}

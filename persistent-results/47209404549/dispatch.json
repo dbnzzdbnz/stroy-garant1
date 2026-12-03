@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ba33464eb39600687939af57093503b57a88c173",
+  "run_id": "47209404549",
+  "manifests": [
+    {
+      "path": "inbox/pending-landscaping-registry-read-20261204-38.json",
+      "name": "Read exact live registry routes for four pending landscaping pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
