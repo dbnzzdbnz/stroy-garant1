@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47191537984",
+  "run_attempt": 1,
+  "source_commit": "673e16f1db6762b40417ec010fb7e5784d595a35",
+  "results_branch": "sandbox-results/run-47191537984-attempt-1",
+  "published_at_utc": "2026-12-03T20:05:23.846662+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 11388257,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "21beef68bcdb9ae713ddc7069aef29c7de847bf1530973bc28b2dcf2476bfbe6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2435,
+      "sha256": "21780b8268c12676a545f321d5abbcd2c66d9c3e391cd96e10909d5437123cfd"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1696,
+      "sha256": "39e4d55540f5c22442d643d1372bc992495f2a2104bc97186bf2972f82613f88"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+      "size_bytes": 12238,
+      "sha256": "fcdb63ffcad1d6a5051adc07f963aaaae8cf48777e30f967ca708c9516d09b51"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/site-page-router-sposoby-demontazha-fundamenta-candidate.php",
+      "size_bytes": 2011637,
+      "sha256": "a4a82b7a6ec62ad25beaaab7fd3f22b20c2930ecf5f7705180e9bf0337fe1981"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-breaker.webp",
+      "size_bytes": 93040,
+      "sha256": "1ea1209c171d5fd0224b7279cf56088fdefebf0b361eae0a5e9856bf9a380be7"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-cleared-site.webp",
+      "size_bytes": 109278,
+      "sha256": "092f8d32450dab15b6ba2dfcb9dcd29c7e49d097c30421905c1aa812be4cfd9b"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-contact-sheet.png",
+      "size_bytes": 2363473,
+      "sha256": "a0056c038c37b377162c8209a8456b62d638416812dca8288327d45b8532c7c4"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-desktop.png",
+      "size_bytes": 4254636,
+      "sha256": "ea2ae92052d2d86348ad9d14155c4b06967b811bbe90a20e17111a3b0b1f9178"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-mobile.png",
+      "size_bytes": 2287256,
+      "sha256": "c6a08c0a8cf04ac7e2c0eb5cf4013e388554ab83b78590fbccd3b5487ce06927"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-overview.webp",
+      "size_bytes": 115286,
+      "sha256": "3ca209320bd59ed1a4fc47fa4b61b7f55537409efa2ba157493e312a2fb5bc3e"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-rebar.webp",
+      "size_bytes": 92058,
+      "sha256": "98068943ffd6cc2db1a0f98e621c9a6a157470c3e0a0e656809d3486b7f0e19c"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/result.json",
+      "size_bytes": 1898,
+      "sha256": "fbd116555fc2a7ebc40e37f6c1edc8e307452a04c05355056e3531fdb7b30d19"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/stdout.log",
+      "size_bytes": 498,
+      "sha256": "dee377fe93003c79f9a3c9e1b064341998508ac03c3db0016dc998c653cad775"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/workspace/_cloud_task.py",
+      "size_bytes": 24995,
+      "sha256": "64f3a3b776778df4468f831acae4aef4d2d202a202c8b97a7cc881bd807c2ca1"
+    },
+    {
+      "path": "tasks/sposoby-demontazha-fundamenta-publish/workspace/page.json",
+      "size_bytes": 17315,
+      "sha256": "42280a60609f7ed8f6ca05a02e12416182c4614a77ad9838305d98e7017ff869"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47191537984"
+}

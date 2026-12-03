@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:02:34.314289+00:00",
+  "finished_at_utc": "2026-12-03T20:05:22.659177+00:00",
+  "total_duration_seconds": 168.345,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "sposoby-demontazha-fundamenta-publish",
+      "name": "Generate imagery illustrating foundation dismantling methods, publish page and run Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 168.335,
+      "started_at_utc": "2026-12-03T20:02:34.322326+00:00",
+      "finished_at_utc": "2026-12-03T20:05:22.657159+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sposoby-demontazha-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/sposoby-demontazha-fundamenta-publish/workspace",
+      "stdout": "tasks/sposoby-demontazha-fundamenta-publish/stdout.log",
+      "stderr": "tasks/sposoby-demontazha-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/site-page-router-sposoby-demontazha-fundamenta-candidate.php",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-breaker.webp",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-cleared-site.webp",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-contact-sheet.png",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-desktop.png",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-mobile.png",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-overview.webp",
+        "tasks/sposoby-demontazha-fundamenta-publish/artifacts/sposoby-demontazha-fundamenta-rebar.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

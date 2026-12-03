@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "673e16f1db6762b40417ec010fb7e5784d595a35",
+  "run_id": "47191537984",
+  "manifests": [
+    {
+      "path": "inbox/sposoby-demontazha-fundamenta-publish-20261203-15.json",
+      "name": "Publish the prepared foundation dismantling methods page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
