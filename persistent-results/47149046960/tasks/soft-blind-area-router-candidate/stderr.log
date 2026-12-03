@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\soft-blind-area-router-candidate\workspace\_cloud_task.py", line 71, in <module>
+    if block.count(old_app)!=1: raise RuntimeError("Expected applicability section differs; refusing broad replacement.")
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected applicability section differs; refusing broad replacement.

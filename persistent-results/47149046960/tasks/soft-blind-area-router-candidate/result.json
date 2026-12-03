@@ -1,0 +1,22 @@
+{
+  "id": "soft-blind-area-router-candidate",
+  "name": "Prepare a targeted router candidate and validation artifacts",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 4.841,
+  "started_at_utc": "2026-12-03T16:19:13.082843+00:00",
+  "finished_at_utc": "2026-12-03T16:19:17.924527+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-router-candidate\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-router-candidate/workspace",
+  "stdout": "tasks/soft-blind-area-router-candidate/stdout.log",
+  "stderr": "tasks/soft-blind-area-router-candidate/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

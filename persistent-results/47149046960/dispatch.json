@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "6bf823c9c49f85f9bf3662dd772073f138c18c9a",
+  "run_id": "47149046960",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-prepare-router-patch-20261203.json",
+      "name": "Prepare minimal soft blind area router patch and QA candidate without production writes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
