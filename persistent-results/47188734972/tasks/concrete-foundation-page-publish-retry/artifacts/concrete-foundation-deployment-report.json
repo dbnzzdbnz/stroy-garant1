@@ -1,0 +1,297 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "d627a7c3d8d4862bcf8245f830c0e644c24015ef2ad35e2228b19daae87cf593"
+  },
+  "images": [
+    {
+      "filename": "concrete-foundation-overview.webp",
+      "path": "assets/concrete-foundation-overview.webp",
+      "alt": "Общий вид старого бетонного фундамента перед демонтажом на частном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 101186,
+      "sha256": "d50f98ace77a846862b698076a919308a1781f7e10f45ff6ac868c15f4a96e5e"
+    },
+    {
+      "filename": "concrete-foundation-breaker.webp",
+      "path": "assets/concrete-foundation-breaker.webp",
+      "alt": "Экскаватор с гидромолотом выполняет контролируемую разборку бетонного фундамента",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87662,
+      "sha256": "842d9afdbd26a37a535154cbd699495f97c9c0e7439ee4660dbecbd51686b301"
+    },
+    {
+      "filename": "concrete-foundation-rebar.webp",
+      "path": "assets/concrete-foundation-rebar.webp",
+      "alt": "Открытая арматура в разрушенном железобетонном основании после отделения бетонных фрагментов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 114046,
+      "sha256": "40ddb965ba2fd0c8aa5c4f2ac130f0c947439207331c999e8f9e5f865b7ae6ad"
+    },
+    {
+      "filename": "concrete-foundation-cleared-site.webp",
+      "path": "assets/concrete-foundation-cleared-site.webp",
+      "alt": "Очищенная и выровненная площадка после демонтажа бетонного основания",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 92544,
+      "sha256": "9f028671e81a75a274c0ea3816ad4ab6457f67b732190965efab736a0ee5827a"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_224921.d2662713.php.bak",
+  "router_before_sha256": "ad56caa498f1e59e9f04bcae911006995fb07d02ad9e91761064bf2192d8cbc6",
+  "router_after_sha256": "e606c88a13b9a8b0b115ec5475090fd4b7119d4cbb99cf0d9a5197cd78b88da1",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж бетонного фундамента — разборка основания | Строй Гарант",
+      "description": "Демонтаж бетонного фундамента и железобетонного основания: обследование, выбор способа разборки, работа с арматурой, погрузка и подготовка площадки. Состав работ определяют после осмотра.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+      "h1": [
+        "Демонтаж бетонного фундамента"
+      ],
+      "h2": [
+        "Когда требуется демонтаж бетонного фундамента",
+        "Что выясняют при осмотре основания",
+        "Какие бетонные основания можно демонтировать",
+        "Способы разборки бетонного фундамента",
+        "Как проходит демонтаж бетонного основания",
+        "Работа с арматурой и бетонным боем",
+        "Подъезд техники и защита участка",
+        "Уборка, вывоз и состояние участка после работ",
+        "От чего зависит стоимость демонтажа бетонного фундамента",
+        "Что подготовить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1167,
+      "gallery": [
+        {
+          "src": "/assets/concrete-foundation-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид старого бетонного фундамента перед демонтажом на частном участке"
+        },
+        {
+          "src": "/assets/concrete-foundation-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Экскаватор с гидромолотом выполняет контролируемую разборку бетонного фундамента"
+        },
+        {
+          "src": "/assets/concrete-foundation-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Открытая арматура в разрушенном железобетонном основании после отделения бетонных фрагментов"
+        },
+        {
+          "src": "/assets/concrete-foundation-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Очищенная и выровненная площадка после демонтажа бетонного основания"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/concrete-foundation-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/concrete-foundation-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/concrete-foundation-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/concrete-foundation-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж бетонного фундамента",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "label": "Способы демонтажа фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "label": "Демонтаж ленточного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "label": "Демонтаж кирпичного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\concrete-foundation-page-publish-retry\\artifacts\\site-page-router-concrete-foundation-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/concrete-foundation-overview.webp",
+      "state": "missing",
+      "sha256": "d50f98ace77a846862b698076a919308a1781f7e10f45ff6ac868c15f4a96e5e",
+      "write_result": {
+        "written": true,
+        "bytes": 101186,
+        "sha256": "d50f98ace77a846862b698076a919308a1781f7e10f45ff6ac868c15f4a96e5e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/concrete-foundation-breaker.webp",
+      "state": "missing",
+      "sha256": "842d9afdbd26a37a535154cbd699495f97c9c0e7439ee4660dbecbd51686b301",
+      "write_result": {
+        "written": true,
+        "bytes": 87662,
+        "sha256": "842d9afdbd26a37a535154cbd699495f97c9c0e7439ee4660dbecbd51686b301",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/concrete-foundation-rebar.webp",
+      "state": "missing",
+      "sha256": "40ddb965ba2fd0c8aa5c4f2ac130f0c947439207331c999e8f9e5f865b7ae6ad",
+      "write_result": {
+        "written": true,
+        "bytes": 114046,
+        "sha256": "40ddb965ba2fd0c8aa5c4f2ac130f0c947439207331c999e8f9e5f865b7ae6ad",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/concrete-foundation-cleared-site.webp",
+      "state": "missing",
+      "sha256": "9f028671e81a75a274c0ea3816ad4ab6457f67b732190965efab736a0ee5827a",
+      "write_result": {
+        "written": true,
+        "bytes": 92544,
+        "sha256": "9f028671e81a75a274c0ea3816ad4ab6457f67b732190965efab736a0ee5827a",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1946568,
+    "sha256": "e606c88a13b9a8b0b115ec5475090fd4b7119d4cbb99cf0d9a5197cd78b88da1",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/concrete-foundation-overview.webp",
+    "assets/concrete-foundation-breaker.webp",
+    "assets/concrete-foundation-rebar.webp",
+    "assets/concrete-foundation-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "concrete-foundation-page-publish-retry",
+  "name": "Generate Crazyrouter imagery, add the reviewed concrete foundation route, publish and run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 141.843,
+  "started_at_utc": "2026-12-03T19:47:17.124362+00:00",
+  "finished_at_utc": "2026-12-03T19:49:38.968297+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\concrete-foundation-page-publish-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/concrete-foundation-page-publish-retry/workspace",
+  "stdout": "tasks/concrete-foundation-page-publish-retry/stdout.log",
+  "stderr": "tasks/concrete-foundation-page-publish-retry/stderr.log",
+  "artifacts": [
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-breaker.webp",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-cleared-site.webp",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-contact-sheet.png",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-deployment-report.json",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-desktop.png",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-mobile.png",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-overview.webp",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-rebar.webp",
+    "tasks/concrete-foundation-page-publish-retry/artifacts/site-page-router-concrete-foundation-candidate.php"
+  ],
+  "error": null
+}

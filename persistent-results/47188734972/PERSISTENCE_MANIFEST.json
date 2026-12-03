@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47188734972",
+  "run_attempt": 1,
+  "source_commit": "6b128264780b5bf95160ea59741b4a4fdd1585aa",
+  "results_branch": "sandbox-results/run-47188734972-attempt-1",
+  "published_at_utc": "2026-12-03T19:49:40.913976+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 10657896,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 538,
+      "sha256": "0accdef3343dbe938be1dae471881ee5aeaed413d69141913882f0cdc1ef6270"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2363,
+      "sha256": "edc2f354ffc0a75ab6105780d7132062beebd5762f80e768045f86462486ab14"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1623,
+      "sha256": "2bcf6e6764dbf70a4c0a095846ec5ca1a1e3ea6382de58caa817c79332dbccea"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-breaker.webp",
+      "size_bytes": 87662,
+      "sha256": "842d9afdbd26a37a535154cbd699495f97c9c0e7439ee4660dbecbd51686b301"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-cleared-site.webp",
+      "size_bytes": 92544,
+      "sha256": "9f028671e81a75a274c0ea3816ad4ab6457f67b732190965efab736a0ee5827a"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-contact-sheet.png",
+      "size_bytes": 2298049,
+      "sha256": "d627a7c3d8d4862bcf8245f830c0e644c24015ef2ad35e2228b19daae87cf593"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-deployment-report.json",
+      "size_bytes": 11991,
+      "sha256": "a779beef017a6a37b8a5a3cf168fa2e1a7de7e6f633b4ef86f554cabb0f517bd"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-desktop.png",
+      "size_bytes": 4026089,
+      "sha256": "4cbac11eaed4a5951978fae52f2a2033404aba352f0223c3265ec157c15f8131"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-mobile.png",
+      "size_bytes": 1922316,
+      "sha256": "2578df3f628bc63524647ca3ffb1d4e23b804917b91c9824a43ec05a529c9799"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-overview.webp",
+      "size_bytes": 101186,
+      "sha256": "d50f98ace77a846862b698076a919308a1781f7e10f45ff6ac868c15f4a96e5e"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/concrete-foundation-rebar.webp",
+      "size_bytes": 114046,
+      "sha256": "40ddb965ba2fd0c8aa5c4f2ac130f0c947439207331c999e8f9e5f865b7ae6ad"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/artifacts/site-page-router-concrete-foundation-candidate.php",
+      "size_bytes": 1946568,
+      "sha256": "e606c88a13b9a8b0b115ec5475090fd4b7119d4cbb99cf0d9a5197cd78b88da1"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/result.json",
+      "size_bytes": 1826,
+      "sha256": "3b6106157e244ff78628a242c4570f96a16599e6cc00d5b3c20ac16e301ce05b"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/stdout.log",
+      "size_bytes": 598,
+      "sha256": "c4466e32fc0875f1b06f30460b5ccf40061ee78da0f403f1dd8a13b61841930f"
+    },
+    {
+      "path": "tasks/concrete-foundation-page-publish-retry/workspace/_cloud_task.py",
+      "size_bytes": 50497,
+      "sha256": "f15aba16698927197ccde6733e636f3bf29433608f93f4406089bc9229ae13e7"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47188734972"
+}
