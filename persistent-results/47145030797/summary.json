@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T15:59:05.114506+00:00",
+  "finished_at_utc": "2026-12-03T15:59:05.202253+00:00",
+  "total_duration_seconds": 0.089,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "review-content-guides",
+      "name": "Read checklist, SEO standard, sitemap and service registry",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 0.078,
+      "started_at_utc": "2026-12-03T15:59:05.122361+00:00",
+      "finished_at_utc": "2026-12-03T15:59:05.202253+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\review-content-guides\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/review-content-guides/workspace",
+      "stdout": "tasks/review-content-guides/stdout.log",
+      "stderr": "tasks/review-content-guides/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
