@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47189834260",
+  "run_attempt": 1,
+  "source_commit": "69910b4a7219d1f26c69c79e9be8cfdc4fcd73a0",
+  "results_branch": "sandbox-results/run-47189834260-attempt-1",
+  "published_at_utc": "2026-12-03T19:53:27.776854+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 49462,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 551,
+      "sha256": "9dcf1a8c7b6c3d7e14b2f282a9392a06ff3ea521342da63bdf8590eb95d9a283"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1619,
+      "sha256": "932932fbc8b2e7aeafdb049be6acdaabe3f70084a060a0da02b4642c73aeeaa1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 973,
+      "sha256": "7fe35d91ffbb72686ffdd0c5a6795dadeaee07061631012428657de5fe33c98c"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+      "size_bytes": 1932,
+      "sha256": "8e3b57c5db2af949ded9c597bcadb312912fa624c44e350a20fca5b2eb61bf5b"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/result.json",
+      "size_bytes": 1117,
+      "sha256": "0140aa669eb0ffa4c1efe6d10c0a165a725f7c9c084ce5c833cac3c1b2cfdcb8"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/stderr.log",
+      "size_bytes": 431,
+      "sha256": "746d4983eb51d76ab29c274febac5e123b0771bf7c74b761a2a3bf8467a2f5a9"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/stdout.log",
+      "size_bytes": 1966,
+      "sha256": "caea06fd8f4fed041d01671e304cb88df18ef8c89aab9a6391ba471db341143e"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/workspace/_cloud_task.py",
+      "size_bytes": 24781,
+      "sha256": "689737f6c1777b59b8de44023b157c63af5240036d92e725a2c3995da9576e14"
+    },
+    {
+      "path": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/workspace/page.json",
+      "size_bytes": 16092,
+      "sha256": "ab0f075c15ad2a8cff20938e7d360958464b5359a036588a10bc0e1607b4d3e9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47189834260"
+}

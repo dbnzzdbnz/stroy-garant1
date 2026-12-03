@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T19:53:17.337645+00:00",
+  "finished_at_utc": "2026-12-03T19:53:25.878435+00:00",
+  "total_duration_seconds": 8.541,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demontazh-lentochnogo-fundamenta-publish-retry",
+      "name": "Generate imagery and publish strip foundation page after correcting candidate route validation",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 8.528,
+      "started_at_utc": "2026-12-03T19:53:17.348005+00:00",
+      "finished_at_utc": "2026-12-03T19:53:25.876415+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-lentochnogo-fundamenta-publish-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/workspace",
+      "stdout": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/stdout.log",
+      "stderr": "tasks/demontazh-lentochnogo-fundamenta-publish-retry/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-lentochnogo-fundamenta-publish-retry/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

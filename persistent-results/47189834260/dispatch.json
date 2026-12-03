@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "69910b4a7219d1f26c69c79e9be8cfdc4fcd73a0",
+  "run_id": "47189834260",
+  "manifests": [
+    {
+      "path": "inbox/demontazh-lentochnogo-fundamenta-publish-retry-20261203-12.json",
+      "name": "Retry strip foundation page publication with corrected route uniqueness assertion",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

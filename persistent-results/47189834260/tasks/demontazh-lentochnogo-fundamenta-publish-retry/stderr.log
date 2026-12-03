@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\demontazh-lentochnogo-fundamenta-publish-retry\workspace\_cloud_task.py", line 132, in <module>
+    candidate_path=OUT/"site-page-router-"+SLUG+"-candidate.php";candidate_path.write_bytes(candidate_bytes)
+                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+TypeError: unsupported operand type(s) for +: 'WindowsPath' and 'str'
