@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\inspect-page-dom-samples-20261203\workspace\_cloud_task.py", line 2, in <module>
+    from bs4 import BeautifulSoup
+ModuleNotFoundError: No module named 'bs4'
