@@ -1,0 +1,27 @@
+{
+  "id": "soft-blind-area-draft",
+  "name": "Create page body, SEO brief, image brief and fact-check list",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 0.057,
+  "started_at_utc": "2026-12-03T14:49:55.600884+00:00",
+  "finished_at_utc": "2026-12-03T14:49:55.658091+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-draft\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-draft/workspace",
+  "stdout": "tasks/soft-blind-area-draft/stdout.log",
+  "stderr": "tasks/soft-blind-area-draft/stderr.log",
+  "artifacts": [
+    "tasks/soft-blind-area-draft/artifacts/soft-blind-area-body.html",
+    "tasks/soft-blind-area-draft/artifacts/soft-blind-area-fact-check.md",
+    "tasks/soft-blind-area-draft/artifacts/soft-blind-area-image-brief.json",
+    "tasks/soft-blind-area-draft/artifacts/soft-blind-area-seo.json"
+  ],
+  "error": null
+}

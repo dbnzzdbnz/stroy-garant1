@@ -1,0 +1,26 @@
+{
+  "sheet": "2x2, four equally sized independent cells, no margins, frames, labels, text, logos or watermark; each scene fully contained in its own cell; photorealistic construction photography; consistent neutral daylight and natural materials.",
+  "scenes": [
+    {
+      "file": "soft-blind-area-finished-gravel.webp",
+      "alt": "Мягкая отмостка с аккуратной гравийной засыпкой вдоль фасада частного дома",
+      "prompt": "Finished soft blind area around a modern private house, neat gravel finish along the facade, visible edge detailing, natural landscaped yard, no people, no text."
+    },
+    {
+      "file": "soft-blind-area-membrane-installation.webp",
+      "alt": "Укладка водоотводящей мембраны на подготовленное основание вокруг дома",
+      "prompt": "Close realistic view of construction workers laying a profiled drainage membrane on a prepared compacted base along a house foundation, careful detailing, PPE, no logos or text."
+    },
+    {
+      "file": "soft-blind-area-layer-cross-section.webp",
+      "alt": "Послойная конструкция мягкой отмостки с мембраной и дренирующей засыпкой",
+      "prompt": "Clear realistic cutaway cross-section of a soft blind area beside a house foundation, showing prepared sloped base, sand leveling layer, geotextile, profiled drainage membrane, protective gravel layer and finish, technically plausible, no labels or text."
+    },
+    {
+      "file": "soft-blind-area-lawn-finish.webp",
+      "alt": "Скрытая мягкая отмостка с газонным покрытием вокруг дома",
+      "prompt": "Hidden soft blind area with a healthy lawn finish running neatly beside a modern country house, natural transition to landscaping, no people, no text."
+    }
+  ],
+  "limitation": "Images not generated in this task. The workflow currently does not pass CRAZYROUTER_API_KEY into the task environment; do not substitute another generator. Generate and slice the 2x2 sheet only after the approved execution path exposes the secret safely."
+}

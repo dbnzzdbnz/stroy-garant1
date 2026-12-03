@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47131153851",
+  "run_attempt": 1,
+  "source_commit": "a85d3975a17b33f158779a6fe242fd32081f725d",
+  "results_branch": "sandbox-results/run-47131153851-attempt-1",
+  "published_at_utc": "2026-12-03T14:49:57.086718+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 56136,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "bfd947b6ce874d8bfd4782f1798062abf53710f5618155c0aca0c35c08cef25d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1613,
+      "sha256": "829d286a5f0c67c994537618625044ed8ee99bc18efaa05fe7587b8c1e9594e1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 946,
+      "sha256": "b85e7dc8b137be73c7d6d927c0856342f30bc88078c0699792fd62139c20c163"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/artifacts/soft-blind-area-body.html",
+      "size_bytes": 17609,
+      "sha256": "c0091af4a468ca15de8d879cff152e2e65e22f326420f6f4851a112d29d9ccc7"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/artifacts/soft-blind-area-fact-check.md",
+      "size_bytes": 2095,
+      "sha256": "1f969ddc8107b8deffe136bbb57f27e65341077c4dd13626be21aa8fb02c596c"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/artifacts/soft-blind-area-image-brief.json",
+      "size_bytes": 2239,
+      "sha256": "be5413f75b1ede412e34349c9191d3ac5debb2a324d2d47ea21e4eee7565c1b3"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/artifacts/soft-blind-area-seo.json",
+      "size_bytes": 3527,
+      "sha256": "f4fd66a762454f5ea17e890c8a2aafaaf0637438f8c31981036bfb607fe30832"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/result.json",
+      "size_bytes": 1099,
+      "sha256": "070212017dde8f2fcb565b74e6c11021ae536409b3cb6f988faad125d8f416f7"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/stdout.log",
+      "size_bytes": 215,
+      "sha256": "b5302042e76a65bb0657b12d6ba4a614e530e7207547056deba4eb3c25661b3a"
+    },
+    {
+      "path": "tasks/soft-blind-area-draft/workspace/_cloud_task.py",
+      "size_bytes": 26291,
+      "sha256": "341f8782ed23aa2b35ed0ccb662bbd55eeda76198a716b564098b48a4cadacf4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47131153851"
+}
