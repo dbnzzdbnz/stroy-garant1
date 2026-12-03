@@ -1,0 +1,32 @@
+{
+  "id": "demontazh-lentochnogo-fundamenta-publish-retry-2",
+  "name": "Generate imagery and publish strip foundation page with fixed Windows path handling",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 104.374,
+  "started_at_utc": "2026-12-03T19:54:34.624236+00:00",
+  "finished_at_utc": "2026-12-03T19:56:19.000669+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-lentochnogo-fundamenta-publish-retry-2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/workspace",
+  "stdout": "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/stdout.log",
+  "stderr": "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/stderr.log",
+  "artifacts": [
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-breaker.webp",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-cleared-site.webp",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-contact-sheet.png",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-desktop.png",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-mobile.png",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-overview.webp",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/demontazh-lentochnogo-fundamenta-rebar.webp",
+    "tasks/demontazh-lentochnogo-fundamenta-publish-retry-2/artifacts/site-page-router-demontazh-lentochnogo-fundamenta-candidate.php"
+  ],
+  "error": null
+}
