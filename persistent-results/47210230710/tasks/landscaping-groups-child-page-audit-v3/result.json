@@ -1,0 +1,25 @@
+{
+  "id": "landscaping-groups-child-page-audit-v3",
+  "name": "Read live registry and inspect group pages and actual child service URLs",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 31.63,
+  "started_at_utc": "2026-12-03T21:47:06.506981+00:00",
+  "finished_at_utc": "2026-12-03T21:47:38.138051+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscaping-groups-child-page-audit-v3\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscaping-groups-child-page-audit-v3/workspace",
+  "stdout": "tasks/landscaping-groups-child-page-audit-v3/stdout.log",
+  "stderr": "tasks/landscaping-groups-child-page-audit-v3/stderr.log",
+  "artifacts": [
+    "tasks/landscaping-groups-child-page-audit-v3/artifacts/landscaping-group-detail-audit-summary.md",
+    "tasks/landscaping-groups-child-page-audit-v3/artifacts/landscaping-group-detail-audit.json"
+  ],
+  "error": null
+}
