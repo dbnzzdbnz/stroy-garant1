@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47192530613",
+  "run_attempt": 1,
+  "source_commit": "c75b4d83378c697a48049c9c41fdc0167c7a4bf4",
+  "results_branch": "sandbox-results/run-47192530613-attempt-1",
+  "published_at_utc": "2026-12-03T20:09:53.121348+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 11064615,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 493,
+      "sha256": "451fe51b5527685136605297b90bbda73b65446bf1d74aedf1465364ddc62cdf"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2067,
+      "sha256": "978a9e7f5be1fb11adfb7fab6c3fd54628b0f87e9ca344215d9c09c00f930b6d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1343,
+      "sha256": "c34d1f63cb8c8137c8350179ad0a7ad542663012300dcc2b04c2f9406857a4ad"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-breaker.webp",
+      "size_bytes": 93432,
+      "sha256": "0c6424f3fabb46ec4fcca7fc3411071625a3a44a4dd3502ba01657bba78fecac"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-cleared-site.webp",
+      "size_bytes": 108736,
+      "sha256": "7f263e20798b120ff2f0c35fa84f3ef6d538f81d567ae153b79ed172c4e95dcf"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-contact-sheet.png",
+      "size_bytes": 2322418,
+      "sha256": "64f8d1f7330756093f70fe9039b87fc452be74b99c909b1ac514febb46547595"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-deployment-report.json",
+      "size_bytes": 12245,
+      "sha256": "c020404d386d81959494787d33cdd40685c40c389b34d24a18a3fd4b65dc7217"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-desktop.png",
+      "size_bytes": 4074556,
+      "sha256": "fc74394a31f293c963a9e090cb9a34c6dfb1664c3f1aa21019a41ef6f2d05730"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-mobile.png",
+      "size_bytes": 2180736,
+      "sha256": "857b0695c1581a3bc6e1cc9d5408074e9cc0ec3914a2e0a8ef60fa0570f34519"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-overview.webp",
+      "size_bytes": 96320,
+      "sha256": "2cb78ed6c3493eb747689c807bdf4488bab96951b74ab6b045177dc08e90e97b"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/demontazh-bani-rebar.webp",
+      "size_bytes": 99488,
+      "sha256": "92938089594650045665f7265ceb06bcb5f637c116b3829969755cf7a8bee347"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/artifacts/site-page-router-demontazh-bani-candidate.php",
+      "size_bytes": 2031201,
+      "sha256": "ed705d77b4d2f3c5a71451b0dab1bdba9033dc4cc333e18466992ffb776cee65"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/result.json",
+      "size_bytes": 1530,
+      "sha256": "a1ae1cf07f8ff40d5530ddafabb4a181fddb53f366dcf4dca447ac0bfb07a3ff"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/stdout.log",
+      "size_bytes": 489,
+      "sha256": "0b057d1d5020839833bb15968c7145454db3c107f8839a28a570a0502658275f"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/workspace/_cloud_task.py",
+      "size_bytes": 24878,
+      "sha256": "c48d406c9e0d1073134dca162e21dd415f1d49cc0887f6bbaa746c205b34de67"
+    },
+    {
+      "path": "tasks/demontazh-bani-publish/workspace/page.json",
+      "size_bytes": 14683,
+      "sha256": "cb32643288d6a061a532a44661eaeb30856fd4b3cd615bb983defa37b3009df3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47192530613"
+}

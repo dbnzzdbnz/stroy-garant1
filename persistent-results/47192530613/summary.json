@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:08:00.896521+00:00",
+  "finished_at_utc": "2026-12-03T20:09:51.886281+00:00",
+  "total_duration_seconds": 110.988,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demontazh-bani-publish",
+      "name": "Generate bathhouse-specific imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 110.979,
+      "started_at_utc": "2026-12-03T20:08:00.902295+00:00",
+      "finished_at_utc": "2026-12-03T20:09:51.886281+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-bani-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-bani-publish/workspace",
+      "stdout": "tasks/demontazh-bani-publish/stdout.log",
+      "stderr": "tasks/demontazh-bani-publish/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-breaker.webp",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-cleared-site.webp",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-contact-sheet.png",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-deployment-report.json",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-desktop.png",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-mobile.png",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-overview.webp",
+        "tasks/demontazh-bani-publish/artifacts/demontazh-bani-rebar.webp",
+        "tasks/demontazh-bani-publish/artifacts/site-page-router-demontazh-bani-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
