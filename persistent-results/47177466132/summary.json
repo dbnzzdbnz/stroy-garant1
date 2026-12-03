@@ -1,0 +1,53 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:46:15.417087+00:00",
+  "finished_at_utc": "2026-12-03T18:46:15.475116+00:00",
+  "total_duration_seconds": 0.058,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "remaining-demolition-content-drafts",
+      "name": "Prepare content drafts for concrete slab haulage, screed, paving, blind area and stove demolition",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 630,
+      "duration_seconds": 0.045,
+      "started_at_utc": "2026-12-03T18:46:15.427152+00:00",
+      "finished_at_utc": "2026-12-03T18:46:15.473897+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\remaining-demolition-content-drafts\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/remaining-demolition-content-drafts/workspace",
+      "stdout": "tasks/remaining-demolition-content-drafts/stdout.log",
+      "stderr": "tasks/remaining-demolition-content-drafts/stderr.log",
+      "artifacts": [
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-otmostki.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-otmostki.md",
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-styazhki.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-styazhki.md",
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-trotuarnoy-plitki.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/demontazh-trotuarnoy-plitki.md",
+        "tasks/remaining-demolition-content-drafts/artifacts/razbor-pechi-v-dome.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/razbor-pechi-v-dome.md",
+        "tasks/remaining-demolition-content-drafts/artifacts/remaining-demolition-content-drafts-report.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/remaining-demolition-content-drafts-summary.md",
+        "tasks/remaining-demolition-content-drafts/artifacts/vyvoz-betonnykh-plit-s-uchastka.json",
+        "tasks/remaining-demolition-content-drafts/artifacts/vyvoz-betonnykh-plit-s-uchastka.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

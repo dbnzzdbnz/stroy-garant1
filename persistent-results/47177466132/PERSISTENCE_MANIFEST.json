@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47177466132",
+  "run_attempt": 1,
+  "source_commit": "cb878b8984d43afe14edfa45f51e9c00eae5a181",
+  "results_branch": "sandbox-results/run-47177466132-attempt-1",
+  "published_at_utc": "2026-12-03T18:46:16.934756+00:00",
+  "persisted_file_count": 19,
+  "persisted_bytes": 234950,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "04fbb75b65125b4a98aacff87ceb70284b17c1f80a93230e890b30b5f9e65332"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2546,
+      "sha256": "03c1698f464ab078844e8b804306930a3559dc7ecccbb707f6b92fe49e98ef0c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1778,
+      "sha256": "ebf8c691f765e058d51b0948afb8e84d0fd32ce87c795ac2019322899c98fc4a"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-otmostki.json",
+      "size_bytes": 14987,
+      "sha256": "55ecaedb2e6038ae20e0f9c478a90bf036487d1fa9fe4564f17922d323088f94"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-otmostki.md",
+      "size_bytes": 14690,
+      "sha256": "983ca3be753bfcbfba71aeb36c590829be94b15fb37291e27aa817c5afe36f21"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-styazhki.json",
+      "size_bytes": 14886,
+      "sha256": "3b613908c8669d7ee530e058b5ad93b955cc90457e00641d4f063bda844ca324"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-styazhki.md",
+      "size_bytes": 14614,
+      "sha256": "633cb7198d75e800a0746e8f2158a9f45dc9533543f22fc6f9731b0661a9b44b"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-trotuarnoy-plitki.json",
+      "size_bytes": 14651,
+      "sha256": "b99170529116f65ed0238629a368bb91e26781e208436fa08c5a3c4d3b269ea0"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/demontazh-trotuarnoy-plitki.md",
+      "size_bytes": 14345,
+      "sha256": "59ff8276cf74c2e58a8e0bcb32fdd192f642c04170f9225b9c41fa0568580141"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/razbor-pechi-v-dome.json",
+      "size_bytes": 15604,
+      "sha256": "cd625f5d7ad356c56f1d576fda00f413a3a78f2d9361987774de3fc8603632a3"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/razbor-pechi-v-dome.md",
+      "size_bytes": 15306,
+      "sha256": "26e0fc87d9d2f075e29f1656ce8e5b85b79d070a8d0aea91928ef1a8efbfae0d"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/remaining-demolition-content-drafts-report.json",
+      "size_bytes": 2034,
+      "sha256": "8e73c318c63f6c38b48ea406a0b2eff3249e6f6b5a122d9df42de13d1a80d836"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/remaining-demolition-content-drafts-summary.md",
+      "size_bytes": 777,
+      "sha256": "e895eb0dd847695d211aa2f79c4d7e68690b8da6dde3d516c1aa0b14bbce6ac2"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/vyvoz-betonnykh-plit-s-uchastka.json",
+      "size_bytes": 14836,
+      "sha256": "3cc246801c15e3aa08558eda2cf007c115fbbd2155125dd1dcba08770fe7ade5"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/artifacts/vyvoz-betonnykh-plit-s-uchastka.md",
+      "size_bytes": 14551,
+      "sha256": "25ee649bacfc14e3ad99aa632377c8e3dbbe76d1c0d3eeca08b0641df910195a"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/result.json",
+      "size_bytes": 1999,
+      "sha256": "5b643dbde4302d9fd91c3f988a98314613621a22a58b7c14c6039e0d65e0ae5c"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/stdout.log",
+      "size_bytes": 2036,
+      "sha256": "fcab9da712fc6641cea8aecabd7b69fd968d58659450d0988f43f4706b8bd6d2"
+    },
+    {
+      "path": "tasks/remaining-demolition-content-drafts/workspace/_cloud_task.py",
+      "size_bytes": 74803,
+      "sha256": "f6a97a7260390a3b22716efe5e96e77a53a0056912b66ec0d2e676628622d455"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47177466132"
+}
