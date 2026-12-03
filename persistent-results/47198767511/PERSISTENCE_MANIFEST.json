@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47198767511",
+  "run_attempt": 1,
+  "source_commit": "2716bdef5bf923de3b3000e761410973cff48de5",
+  "results_branch": "sandbox-results/run-47198767511-attempt-1",
+  "published_at_utc": "2026-12-03T20:46:37.818284+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10720044,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 498,
+      "sha256": "62303ce7a3181c791196e7520dbfdf7d7c36f298a67a893ca6772767e6343a2d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2159,
+      "sha256": "77a0df6b0cdc55d6055f2a2c6ee9ef1c792fea37dddc4db65f3d409f80ef9c6c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1431,
+      "sha256": "5012ce6bbaace32e57ee07338cdfe33c8f881489a9090b7a594525e3e70c9295"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-breaker.webp",
+      "size_bytes": 79236,
+      "sha256": "223b5747e90dbe52cde5410585072147af43e6c0c26cf8f4fde2733cd9a67ef2"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-cleared-site.webp",
+      "size_bytes": 81760,
+      "sha256": "c07a7a07a2d7f05e6ad8f0537d9d6f80d18baa5b545641e10311f703d929d475"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-contact-sheet.png",
+      "size_bytes": 2186996,
+      "sha256": "f7c35d36e30c0eaaffd42f49be20bee690538053e3c4ed581b8d3c1d71835869"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-deployment-report.json",
+      "size_bytes": 11761,
+      "sha256": "992c273ef416cee9829d1a03ff748a9b58e97e2865910d7e71cfa75ae8e11abe"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-desktop.png",
+      "size_bytes": 3810316,
+      "sha256": "af3423aad395bf789902a67eb7b350564c8d2ebb353978e22071733d1de99019"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-mobile.png",
+      "size_bytes": 2100899,
+      "sha256": "8f0e96463a15931aec839ed5d693e39fbd988ee3becf922822bd3012cc50381a"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-overview.webp",
+      "size_bytes": 83608,
+      "sha256": "b7d2017fd3125cb65bcee3b3cd9137080eaacdd259ead52ea4228495ce7d5dae"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/demontazh-otmostki-rebar.webp",
+      "size_bytes": 105800,
+      "sha256": "2c60bc9080eb214035401f1f9899ff812cf5b751692d60557d056a9f086c1a52"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/artifacts/site-page-router-demontazh-otmostki-candidate.php",
+      "size_bytes": 2214259,
+      "sha256": "8b95192d2d5f0e0bc43b2665a1433a6cc6df8a5b87a4ee0d9a1ab146babb7cbe"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/result.json",
+      "size_bytes": 1622,
+      "sha256": "ede3711b8a8049833620d0789bc28a3525131b692960803250e0cf0fd88eb7f6"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/stdout.log",
+      "size_bytes": 493,
+      "sha256": "51f64ebef75cac9e36d27690cf3f86b3959d55cd534382e30ebc7822f44c4478"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/workspace/_cloud_task.py",
+      "size_bytes": 24829,
+      "sha256": "db2eaaa395b2ee327fc61123af7956b06aa6b824491c0ee77129b3f32d18c4a3"
+    },
+    {
+      "path": "tasks/demontazh-otmostki-publish/workspace/page.json",
+      "size_bytes": 14377,
+      "sha256": "bbf19e846a5b0d1dfa2bf863b5bc5efd01b67dc85c88d61dbf98fc0fadda13a1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47198767511"
+}
