@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:18:56.863269+00:00",
+  "finished_at_utc": "2026-12-03T20:21:38.389882+00:00",
+  "total_duration_seconds": 161.528,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "razbor-sgorevshikh-domov-publish",
+      "name": "Generate fire-damage-specific imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 161.518,
+      "started_at_utc": "2026-12-03T20:18:56.870096+00:00",
+      "finished_at_utc": "2026-12-03T20:21:38.387863+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\razbor-sgorevshikh-domov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/razbor-sgorevshikh-domov-publish/workspace",
+      "stdout": "tasks/razbor-sgorevshikh-domov-publish/stdout.log",
+      "stderr": "tasks/razbor-sgorevshikh-domov-publish/stderr.log",
+      "artifacts": [
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-breaker.webp",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-cleared-site.webp",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-contact-sheet.png",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-deployment-report.json",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-desktop.png",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-mobile.png",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-overview.webp",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-rebar.webp",
+        "tasks/razbor-sgorevshikh-domov-publish/artifacts/site-page-router-razbor-sgorevshikh-domov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

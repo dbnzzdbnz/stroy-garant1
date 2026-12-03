@@ -1,0 +1,326 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "6daa40363e767b84c2417c396947f99537832fcd867976071881bdc917056d49"
+  },
+  "images": [
+    {
+      "filename": "razbor-sgorevshikh-domov-overview.webp",
+      "path": "assets/razbor-sgorevshikh-domov-overview.webp",
+      "alt": "Общий вид повреждённого пожаром дома до начала разборки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82342,
+      "sha256": "5ac66af88c0f970272937daab372470bd86340f0a30b5d8cb697933afe960ab0"
+    },
+    {
+      "filename": "razbor-sgorevshikh-domov-breaker.webp",
+      "path": "assets/razbor-sgorevshikh-domov-breaker.webp",
+      "alt": "Контролируемый демонтаж повреждённых конструкций после оценки их устойчивости",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 83738,
+      "sha256": "c2f3ed61ea8d15fada43326d18b980f8daf95a39f6d2ca94bbe03a6cb1a1ca81"
+    },
+    {
+      "filename": "razbor-sgorevshikh-domov-rebar.webp",
+      "path": "assets/razbor-sgorevshikh-domov-rebar.webp",
+      "alt": "Обугленные деревянные элементы, кладка и остатки материалов после пожара",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 104104,
+      "sha256": "bde68194df149649b804d9ffa7a5c527c4aa737058c74ef4aeab0ca76b6e76fc"
+    },
+    {
+      "filename": "razbor-sgorevshikh-domov-cleared-site.webp",
+      "path": "assets/razbor-sgorevshikh-domov-cleared-site.webp",
+      "alt": "Расчищенная площадка после разбора повреждённого пожаром дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 91972,
+      "sha256": "bb15be5dfc7dfce9a4c472f1045f659bf3180e97abbe99f3eb66093c91151660"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_232109.25d4b0cb.php.bak",
+  "router_before_sha256": "14fc37922033b9b0d93e741b3b8700cbe4f77edb8ab678ef458000d24d9f5970",
+  "router_after_sha256": "72c399da7cc8b4dc288a390760c64077f542cd49f20cb70541d5de8be10fcae2",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Разбор сгоревшего дома — демонтаж повреждённых конструкций | Строй Гарант",
+      "description": "Разбор сгоревших домов: оценка устойчивости повреждённых конструкций, проверка коммуникаций, выбор последовательности демонтажа, сортировка и вывоз остатков.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "h1": [
+        "Разбор сгоревших домов"
+      ],
+      "h2": [
+        "Чем разбор после пожара отличается от обычного сноса",
+        "Первичная оценка повреждённого здания",
+        "Ограничение доступа и безопасность площадки",
+        "Проверка инженерных сетей",
+        "Выбор способа разборки",
+        "Деревянные конструкции после пожара",
+        "Кирпич, бетон и металлические элементы",
+        "Зола, утеплитель и неизвестные остатки",
+        "Сортировка и вывоз остатков",
+        "Соседние строения и сохранение участка",
+        "Фундамент и остаточные подземные конструкции",
+        "Какие сведения нужны для оценки объёма работ",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1188,
+      "gallery": [
+        {
+          "src": "/assets/razbor-sgorevshikh-domov-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид повреждённого пожаром дома до начала разборки"
+        },
+        {
+          "src": "/assets/razbor-sgorevshikh-domov-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемый демонтаж повреждённых конструкций после оценки их устойчивости"
+        },
+        {
+          "src": "/assets/razbor-sgorevshikh-domov-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Обугленные деревянные элементы, кладка и остатки материалов после пожара"
+        },
+        {
+          "src": "/assets/razbor-sgorevshikh-domov-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после разбора повреждённого пожаром дома"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-sgorevshikh-domov-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-sgorevshikh-domov-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-sgorevshikh-domov-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-sgorevshikh-domov-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Разбор сгоревших домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "label": "Снос дачных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "label": "Разбор деревянных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "label": "Демонтаж бани"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "label": "Демонтаж веранды"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "label": "Снос сараев"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\razbor-sgorevshikh-domov-publish\\artifacts\\site-page-router-razbor-sgorevshikh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/razbor-sgorevshikh-domov-overview.webp",
+      "state": "missing",
+      "sha256": "5ac66af88c0f970272937daab372470bd86340f0a30b5d8cb697933afe960ab0",
+      "write_result": {
+        "written": true,
+        "bytes": 82342,
+        "sha256": "5ac66af88c0f970272937daab372470bd86340f0a30b5d8cb697933afe960ab0",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-sgorevshikh-domov-breaker.webp",
+      "state": "missing",
+      "sha256": "c2f3ed61ea8d15fada43326d18b980f8daf95a39f6d2ca94bbe03a6cb1a1ca81",
+      "write_result": {
+        "written": true,
+        "bytes": 83738,
+        "sha256": "c2f3ed61ea8d15fada43326d18b980f8daf95a39f6d2ca94bbe03a6cb1a1ca81",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-sgorevshikh-domov-rebar.webp",
+      "state": "missing",
+      "sha256": "bde68194df149649b804d9ffa7a5c527c4aa737058c74ef4aeab0ca76b6e76fc",
+      "write_result": {
+        "written": true,
+        "bytes": 104104,
+        "sha256": "bde68194df149649b804d9ffa7a5c527c4aa737058c74ef4aeab0ca76b6e76fc",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-sgorevshikh-domov-cleared-site.webp",
+      "state": "missing",
+      "sha256": "bb15be5dfc7dfce9a4c472f1045f659bf3180e97abbe99f3eb66093c91151660",
+      "write_result": {
+        "written": true,
+        "bytes": 91972,
+        "sha256": "bb15be5dfc7dfce9a4c472f1045f659bf3180e97abbe99f3eb66093c91151660",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2098386,
+    "sha256": "72c399da7cc8b4dc288a390760c64077f542cd49f20cb70541d5de8be10fcae2",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/razbor-sgorevshikh-domov-overview.webp",
+    "assets/razbor-sgorevshikh-domov-breaker.webp",
+    "assets/razbor-sgorevshikh-domov-rebar.webp",
+    "assets/razbor-sgorevshikh-domov-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

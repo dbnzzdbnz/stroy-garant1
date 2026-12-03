@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47194538957",
+  "run_attempt": 1,
+  "source_commit": "9015ee3c9dec3360486f01eebc9acc1c6333d17a",
+  "results_branch": "sandbox-results/run-47194538957-attempt-1",
+  "published_at_utc": "2026-12-03T20:21:39.802313+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10943874,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "1f3b8e5030f065a9d67967144056bfe57249145343ff5db1aa2675dcb4d62209"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2299,
+      "sha256": "3056d12fe19c9e5635ccaed478d64adbed1d7045927669e5e6520e99aa0bbedf"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1565,
+      "sha256": "82667a70888221ae521175dcb6d346e81118bb90b3686c0945a0bea10e650803"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-breaker.webp",
+      "size_bytes": 83738,
+      "sha256": "c2f3ed61ea8d15fada43326d18b980f8daf95a39f6d2ca94bbe03a6cb1a1ca81"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-cleared-site.webp",
+      "size_bytes": 91972,
+      "sha256": "bb15be5dfc7dfce9a4c472f1045f659bf3180e97abbe99f3eb66093c91151660"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-contact-sheet.png",
+      "size_bytes": 2187758,
+      "sha256": "6daa40363e767b84c2417c396947f99537832fcd867976071881bdc917056d49"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-deployment-report.json",
+      "size_bytes": 12904,
+      "sha256": "169cdb05144533e8d0d8a6a2252f2e3d713ace1ad971c33dccc06885027b73b9"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-desktop.png",
+      "size_bytes": 4042824,
+      "sha256": "a0675824cd286d5f6af36cdd26ca0875f54951afb702f4f18212c4bce0dd7b90"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-mobile.png",
+      "size_bytes": 2190351,
+      "sha256": "163fee97ffdc21a38c0d4d49bc092496e7b8f8e4a122b55922f661bdf86b323e"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-overview.webp",
+      "size_bytes": 82342,
+      "sha256": "5ac66af88c0f970272937daab372470bd86340f0a30b5d8cb697933afe960ab0"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/razbor-sgorevshikh-domov-rebar.webp",
+      "size_bytes": 104104,
+      "sha256": "bde68194df149649b804d9ffa7a5c527c4aa737058c74ef4aeab0ca76b6e76fc"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/artifacts/site-page-router-razbor-sgorevshikh-domov-candidate.php",
+      "size_bytes": 2098386,
+      "sha256": "72c399da7cc8b4dc288a390760c64077f542cd49f20cb70541d5de8be10fcae2"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/result.json",
+      "size_bytes": 1762,
+      "sha256": "9a01e20954ff2467f0fe5e1ffb909272b7424d5eaa689b633dcdc933c29d891d"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/stdout.log",
+      "size_bytes": 499,
+      "sha256": "7fbdf7744082e4e7f0445a03a8a91f87d53e2f87259b520e8e69e5be6aa9b2fd"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/workspace/_cloud_task.py",
+      "size_bytes": 25055,
+      "sha256": "70cdafa2229d4c7b5e9815376aa68d4efaf64516cb5b001b54912cdf49d0feea"
+    },
+    {
+      "path": "tasks/razbor-sgorevshikh-domov-publish/workspace/page.json",
+      "size_bytes": 17802,
+      "sha256": "31c20cffe64b8a594664d4e30be2665e8b9322899bbdf88d3feb6a45ae242efa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47194538957"
+}

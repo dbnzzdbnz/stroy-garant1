@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "9015ee3c9dec3360486f01eebc9acc1c6333d17a",
+  "run_id": "47194538957",
+  "manifests": [
+    {
+      "path": "inbox/razbor-sgorevshikh-domov-publish-20261203-19.json",
+      "name": "Publish the prepared fire-damaged house dismantling page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
