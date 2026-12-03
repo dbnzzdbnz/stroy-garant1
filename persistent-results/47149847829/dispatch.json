@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "49f98b0aaaff4dadd19642d3aec9dd590b5851d3",
+  "run_id": "47149847829",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-crazyrouter-crop-padded-base64-20261203.json",
+      "name": "Crop Crazyrouter sheet after padding Base64 transport",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
