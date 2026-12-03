@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "fa7523378c70c0bdcccf4b1fa4376c0470e2322d",
+  "run_id": "47138276186",
+  "manifests": [
+    {
+      "path": "inbox/site-preflight-inventory-20261203.json",
+      "name": "Read-only site preflight and page source inventory",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

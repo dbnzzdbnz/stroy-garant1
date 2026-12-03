@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T15:25:22.096412+00:00",
+  "finished_at_utc": "2026-12-03T15:25:32.578049+00:00",
+  "total_duration_seconds": 10.482,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-preflight-inventory-20261203",
+      "name": "Read-only preflight and content inventory",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 10.473,
+      "started_at_utc": "2026-12-03T15:25:22.104213+00:00",
+      "finished_at_utc": "2026-12-03T15:25:32.578049+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-preflight-inventory-20261203\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-preflight-inventory-20261203/workspace",
+      "stdout": "tasks/site-preflight-inventory-20261203/stdout.log",
+      "stderr": "tasks/site-preflight-inventory-20261203/stderr.log",
+      "artifacts": [
+        "tasks/site-preflight-inventory-20261203/artifacts/site-inventory.json",
+        "tasks/site-preflight-inventory-20261203/artifacts/site-preflight.json",
+        "tasks/site-preflight-inventory-20261203/artifacts/site-target-files.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
