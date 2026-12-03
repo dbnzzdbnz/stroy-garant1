@@ -1,0 +1,317 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "79d56f12a7c8f76d32e3f1de342885fb7851e904fe2a19d1e05aebc963e5e662"
+  },
+  "images": [
+    {
+      "filename": "snos-saraev-overview.webp",
+      "path": "assets/snos-saraev-overview.webp",
+      "alt": "Общий вид старого сарая на участке до начала демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 90802,
+      "sha256": "e259e8734ca1ef4511c7b24dbca74e224b6b9771c3906f23471cb74e10a011c9"
+    },
+    {
+      "filename": "snos-saraev-breaker.webp",
+      "path": "assets/snos-saraev-breaker.webp",
+      "alt": "Контролируемая разборка деревянной или металлической хозяйственной постройки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87372,
+      "sha256": "a0dde598f3b38b24bb0130a1c2fe372f691a4964e3301c6677d1817ad6ec127d"
+    },
+    {
+      "filename": "snos-saraev-rebar.webp",
+      "path": "assets/snos-saraev-rebar.webp",
+      "alt": "Детали каркаса, крепежа и материалов стен сарая при разборке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 62352,
+      "sha256": "c03fa3f324c64c0f7a4ed6012733d4e01b0ee9edae176cd314eb41dd517f71a3"
+    },
+    {
+      "filename": "snos-saraev-cleared-site.webp",
+      "path": "assets/snos-saraev-cleared-site.webp",
+      "alt": "Расчищенная площадка после сноса сарая и сортировки материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 114080,
+      "sha256": "fe5332df67d6a00fb17e571fa18e8c255d0cf4da3369a14c48e4afae41d6711b"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_232608.51044db1.php.bak",
+  "router_before_sha256": "72c399da7cc8b4dc288a390760c64077f542cd49f20cb70541d5de8be10fcae2",
+  "router_after_sha256": "f10c81f13b8bc197794e8dccfaf9022ffd9eeb00d304b83e915e5a812d208e86",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Снос сарая — демонтаж хозяйственной постройки и вывоз | Строй Гарант",
+      "description": "Снос старого сарая на участке: оценка деревянной, металлической или блочной конструкции, разборка кровли и стен, сортировка и вывоз строительных остатков.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "h1": [
+        "Снос сараев"
+      ],
+      "h2": [
+        "Какие хозяйственные постройки демонтируют",
+        "Осмотр сарая и прилегающей территории",
+        "Освобождение помещения и подготовка",
+        "Демонтаж деревянного сарая",
+        "Демонтаж металлического хозблока",
+        "Кирпичные и блочные сараи",
+        "Кровля, пол и фундамент",
+        "Электричество и другие коммуникации",
+        "Сортировка материалов и вывоз",
+        "Работа в стеснённых условиях",
+        "Расчистка площадки после сноса",
+        "Что сообщить для оценки сарая",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1071,
+      "gallery": [
+        {
+          "src": "/assets/snos-saraev-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид старого сарая на участке до начала демонтажа"
+        },
+        {
+          "src": "/assets/snos-saraev-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемая разборка деревянной или металлической хозяйственной постройки"
+        },
+        {
+          "src": "/assets/snos-saraev-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Детали каркаса, крепежа и материалов стен сарая при разборке"
+        },
+        {
+          "src": "/assets/snos-saraev-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после сноса сарая и сортировки материалов"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-saraev-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-saraev-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-saraev-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-saraev-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Снос сараев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "label": "Демонтаж бани"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "label": "Демонтаж веранды"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "label": "Снос дачных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "label": "Разбор деревянных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-saraev-publish\\artifacts\\site-page-router-snos-saraev-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/snos-saraev-overview.webp",
+      "state": "missing",
+      "sha256": "e259e8734ca1ef4511c7b24dbca74e224b6b9771c3906f23471cb74e10a011c9",
+      "write_result": {
+        "written": true,
+        "bytes": 90802,
+        "sha256": "e259e8734ca1ef4511c7b24dbca74e224b6b9771c3906f23471cb74e10a011c9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-saraev-breaker.webp",
+      "state": "missing",
+      "sha256": "a0dde598f3b38b24bb0130a1c2fe372f691a4964e3301c6677d1817ad6ec127d",
+      "write_result": {
+        "written": true,
+        "bytes": 87372,
+        "sha256": "a0dde598f3b38b24bb0130a1c2fe372f691a4964e3301c6677d1817ad6ec127d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-saraev-rebar.webp",
+      "state": "missing",
+      "sha256": "c03fa3f324c64c0f7a4ed6012733d4e01b0ee9edae176cd314eb41dd517f71a3",
+      "write_result": {
+        "written": true,
+        "bytes": 62352,
+        "sha256": "c03fa3f324c64c0f7a4ed6012733d4e01b0ee9edae176cd314eb41dd517f71a3",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-saraev-cleared-site.webp",
+      "state": "missing",
+      "sha256": "fe5332df67d6a00fb17e571fa18e8c255d0cf4da3369a14c48e4afae41d6711b",
+      "write_result": {
+        "written": true,
+        "bytes": 114080,
+        "sha256": "fe5332df67d6a00fb17e571fa18e8c255d0cf4da3369a14c48e4afae41d6711b",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2118440,
+    "sha256": "f10c81f13b8bc197794e8dccfaf9022ffd9eeb00d304b83e915e5a812d208e86",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/snos-saraev-overview.webp",
+    "assets/snos-saraev-breaker.webp",
+    "assets/snos-saraev-rebar.webp",
+    "assets/snos-saraev-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

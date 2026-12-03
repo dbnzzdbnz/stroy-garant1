@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47195485068",
+  "run_attempt": 1,
+  "source_commit": "c8d41c813aa4bdffea19cde2776d57830e16f554",
+  "results_branch": "sandbox-results/run-47195485068-attempt-1",
+  "published_at_utc": "2026-12-03T20:26:24.776315+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10627838,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 485,
+      "sha256": "d27012b1134d91cd410bede5d8b88f78ab81b41f8d69d9ad2251dfd3a9ddfe16"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1993,
+      "sha256": "23745fb274185078d264613504c47a51d38955db9c06f9123657d0f4ebccd13c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1272,
+      "sha256": "b36bb7a20f8faa40c29bec6c904ed97270c46a63775a39ae497ec6a718c1eecf"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/site-page-router-snos-saraev-candidate.php",
+      "size_bytes": 2118440,
+      "sha256": "f10c81f13b8bc197794e8dccfaf9022ffd9eeb00d304b83e915e5a812d208e86"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-breaker.webp",
+      "size_bytes": 87372,
+      "sha256": "a0dde598f3b38b24bb0130a1c2fe372f691a4964e3301c6677d1817ad6ec127d"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-cleared-site.webp",
+      "size_bytes": 114080,
+      "sha256": "fe5332df67d6a00fb17e571fa18e8c255d0cf4da3369a14c48e4afae41d6711b"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-contact-sheet.png",
+      "size_bytes": 2101416,
+      "sha256": "79d56f12a7c8f76d32e3f1de342885fb7851e904fe2a19d1e05aebc963e5e662"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-deployment-report.json",
+      "size_bytes": 11947,
+      "sha256": "51b1b059a8364c277468161ec1ad69b8545f6230b8d3f8f4210daa2bb6d2e7c8"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-desktop.png",
+      "size_bytes": 3864882,
+      "sha256": "de2ed17935ff5bf176b4a53a33bf96d4a993bf85600b570b066e4952a97bdbef"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-mobile.png",
+      "size_bytes": 2130813,
+      "sha256": "d9aec91cc3c139bbc87a60cd2c3be2e401430e0b3f0924b8b0885ac7a7927a3b"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-overview.webp",
+      "size_bytes": 90802,
+      "sha256": "e259e8734ca1ef4511c7b24dbca74e224b6b9771c3906f23471cb74e10a011c9"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/artifacts/snos-saraev-rebar.webp",
+      "size_bytes": 62352,
+      "sha256": "c03fa3f324c64c0f7a4ed6012733d4e01b0ee9edae176cd314eb41dd517f71a3"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/result.json",
+      "size_bytes": 1456,
+      "sha256": "3f2f58202281639cb04b35f57c18ca7c3b2f84f7f4a04fda79386ee04053a5bc"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/stdout.log",
+      "size_bytes": 486,
+      "sha256": "dc3610cecd2fc08eddfbbb9968ca56dff136865717bbca18ac3e245632bc6b21"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/workspace/_cloud_task.py",
+      "size_bytes": 24896,
+      "sha256": "05a84c529afa5739195bcc861ea1d14b6150914c6a81fe98f3dba68252be7228"
+    },
+    {
+      "path": "tasks/snos-saraev-publish/workspace/page.json",
+      "size_bytes": 15146,
+      "sha256": "5b2fe7e1bdf618e6995683bf2eb147d0b2b419054e4b40412ddc2109af7317b2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47195485068"
+}

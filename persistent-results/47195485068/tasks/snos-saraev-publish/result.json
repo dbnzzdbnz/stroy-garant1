@@ -1,0 +1,32 @@
+{
+  "id": "snos-saraev-publish",
+  "name": "Generate shed-specific imagery, publish page and run full Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 128.892,
+  "started_at_utc": "2026-12-03T20:24:14.470137+00:00",
+  "finished_at_utc": "2026-12-03T20:26:23.363250+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-saraev-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snos-saraev-publish/workspace",
+  "stdout": "tasks/snos-saraev-publish/stdout.log",
+  "stderr": "tasks/snos-saraev-publish/stderr.log",
+  "artifacts": [
+    "tasks/snos-saraev-publish/artifacts/site-page-router-snos-saraev-candidate.php",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-breaker.webp",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-cleared-site.webp",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-contact-sheet.png",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-deployment-report.json",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-desktop.png",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-mobile.png",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-overview.webp",
+    "tasks/snos-saraev-publish/artifacts/snos-saraev-rebar.webp"
+  ],
+  "error": null
+}
