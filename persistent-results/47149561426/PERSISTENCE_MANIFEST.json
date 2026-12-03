@@ -1,0 +1,35 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47149561426",
+  "run_attempt": 1,
+  "source_commit": "cd8851f7c0c14bf808efe0b7de18b987fd53dd16",
+  "results_branch": "sandbox-results/run-47149561426-attempt-1",
+  "published_at_utc": "2026-12-03T16:21:48.559388+00:00",
+  "persisted_file_count": 3,
+  "persisted_bytes": 2182,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "5a30cd316d457ccae55b91e1156e42e0924f267e5f3fd784bd0ac26c527bb7ac"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 942,
+      "sha256": "314ea34f8c4314a4676cf69a187d890d277a30a00be9a5b8d0822a8786bc3f07"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 713,
+      "sha256": "e2a14e43b08f4ed394e7e33814495cb8b4b2273e006466bd1c6a6572bc4505f4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47149561426"
+}

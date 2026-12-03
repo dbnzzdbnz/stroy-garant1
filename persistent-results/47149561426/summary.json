@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T16:21:47.031807+00:00",
+  "finished_at_utc": "2026-12-03T16:21:47.039879+00:00",
+  "total_duration_seconds": 0.009,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 0,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-crazyrouter-crop-from-input",
+      "name": "Convert generated contact sheet to PNG and crop four verified assets",
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 0,
+      "started_at_utc": null,
+      "finished_at_utc": "2026-12-03T16:21:47.039879+00:00",
+      "command": [],
+      "workspace": "",
+      "stdout": "",
+      "stderr": "",
+      "artifacts": [],
+      "error": "ValueError: Invalid base64 input file: 'input/contact-sheet.bin'"
+    }
+  ]
+}

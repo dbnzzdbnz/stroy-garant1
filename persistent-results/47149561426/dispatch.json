@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "cd8851f7c0c14bf808efe0b7de18b987fd53dd16",
+  "run_id": "47149561426",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-crazyrouter-crop-from-input-20261203.json",
+      "name": "Crop existing Crazyrouter contact sheet received as binary input",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
