@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8a721593255f5cd218b074002922822657ed380a",
+  "run_id": "47206372923",
+  "manifests": [
+    {
+      "path": "inbox/final-sitewide-audit-after-24-pages-20261204-35.json",
+      "name": "Final read-only sitewide audit after publishing all 24 target pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 360,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

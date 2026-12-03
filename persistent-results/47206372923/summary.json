@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T21:25:34.328578+00:00",
+  "finished_at_utc": "2026-12-03T21:26:07.776392+00:00",
+  "total_duration_seconds": 33.448,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "final-sitewide-pages-audit",
+      "name": "Audit all checklist and sitemap URLs, identify remaining placeholders and HTTP errors",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 33.435,
+      "started_at_utc": "2026-12-03T21:25:34.339974+00:00",
+      "finished_at_utc": "2026-12-03T21:26:07.776392+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\final-sitewide-pages-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/final-sitewide-pages-audit/workspace",
+      "stdout": "tasks/final-sitewide-pages-audit/stdout.log",
+      "stderr": "tasks/final-sitewide-pages-audit/stderr.log",
+      "artifacts": [
+        "tasks/final-sitewide-pages-audit/artifacts/sitewide-pages-audit-corrected-summary.md",
+        "tasks/final-sitewide-pages-audit/artifacts/sitewide-pages-audit-corrected.csv",
+        "tasks/final-sitewide-pages-audit/artifacts/sitewide-pages-audit-corrected.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
