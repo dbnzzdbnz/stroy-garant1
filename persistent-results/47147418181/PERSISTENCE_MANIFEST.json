@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47147418181",
+  "run_attempt": 1,
+  "source_commit": "9526255722927d352d566e0757c90e0f6500fb3d",
+  "results_branch": "sandbox-results/run-47147418181-attempt-1",
+  "published_at_utc": "2026-12-03T16:11:55.116571+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 4253,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 476,
+      "sha256": "eb15e5e76bd8d8c085256809db5e8ce72fb0d7e64acad832e8742e7a7a946cf0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1316,
+      "sha256": "9492e6c3d8ff6052f50be9c784f4387c467d5d2e4c88f2739c9d315996202cbe"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 688,
+      "sha256": "5425cd36b69708f74b3fc9b3715ee1524a3345db9b4d3c2e38a1dba2409f1aff"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/artifacts/setup-e2e.json",
+      "size_bytes": 140,
+      "sha256": "235b850a6b1d4b1df276e4a248ea17da25a94ae5de217bf16bf72e4784591ed4"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/result.json",
+      "size_bytes": 813,
+      "sha256": "d44a8bc3391d10b6c1c28c064812541b8198747ff16742382b58ccc75daf96f3"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/stdout.log",
+      "size_bytes": 24,
+      "sha256": "86968ab8d0cf262efb385f10f5ddad183a317338530439584b4022633dd0f86b"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/workspace/_cloud_task.py",
+      "size_bytes": 796,
+      "sha256": "12d8a21283a991e8c5e516599ae2f8eb0d10a846b4be4c0b9f68551dda86dcde"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47147418181"
+}
