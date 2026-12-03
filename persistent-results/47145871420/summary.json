@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T16:03:12.680418+00:00",
+  "finished_at_utc": "2026-12-03T16:03:17.703803+00:00",
+  "total_duration_seconds": 5.023,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "rendered-page-audit",
+      "name": "Inspect published metadata and content on representative pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 5.003,
+      "started_at_utc": "2026-12-03T16:03:12.700257+00:00",
+      "finished_at_utc": "2026-12-03T16:03:17.703803+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rendered-page-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/rendered-page-audit/workspace",
+      "stdout": "tasks/rendered-page-audit/stdout.log",
+      "stderr": "tasks/rendered-page-audit/stderr.log",
+      "artifacts": [
+        "tasks/rendered-page-audit/artifacts/rendered-page-state.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
