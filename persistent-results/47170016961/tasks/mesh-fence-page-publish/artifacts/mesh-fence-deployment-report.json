@@ -1,0 +1,305 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "729d2557fe6c9d9eb0d93599315b02e5f1c42adf364a8de8966d945f82587dc9"
+  },
+  "images": [
+    {
+      "filename": "mesh-fence-overview.webp",
+      "path": "assets/mesh-fence-overview.webp",
+      "alt": "Натяжной забор из металлической сетки-рабицы на участке перед демонтажом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 67280,
+      "sha256": "8c31011681a05c0568322e0725ce0fc2967e3e9d563c13ada5e11ed58fe44db4"
+    },
+    {
+      "filename": "mesh-fence-tension-removal.webp",
+      "path": "assets/mesh-fence-tension-removal.webp",
+      "alt": "Снятие креплений и протяжек натяжной сетки-рабицы с опорного столба",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 45368,
+      "sha256": "192fc33c56bbe388c84afde498c43d7330397794b8cf653af752b76a21d4c60d"
+    },
+    {
+      "filename": "mesh-fence-section-removal.webp",
+      "path": "assets/mesh-fence-section-removal.webp",
+      "alt": "Демонтаж отдельной секции сетчатого забора в металлической раме",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 102136,
+      "sha256": "4af7ed8cf4afa124ffc4a98842c7a1d2e069a84d2f1b4fab39af219a4cef3fe6"
+    },
+    {
+      "filename": "mesh-fence-sorted-materials.webp",
+      "path": "assets/mesh-fence-sorted-materials.webp",
+      "alt": "Снятая сетка-рабица, металлические стойки и крепёж, отсортированные на площадке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97972,
+      "sha256": "4088b6cc77cf97f5d7bca01febb9014d9232704ac50cb5050b7975ceac59bef2"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_210824.a2803cb5.php.bak",
+  "router_before_sha256": "8b2b0e8c5f74210f44b60010a8e71b1a83d8dc22dba5df1e4461dc12a7ee8c10",
+  "router_after_sha256": "af39e4fb536aab0a18c24249b46930c57bb62caa5a6e28b017a33f1a5b6b74ea",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж забора из сетки-рабицы — разборка ограждения | Строй Гарант",
+      "description": "Демонтаж забора из сетки-рабицы: снятие натяжного полотна или секций, разборка креплений, извлечение опор и удаление оснований по согласованному объёму.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+      "h1": [
+        "Демонтаж забора из сетки-рабицы"
+      ],
+      "h2": [
+        "Когда демонтируют забор из сетки-рабицы",
+        "Натяжное и секционное ограждение: в чём разница",
+        "Что может входить в демонтаж",
+        "Как снимают натяжное полотно",
+        "Как разбирают секции в металлической раме",
+        "Извлечение стоек и демонтаж оснований",
+        "Полный или частичный демонтаж",
+        "Сортировка сетки и вывоз материалов",
+        "От чего зависит стоимость демонтажа сетчатого забора",
+        "Что подготовить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "gallery": [
+        {
+          "src": "/assets/mesh-fence-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Натяжной забор из металлической сетки-рабицы на участке перед демонтажом"
+        },
+        {
+          "src": "/assets/mesh-fence-tension-removal.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Снятие креплений и протяжек натяжной сетки-рабицы с опорного столба"
+        },
+        {
+          "src": "/assets/mesh-fence-section-removal.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Демонтаж отдельной секции сетчатого забора в металлической раме"
+        },
+        {
+          "src": "/assets/mesh-fence-sorted-materials.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Снятая сетка-рабица, металлические стойки и крепёж, отсортированные на площадке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/mesh-fence-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/mesh-fence-tension-removal.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/mesh-fence-section-removal.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/mesh-fence-sorted-materials.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж забора из сетки рабицы",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "label": "Демонтаж железобетонного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+      "label": "Демонтаж деревянного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+      "label": "Демонтаж кирпичного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+      "label": "Демонтаж металлического штакетника"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\mesh-fence-page-publish\\artifacts\\site-page-router-mesh-fence-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/mesh-fence-overview.webp",
+      "state": "missing",
+      "sha256": "8c31011681a05c0568322e0725ce0fc2967e3e9d563c13ada5e11ed58fe44db4",
+      "write_result": {
+        "written": true,
+        "bytes": 67280,
+        "sha256": "8c31011681a05c0568322e0725ce0fc2967e3e9d563c13ada5e11ed58fe44db4",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/mesh-fence-tension-removal.webp",
+      "state": "missing",
+      "sha256": "192fc33c56bbe388c84afde498c43d7330397794b8cf653af752b76a21d4c60d",
+      "write_result": {
+        "written": true,
+        "bytes": 45368,
+        "sha256": "192fc33c56bbe388c84afde498c43d7330397794b8cf653af752b76a21d4c60d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/mesh-fence-section-removal.webp",
+      "state": "missing",
+      "sha256": "4af7ed8cf4afa124ffc4a98842c7a1d2e069a84d2f1b4fab39af219a4cef3fe6",
+      "write_result": {
+        "written": true,
+        "bytes": 102136,
+        "sha256": "4af7ed8cf4afa124ffc4a98842c7a1d2e069a84d2f1b4fab39af219a4cef3fe6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/mesh-fence-sorted-materials.webp",
+      "state": "missing",
+      "sha256": "4088b6cc77cf97f5d7bca01febb9014d9232704ac50cb5050b7975ceac59bef2",
+      "write_result": {
+        "written": true,
+        "bytes": 97972,
+        "sha256": "4088b6cc77cf97f5d7bca01febb9014d9232704ac50cb5050b7975ceac59bef2",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1863123,
+    "sha256": "af39e4fb536aab0a18c24249b46930c57bb62caa5a6e28b017a33f1a5b6b74ea",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/mesh-fence-overview.webp",
+    "assets/mesh-fence-tension-removal.webp",
+    "assets/mesh-fence-section-removal.webp",
+    "assets/mesh-fence-sorted-materials.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

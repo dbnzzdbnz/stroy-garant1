@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47170016961",
+  "run_attempt": 1,
+  "source_commit": "65e7cee06fd733953c138f6141b6de43dca924f6",
+  "results_branch": "sandbox-results/run-47170016961-attempt-1",
+  "published_at_utc": "2026-12-03T18:08:46.952511+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 9712301,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 503,
+      "sha256": "d4475e592fc242c141b6d309c096bdc1db0989e94cd5072a40d68f5ca860ed85"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2093,
+      "sha256": "7ecd14cab5f4c97c3117a6399266f057ebdea63e5b87318e0329bff77afffecf"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1368,
+      "sha256": "441f66590faf70621564f7d228e46544c3a1a12a8b909929eef2ded67252984c"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-contact-sheet.png",
+      "size_bytes": 2052984,
+      "sha256": "729d2557fe6c9d9eb0d93599315b02e5f1c42adf364a8de8966d945f82587dc9"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-deployment-report.json",
+      "size_bytes": 11969,
+      "sha256": "85cccfd9ff6f289afdd5ccc4c9fc6e7ad7f89b83d9b7e815e994fe27b5b4d4da"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-desktop.png",
+      "size_bytes": 3475721,
+      "sha256": "d64546971b0ebba2559e50e589184e05e65876556204acce2305983adb9ad305"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-mobile.png",
+      "size_bytes": 1943971,
+      "sha256": "4b790879b3035cc9861b0e6e2e9adba471ef4189f9bbc92e734ee1ddabf48e89"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-overview.webp",
+      "size_bytes": 67280,
+      "sha256": "8c31011681a05c0568322e0725ce0fc2967e3e9d563c13ada5e11ed58fe44db4"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-section-removal.webp",
+      "size_bytes": 102136,
+      "sha256": "4af7ed8cf4afa124ffc4a98842c7a1d2e069a84d2f1b4fab39af219a4cef3fe6"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-sorted-materials.webp",
+      "size_bytes": 97972,
+      "sha256": "4088b6cc77cf97f5d7bca01febb9014d9232704ac50cb5050b7975ceac59bef2"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/mesh-fence-tension-removal.webp",
+      "size_bytes": 45368,
+      "sha256": "192fc33c56bbe388c84afde498c43d7330397794b8cf653af752b76a21d4c60d"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/artifacts/site-page-router-mesh-fence-candidate.php",
+      "size_bytes": 1863123,
+      "sha256": "af39e4fb536aab0a18c24249b46930c57bb62caa5a6e28b017a33f1a5b6b74ea"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/result.json",
+      "size_bytes": 1556,
+      "sha256": "c1e3c7da646dd97c8fe9d86cafe62245113b70b803fde44cf29d44c1e8fa3942"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/stdout.log",
+      "size_bytes": 566,
+      "sha256": "b2a1c03abea6585357c56924db2a472e28130d5f9ed0f455a54cc59cc43170e2"
+    },
+    {
+      "path": "tasks/mesh-fence-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 45691,
+      "sha256": "d205225d96a19f86d459aa23ddbd7a047832ebd5c4eeb50ba62b745642c5e21a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47170016961"
+}
