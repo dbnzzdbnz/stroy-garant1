@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "2f1af272b1228ddcd68b8b2226d4321512655232",
+  "run_id": "47129959914",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-research-20261203-01.json",
+      "name": "Read-only research for soft foundation blind-area page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
