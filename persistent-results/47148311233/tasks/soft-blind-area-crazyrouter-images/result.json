@@ -1,0 +1,22 @@
+{
+  "id": "soft-blind-area-crazyrouter-images",
+  "name": "Generate one 2x2 sheet and crop four verified website images",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 0.089,
+  "started_at_utc": "2026-12-03T16:15:23.056194+00:00",
+  "finished_at_utc": "2026-12-03T16:15:23.144523+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-crazyrouter-images\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-crazyrouter-images/workspace",
+  "stdout": "tasks/soft-blind-area-crazyrouter-images/stdout.log",
+  "stderr": "tasks/soft-blind-area-crazyrouter-images/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

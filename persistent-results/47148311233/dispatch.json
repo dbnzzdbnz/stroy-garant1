@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d99b33e41f9d174cd33c265ee4e1149f5f5fdfec",
+  "run_id": "47148311233",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-crazyrouter-images-20261203.json",
+      "name": "Generate four soft blind area photographs through Crazyrouter and save permanent assets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
