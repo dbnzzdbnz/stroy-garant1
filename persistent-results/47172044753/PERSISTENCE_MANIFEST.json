@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47172044753",
+  "run_attempt": 1,
+  "source_commit": "38cf99736fc8bd86f0c6bac27299ef370b3e7083",
+  "results_branch": "sandbox-results/run-47172044753-attempt-1",
+  "published_at_utc": "2026-12-03T18:19:53.427756+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 10598704,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 533,
+      "sha256": "c92ea2418edbffaf9c0975a424eebda82d77442110b3bbd6a29f3285edea5251"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2431,
+      "sha256": "3651576028c2a56b6466d919807529f51ae23461edc998e6fa6e84bc81574ae3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1691,
+      "sha256": "92c7c5feafa5bb04977b60bf9ef529cc7c4e372cd83f3582bdf4c00c167e0049"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-contact-sheet.png",
+      "size_bytes": 2181713,
+      "sha256": "aa0a531768686ec4d8d31531795854b7779a7eff304451ea8479a60982c3eecb"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-deployment-report.json",
+      "size_bytes": 12676,
+      "sha256": "04317717f1919234f5ec893809f9c6cb11948da32658af0c9179cb3b2764a63f"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-desktop.png",
+      "size_bytes": 3937476,
+      "sha256": "c0dce82d0a9127a84cbac7f0dde94c262fb1ab2ae941d3a2e4a14d1c2a907d6e"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-mobile.png",
+      "size_bytes": 2137756,
+      "sha256": "927b7fe5e896a56c88b498a38c336440cf04663ea12ae1126aab3c4ab807ac6c"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-overview.webp",
+      "size_bytes": 77770,
+      "sha256": "14dac874a7802ae10fa44b1c451b406c29c121b8215d259f244fd6312f976632"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-panel-removal.webp",
+      "size_bytes": 81210,
+      "sha256": "895872e37d4d0bd7888041b9132d49c5723d66c302477148f53689b4cc758b90"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-post-foundation.webp",
+      "size_bytes": 105446,
+      "sha256": "d11b021006e4c6b8861c514a33c5a2a51ca002edabc98d327439c61d5252c9e6"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-rubble-sorting.webp",
+      "size_bytes": 103864,
+      "sha256": "00056b9ae7d9b9575f561b04b4e42458b4b52ff022aabe9c8b62daf8c0fb378d"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/artifacts/site-page-router-reinforced-concrete-fence-candidate.php",
+      "size_bytes": 1904282,
+      "sha256": "5c66e61f2f0fec2757554af73137cc785deee63010ce82b293853330e46bbc9f"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/result.json",
+      "size_bytes": 1894,
+      "sha256": "46e9f34940ec3bdaac1cfb2577f62b2cfed0803ca4da44a6eb87907c67c6e803"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/stdout.log",
+      "size_bytes": 564,
+      "sha256": "8b41310e1220c62c5a8834e5eeee32ce5052730cb56f653cf4234ea11f9f2d54"
+    },
+    {
+      "path": "tasks/reinforced-concrete-fence-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 49398,
+      "sha256": "c879add18a6a63d17a34cd22006b90fe80c3ba3278f8ce048572055766ee72b6"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47172044753"
+}

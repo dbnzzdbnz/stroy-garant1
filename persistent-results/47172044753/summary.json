@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:17:42.938325+00:00",
+  "finished_at_utc": "2026-12-03T18:19:51.637971+00:00",
+  "total_duration_seconds": 128.699,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reinforced-concrete-fence-page-publish",
+      "name": "Generate page-specific Crazyrouter imagery, add reinforced concrete fence demolition route, publish and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 128.688,
+      "started_at_utc": "2026-12-03T18:17:42.945892+00:00",
+      "finished_at_utc": "2026-12-03T18:19:51.635170+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reinforced-concrete-fence-page-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reinforced-concrete-fence-page-publish/workspace",
+      "stdout": "tasks/reinforced-concrete-fence-page-publish/stdout.log",
+      "stderr": "tasks/reinforced-concrete-fence-page-publish/stderr.log",
+      "artifacts": [
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-contact-sheet.png",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-deployment-report.json",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-desktop.png",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-mobile.png",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-fence-overview.webp",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-panel-removal.webp",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-post-foundation.webp",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/reinforced-concrete-rubble-sorting.webp",
+        "tasks/reinforced-concrete-fence-page-publish/artifacts/site-page-router-reinforced-concrete-fence-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

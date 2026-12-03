@@ -1,0 +1,307 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "aa0a531768686ec4d8d31531795854b7779a7eff304451ea8479a60982c3eecb"
+  },
+  "images": [
+    {
+      "filename": "reinforced-concrete-fence-overview.webp",
+      "path": "assets/reinforced-concrete-fence-overview.webp",
+      "alt": "Сборный железобетонный забор с панелями и опорными стойками перед демонтажом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 77770,
+      "sha256": "14dac874a7802ae10fa44b1c451b406c29c121b8215d259f244fd6312f976632"
+    },
+    {
+      "filename": "reinforced-concrete-panel-removal.webp",
+      "path": "assets/reinforced-concrete-panel-removal.webp",
+      "alt": "Контролируемое отделение железобетонной панели от опорной стойки с применением подъёмного оборудования",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 81210,
+      "sha256": "895872e37d4d0bd7888041b9132d49c5723d66c302477148f53689b4cc758b90"
+    },
+    {
+      "filename": "reinforced-concrete-post-foundation.webp",
+      "path": "assets/reinforced-concrete-post-foundation.webp",
+      "alt": "Железобетонная опорная стойка и бетонное основание после снятия панели",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 105446,
+      "sha256": "d11b021006e4c6b8861c514a33c5a2a51ca002edabc98d327439c61d5252c9e6"
+    },
+    {
+      "filename": "reinforced-concrete-rubble-sorting.webp",
+      "path": "assets/reinforced-concrete-rubble-sorting.webp",
+      "alt": "Разобранные железобетонные элементы и фрагменты основания, отсортированные на площадке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 103864,
+      "sha256": "00056b9ae7d9b9575f561b04b4e42458b4b52ff022aabe9c8b62daf8c0fb378d"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_211927.9e0ccbc9.php.bak",
+  "router_before_sha256": "3878028151b95b62dbdb84ce14ef04cc199baa26b3995a2f140217bd3a6e4f7c",
+  "router_after_sha256": "5c66e61f2f0fec2757554af73137cc785deee63010ce82b293853330e46bbc9f",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж железобетонного забора — панели, стойки и основание | Строй Гарант",
+      "description": "Демонтаж железобетонного забора: разборка сборных панелей или монолитных участков, снятие опор, оценка фундамента и подготовка площадки. Объём определяют после осмотра.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "h1": [
+        "Демонтаж железобетонного забора"
+      ],
+      "h2": [
+        "Когда демонтируют железобетонное ограждение",
+        "Сборные панели и монолитные участки",
+        "Что может входить в демонтаж",
+        "Подготовка рабочей зоны и оценка подъёма",
+        "Отделение и снятие железобетонных панелей",
+        "Демонтаж опорных стоек и соединительных элементов",
+        "Демонтаж фундамента и бетонного цоколя",
+        "Ручной или механизированный способ",
+        "Полный или частичный демонтаж",
+        "Сбор железобетонного лома и вывоз",
+        "От чего зависит стоимость демонтажа железобетонного забора",
+        "Что подготовить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "gallery": [
+        {
+          "src": "/assets/reinforced-concrete-fence-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Сборный железобетонный забор с панелями и опорными стойками перед демонтажом"
+        },
+        {
+          "src": "/assets/reinforced-concrete-panel-removal.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемое отделение железобетонной панели от опорной стойки с применением подъёмного оборудования"
+        },
+        {
+          "src": "/assets/reinforced-concrete-post-foundation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Железобетонная опорная стойка и бетонное основание после снятия панели"
+        },
+        {
+          "src": "/assets/reinforced-concrete-rubble-sorting.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Разобранные железобетонные элементы и фрагменты основания, отсортированные на площадке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/reinforced-concrete-fence-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/reinforced-concrete-panel-removal.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/reinforced-concrete-post-foundation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/reinforced-concrete-rubble-sorting.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж железобетонного забора",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+      "label": "Демонтаж кирпичного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+      "label": "Демонтаж деревянного забора"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+      "label": "Демонтаж забора из профлиста"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+      "label": "Демонтаж металлического штакетника"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reinforced-concrete-fence-page-publish\\artifacts\\site-page-router-reinforced-concrete-fence-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/reinforced-concrete-fence-overview.webp",
+      "state": "missing",
+      "sha256": "14dac874a7802ae10fa44b1c451b406c29c121b8215d259f244fd6312f976632",
+      "write_result": {
+        "written": true,
+        "bytes": 77770,
+        "sha256": "14dac874a7802ae10fa44b1c451b406c29c121b8215d259f244fd6312f976632",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/reinforced-concrete-panel-removal.webp",
+      "state": "missing",
+      "sha256": "895872e37d4d0bd7888041b9132d49c5723d66c302477148f53689b4cc758b90",
+      "write_result": {
+        "written": true,
+        "bytes": 81210,
+        "sha256": "895872e37d4d0bd7888041b9132d49c5723d66c302477148f53689b4cc758b90",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/reinforced-concrete-post-foundation.webp",
+      "state": "missing",
+      "sha256": "d11b021006e4c6b8861c514a33c5a2a51ca002edabc98d327439c61d5252c9e6",
+      "write_result": {
+        "written": true,
+        "bytes": 105446,
+        "sha256": "d11b021006e4c6b8861c514a33c5a2a51ca002edabc98d327439c61d5252c9e6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/reinforced-concrete-rubble-sorting.webp",
+      "state": "missing",
+      "sha256": "00056b9ae7d9b9575f561b04b4e42458b4b52ff022aabe9c8b62daf8c0fb378d",
+      "write_result": {
+        "written": true,
+        "bytes": 103864,
+        "sha256": "00056b9ae7d9b9575f561b04b4e42458b4b52ff022aabe9c8b62daf8c0fb378d",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1904282,
+    "sha256": "5c66e61f2f0fec2757554af73137cc785deee63010ce82b293853330e46bbc9f",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/reinforced-concrete-fence-overview.webp",
+    "assets/reinforced-concrete-panel-removal.webp",
+    "assets/reinforced-concrete-post-foundation.webp",
+    "assets/reinforced-concrete-rubble-sorting.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
