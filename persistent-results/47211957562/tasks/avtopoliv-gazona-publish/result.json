@@ -1,0 +1,32 @@
+{
+  "id": "avtopoliv-gazona-publish",
+  "name": "Replace explicit placeholder with unique service content and four images, then run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 106.059,
+  "started_at_utc": "2026-12-03T21:58:41.110854+00:00",
+  "finished_at_utc": "2026-12-03T22:00:27.172689+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\avtopoliv-gazona-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/avtopoliv-gazona-publish/workspace",
+  "stdout": "tasks/avtopoliv-gazona-publish/stdout.log",
+  "stderr": "tasks/avtopoliv-gazona-publish/stderr.log",
+  "artifacts": [
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-contact-sheet.png",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-deployment-report.json",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-desktop.png",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-finished.webp",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-mobile.png",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-overview.webp",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-sprinkler-installation.webp",
+    "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-sprinkler-layout.webp",
+    "tasks/avtopoliv-gazona-publish/artifacts/site-page-router-avtopoliv-gazona-candidate.php"
+  ],
+  "error": null
+}

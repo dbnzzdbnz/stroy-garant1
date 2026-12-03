@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "216ff53cb5848f82ed0020d40de53b67a4bcdb6fbc5428e2debb7d7819c51041"
+  },
+  "images": [
+    {
+      "filename": "ustroystvo-posevnogo-gazona-overview.webp",
+      "path": "assets/ustroystvo-posevnogo-gazona-overview.webp",
+      "alt": "Площадка частного участка, подготовленная для посева газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88928,
+      "sha256": "0a27aa4672a87a4696b6b7fda30a706c94fd3947dda0f268af1989e0bc50839f"
+    },
+    {
+      "filename": "ustroystvo-posevnogo-gazona-soil-preparation.webp",
+      "path": "assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+      "alt": "Рыхление и выравнивание плодородного грунта перед посевом травы",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 99648,
+      "sha256": "08571e77a55f9ae7644be6c3879e667c57dd738ab420201bbfffbe3ef9cfdca4"
+    },
+    {
+      "filename": "ustroystvo-posevnogo-gazona-seed-sowing.webp",
+      "path": "assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+      "alt": "Равномерное распределение семян газонной травы по подготовленной почве",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 79536,
+      "sha256": "41f83ac27d43bb70e2fb8f608823d8ddd8629c3a803fc71279e9007bb786da13"
+    },
+    {
+      "filename": "ustroystvo-posevnogo-gazona-finished.webp",
+      "path": "assets/ustroystvo-posevnogo-gazona-finished.webp",
+      "alt": "Всходы посевного газона на аккуратно подготовленном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97178,
+      "sha256": "2f218a84cb537a987250fb71fd5afdd6f34b7e040af8bdef63d6a4e124c5a202"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_010207.092b972f.php.bak",
+  "router_before_sha256": "ec69dbd996e490bd9cfbf0f345d8fc6c0488019551e9f8aac475a3997331ccf1",
+  "router_after_sha256": "c238cc0d947cf7670975542c4274262b626e5a352e997546b0d386c1686bd753",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Устройство посевного газона — подготовка почвы и посев травы | Строй Гарант",
+      "description": "Посевной газон: обследование участка, подготовка грунта, планировка, выбор травосмеси, посев, полив и уход за всходами.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "h1": [
+        "Устройство посевного газона"
+      ],
+      "h2": [
+        "Планирование посевной газонной зоны",
+        "Обследование почвы и освещённости",
+        "Удаление старого покрытия и сорняков",
+        "Подготовка плодородного грунта",
+        "Выравнивание поверхности и уклоны",
+        "Выбор травосмеси для посева",
+        "Финишная подготовка основания",
+        "Схема и технология распределения семян",
+        "Заделка семян и прикатывание",
+        "Увлажнение в период прорастания",
+        "Первое скашивание и уход за всходами",
+        "Что входит в устройство посевного газона",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1336,
+      "gallery": [
+        {
+          "src": "/assets/ustroystvo-posevnogo-gazona-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Площадка частного участка, подготовленная для посева газона"
+        },
+        {
+          "src": "/assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Рыхление и выравнивание плодородного грунта перед посевом травы"
+        },
+        {
+          "src": "/assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Равномерное распределение семян газонной травы по подготовленной почве"
+        },
+        {
+          "src": "/assets/ustroystvo-posevnogo-gazona-finished.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Всходы посевного газона на аккуратно подготовленном участке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "/uslugi/landshaftnye-raboty/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-posevnogo-gazona-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-posevnogo-gazona-finished.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Устройство посевного газона",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "label": "Уход за газоном"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "label": "Газон под ключ"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+      "label": "Автополив газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+      "label": "Вспашка земли на дачном участке"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/",
+      "label": "Ландшафтные работы"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-posevnogo-gazona-publish\\artifacts\\site-page-router-ustroystvo-posevnogo-gazona-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/ustroystvo-posevnogo-gazona-overview.webp",
+      "state": "missing",
+      "sha256": "0a27aa4672a87a4696b6b7fda30a706c94fd3947dda0f268af1989e0bc50839f",
+      "write_result": {
+        "written": true,
+        "bytes": 88928,
+        "sha256": "0a27aa4672a87a4696b6b7fda30a706c94fd3947dda0f268af1989e0bc50839f",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+      "state": "missing",
+      "sha256": "08571e77a55f9ae7644be6c3879e667c57dd738ab420201bbfffbe3ef9cfdca4",
+      "write_result": {
+        "written": true,
+        "bytes": 99648,
+        "sha256": "08571e77a55f9ae7644be6c3879e667c57dd738ab420201bbfffbe3ef9cfdca4",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+      "state": "missing",
+      "sha256": "41f83ac27d43bb70e2fb8f608823d8ddd8629c3a803fc71279e9007bb786da13",
+      "write_result": {
+        "written": true,
+        "bytes": 79536,
+        "sha256": "41f83ac27d43bb70e2fb8f608823d8ddd8629c3a803fc71279e9007bb786da13",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-posevnogo-gazona-finished.webp",
+      "state": "missing",
+      "sha256": "2f218a84cb537a987250fb71fd5afdd6f34b7e040af8bdef63d6a4e124c5a202",
+      "write_result": {
+        "written": true,
+        "bytes": 97178,
+        "sha256": "2f218a84cb537a987250fb71fd5afdd6f34b7e040af8bdef63d6a4e124c5a202",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2360643,
+    "sha256": "c238cc0d947cf7670975542c4274262b626e5a352e997546b0d386c1686bd753",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/ustroystvo-posevnogo-gazona-overview.webp",
+    "assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+    "assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+    "assets/ustroystvo-posevnogo-gazona-finished.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

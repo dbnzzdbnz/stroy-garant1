@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "22ca844378b5abf9666b9a99c9c8a88dfda55d0a74dba74bdfc9b83b0fedddcb"
+  },
+  "images": [
+    {
+      "filename": "montazh-sistemy-avtopoliva-overview.webp",
+      "path": "assets/montazh-sistemy-avtopoliva-overview.webp",
+      "alt": "Участок с системой автоматического полива газона и посадок",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107946,
+      "sha256": "110995278cc0834a0b70f7117bd60b57607ef8c6d4c4638c156f1bc05f95c8dd"
+    },
+    {
+      "filename": "montazh-sistemy-avtopoliva-zone-layout.webp",
+      "path": "assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+      "alt": "Планирование зон автополива и расположения дождевателей",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 111288,
+      "sha256": "e44d8e06e6ae6b2c45b2151ac2257f5f6963a35f72209e2f03126c46b5c6f206"
+    },
+    {
+      "filename": "montazh-sistemy-avtopoliva-valve-installation.webp",
+      "path": "assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+      "alt": "Монтаж клапанного узла и трубопроводов системы орошения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 85822,
+      "sha256": "e7b434748e33aef761d439b2f2828cc062094fc66ff49353ffe356e3e6434019"
+    },
+    {
+      "filename": "montazh-sistemy-avtopoliva-finished.webp",
+      "path": "assets/montazh-sistemy-avtopoliva-finished.webp",
+      "alt": "Готовая система автополива на частном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 108944,
+      "sha256": "29c24a1d92629b1a433d6f0314c5df07fb28e10af974e808b3cd830756400e6c"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_005825.b0f34525.php.bak",
+  "router_before_sha256": "9d21ccf2b869a58de6fd3dbf7573c0b7928b00b5f4d50e373aa544d6df56c8bf",
+  "router_after_sha256": "55aac7101fe2cd9dd05970067c13b05519b70d1bb85264cd4553210225e21cef",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Монтаж системы автополива на участке — установка и настройка | Строй Гарант",
+      "description": "Монтаж системы автоматического полива: обследование участка и источника воды, разводка зон, установка клапанов и дождевателей, пусконаладка.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "h1": [
+        "Монтаж системы автополива"
+      ],
+      "h2": [
+        "Проектирование системы и схема работ",
+        "Проверка источника воды и насосного оборудования",
+        "Разделение участка на зоны",
+        "Подбор дождевателей и капельных линий",
+        "Расчёт расхода, давления и диаметров труб",
+        "Разметка трасс и подготовка участка",
+        "Прокладка трубопроводов",
+        "Установка распределительных клапанов",
+        "Подключение контроллера и датчиков",
+        "Монтаж поливочных устройств",
+        "Пусконаладка и проверка системы",
+        "Подготовка к эксплуатации и обслуживание",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1363,
+      "gallery": [
+        {
+          "src": "/assets/montazh-sistemy-avtopoliva-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок с системой автоматического полива газона и посадок"
+        },
+        {
+          "src": "/assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Планирование зон автополива и расположения дождевателей"
+        },
+        {
+          "src": "/assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Монтаж клапанного узла и трубопроводов системы орошения"
+        },
+        {
+          "src": "/assets/montazh-sistemy-avtopoliva-finished.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Готовая система автополива на частном участке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "/uslugi/ozelenenie/posadka-rasteniy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-sistemy-avtopoliva-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-sistemy-avtopoliva-finished.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Монтаж системы автополива",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+      "label": "Автополив газона"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+      "label": "Автоматический полив"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+      "label": "Обустройство газона"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+      "label": "Дренажные системы"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+      "label": "Ливневая канализация и водоотведение"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-sistemy-avtopoliva-publish\\artifacts\\site-page-router-montazh-sistemy-avtopoliva-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/montazh-sistemy-avtopoliva-overview.webp",
+      "state": "missing",
+      "sha256": "110995278cc0834a0b70f7117bd60b57607ef8c6d4c4638c156f1bc05f95c8dd",
+      "write_result": {
+        "written": true,
+        "bytes": 107946,
+        "sha256": "110995278cc0834a0b70f7117bd60b57607ef8c6d4c4638c156f1bc05f95c8dd",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+      "state": "missing",
+      "sha256": "e44d8e06e6ae6b2c45b2151ac2257f5f6963a35f72209e2f03126c46b5c6f206",
+      "write_result": {
+        "written": true,
+        "bytes": 111288,
+        "sha256": "e44d8e06e6ae6b2c45b2151ac2257f5f6963a35f72209e2f03126c46b5c6f206",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+      "state": "missing",
+      "sha256": "e7b434748e33aef761d439b2f2828cc062094fc66ff49353ffe356e3e6434019",
+      "write_result": {
+        "written": true,
+        "bytes": 85822,
+        "sha256": "e7b434748e33aef761d439b2f2828cc062094fc66ff49353ffe356e3e6434019",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-sistemy-avtopoliva-finished.webp",
+      "state": "missing",
+      "sha256": "29c24a1d92629b1a433d6f0314c5df07fb28e10af974e808b3cd830756400e6c",
+      "write_result": {
+        "written": true,
+        "bytes": 108944,
+        "sha256": "29c24a1d92629b1a433d6f0314c5df07fb28e10af974e808b3cd830756400e6c",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2339607,
+    "sha256": "55aac7101fe2cd9dd05970067c13b05519b70d1bb85264cd4553210225e21cef",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/montazh-sistemy-avtopoliva-overview.webp",
+    "assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+    "assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+    "assets/montazh-sistemy-avtopoliva-finished.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

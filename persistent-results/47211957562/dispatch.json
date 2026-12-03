@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "08fe44fe8f9e83227b734e73ae22e7ff1cd829f4",
+  "run_id": "47211957562",
+  "manifests": [
+    {
+      "path": "inbox/irrigation-and-lawn-child-pages-publish-20261204-43.json",
+      "name": "Publish four actual irrigation and lawn child service pages",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

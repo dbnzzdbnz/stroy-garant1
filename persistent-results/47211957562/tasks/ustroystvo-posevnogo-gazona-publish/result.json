@@ -1,0 +1,32 @@
+{
+  "id": "ustroystvo-posevnogo-gazona-publish",
+  "name": "Replace explicit placeholder with unique service content and four images, then run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 111.649,
+  "started_at_utc": "2026-12-03T22:00:27.174710+00:00",
+  "finished_at_utc": "2026-12-03T22:02:18.826151+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-posevnogo-gazona-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ustroystvo-posevnogo-gazona-publish/workspace",
+  "stdout": "tasks/ustroystvo-posevnogo-gazona-publish/stdout.log",
+  "stderr": "tasks/ustroystvo-posevnogo-gazona-publish/stderr.log",
+  "artifacts": [
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/site-page-router-ustroystvo-posevnogo-gazona-candidate.php",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-contact-sheet.png",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-deployment-report.json",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-desktop.png",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-finished.webp",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-mobile.png",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-overview.webp",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+    "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-soil-preparation.webp"
+  ],
+  "error": null
+}

@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "a1f970ad1356cf78570c8366ff3f2efbaebef73a1a1128c354cd70e91a38ba0d"
+  },
+  "images": [
+    {
+      "filename": "avtopoliv-gazona-overview.webp",
+      "path": "assets/avtopoliv-gazona-overview.webp",
+      "alt": "Газон частного участка с установленными дождевателями автополива",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96230,
+      "sha256": "29b81bf3fa32300d3b242f7d9503bbf6bec8c4195f77807782c84ba4706a5e2d"
+    },
+    {
+      "filename": "avtopoliv-gazona-sprinkler-layout.webp",
+      "path": "assets/avtopoliv-gazona-sprinkler-layout.webp",
+      "alt": "Схема расположения дождевателей по периметру газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86520,
+      "sha256": "7e1eb43b365dc13431e4141c7a602d8f33dbaacf0e28c01c318f983a14bcf460"
+    },
+    {
+      "filename": "avtopoliv-gazona-sprinkler-installation.webp",
+      "path": "assets/avtopoliv-gazona-sprinkler-installation.webp",
+      "alt": "Установка выдвижного дождевателя на уровне будущего газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 104252,
+      "sha256": "896676a9912cb4b17caa5447bc4d6b2a060b8d629986a04b10693aa8edf2838c"
+    },
+    {
+      "filename": "avtopoliv-gazona-finished.webp",
+      "path": "assets/avtopoliv-gazona-finished.webp",
+      "alt": "Равномерно орошаемый газон с настроенной системой автополива",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93320,
+      "sha256": "c34547edf2bc39383dcd6e0235f8f48859af368a85ca86a9986b18f94df9e8a3"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_010016.6c9f798f.php.bak",
+  "router_before_sha256": "55aac7101fe2cd9dd05970067c13b05519b70d1bb85264cd4553210225e21cef",
+  "router_after_sha256": "ec69dbd996e490bd9cfbf0f345d8fc6c0488019551e9f8aac475a3997331ccf1",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Автополив газона — установка дождевателей и настройка зон | Строй Гарант",
+      "description": "Автополив газона: оценка площади и источника воды, схема дождевателей, разделение зон, прокладка труб, регулировка и обслуживание.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+      "h1": [
+        "Автополив газона"
+      ],
+      "h2": [
+        "Особенности полива газонного покрытия",
+        "Обследование формы и рельефа лужайки",
+        "Выбор типа и радиуса дождевателей",
+        "Схема размещения и перекрытие струй",
+        "Разделение газона на поливные контуры",
+        "Параметры водоснабжения и гидравлика",
+        "Прокладка труб и монтаж дождевателей",
+        "Настройка клапанов и контроллера",
+        "Регулировка направления и дальности струй",
+        "Полив при разной погоде и в тени",
+        "Обслуживание системы в течение сезона",
+        "Что подготовить к установке автополива",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1364,
+      "gallery": [
+        {
+          "src": "/assets/avtopoliv-gazona-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Газон частного участка с установленными дождевателями автополива"
+        },
+        {
+          "src": "/assets/avtopoliv-gazona-sprinkler-layout.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Схема расположения дождевателей по периметру газона"
+        },
+        {
+          "src": "/assets/avtopoliv-gazona-sprinkler-installation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Установка выдвижного дождевателя на уровне будущего газона"
+        },
+        {
+          "src": "/assets/avtopoliv-gazona-finished.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Равномерно орошаемый газон с настроенной системой автополива"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "/uslugi/ozelenenie/posadka-rasteniy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/avtopoliv-gazona-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/avtopoliv-gazona-sprinkler-layout.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/avtopoliv-gazona-sprinkler-installation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/avtopoliv-gazona-finished.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Автополив газона",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "label": "Монтаж системы автополива"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+      "label": "Обустройство газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "label": "Устройство посевного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+      "label": "Дренажные системы"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\avtopoliv-gazona-publish\\artifacts\\site-page-router-avtopoliv-gazona-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/avtopoliv-gazona-overview.webp",
+      "state": "missing",
+      "sha256": "29b81bf3fa32300d3b242f7d9503bbf6bec8c4195f77807782c84ba4706a5e2d",
+      "write_result": {
+        "written": true,
+        "bytes": 96230,
+        "sha256": "29b81bf3fa32300d3b242f7d9503bbf6bec8c4195f77807782c84ba4706a5e2d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/avtopoliv-gazona-sprinkler-layout.webp",
+      "state": "missing",
+      "sha256": "7e1eb43b365dc13431e4141c7a602d8f33dbaacf0e28c01c318f983a14bcf460",
+      "write_result": {
+        "written": true,
+        "bytes": 86520,
+        "sha256": "7e1eb43b365dc13431e4141c7a602d8f33dbaacf0e28c01c318f983a14bcf460",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/avtopoliv-gazona-sprinkler-installation.webp",
+      "state": "missing",
+      "sha256": "896676a9912cb4b17caa5447bc4d6b2a060b8d629986a04b10693aa8edf2838c",
+      "write_result": {
+        "written": true,
+        "bytes": 104252,
+        "sha256": "896676a9912cb4b17caa5447bc4d6b2a060b8d629986a04b10693aa8edf2838c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/avtopoliv-gazona-finished.webp",
+      "state": "missing",
+      "sha256": "c34547edf2bc39383dcd6e0235f8f48859af368a85ca86a9986b18f94df9e8a3",
+      "write_result": {
+        "written": true,
+        "bytes": 93320,
+        "sha256": "c34547edf2bc39383dcd6e0235f8f48859af368a85ca86a9986b18f94df9e8a3",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2351821,
+    "sha256": "ec69dbd996e490bd9cfbf0f345d8fc6c0488019551e9f8aac475a3997331ccf1",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/avtopoliv-gazona-overview.webp",
+    "assets/avtopoliv-gazona-sprinkler-layout.webp",
+    "assets/avtopoliv-gazona-sprinkler-installation.webp",
+    "assets/avtopoliv-gazona-finished.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

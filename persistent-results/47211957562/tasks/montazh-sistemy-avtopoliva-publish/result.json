@@ -1,0 +1,32 @@
+{
+  "id": "montazh-sistemy-avtopoliva-publish",
+  "name": "Replace explicit placeholder with unique service content and four images, then run Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 122.341,
+  "started_at_utc": "2026-12-03T21:56:38.764742+00:00",
+  "finished_at_utc": "2026-12-03T21:58:41.108838+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-sistemy-avtopoliva-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/montazh-sistemy-avtopoliva-publish/workspace",
+  "stdout": "tasks/montazh-sistemy-avtopoliva-publish/stdout.log",
+  "stderr": "tasks/montazh-sistemy-avtopoliva-publish/stderr.log",
+  "artifacts": [
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-contact-sheet.png",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-deployment-report.json",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-desktop.png",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-finished.webp",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-mobile.png",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-overview.webp",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-valve-installation.webp",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-zone-layout.webp",
+    "tasks/montazh-sistemy-avtopoliva-publish/artifacts/site-page-router-montazh-sistemy-avtopoliva-candidate.php"
+  ],
+  "error": null
+}

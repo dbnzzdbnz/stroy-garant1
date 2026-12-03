@@ -1,0 +1,315 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47211957562",
+  "run_attempt": 1,
+  "source_commit": "08fe44fe8f9e83227b734e73ae22e7ff1cd829f4",
+  "results_branch": "sandbox-results/run-47211957562-attempt-1",
+  "published_at_utc": "2026-12-03T22:04:17.106886+00:00",
+  "persisted_file_count": 59,
+  "persisted_bytes": 45976177,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 523,
+      "sha256": "a4d642b1b0639e10e111eac4920c8153fc4e055749a29a785967e9097685e60d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8200,
+      "sha256": "e647776d31e2503fc8db62416fc1c24d3efa47198d67e9dfb677fe8b82b3318a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 5117,
+      "sha256": "361a992f62581566731e435e8dd34d8d18f7189ede158c946033f2910c1dd5ac"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-contact-sheet.png",
+      "size_bytes": 2277960,
+      "sha256": "a1f970ad1356cf78570c8366ff3f2efbaebef73a1a1128c354cd70e91a38ba0d"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-deployment-report.json",
+      "size_bytes": 11983,
+      "sha256": "64eacc62f60c89bca195c7b15a8a0c292725239b03be117229f48764f4fd9e5a"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-desktop.png",
+      "size_bytes": 4118329,
+      "sha256": "0e0969ac6ea94678ec9e54d970dc9b41445cbf502cd1ba9c7f80f74cfb48eca6"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-finished.webp",
+      "size_bytes": 93320,
+      "sha256": "c34547edf2bc39383dcd6e0235f8f48859af368a85ca86a9986b18f94df9e8a3"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-mobile.png",
+      "size_bytes": 2278687,
+      "sha256": "92b53e10e7ccbb341182aea7806f5f45bb0b13dc1db6bf5b62f214a761e68fbe"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-overview.webp",
+      "size_bytes": 96230,
+      "sha256": "29b81bf3fa32300d3b242f7d9503bbf6bec8c4195f77807782c84ba4706a5e2d"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-sprinkler-installation.webp",
+      "size_bytes": 104252,
+      "sha256": "896676a9912cb4b17caa5447bc4d6b2a060b8d629986a04b10693aa8edf2838c"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/avtopoliv-gazona-sprinkler-layout.webp",
+      "size_bytes": 86520,
+      "sha256": "7e1eb43b365dc13431e4141c7a602d8f33dbaacf0e28c01c318f983a14bcf460"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/artifacts/site-page-router-avtopoliv-gazona-candidate.php",
+      "size_bytes": 2351821,
+      "sha256": "ec69dbd996e490bd9cfbf0f345d8fc6c0488019551e9f8aac475a3997331ccf1"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/result.json",
+      "size_bytes": 1618,
+      "sha256": "fad8ca9141df7c699a2723f92d9234ead2b3b9c4f3a99c73e86495fd3ed6f56d"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/stdout.log",
+      "size_bytes": 492,
+      "sha256": "525f3c9124b2de8ea41ade91728f241dd75bb484c7d49645ff2f84e7eaba188c"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/workspace/_cloud_task.py",
+      "size_bytes": 25308,
+      "sha256": "8b6d678affde1fae926207cfb58af96d2ff4de6f36c682a3eb015496bc72a52b"
+    },
+    {
+      "path": "tasks/avtopoliv-gazona-publish/workspace/page.json",
+      "size_bytes": 19415,
+      "sha256": "332bdc3a7a2bd34409c3c48cae9b81f517858359952a39788e6876e2d8836ef1"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-contact-sheet.png",
+      "size_bytes": 2350903,
+      "sha256": "22ca844378b5abf9666b9a99c9c8a88dfda55d0a74dba74bdfc9b83b0fedddcb"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-deployment-report.json",
+      "size_bytes": 12073,
+      "sha256": "ad664f7759b63e6ef999557bbb2c6c8f24a0b68ba49f49c7b204079c4d60627c"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-desktop.png",
+      "size_bytes": 4350872,
+      "sha256": "771902b7ce4c4d6786a2b45902a5e30c16b1655d30bf5964cf724f8c20e62810"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-finished.webp",
+      "size_bytes": 108944,
+      "sha256": "29c24a1d92629b1a433d6f0314c5df07fb28e10af974e808b3cd830756400e6c"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-mobile.png",
+      "size_bytes": 2377479,
+      "sha256": "fc4d90e216648212b71b85f734a83b68ec6569b690b12fc4429f17c19828a82f"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-overview.webp",
+      "size_bytes": 107946,
+      "sha256": "110995278cc0834a0b70f7117bd60b57607ef8c6d4c4638c156f1bc05f95c8dd"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-valve-installation.webp",
+      "size_bytes": 85822,
+      "sha256": "e7b434748e33aef761d439b2f2828cc062094fc66ff49353ffe356e3e6434019"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/montazh-sistemy-avtopoliva-zone-layout.webp",
+      "size_bytes": 111288,
+      "sha256": "e44d8e06e6ae6b2c45b2151ac2257f5f6963a35f72209e2f03126c46b5c6f206"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/artifacts/site-page-router-montazh-sistemy-avtopoliva-candidate.php",
+      "size_bytes": 2339607,
+      "sha256": "55aac7101fe2cd9dd05970067c13b05519b70d1bb85264cd4553210225e21cef"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/result.json",
+      "size_bytes": 1839,
+      "sha256": "cadf7368144f35661eaf339c8e54ad0be8df63ad07d8d0b902cd0c5423bc8255"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/stdout.log",
+      "size_bytes": 502,
+      "sha256": "478c82d5a9b4fe1032d0b31b0a8b7766ae31380bc5ef2825d449cc0f6319e0d4"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/workspace/_cloud_task.py",
+      "size_bytes": 25186,
+      "sha256": "7a64539f395c999817246f3877698d4756b4fcf8108345b854ea8a65c055334b"
+    },
+    {
+      "path": "tasks/montazh-sistemy-avtopoliva-publish/workspace/page.json",
+      "size_bytes": 20099,
+      "sha256": "019c6e1dc23beb540e1db36e72af5ae54256094ecae93820cd94174b6883c346"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/site-page-router-ukladka-rulonnogo-gazona-candidate.php",
+      "size_bytes": 2374285,
+      "sha256": "5c9566e2bc09b6d5e5a1dd7111bbddffbbe17a5581ea4670bbeeb92a03168607"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-base-preparation.webp",
+      "size_bytes": 87664,
+      "sha256": "0991611d99c25f26717a2c4ec35498cbc769d3a21d6cc0e92f82d5c110c7c47b"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-contact-sheet.png",
+      "size_bytes": 2231562,
+      "sha256": "d86b3ae20ded12e88ccd6032948cab0b255fedb8057facb02a0201325f3ce885"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-deployment-report.json",
+      "size_bytes": 12208,
+      "sha256": "c8b3a2aff6c0d35aae707a0a9244a81394a833825206b425bd0b367a89a6f74e"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-desktop.png",
+      "size_bytes": 4130409,
+      "sha256": "ca5e4bbc5b3cabb78977c111bbc0bf1bfa4afd947842d91ff84939fdd94f01ab"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-finished.webp",
+      "size_bytes": 90948,
+      "sha256": "b5e2d0ad58e450a19aa7046e019806d8c604fe0f972980d68f89fdc2813b7e96"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-mobile.png",
+      "size_bytes": 2216396,
+      "sha256": "b9360ced12e5b11c4a24f80c54beb8d7da8cd9cb8e6bf172e63e349b13723712"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-overview.webp",
+      "size_bytes": 93742,
+      "sha256": "25fc3f8c3fc186966f59c05bcf6950a9784e527410eda29e65e197d5dd5f7367"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/artifacts/ukladka-rulonnogo-gazona-turf-installation.webp",
+      "size_bytes": 96656,
+      "sha256": "e78e9d79e537f4bf05ad8cbabf84387c5ba98f07f9d9e3f79b244d96113555f7"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/result.json",
+      "size_bytes": 1797,
+      "sha256": "8a33d1160577cdbe13f16479129191a8744c3b9fb7de5e6efc6e76ac911d90b1"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/stdout.log",
+      "size_bytes": 492,
+      "sha256": "1a14b17807db1218510c280406648b4ba993558b4a0f39871f6bc61eace6e7fd"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/workspace/_cloud_task.py",
+      "size_bytes": 25183,
+      "sha256": "b35f8e030857e439dd050bc29e3585a6a9898d45a6937f2bd8a1647bd489048c"
+    },
+    {
+      "path": "tasks/ukladka-rulonnogo-gazona-publish/workspace/page.json",
+      "size_bytes": 20026,
+      "sha256": "6236c29021d68cf6c08e2e96c92a320e588d86901e7bf63667900a268e1ae0af"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/site-page-router-ustroystvo-posevnogo-gazona-candidate.php",
+      "size_bytes": 2360643,
+      "sha256": "c238cc0d947cf7670975542c4274262b626e5a352e997546b0d386c1686bd753"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-contact-sheet.png",
+      "size_bytes": 2072578,
+      "sha256": "216ff53cb5848f82ed0020d40de53b67a4bcdb6fbc5428e2debb7d7819c51041"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-deployment-report.json",
+      "size_bytes": 12206,
+      "sha256": "58b4f7c5c37738879f741712d77060ba18e68afd1f1e6a6388a1bdeefce48195"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-desktop.png",
+      "size_bytes": 4123730,
+      "sha256": "000825a87545a0e6d181e1ed46d6a9ed92acff0b885772615eda8007c0d9ccb6"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-finished.webp",
+      "size_bytes": 97178,
+      "sha256": "2f218a84cb537a987250fb71fd5afdd6f34b7e040af8bdef63d6a4e124c5a202"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-mobile.png",
+      "size_bytes": 2241094,
+      "sha256": "a7d8649542114a22c64c64c0007fb639c4468b20883b5575fed11154ad2ff420"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-overview.webp",
+      "size_bytes": 88928,
+      "sha256": "0a27aa4672a87a4696b6b7fda30a706c94fd3947dda0f268af1989e0bc50839f"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+      "size_bytes": 79536,
+      "sha256": "41f83ac27d43bb70e2fb8f608823d8ddd8629c3a803fc71279e9007bb786da13"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/artifacts/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+      "size_bytes": 99648,
+      "sha256": "08571e77a55f9ae7644be6c3879e667c57dd738ab420201bbfffbe3ef9cfdca4"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/result.json",
+      "size_bytes": 1860,
+      "sha256": "8b91a5c65e33496a6ce6d093a5a47848a18958d2792482ec555134493c6005de"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/stdout.log",
+      "size_bytes": 495,
+      "sha256": "e9984e69adb2f23691ea3c9f1f795cccd2dfb520aa2a9001b1cd2866c8914f69"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/workspace/_cloud_task.py",
+      "size_bytes": 25224,
+      "sha256": "f80fc217d412309f2861b40c811f99b216895c95e2cf199be0b2dab2b15a3e51"
+    },
+    {
+      "path": "tasks/ustroystvo-posevnogo-gazona-publish/workspace/page.json",
+      "size_bytes": 19354,
+      "sha256": "26507466c05b671c7247dda86754707fc0c30b09ae1a159af231effff942c189"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47211957562"
+}
