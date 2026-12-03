@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47202132875",
+  "run_attempt": 1,
+  "source_commit": "7d20984e492eb2a6013bc4d406ac7dc2ae6cc517",
+  "results_branch": "sandbox-results/run-47202132875-attempt-1",
+  "published_at_utc": "2026-12-03T21:03:53.956322+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10758729,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 534,
+      "sha256": "079f9ce04d58d1f203571ff792c83f4782b39d330bdbbfa2ed403d924a393d76"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2472,
+      "sha256": "24067731cfc1999ac0c8233cadba11807914fa5b8594b85913f681775b9e4ed1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1730,
+      "sha256": "4ca0ff56ce736844d1aa866a9aa1ed9ad7b3ac6646574af7f5cc7b4d9c7546eb"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-contact-sheet.png",
+      "size_bytes": 2118692,
+      "sha256": "922343f51004cb60789573a6e09ecfe6eb0b9dd73d00540c6977453896f2b475"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 12709,
+      "sha256": "0f2b47276e9d609d743789c8b46f4512967dd97c143fc9ba3fb6ad81facd2d3f"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-desktop.png",
+      "size_bytes": 3915843,
+      "sha256": "131ea4befd7af68c1893b11ec0914ce1da6e3406e97630d1f0dbd4e84735bdcb"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-finished.webp",
+      "size_bytes": 75840,
+      "sha256": "8639a81c18e3982f0068528caa953135e291e8749a65efad2a1e18a35150affd"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-installation.webp",
+      "size_bytes": 78702,
+      "sha256": "98c502441a749a460b4479d565d4cfc861b9830db6bc4477388db2fcebd3b918"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-layers.webp",
+      "size_bytes": 97004,
+      "sha256": "75a99ea44ae754f00aaee8d2b05ba84c2abc2a7755e0efc7202bdf7d4873a406"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-mobile.png",
+      "size_bytes": 2084859,
+      "sha256": "7d8aad0bf11a15b4c2ff9776781ed26c29cb7c3d567ec5b07f98c2dbc1917503"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/otmostka-iz-trotuarnoy-plitki-overview.webp",
+      "size_bytes": 82466,
+      "sha256": "d7524c440fd4ead0a77b2186802bdfc74934eafff0b6258aedee000f1f178e87"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/artifacts/site-page-router-otmostka-iz-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 2244578,
+      "sha256": "0ef5975b73df03a04a515bafb6517a93a0a871d9c4e782c9ad5d4c5647487d28"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/result.json",
+      "size_bytes": 1935,
+      "sha256": "231b2f630b1a3f1990974a71635ace8b4ee0bbe31a7511ec9f358bd018720a3d"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/stdout.log",
+      "size_bytes": 494,
+      "sha256": "263907fce4e3591dc70bb5ea71e3e94791da61c1d64d740a851ba1ebb3bac572"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 25834,
+      "sha256": "23ef68abbb1601ec9fb1f54708bec1642c71ac4cfadb590352d5c1ce5adc4575"
+    },
+    {
+      "path": "tasks/otmostka-iz-trotuarnoy-plitki-publish-v2/workspace/page.json",
+      "size_bytes": 15037,
+      "sha256": "4d938e7ddacdf11e3309273537d932b8a25a07e7a91cf2d1a156ab78147d9f35"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47202132875"
+}
