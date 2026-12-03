@@ -1,0 +1,46 @@
+{
+  "status": "drafts_prepared",
+  "site": "https://stroy-garant1.ru",
+  "mode": "content_only_preparation_no_site_write",
+  "indexing": "noindex,follow until publication QA and indexing approval",
+  "pages": [
+    {
+      "slug": "sposoby-demontazha-fundamenta",
+      "title": "Способы демонтажа фундамента",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "word_count": 1100,
+      "h2_count": 11,
+      "faq_count": 8,
+      "draft_markdown": "sposoby-demontazha-fundamenta.md",
+      "draft_json": "sposoby-demontazha-fundamenta.json",
+      "quality_gate": "passed"
+    },
+    {
+      "slug": "demontazh-lentochnogo-fundamenta",
+      "title": "Демонтаж ленточного фундамента",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "word_count": 1050,
+      "h2_count": 11,
+      "faq_count": 8,
+      "draft_markdown": "demontazh-lentochnogo-fundamenta.md",
+      "draft_json": "demontazh-lentochnogo-fundamenta.json",
+      "quality_gate": "passed"
+    },
+    {
+      "slug": "demontazh-kirpichnogo-fundamenta",
+      "title": "Демонтаж кирпичного фундамента",
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "word_count": 1133,
+      "h2_count": 12,
+      "faq_count": 8,
+      "draft_markdown": "demontazh-kirpichnogo-fundamenta.md",
+      "draft_json": "demontazh-kirpichnogo-fundamenta.json",
+      "quality_gate": "passed"
+    }
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false,
+  "images_generated": false,
+  "note": "These are content drafts only. They are not published and must not be treated as complete pages until four dedicated images per page are generated and desktop/mobile QA passes."
+}

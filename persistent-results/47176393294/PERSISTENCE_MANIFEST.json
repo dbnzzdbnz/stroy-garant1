@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47176393294",
+  "run_attempt": 1,
+  "source_commit": "615859ff5a084397f0cc3badd014dae29022c1d1",
+  "results_branch": "sandbox-results/run-47176393294-attempt-1",
+  "published_at_utc": "2026-12-03T18:40:38.059196+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 169428,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "eefcd4401a1312ea5e66a74f9e24b635f57c63910a09ad027a57436158e2a3c2"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2079,
+      "sha256": "0990f88f8ac421a112d0ae63afc5998fb8be00b5af31fa3cc13a25d04b380bed"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1364,
+      "sha256": "2b2adfa5c0bc4a807bf3b04df3614dca89269fa6088e022a60b908dd48ffee8d"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/demontazh-kirpichnogo-fundamenta.json",
+      "size_bytes": 17940,
+      "sha256": "2dcb81f9c68cb0bc4409665c8e9eeb70ff167e50117005c7cc1bd1c36462957a"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/demontazh-kirpichnogo-fundamenta.md",
+      "size_bytes": 17775,
+      "sha256": "64f90bae848c9b860b60e6dad071b3b643b0da983fe64caa8d37514c28875e2f"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/demontazh-lentochnogo-fundamenta.json",
+      "size_bytes": 16674,
+      "sha256": "a5d0ae6342b00fb0524fe55925fc27147963f5c7aa7bf2f9a1c59b22f9720f27"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/demontazh-lentochnogo-fundamenta.md",
+      "size_bytes": 16534,
+      "sha256": "076f54160403a06d7886c6790750ba14dee54d81feb7bf846804a8165f027314"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/foundation-content-drafts-report.json",
+      "size_bytes": 2006,
+      "sha256": "06d2b76a1a43b694d06c5eea0cbe75c667d7c330e6129a53b2bb5116a5167bb5"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/foundation-content-drafts-summary.md",
+      "size_bytes": 800,
+      "sha256": "6bccd0f79e279e5e00238175bce8aa0dd2300d188e55d24a1fce622b7f27d072"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/sposoby-demontazha-fundamenta.json",
+      "size_bytes": 17897,
+      "sha256": "4f943ecfbb8bdba68e418dbf3c6cabfebc32c0cfd0e69cbb9e773eadcce8f5a0"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/artifacts/sposoby-demontazha-fundamenta.md",
+      "size_bytes": 17760,
+      "sha256": "350965486017b873c1bbcd706c212e08fea4a20c59d14aaeffb2ae1759dcb747"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/result.json",
+      "size_bytes": 1548,
+      "sha256": "4bd0b0646903385430ea13ec19f82669817d6291cf9c474dc2e7e5975921b2cd"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/stdout.log",
+      "size_bytes": 2008,
+      "sha256": "7f4d108238b29a0b787525634f487b828ecbc447b0918232bcbadede44a3fea4"
+    },
+    {
+      "path": "tasks/foundation-content-drafts/workspace/_cloud_task.py",
+      "size_bytes": 54531,
+      "sha256": "b6578f8c1f9b22b9f73eae0f78cac82a22d4493739186bdd17b3dfce3b242548"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47176393294"
+}

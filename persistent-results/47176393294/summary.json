@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T18:40:36.163032+00:00",
+  "finished_at_utc": "2026-12-03T18:40:36.227288+00:00",
+  "total_duration_seconds": 0.064,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "foundation-content-drafts",
+      "name": "Author and quality-check three foundation service page drafts without modifying the live website",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 0.053,
+      "started_at_utc": "2026-12-03T18:40:36.170859+00:00",
+      "finished_at_utc": "2026-12-03T18:40:36.225271+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\foundation-content-drafts\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/foundation-content-drafts/workspace",
+      "stdout": "tasks/foundation-content-drafts/stdout.log",
+      "stderr": "tasks/foundation-content-drafts/stderr.log",
+      "artifacts": [
+        "tasks/foundation-content-drafts/artifacts/demontazh-kirpichnogo-fundamenta.json",
+        "tasks/foundation-content-drafts/artifacts/demontazh-kirpichnogo-fundamenta.md",
+        "tasks/foundation-content-drafts/artifacts/demontazh-lentochnogo-fundamenta.json",
+        "tasks/foundation-content-drafts/artifacts/demontazh-lentochnogo-fundamenta.md",
+        "tasks/foundation-content-drafts/artifacts/foundation-content-drafts-report.json",
+        "tasks/foundation-content-drafts/artifacts/foundation-content-drafts-summary.md",
+        "tasks/foundation-content-drafts/artifacts/sposoby-demontazha-fundamenta.json",
+        "tasks/foundation-content-drafts/artifacts/sposoby-demontazha-fundamenta.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
