@@ -1,0 +1,22 @@
+{
+  "id": "inspect-main-content-excluding-nav-20261203",
+  "name": "Inspect true main content for representative pages",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 3.623,
+  "started_at_utc": "2026-12-03T14:22:31.624003+00:00",
+  "finished_at_utc": "2026-12-03T14:22:35.248787+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-main-content-excluding-nav-20261203\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-main-content-excluding-nav-20261203/workspace",
+  "stdout": "tasks/inspect-main-content-excluding-nav-20261203/stdout.log",
+  "stderr": "tasks/inspect-main-content-excluding-nav-20261203/stderr.log",
+  "artifacts": [],
+  "error": null
+}

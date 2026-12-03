@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c5060f1ad1cd6c6af40d7cf56970145dada9f796",
+  "run_id": "47125858284",
+  "manifests": [
+    {
+      "path": "inbox/inspect-main-content-excluding-nav-20261203.json",
+      "name": "Inspect representative page main content excluding navigation",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
