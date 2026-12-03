@@ -1,0 +1,22 @@
+{
+  "id": "soft-blind-area-crazyrouter-crop",
+  "name": "Convert Crazyrouter JPEG result to PNG and produce four webp crops",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 3.15,
+  "started_at_utc": "2026-12-03T16:20:07.430315+00:00",
+  "finished_at_utc": "2026-12-03T16:20:10.581067+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-crazyrouter-crop\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-crazyrouter-crop/workspace",
+  "stdout": "tasks/soft-blind-area-crazyrouter-crop/stdout.log",
+  "stderr": "tasks/soft-blind-area-crazyrouter-crop/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

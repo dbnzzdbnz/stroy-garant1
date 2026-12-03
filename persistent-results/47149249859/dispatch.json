@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "466f99380c04fed3f99e418176c1d15f3cfb752d",
+  "run_id": "47149249859",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-crazyrouter-crop-existing-sheet-20261203.json",
+      "name": "Normalize the existing Crazyrouter contact sheet and crop verified assets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

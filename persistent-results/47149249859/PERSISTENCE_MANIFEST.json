@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47149249859",
+  "run_attempt": 1,
+  "source_commit": "466f99380c04fed3f99e418176c1d15f3cfb752d",
+  "results_branch": "sandbox-results/run-47149249859-attempt-1",
+  "published_at_utc": "2026-12-03T16:20:12.345358+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 8484,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 540,
+      "sha256": "e98f9256b1fbcb45d98cd844ef86d124da5b1d4aced812721ff1873650ae741f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1381,
+      "sha256": "73f193e6d9cc8ff9e33e42abcbb2f9445cc3ef9d86fb020b04b24c55193eb23a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 755,
+      "sha256": "47b02c0676259ef1fe42e3471f1b64efda991e21d42b55712edbd14e23c5efa6"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop/result.json",
+      "size_bytes": 887,
+      "sha256": "3da8b9c637938811b2d2a69e7d797c5c6b26dcbbfd8e8aaf5723cb59a60f1f35"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop/stderr.log",
+      "size_bytes": 398,
+      "sha256": "5559e36119e0fa55ac4768a48d99d460e89bd985f0c2fe0738b21840cfde6248"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-crop/workspace/_cloud_task.py",
+      "size_bytes": 4523,
+      "sha256": "8db85ebd22f60ce5f3f4093eb9f9cdbed4a226ef835ce9950a08e21e8644f415"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47149249859"
+}
