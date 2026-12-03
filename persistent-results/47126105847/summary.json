@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:23:59.219677+00:00",
+  "finished_at_utc": "2026-12-03T14:24:31.881287+00:00",
+  "total_duration_seconds": 32.663,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-all-pages-main-content-20261203",
+      "name": "Measure real main content excluding navigation and layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1500,
+      "duration_seconds": 32.652,
+      "started_at_utc": "2026-12-03T14:23:59.228389+00:00",
+      "finished_at_utc": "2026-12-03T14:24:31.881287+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-all-pages-main-content-20261203\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-all-pages-main-content-20261203/workspace",
+      "stdout": "tasks/audit-all-pages-main-content-20261203/stdout.log",
+      "stderr": "tasks/audit-all-pages-main-content-20261203/stderr.log",
+      "artifacts": [
+        "tasks/audit-all-pages-main-content-20261203/artifacts/content-audit-refined-all-pages.csv",
+        "tasks/audit-all-pages-main-content-20261203/artifacts/content-audit-refined-all-pages.json",
+        "tasks/audit-all-pages-main-content-20261203/artifacts/content-audit-refined-summary.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

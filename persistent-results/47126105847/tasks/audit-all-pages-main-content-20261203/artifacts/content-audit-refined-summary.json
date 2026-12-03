@@ -1,0 +1,37 @@
+{
+  "site": "https://stroy-garant1.ru",
+  "audited_at": "2026-12-03T14:24:31.825509+00:00",
+  "registry": 199,
+  "audited": 199,
+  "http": {
+    "200": 199
+  },
+  "main_content_bands": {
+    "empty": 65,
+    "thin": 1,
+    "filled": 133
+  },
+  "under_80_words": 65,
+  "under_250_words": 66,
+  "missing_title": 0,
+  "missing_h1": 0,
+  "missing_description": 1,
+  "generic_or_reused_descriptions": [
+    [
+      "Земляные работы и благоустройство территории.",
+      23
+    ],
+    [
+      "Юридическая информация сайта Строй Гарант. Проект документа для заполнения и проверки оператором.",
+      4
+    ]
+  ],
+  "robots_distribution": {
+    "noindex,follow": 60,
+    "index,follow,max-image-preview:large": 137,
+    "": 1,
+    "index,follow": 1
+  },
+  "noindex_pages": 60,
+  "images_without_alt_total": 392
+}
