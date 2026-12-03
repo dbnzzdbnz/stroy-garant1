@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47193094491",
+  "run_attempt": 1,
+  "source_commit": "06624cb5d254aafe0230f691b44e41fc93d7c714",
+  "results_branch": "sandbox-results/run-47193094491-attempt-1",
+  "published_at_utc": "2026-12-03T20:13:14.403374+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10490041,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 501,
+      "sha256": "65019e1f76af857170b4f079a45972765c126a27147c4f1674f28c041a480f4f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2183,
+      "sha256": "e5f0f2def66aca6ecc441ef768c8cefcfa3f95565f166882d92658e51185b6b8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1454,
+      "sha256": "6dd387c1367974a67ce146b6b0e168ea8673125e8e4adf473ac5265cf535ed97"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/site-page-router-snos-dachnykh-domov-candidate.php",
+      "size_bytes": 2053160,
+      "sha256": "87308e77915fcf6483d6fd8f1739d2713f865c5fadee7e605b72e0536add657a"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-breaker.webp",
+      "size_bytes": 79864,
+      "sha256": "3bb6f76a64ade00c8badda4a78b7a71b3ebc7a0c7bc6b5ad41323ae0ac48a1f2"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-cleared-site.webp",
+      "size_bytes": 93236,
+      "sha256": "aa9df33c8c87d47846f892a9425415cf1963e62f94433d93e545b834c28b8344"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-contact-sheet.png",
+      "size_bytes": 2030002,
+      "sha256": "c913c609ca4f38a2ea230b7ea984d883170435c879385407552cbbf50cf5d103"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-deployment-report.json",
+      "size_bytes": 12457,
+      "sha256": "29e25a76f5c51859ae4267c1a096bca4cc14cc20a0e329859c2cffadb91dbfe6"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-desktop.png",
+      "size_bytes": 3895158,
+      "sha256": "bbfee17da15584b53cc7693b6bdc11b22e07234f302172655671344da6b98530"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-mobile.png",
+      "size_bytes": 2119823,
+      "sha256": "227bbc8a3e54bb00f99c4dc7af5a1def76b371aa298ded2bc52b0ca647d7f326"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-overview.webp",
+      "size_bytes": 90134,
+      "sha256": "c015ad2093fc4a38378f4d0439edb90456cfd3c450e51562872b313970933e64"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-rebar.webp",
+      "size_bytes": 67982,
+      "sha256": "1ed808cacae5d205d53a87359de2e72126885dc4677fc87c1d52044fceb3dfc8"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/result.json",
+      "size_bytes": 1647,
+      "sha256": "ea94db39f0767ff4e6828c840f9193146ff8ec1e8a1eb9b2a7b1a012d7820f8e"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/stdout.log",
+      "size_bytes": 494,
+      "sha256": "f7393c0ca99103320313feaf37e77496300a35438fd32299f5fb0e982cfd5ed9"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/workspace/_cloud_task.py",
+      "size_bytes": 24977,
+      "sha256": "d1c5ec8971f7d2923f9d2125ed5de94fb27d4e2e7ad73c68a0d87259fb5b22bb"
+    },
+    {
+      "path": "tasks/snos-dachnykh-domov-publish/workspace/page.json",
+      "size_bytes": 16969,
+      "sha256": "b1776d330525885bcdb561131102e326e293cda4c0963984ec33ea26e1384313"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47193094491"
+}

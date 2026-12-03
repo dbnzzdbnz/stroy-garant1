@@ -1,0 +1,32 @@
+{
+  "id": "snos-dachnykh-domov-publish",
+  "name": "Generate summer-house-specific imagery, publish page and run full Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 120.82,
+  "started_at_utc": "2026-12-03T20:11:12.051759+00:00",
+  "finished_at_utc": "2026-12-03T20:13:12.870369+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-dachnykh-domov-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snos-dachnykh-domov-publish/workspace",
+  "stdout": "tasks/snos-dachnykh-domov-publish/stdout.log",
+  "stderr": "tasks/snos-dachnykh-domov-publish/stderr.log",
+  "artifacts": [
+    "tasks/snos-dachnykh-domov-publish/artifacts/site-page-router-snos-dachnykh-domov-candidate.php",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-breaker.webp",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-cleared-site.webp",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-contact-sheet.png",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-deployment-report.json",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-desktop.png",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-mobile.png",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-overview.webp",
+    "tasks/snos-dachnykh-domov-publish/artifacts/snos-dachnykh-domov-rebar.webp"
+  ],
+  "error": null
+}

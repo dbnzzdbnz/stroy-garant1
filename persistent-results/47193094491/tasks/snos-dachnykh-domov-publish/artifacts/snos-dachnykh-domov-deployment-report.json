@@ -1,0 +1,317 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "c913c609ca4f38a2ea230b7ea984d883170435c879385407552cbbf50cf5d103"
+  },
+  "images": [
+    {
+      "filename": "snos-dachnykh-domov-overview.webp",
+      "path": "assets/snos-dachnykh-domov-overview.webp",
+      "alt": "Общий вид старого дачного дома на участке до начала демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 90134,
+      "sha256": "c015ad2093fc4a38378f4d0439edb90456cfd3c450e51562872b313970933e64"
+    },
+    {
+      "filename": "snos-dachnykh-domov-breaker.webp",
+      "path": "assets/snos-dachnykh-domov-breaker.webp",
+      "alt": "Контролируемая разборка конструкций дачного дома с применением подходящей техники",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 79864,
+      "sha256": "3bb6f76a64ade00c8badda4a78b7a71b3ebc7a0c7bc6b5ad41323ae0ac48a1f2"
+    },
+    {
+      "filename": "snos-dachnykh-domov-rebar.webp",
+      "path": "assets/snos-dachnykh-domov-rebar.webp",
+      "alt": "Конструктивные элементы стен и кровли дачного дома после поэтапной разборки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 67982,
+      "sha256": "1ed808cacae5d205d53a87359de2e72126885dc4677fc87c1d52044fceb3dfc8"
+    },
+    {
+      "filename": "snos-dachnykh-domov-cleared-site.webp",
+      "path": "assets/snos-dachnykh-domov-cleared-site.webp",
+      "alt": "Расчищенная площадка после сноса дачного дома и вывоза строительных материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93236,
+      "sha256": "aa9df33c8c87d47846f892a9425415cf1963e62f94433d93e545b834c28b8344"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_231254.aeebb397.php.bak",
+  "router_before_sha256": "ed705d77b4d2f3c5a71451b0dab1bdba9033dc4cc333e18466992ffb776cee65",
+  "router_after_sha256": "87308e77915fcf6483d6fd8f1739d2713f865c5fadee7e605b72e0536add657a",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Снос дачного дома — разборка и вывоз материалов | Строй Гарант",
+      "description": "Снос дачного дома: оценка конструкции и участка, выбор ручной или механизированной разборки, демонтаж пристроек, сортировка и вывоз строительных остатков.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "h1": [
+        "Снос дачных домов"
+      ],
+      "h2": [
+        "Какие дачные дома подлежат демонтажу",
+        "Осмотр участка до начала работ",
+        "Выбор между разборкой и механизированным сносом",
+        "Подготовка дома и территории",
+        "Демонтаж кровли и верхних конструкций",
+        "Разборка стен, перекрытий и пристроек",
+        "Фундамент и подземная часть",
+        "Сортировка и вывоз строительных материалов",
+        "Особенности дачных и садовых товариществ",
+        "Что входит в итоговую расчистку",
+        "От чего зависят объём, сроки и организация",
+        "Что сообщить для предварительной оценки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1166,
+      "gallery": [
+        {
+          "src": "/assets/snos-dachnykh-domov-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид старого дачного дома на участке до начала демонтажа"
+        },
+        {
+          "src": "/assets/snos-dachnykh-domov-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемая разборка конструкций дачного дома с применением подходящей техники"
+        },
+        {
+          "src": "/assets/snos-dachnykh-domov-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Конструктивные элементы стен и кровли дачного дома после поэтапной разборки"
+        },
+        {
+          "src": "/assets/snos-dachnykh-domov-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после сноса дачного дома и вывоза строительных материалов"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-dachnykh-domov-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-dachnykh-domov-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-dachnykh-domov-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-dachnykh-domov-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Снос дачных домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "label": "Разбор деревянных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "label": "Разбор сгоревших домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "label": "Демонтаж бани"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "label": "Снос сараев"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-dachnykh-domov-publish\\artifacts\\site-page-router-snos-dachnykh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/snos-dachnykh-domov-overview.webp",
+      "state": "missing",
+      "sha256": "c015ad2093fc4a38378f4d0439edb90456cfd3c450e51562872b313970933e64",
+      "write_result": {
+        "written": true,
+        "bytes": 90134,
+        "sha256": "c015ad2093fc4a38378f4d0439edb90456cfd3c450e51562872b313970933e64",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-dachnykh-domov-breaker.webp",
+      "state": "missing",
+      "sha256": "3bb6f76a64ade00c8badda4a78b7a71b3ebc7a0c7bc6b5ad41323ae0ac48a1f2",
+      "write_result": {
+        "written": true,
+        "bytes": 79864,
+        "sha256": "3bb6f76a64ade00c8badda4a78b7a71b3ebc7a0c7bc6b5ad41323ae0ac48a1f2",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-dachnykh-domov-rebar.webp",
+      "state": "missing",
+      "sha256": "1ed808cacae5d205d53a87359de2e72126885dc4677fc87c1d52044fceb3dfc8",
+      "write_result": {
+        "written": true,
+        "bytes": 67982,
+        "sha256": "1ed808cacae5d205d53a87359de2e72126885dc4677fc87c1d52044fceb3dfc8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-dachnykh-domov-cleared-site.webp",
+      "state": "missing",
+      "sha256": "aa9df33c8c87d47846f892a9425415cf1963e62f94433d93e545b834c28b8344",
+      "write_result": {
+        "written": true,
+        "bytes": 93236,
+        "sha256": "aa9df33c8c87d47846f892a9425415cf1963e62f94433d93e545b834c28b8344",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2053160,
+    "sha256": "87308e77915fcf6483d6fd8f1739d2713f865c5fadee7e605b72e0536add657a",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/snos-dachnykh-domov-overview.webp",
+    "assets/snos-dachnykh-domov-breaker.webp",
+    "assets/snos-dachnykh-domov-rebar.webp",
+    "assets/snos-dachnykh-domov-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
