@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T17:08:00.063177+00:00",
+  "finished_at_utc": "2026-12-03T17:10:17.489574+00:00",
+  "total_duration_seconds": 137.425,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "winter-demolition-generate-and-publish",
+      "name": "Generate Crazyrouter imagery, validate and deploy winter demolition page",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 137.387,
+      "started_at_utc": "2026-12-03T17:08:00.097777+00:00",
+      "finished_at_utc": "2026-12-03T17:10:17.487556+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\winter-demolition-generate-and-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/winter-demolition-generate-and-publish/workspace",
+      "stdout": "tasks/winter-demolition-generate-and-publish/stdout.log",
+      "stderr": "tasks/winter-demolition-generate-and-publish/stderr.log",
+      "artifacts": [
+        "tasks/winter-demolition-generate-and-publish/artifacts/site-page-router-winter-demolition-candidate.php",
+        "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-cleared-access.webp",
+        "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-contact-sheet.png",
+        "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-debris-removal.webp",
+        "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-disassembly.webp",
+        "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-site-overview.webp"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

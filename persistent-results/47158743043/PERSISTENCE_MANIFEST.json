@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47158743043",
+  "run_attempt": 1,
+  "source_commit": "47875bcf4ba3886bd42688ae3706f87448d00440",
+  "results_branch": "sandbox-results/run-47158743043-attempt-1",
+  "published_at_utc": "2026-12-03T17:10:19.176762+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 5679116,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 509,
+      "sha256": "1dfcdf471fafed7a9ebc49d54765455a5ac734671f541e06351a3ad88871a9f4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2065,
+      "sha256": "1eb57915f8362561914586b68f2879b3f7a2835c6f609e4dc742b4c61978a6bc"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1372,
+      "sha256": "17b076307866ede432623f416710be299ed3df5a7f757ef001d881633c5cbe4f"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/site-page-router-winter-demolition-candidate.php",
+      "size_bytes": 1806977,
+      "sha256": "cc8aa01744e2415a387624eb0689a12469cf4b6e2d0f8fc26d25ab0cb4d22978"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-cleared-access.webp",
+      "size_bytes": 49924,
+      "sha256": "8f721201af1c1457457c435146b88d31491a4a63173c0eda9127e28eddae0798"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-contact-sheet.png",
+      "size_bytes": 1775757,
+      "sha256": "ed74b495dac1758afc9374aa1ee528992dc125f4534f2ad33f683fe5bee9c7ed"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-debris-removal.webp",
+      "size_bytes": 71954,
+      "sha256": "55e86760e0c0b3ae06bc124dc4e1e58093698f3bb66d5694dd49cc908a398d09"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-disassembly.webp",
+      "size_bytes": 68198,
+      "sha256": "6bff4d243c96d6f51115300207f26075f17a03e8482980d382e8a303c3df3080"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/artifacts/winter-demolition-site-overview.webp",
+      "size_bytes": 65660,
+      "sha256": "73b2b71facdcead72ac5a5ff1ca8594f26b89da078bd9ef8d05e06f7a2282cc9"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/result.json",
+      "size_bytes": 1541,
+      "sha256": "e130be87906d866aa848ef1747720e7b254e0e8c19f754cbd4e4897f26684dc6"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/stderr.log",
+      "size_bytes": 1815,
+      "sha256": "768fd8c3e89abf04127823e93ae404b4298faa1d023f32f3012fafc1b3e12d2c"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/workspace/_cloud_task.py",
+      "size_bytes": 45982,
+      "sha256": "8cf3ea5737ec56247bd7cd0915b45c117e82cfd2d6ba66d4af14944caeed0828"
+    },
+    {
+      "path": "tasks/winter-demolition-generate-and-publish/workspace/input/current-site-page-router.php",
+      "size_bytes": 1787362,
+      "sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47158743043"
+}

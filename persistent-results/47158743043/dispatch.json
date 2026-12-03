@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "47875bcf4ba3886bd42688ae3706f87448d00440",
+  "run_id": "47158743043",
+  "manifests": [
+    {
+      "path": "inbox/winter-demolition-generate-publish-20261203-01.json",
+      "name": "Generate and publish winter demolition service page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
