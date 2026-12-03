@@ -1,0 +1,448 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru/",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "target_file": "site-page-router.php",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+  "assets": [
+    {
+      "filename": "soft-blind-area-gravel-finish.webp",
+      "path": "assets/soft-blind-area-gravel-finish.webp",
+      "state": "missing",
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+      "write_result": {
+        "written": true,
+        "bytes": 79208,
+        "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-membrane-installation.webp",
+      "path": "assets/soft-blind-area-membrane-installation.webp",
+      "state": "missing",
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+      "write_result": {
+        "written": true,
+        "bytes": 87934,
+        "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-layer-cutaway.webp",
+      "path": "assets/soft-blind-area-layer-cutaway.webp",
+      "state": "missing",
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+      "write_result": {
+        "written": true,
+        "bytes": 103062,
+        "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-lawn-finish.webp",
+      "path": "assets/soft-blind-area-lawn-finish.webp",
+      "state": "missing",
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+      "write_result": {
+        "written": true,
+        "bytes": 81174,
+        "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+        "handler_status": null
+      }
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_195851.3511d4e2.php.bak",
+  "router_before_sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+  "router_after_sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Мягкая отмостка вокруг дома — устройство и монтаж | Строй Гарант",
+      "description": "Устройство мягкой отмостки вокруг дома: варианты с водоотводящей мембраной, гравийной засыпкой или газонным покрытием. Конструкцию подбирают по грунту, рельефу и точке отвода воды.",
+      "robots": "index,follow,max-image-preview:large",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+      "h1": [
+        "Мягкая отмостка вокруг дома"
+      ],
+      "h2": [
+        "Принцип работы конструкции",
+        "Подготовка и устройство слоёв",
+        "Уклоны и отвод воды",
+        "Варианты мягкой отмостки",
+        "Этапы работ",
+        "От чего зависит стоимость",
+        "Что предоставить для расчёта",
+        "Связанные работы",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "gallery": [
+        {
+          "src": "/assets/soft-blind-area-gravel-finish.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Мягкая отмостка с аккуратной гравийной засыпкой вдоль фасада частного дома"
+        },
+        {
+          "src": "/assets/soft-blind-area-membrane-installation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Монтаж водоотводящей мембраны на подготовленное основание вокруг дома"
+        },
+        {
+          "src": "/assets/soft-blind-area-layer-cutaway.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Послойная конструкция мягкой отмостки с мембраной и дренирующей засыпкой"
+        },
+        {
+          "src": "/assets/soft-blind-area-lawn-finish.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Скрытая мягкая отмостка с газонным покрытием вокруг дома"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "/uslugi/ozelenenie/posadka-rasteniy/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "/uslugi/blagoustroystvo/drugie-raboty/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "/o-kompanii/",
+        "/raboty/",
+        "/otzyvy/",
+        "/faq/",
+        "/kontakty/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/soft-blind-area-gravel-finish.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/soft-blind-area-membrane-installation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/soft-blind-area-layer-cutaway.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/soft-blind-area-lawn-finish.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "status": 200
+      },
+      {
+        "href": "/o-kompanii/",
+        "status": 200
+      },
+      {
+        "href": "/raboty/",
+        "status": 200
+      },
+      {
+        "href": "/otzyvy/",
+        "status": 200
+      },
+      {
+        "href": "/faq/",
+        "status": 200
+      },
+      {
+        "href": "/kontakty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "candidate_sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+  "candidate_bytes": 1787362,
+  "local_php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in input\\site-page-router-candidate.php",
+    "stderr": ""
+  },
+  "site_handler": {
+    "reachable": true,
+    "handler_version": "2.5.0",
+    "resumable_upload": true,
+    "sha256": true
+  },
+  "asset_preflight": [
+    {
+      "filename": "soft-blind-area-gravel-finish.webp",
+      "path": "assets/soft-blind-area-gravel-finish.webp",
+      "state": "missing",
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+      "write_result": {
+        "written": true,
+        "bytes": 79208,
+        "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-membrane-installation.webp",
+      "path": "assets/soft-blind-area-membrane-installation.webp",
+      "state": "missing",
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+      "write_result": {
+        "written": true,
+        "bytes": 87934,
+        "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-layer-cutaway.webp",
+      "path": "assets/soft-blind-area-layer-cutaway.webp",
+      "state": "missing",
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+      "write_result": {
+        "written": true,
+        "bytes": 103062,
+        "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-lawn-finish.webp",
+      "path": "assets/soft-blind-area-lawn-finish.webp",
+      "state": "missing",
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+      "write_result": {
+        "written": true,
+        "bytes": 81174,
+        "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+        "handler_status": null
+      }
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1787362,
+    "sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/soft-blind-area-gravel-finish.webp",
+    "assets/soft-blind-area-membrane-installation.webp",
+    "assets/soft-blind-area-layer-cutaway.webp",
+    "assets/soft-blind-area-lawn-finish.webp",
+    "site-page-router.php"
+  ],
+  "router_backup_created": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "soft-blind-area-deploy",
+  "name": "Verify candidate, restore four image assets if needed, deploy router and browser-test in Chrome",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 68.101,
+  "started_at_utc": "2026-12-03T16:58:23.342262+00:00",
+  "finished_at_utc": "2026-12-03T16:59:31.444986+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-deploy\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-deploy/workspace",
+  "stdout": "tasks/soft-blind-area-deploy/stdout.log",
+  "stderr": "tasks/soft-blind-area-deploy/stderr.log",
+  "artifacts": [
+    "tasks/soft-blind-area-deploy/artifacts/soft-blind-area-deployment-report.json",
+    "tasks/soft-blind-area-deploy/artifacts/soft-blind-area-desktop.png",
+    "tasks/soft-blind-area-deploy/artifacts/soft-blind-area-mobile.png"
+  ],
+  "error": null
+}
