@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {},
+  "images": [],
+  "router_backup": null,
+  "router_before_sha256": "9d21ccf2b869a58de6fd3dbf7573c0b7928b00b5f4d50e373aa544d6df56c8bf",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "error": "RuntimeError: Live service registry URL does not match the reviewed draft.",
+  "site_files_modified": []
+}

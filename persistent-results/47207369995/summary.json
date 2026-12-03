@@ -1,0 +1,120 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T21:31:04.242003+00:00",
+  "finished_at_utc": "2026-12-03T21:31:33.713106+00:00",
+  "total_duration_seconds": 29.47,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 4,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "avtomaticheskiy-poliv-publish",
+      "name": "Replace or add service route, generate four original service images and run Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 8.878,
+      "started_at_utc": "2026-12-03T21:31:04.250076+00:00",
+      "finished_at_utc": "2026-12-03T21:31:13.129230+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\avtomaticheskiy-poliv-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/avtomaticheskiy-poliv-publish/workspace",
+      "stdout": "tasks/avtomaticheskiy-poliv-publish/stdout.log",
+      "stderr": "tasks/avtomaticheskiy-poliv-publish/stderr.log",
+      "artifacts": [
+        "tasks/avtomaticheskiy-poliv-publish/artifacts/avtomaticheskiy-poliv-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obustroystvo-gazona-publish",
+      "name": "Replace or add service route, generate four original service images and run Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 6.819,
+      "started_at_utc": "2026-12-03T21:31:13.131250+00:00",
+      "finished_at_utc": "2026-12-03T21:31:19.950307+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obustroystvo-gazona-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obustroystvo-gazona-publish/workspace",
+      "stdout": "tasks/obustroystvo-gazona-publish/stdout.log",
+      "stderr": "tasks/obustroystvo-gazona-publish/stderr.log",
+      "artifacts": [
+        "tasks/obustroystvo-gazona-publish/artifacts/obustroystvo-gazona-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vspashka-zemli-na-dachnom-uchastke-publish",
+      "name": "Replace or add service route, generate four original service images and run Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 6.236,
+      "started_at_utc": "2026-12-03T21:31:19.952332+00:00",
+      "finished_at_utc": "2026-12-03T21:31:26.188940+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-na-dachnom-uchastke-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vspashka-zemli-na-dachnom-uchastke-publish/workspace",
+      "stdout": "tasks/vspashka-zemli-na-dachnom-uchastke-publish/stdout.log",
+      "stderr": "tasks/vspashka-zemli-na-dachnom-uchastke-publish/stderr.log",
+      "artifacts": [
+        "tasks/vspashka-zemli-na-dachnom-uchastke-publish/artifacts/vspashka-zemli-na-dachnom-uchastke-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "posadka-rasteniy-publish",
+      "name": "Replace or add service route, generate four original service images and run Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 7.52,
+      "started_at_utc": "2026-12-03T21:31:26.190953+00:00",
+      "finished_at_utc": "2026-12-03T21:31:33.711083+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-rasteniy-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-rasteniy-publish/workspace",
+      "stdout": "tasks/posadka-rasteniy-publish/stdout.log",
+      "stderr": "tasks/posadka-rasteniy-publish/stderr.log",
+      "artifacts": [
+        "tasks/posadka-rasteniy-publish/artifacts/posadka-rasteniy-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

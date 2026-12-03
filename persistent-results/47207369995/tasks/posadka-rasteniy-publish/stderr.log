@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\posadka-rasteniy-publish\workspace\_cloud_task.py", line 79, in <module>
+    if not isinstance(svc,dict) or svc.get("url")!=EXPECTED_PATH:raise RuntimeError("Live service registry URL does not match the reviewed draft.")
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Live service registry URL does not match the reviewed draft.

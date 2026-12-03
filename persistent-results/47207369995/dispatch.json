@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ac40117aab0220839e72101b349c7e5cb261441b",
+  "run_id": "47207369995",
+  "manifests": [
+    {
+      "path": "inbox/landscaping-service-pages-publish-20261204-37.json",
+      "name": "Expand four landscaping and planting service pages",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
