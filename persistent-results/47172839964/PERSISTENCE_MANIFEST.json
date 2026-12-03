@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47172839964",
+  "run_attempt": 1,
+  "source_commit": "ee68002646be502b747421a13f3d815171236b6a",
+  "results_branch": "sandbox-results/run-47172839964-attempt-1",
+  "published_at_utc": "2026-12-03T18:24:40.515064+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 9725098,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "3df5ff75003a59f4063100c5a84fd62f8bea1d48b6f28fb8c5c033cf992e09ca"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2230,
+      "sha256": "c4d6869ad9be18b1d7c4ed9751bd087ceb6860e397f5a172421df68e60bf2b8a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1497,
+      "sha256": "9a69be3a11da66606aa2addfc385e323e16c275c0b5c8f819e3c627777cd20dc"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-contact-sheet.png",
+      "size_bytes": 2002781,
+      "sha256": "d8c9d4154611af185203bb8adb264b6d777bb51f563a4e62cceaca1ecde5dccf"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-deployment-report.json",
+      "size_bytes": 12315,
+      "sha256": "6bb9d6051067bf6860583da84b0b6914b940dceba91339f23b778516bea3873c"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-desktop.png",
+      "size_bytes": 3731476,
+      "sha256": "cc409501f203a006678786358eb9a12f5e731b1c85936bdcc8a476b62f283f28"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-fence-overview.webp",
+      "size_bytes": 90822,
+      "sha256": "bc268f0faa7db3c9c355725aae5ac283fa43df0dbf80fcc300ec8020a7c23f29"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-mobile.png",
+      "size_bytes": 1705325,
+      "sha256": "43d7c6e50b6e078059f831a4d543617aea1b876161bd50242d6607bee9e51e2c"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-rails-posts.webp",
+      "size_bytes": 75226,
+      "sha256": "32ba29eb1a948d80ee02fae4a215cbfd5607e4a4bd2dea01ed9eaf85bc0bd263"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-slat-removal.webp",
+      "size_bytes": 31564,
+      "sha256": "8f8b870181ed4b36cf5240b1063c36d94ef7b4862d612b0b62f34e138d524624"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/metal-picket-sorted-materials.webp",
+      "size_bytes": 99944,
+      "sha256": "ff30a1d7e450a56a0202344d6a896ae8ee725089d26a455bc2ce1be59d6abf9d"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/artifacts/site-page-router-metal-picket-candidate.php",
+      "size_bytes": 1923291,
+      "sha256": "ad56caa498f1e59e9f04bcae911006995fb07d02ad9e91761064bf2192d8cbc6"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/result.json",
+      "size_bytes": 1693,
+      "sha256": "c83a888fbcc2a2bc3dbda83c554b4e620cf6a762a27a04ecb1e460cddacb1aaf"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/stdout.log",
+      "size_bytes": 572,
+      "sha256": "eeb8060c42d8761d7ca1e7d68326dc78ac723d587c950df5a325229909fef43d"
+    },
+    {
+      "path": "tasks/metal-picket-fence-page-publish/workspace/_cloud_task.py",
+      "size_bytes": 45843,
+      "sha256": "f89751cbc2bcb6e7f25b57ccbfd9e41c22e86e2a6aaf480b988e99369d9831ec"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47172839964"
+}
