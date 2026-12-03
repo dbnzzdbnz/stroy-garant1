@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:55:17.483203+00:00",
+  "finished_at_utc": "2026-12-03T20:55:27.007675+00:00",
+  "total_duration_seconds": 9.524,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "existing-page-route-inspection",
+      "name": "Read current PHP router and service registry for the nine remaining prepared pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 9.515,
+      "started_at_utc": "2026-12-03T20:55:17.491383+00:00",
+      "finished_at_utc": "2026-12-03T20:55:27.005649+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\existing-page-route-inspection\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/existing-page-route-inspection/workspace",
+      "stdout": "tasks/existing-page-route-inspection/stdout.log",
+      "stderr": "tasks/existing-page-route-inspection/stderr.log",
+      "artifacts": [
+        "tasks/existing-page-route-inspection/artifacts/existing-route-inspection-summary.md",
+        "tasks/existing-page-route-inspection/artifacts/existing-route-inspection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
