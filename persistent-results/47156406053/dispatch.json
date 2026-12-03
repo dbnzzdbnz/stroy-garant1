@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "76a41f54c63c8110e9b5ecceeb73677fc7c7bae0",
+  "run_id": "47156406053",
+  "manifests": [
+    {
+      "path": "inbox/soft-blind-area-publish-20261203-03.json",
+      "name": "Publish soft blind area page after validated line-ending normalization",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

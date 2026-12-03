@@ -1,0 +1,154 @@
+SOFT_BLIND_AREA_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "target_file": "site-page-router.php",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+  "assets": [
+    {
+      "filename": "soft-blind-area-gravel-finish.webp",
+      "path": "assets/soft-blind-area-gravel-finish.webp",
+      "state": "missing",
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+      "write_result": {
+        "written": true,
+        "bytes": 79208,
+        "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-membrane-installation.webp",
+      "path": "assets/soft-blind-area-membrane-installation.webp",
+      "state": "missing",
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+      "write_result": {
+        "written": true,
+        "bytes": 87934,
+        "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-layer-cutaway.webp",
+      "path": "assets/soft-blind-area-layer-cutaway.webp",
+      "state": "missing",
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+      "write_result": {
+        "written": true,
+        "bytes": 103062,
+        "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-lawn-finish.webp",
+      "path": "assets/soft-blind-area-lawn-finish.webp",
+      "state": "missing",
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+      "write_result": {
+        "written": true,
+        "bytes": 81174,
+        "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+        "handler_status": null
+      }
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_195636.319d6ff4.php.bak",
+  "router_before_sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+  "router_after_sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+  "browser_qa": {},
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261203_195636.319d6ff4.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+      "previous_version_backup": "private-backups/site-page-router.20261203_195638.f20d740f.php.bak"
+    },
+    "restored_sha256": "dc1fdba7b0f8298a1c9ef0457225d93df58c4bd054594800c39a6a292f9bfceb",
+    "success": true
+  },
+  "candidate_sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+  "candidate_bytes": 1787362,
+  "local_php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in input\\site-page-router-candidate.php",
+    "stderr": ""
+  },
+  "site_handler": {
+    "reachable": true,
+    "handler_version": "2.5.0",
+    "resumable_upload": true,
+    "sha256": true
+  },
+  "asset_preflight": [
+    {
+      "filename": "soft-blind-area-gravel-finish.webp",
+      "path": "assets/soft-blind-area-gravel-finish.webp",
+      "state": "missing",
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+      "write_result": {
+        "written": true,
+        "bytes": 79208,
+        "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-membrane-installation.webp",
+      "path": "assets/soft-blind-area-membrane-installation.webp",
+      "state": "missing",
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+      "write_result": {
+        "written": true,
+        "bytes": 87934,
+        "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-layer-cutaway.webp",
+      "path": "assets/soft-blind-area-layer-cutaway.webp",
+      "state": "missing",
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+      "write_result": {
+        "written": true,
+        "bytes": 103062,
+        "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19",
+        "handler_status": null
+      }
+    },
+    {
+      "filename": "soft-blind-area-lawn-finish.webp",
+      "path": "assets/soft-blind-area-lawn-finish.webp",
+      "state": "missing",
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+      "write_result": {
+        "written": true,
+        "bytes": 81174,
+        "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b",
+        "handler_status": null
+      }
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1787362,
+    "sha256": "ca4c0b97d83044f5e78e1da65c76210baf8f0d5771a2722dd41ca2008b6169fc",
+    "backup_created": true
+  },
+  "error": "Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\runneradmin\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+  "site_files_modified": [
+    "assets/soft-blind-area-gravel-finish.webp",
+    "assets/soft-blind-area-membrane-installation.webp",
+    "assets/soft-blind-area-layer-cutaway.webp",
+    "assets/soft-blind-area-lawn-finish.webp",
+    "site-page-router.php"
+  ]
+}
