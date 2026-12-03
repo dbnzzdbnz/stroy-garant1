@@ -1,0 +1,504 @@
+{
+  "status": "success",
+  "mode": "read_only_page_render_and_router_variable_audit",
+  "router_sha256": "6fb68866df80173c59a4959dc479c9e008b6aa82b60832a08ec946efa01ee1d9",
+  "router_bytes": 2234269,
+  "router_variable_occurrences": {
+    "$pageBodyHtml": {
+      "occurrences": 11,
+      "contexts": [
+        {
+          "line": 490,
+          "text": " = '/css/internal-pages.css';\n\n\n\n\n\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';\n\n\n\n\n\n$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';\n\n\n\n\n\n$pageBodyHtml = '';\n\n\n\n\n\n$pageBreadcrumbs = [['label'=>'Главная','url'=>'/']];\n\n\n\n\n\nif ($section === 'services') {\n\n\n\n\n\n    $rawPath = isset($_GET['path']) && is_string($_GET['path']) ? trim($_GET['path'],'/') : '';\n\n\n\n\n\n    $parts = $rawPath === '' ? [] : exp"
+        },
+        {
+          "line": 3731,
+          "text": " . '#service', 'name' => \"Отмостка из тротуарной плитки\", 'serviceType' => \"Отмостка из тротуарной плитки\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка из тротуарной плитки формирует вокруг здания аккуратную эксплуатационную полосу и помогает организовать отвод поверхностной воды от стен и основания. Конструкция должна учитывать не только рисунок мощения, но и св"
+        },
+        {
+          "line": 3769,
+          "text": "name' => \"Отмостка вокруг ленточного фундамента\", 'serviceType' => \"Отмостка вокруг ленточного фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг дома с ленточным фундаментом должна отводить поверхностную воду от наружного контура здания, не нарушая работу фундаментной конструкции и прилегающих слоёв гидроизоляции. При проектировании учитывают глубин"
+        },
+        {
+          "line": 3807,
+          "text": "ervice', 'name' => \"Отмостка вокруг плиты фундамента\", 'serviceType' => \"Отмостка вокруг плиты фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг плитного фундамента проектируется с учётом особенностей конструкции, в которой фундаментная плита расположена под значительной частью здания и имеет наружный периметр, чувствительный к воздействию влаги и с"
+        },
+        {
+          "line": 3846,
+          "text": "мостка вокруг свайно-винтового фундамента\", 'serviceType' => \"Отмостка вокруг свайно-винтового фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Устройство отмостки вокруг дома на свайно-винтовом фундаменте отличается от решений для зданий с заглублённой лентой или плитой. Здесь важно не создавать ложное впечатление, что покрытие опирается на фундаментную стену: на"
+        },
+        {
+          "line": 3884,
+          "text": "ervice', 'name' => \"Отмостка вокруг цокольного этажа\", 'serviceType' => \"Отмостка вокруг цокольного этажа\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг здания с цокольным этажом должна работать совместно с гидроизоляцией подземной части, вертикальной планировкой и системой отвода дождевой воды. Для такого дома особенно важны отметки грунта относительно око"
+        },
+        {
+          "line": 3977,
+          "text": " '#service', 'name' => \"Парковка под машину на участке\", 'serviceType' => \"Парковка под машину на участке\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Парковка под одну машину должна выдерживать вес автомобиля, сохранять ровную поверхность и обеспечивать безопасный въезд в разную погоду. При устройстве площадки учитывают не только площадь кузова: нужны место для открыван"
+        },
+        {
+          "line": 4018,
+          "text": " . '#service', 'name' => \"Парковка из б/у дорожных плит\", 'serviceType' => \"Парковка из б/у дорожных плит\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Бывшие в употреблении дорожные плиты могут использоваться для устройства парковочной площадки, если их состояние, геометрия и характеристики подходят для предполагаемой нагрузки. Такой вариант требует тщательной проверки с"
+        },
+        {
+          "line": 4059,
+          "text": "lUrl . '#service', 'name' => \"Стоянка из щебня на участке\", 'serviceType' => \"Стоянка из щебня на участке\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Щебёночная стоянка — практичный вариант площадки для автомобиля, если правильно подготовить основание и подобрать конструкцию под грунт и нагрузку. Сам по себе слой щебня не гарантирует устойчивость: без удаления слабого г"
+        },
+        {
+          "line": 8056,
+          "text": "а пней экскаватором</a></li><li><a href=\"/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/\">Удаление корней пней</a></li></ul></main>\nSGHTML;\n    }\n\n    $pageBodyHtml = $category === null\n\n\n        ? '<div class=\"sg-service-layout sg-service-layout--catalog\"><div class=\"sg-service-main sg-service-main--full\">' . $main . '</div></div>'\n\n\n        : '<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-s"
+        },
+        {
+          "line": 8167,
+          "text": "pan><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPE"
+        }
+      ]
+    },
+    "$main": {
+      "occurrences": 160,
+      "contexts": [
+        {
+          "line": 640,
+          "text": "cription='Все направления и услуги компании Строй Гарант.';\n\n\n\n\n\n        $pageCanonicalUrl='https://' . $host . '/uslugi/'; $pageBreadcrumbs[]=['label'=>'Услуги'];\n\n\n\n\n\n\n\n\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">НАПРАВЛЕНИЯ РАБОТ</p><h2>Выберите направление</h2><p>Выберите направление и перейдите к нужной категории работ.</p></div>' . sgp_service_catalog($registry) . sgp_placeholder_secti"
+        },
+        {
+          "line": 679,
+          "text": "ageBreadcrumbs[]=['label'=>$category['title']];\n\n\n\n\n\n        $cards=[]; foreach ($category['groups'] as $item) $cards[]=['title'=>$item['title'],'url'=>$item['url']];\n\n\n\n\n\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">НАПРАВЛЕНИЕ</p><h2>' . sgp_escape($category['title']) . '</h2><p>Страница направления подготовлена к наполнению. Здесь будут собраны подразделы и материалы.</p></div>' . sgp_servi"
+        },
+        {
+          "line": 718,
+          "text": "s[]=['label'=>'Услуги','url'=>'/uslugi/']; $pageBreadcrumbs[]=['label'=>$category['title'],'url'=>$category['url']]; $pageBreadcrumbs[]=['label'=>$group['title']];\n\n\n\n\n\n\n\n\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">ПОДРАЗДЕЛ УСЛУГ</p><h2>' . sgp_escape($group['title']) . '</h2><p>Страницы отдельных услуг уже подготовлены. Их содержание можно добавить позднее.</p></div>' . sgp_placeholder_sec"
+        },
+        {
+          "line": 820,
+          "text": "   $pageHeroIntro = 'Подготовим высотный план и продуманную схему земляных работ — чтобы заранее понимать отметки, объёмы грунта и логику будущего благоустройства.';\n\n\n            $main = <<<'SG_VERTICAL_PAGE'\n\n\n<div class=\"sgv-page\">\n\n\n  <section class=\"sgv-intro\" aria-labelledby=\"sgv-intro-title\">\n\n\n    <p class=\"sgv-kicker\">ТОЧНЫЕ ОТМЕТКИ · ПОНЯТНЫЙ ОБЪЁМ РАБОТ</p>\n\n\n    <h2 id=\"sgv-intro-title\">Рельеф, который работает на ваш участо"
+        },
+        {
+          "line": 1357,
+          "text": "хему автоматического полива с учётом планировки участка, газона и посадок, источника воды и доступных инженерных условий. Состав проекта согласуем до начала работ.';\n\n\n            $main = <<<'SG_AUTOPOLIV_PAGE'\n\n\n<div class=\"sgv-page\">\n\n\n  <section class=\"sgv-intro\" aria-labelledby=\"sga-intro-title\">\n\n\n    <p class=\"sgv-kicker\">ПОЛИВ ПО ЗОНАМ · ПРОДУМАННАЯ СХЕМА · УДОБНОЕ УПРАВЛЕНИЕ</p>\n\n\n    <h2 id=\"sga-intro-title\">Система полива начи"
+        },
+        {
+          "line": 1855,
+          "text": ";\n\n\n            $pageHeroIntro = \"Сформируем планировочную концепцию участка: функциональные зоны, связи между ними и общий визуальный образ будущего пространства.\";\n\n\n            $main = <<<'SG_ESKIZ_PAGE'\n\n\n<div class=\"sgv-page\">\n\n\n  <section class=\"sgv-intro\" aria-labelledby=\"sge-intro-title\">\n\n\n    <p class=\"sgv-kicker\">ОТ ПЛАНИРОВКИ ДО ВИЗУАЛЬНОЙ ИДЕИ</p>\n\n\n    <h2 id=\"sge-intro-title\">Сначала — понятная концепция, затем — детальна"
+        },
+        {
+          "line": 2148,
+          "text": "Планировочные решения для территории с существующими деревьями: учитываем природный характер участка, рельеф, расположение насаждений и будущие функции пространства.';\n            $main = <<<'SG_FOREST_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\" aria-labelledby=\"sgf-intro\"><p class=\"sgv-kicker\">ПРОЕКТ НА ОСНОВЕ СУЩЕСТВУЮЩЕГО ЛАНДШАФТА</p><h2 id=\"sgf-intro\">Сохранить характер лесного участка и продумать его использование</h2>"
+        },
+        {
+          "line": 2183,
+          "text": "   $pageDescription = 'Разработка генерального плана участка: размещение зданий, дорожек, площадок, озеленения и инженерных элементов с учётом рельефа и исходных данных.';\n        $main = <<<'SG_GENERAL_PLAN'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПЛАНИРОВКА И БЛАГОУСТРОЙСТВО</p><h2>Единая схема будущего участка — от построек до озеленения</h2><p class=\"sgv-lead\">Генеральный план объединяет основные элем"
+        },
+        {
+          "line": 2203,
+          "text": "     $pageDescription = 'Проектирование подпорных стенок для участка с перепадами высот: анализ рельефа, выбор конструктивной схемы, водоотведение и подготовка чертежей.';\n        $main = <<<'SG_RETAINING_WALL'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ИНЖЕНЕРНОЕ ПРОЕКТИРОВАНИЕ УЧАСТКА</p><h2>Подпорная стенка должна удерживать грунт и работать вместе с рельефом</h2><p class=\"sgv-lead\">Подпорные конструкции "
+        },
+        {
+          "line": 2224,
+          "text": "eDescription = 'Проектирование ландшафтного освещения участка: световые сценарии, подсветка дорожек, фасада и растений, размещение светильников и схема электроснабжения.';\n        $main = <<<'SG_LIGHTING_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">СВЕТ В ЛАНДШАФТНОМ ДИЗАЙНЕ</p><h2>Освещение, которое делает участок удобным и выразительным после заката</h2><p class=\"sgv-lead\">Проект ландшафтного освещения"
+        },
+        {
+          "line": 2238,
+          "text": "й</a> и <a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/\">проектирование автополива</a>.</p></section>\n</div>\nSG_LIGHTING_PAGE;\n    }\n\n    $main .= '<div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">ЕСТЬ ВОПРОСЫ?</span><strong>Обсудить задачу с командой Строй Гарант</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n"
+        },
+        {
+          "line": 2251,
+          "text": "\n        $pageDescription = 'Разработка плана покрытий участка: схема дорожек, проездов и площадок, материалы, раскладка, высотные отметки, уклоны и отвод дождевой воды.';\n        $main = <<<'SG_COVERINGS_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПРОЕКТИРОВАНИЕ БЛАГОУСТРОЙСТВА</p><h2>Продуманная схема дорожек, площадок и других твёрдых покрытий</h2><p class=\"sgv-lead\">План покрытий показывает, где на "
+        },
+        {
+          "line": 2298,
+          "text": "ageDescription = 'Топографическая съёмка участка для проектирования и благоустройства: фиксация рельефа, зданий, растительности, видимых коммуникаций и высотных отметок.';\n        $main = <<<'SG_TOPOSURVEY_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ГЕОДЕЗИЧЕСКАЯ ОСНОВА ПРОЕКТА</p><h2>Точные сведения об участке до начала проектирования</h2><p class=\"sgv-lead\">Топографическая съёмка позволяет получить пл"
+        },
+        {
+          "line": 2345,
+          "text": "pageDescription = 'Услуги ландшафтного архитектора: анализ территории, планировочная концепция, увязка зданий, рельефа, озеленения и инженерных решений в едином проекте.';\n        $main = <<<'SG_LANDSCAPE_ARCHITECT_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">АРХИТЕКТУРА И ПЛАНИРОВКА ТЕРРИТОРИИ</p><h2>Единая концепция участка с учётом архитектуры, рельефа и образа жизни</h2><p class=\"sgv-lead\">Ландшафтны"
+        },
+        {
+          "line": 2392,
+          "text": "работка дендроплана участка: инвентаризация существующих деревьев и кустарников, схема размещения насаждений, ассортиментная ведомость и рекомендации для проектирования.';\n        $main = <<<'SG_DENDROPLAN_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ДЕНДРОЛОГИЧЕСКАЯ ЧАСТЬ ПРОЕКТА</p><h2>План зелёных насаждений с привязкой к территории</h2><p class=\"sgv-lead\">Дендроплан — графический документ, на котором"
+        },
+        {
+          "line": 2439,
+          "text": "  $pageDescription = 'Проект ливневой канализации участка: сбор дождевой и талой воды, расчёт водосбора, трассировка лотков и труб, дождеприёмники и схема отвода стоков.';\n        $main = <<<'SG_STORMWATER_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ИНЖЕНЕРНОЕ ВОДООТВЕДЕНИЕ</p><h2>Продуманная система сбора и отвода дождевой воды</h2><p class=\"sgv-lead\">Проектирование ливневой канализации начинается с оц"
+        },
+        {
+          "line": 2487,
+          "text": " = 'Проектирование малых архитектурных форм для участка: беседки, перголы, навесы, садовая мебель, декоративные и функциональные конструкции, схемы размещения и чертежи.';\n        $main = <<<'SG_MAF_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">АРХИТЕКТУРНЫЕ ЭЛЕМЕНТЫ БЛАГОУСТРОЙСТВА</p><h2>Малые формы, которые поддерживают сценарии использования участка</h2><p class=\"sgv-lead\">Малые архитектурные формы до"
+        },
+        {
+          "line": 2535,
+          "text": "cription = 'Проектирование геопластики участка: моделирование рельефа, террасы, холмы и земляные формы, баланс грунта, водоотведение и увязка с вертикальной планировкой.';\n        $main = <<<'SG_GEOPLASTIKA_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">МОДЕЛИРОВАНИЕ РЕЛЬЕФА</p><h2>Формирование выразительного и функционального пространства</h2><p class=\"sgv-lead\">Геопластика — проектное преобразование рель"
+        },
+        {
+          "line": 2583,
+          "text": "n = 'Проектирование дренажных систем участка: анализ грунтовых и поверхностных вод, выбор схемы дренажа, трассировка труб, колодцы, фильтрующие слои и увязка с рельефом.';\n        $main = <<<'SG_DRAINAGE_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ИНЖЕНЕРНАЯ ЗАЩИТА УЧАСТКА ОТ ИЗБЫТКА ВЛАГИ</p><h2>Система дренажа с учётом грунтов, рельефа и водного режима</h2><p class=\"sgv-lead\">Дренаж проектируют, когда"
+        },
+        {
+          "line": 2631,
+          "text": " $pageDescription = '3D-визуализация ландшафтного проекта: объёмное представление планировки, покрытий, озеленения и малых архитектурных форм с согласованными ракурсами.';\n        $main = <<<'SG_3D_VISUAL_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ОБЪЁМНОЕ ПРЕДСТАВЛЕНИЕ ПРОЕКТА</p><h2>Оцените будущий облик участка до начала реализации</h2><p class=\"sgv-lead\">3D-визуализация помогает представить простра"
+        },
+        {
+          "line": 2679,
+          "text": "ription = 'Технический проект благоустройства участка: планы, схемы, разрезы покрытий и коммуникаций, привязки, объёмы работ и спецификации для согласованной реализации.';\n        $main = <<<'SG_TECHNICAL_LANDSCAPE_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">РАБОЧАЯ ОСНОВА ДЛЯ БЛАГОУСТРОЙСТВА</p><h2>Согласованные чертежи и решения до начала работ</h2><p class=\"sgv-lead\">Технический проект благоустройств"
+        },
+        {
+          "line": 2729,
+          "text": "найте, от чего зависит стоимость ландшафтного дизайна: площадь и рельеф участка, состав проекта, инженерные разделы, озеленение, визуализация и детализация документации.';\n        $main = <<<'SG_LANDSCAPE_PRICING_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПРОЗРАЧНЫЙ СОСТАВ ПРОЕКТА</p><h2>Стоимость зависит от задач участка и состава проектирования</h2><p class=\"sgv-lead\">Цена ландшафтного дизайна опреде"
+        },
+        {
+          "line": 2779,
+          "text": "escription = 'Устройство посевного газона: оценка участка, подготовка и планировка грунта, формирование посевного слоя, подбор травосмеси, посев и рекомендации по уходу.';\n        $main = <<<'SG_SEED_LAWN_PAGE'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ЕСТЕСТВЕННЫЙ ЗЕЛЁНЫЙ ПОКРОВ</p><h2>Посевной газон с подготовкой основания и почвы</h2><p class=\"sgv-lead\">Посевной газон формируется непосредственно на участ"
+        },
+        {
+          "line": 2837,
+          "text": "        $pageBreadcrumbs[] = ['label' => $category['title'], 'url' => $category['url']];\n        $pageBreadcrumbs[] = ['label' => $group['title'], 'url' => $group['url']];\n        $main = <<<'SG_LANDSHAFTNOE_OSVESHCHENIE_UCHASTKA'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">СВЕТОВАЯ СРЕДА УЧАСТКА</p><h2>Освещение дорожек, входов, зон отдыха и озеленения</h2><p class=\"sgv-lead\">Ландшафтное освещение участка об"
+        },
+        {
+          "line": 2867,
+          "text": "        $pageBreadcrumbs[] = ['label' => $category['title'], 'url' => $category['url']];\n        $pageBreadcrumbs[] = ['label' => $group['title'], 'url' => $group['url']];\n        $main = <<<'SG_VSPASHKA_ZEMLI_TRAKTOROM'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">МЕХАНИЧЕСКАЯ ОБРАБОТКА ПОЧВЫ</p><h2>Вспашка участка трактором с учётом рельефа и состояния грунта</h2><p class=\"sgv-lead\">Вспашка трактором применя"
+        },
+        {
+          "line": 2897,
+          "text": "        $pageBreadcrumbs[] = ['label' => $category['title'], 'url' => $category['url']];\n        $pageBreadcrumbs[] = ['label' => $group['title'], 'url' => $group['url']];\n        $main = <<<'SG_VSPASHKA_ZEMLI_MINI_TRAKTOROM'\n<div class=\"sgv-page\">\n<section class=\"sgv-intro\"><p class=\"sgv-kicker\">ОБРАБОТКА В ОГРАНИЧЕННОМ ПРОСТРАНСТВЕ</p><h2>Вспашка мини-трактором на небольших и сложных участках</h2><p class=\"sgv-lead\">Вспашка мини-тракт"
+        },
+        {
+          "line": 2918,
+          "text": "астка под газон','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\n        $main = <<<'SG_VSPASHKA_UCHASTKA_POD_GAZON'\n<div class=\"sgv-page\"><section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПОДГОТОВКА ПОЧВЫ И ТЕРРИТОРИИ</p><h2>Вспашка участка под газон</h2><p class=\"sgv-lead\">Газон требует не просто разрыхлённой земли, а ровного, уст"
+        },
+        {
+          "line": 2930,
+          "text": "ашка под огород','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\n        $main = <<<'SG_VSPASHKA_POD_OGOROD'\n<div class=\"sgv-page\"><section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПОДГОТОВКА ПОЧВЫ И ТЕРРИТОРИИ</p><h2>Вспашка под огород</h2><p class=\"sgv-lead\">Вспашка огородной земли помогает подготовить свободную площадь к сезонным"
+        },
+        {
+          "line": 2942,
+          "text": "вниванием земли','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\n        $main = <<<'SG_VSPASHKA_S_VYRAVNIVANIEM_ZEMLI'\n<div class=\"sgv-page\"><section class=\"sgv-intro\"><p class=\"sgv-kicker\">ПОДГОТОВКА ПОЧВЫ И ТЕРРИТОРИИ</p><h2>Вспашка с выравниванием земли</h2><p class=\"sgv-lead\">Вспашка и выравнивание — связанные, но разные опера"
+        },
+        {
+          "line": 2954,
+          "text": "льтивация земли','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];\n        $main = <<<'SG_KULTIVATSIYA_ZEMLI'\n<div class=\"sgv-page\"><section class=\"sgv-intro\"><p class=\"sgv-kicker\">ЛАНДШАФТНЫЕ РАБОТЫ</p><h2>Культивация — механическая обработка верхнего слоя почвы, которая помогает разрыхлить поверхность, разбить часть комьев и подгот"
+        }
+      ]
+    },
+    "pageBodyHtml": {
+      "occurrences": 11,
+      "contexts": [
+        {
+          "line": 490,
+          "text": "= '/css/internal-pages.css';\n\n\n\n\n\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';\n\n\n\n\n\n$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';\n\n\n\n\n\n$pageBodyHtml = '';\n\n\n\n\n\n$pageBreadcrumbs = [['label'=>'Главная','url'=>'/']];\n\n\n\n\n\nif ($section === 'services') {\n\n\n\n\n\n    $rawPath = isset($_GET['path']) && is_string($_GET['path']) ? trim($_GET['path'],'/') : '';\n\n\n\n\n\n    $parts = $rawPath === '' ? [] : expl"
+        },
+        {
+          "line": 3731,
+          "text": ". '#service', 'name' => \"Отмостка из тротуарной плитки\", 'serviceType' => \"Отмостка из тротуарной плитки\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка из тротуарной плитки формирует вокруг здания аккуратную эксплуатационную полосу и помогает организовать отвод поверхностной воды от стен и основания. Конструкция должна учитывать не только рисунок мощения, но и сво"
+        },
+        {
+          "line": 3769,
+          "text": "ame' => \"Отмостка вокруг ленточного фундамента\", 'serviceType' => \"Отмостка вокруг ленточного фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг дома с ленточным фундаментом должна отводить поверхностную воду от наружного контура здания, не нарушая работу фундаментной конструкции и прилегающих слоёв гидроизоляции. При проектировании учитывают глубину"
+        },
+        {
+          "line": 3807,
+          "text": "rvice', 'name' => \"Отмостка вокруг плиты фундамента\", 'serviceType' => \"Отмостка вокруг плиты фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг плитного фундамента проектируется с учётом особенностей конструкции, в которой фундаментная плита расположена под значительной частью здания и имеет наружный периметр, чувствительный к воздействию влаги и се"
+        },
+        {
+          "line": 3846,
+          "text": "остка вокруг свайно-винтового фундамента\", 'serviceType' => \"Отмостка вокруг свайно-винтового фундамента\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Устройство отмостки вокруг дома на свайно-винтовом фундаменте отличается от решений для зданий с заглублённой лентой или плитой. Здесь важно не создавать ложное впечатление, что покрытие опирается на фундаментную стену: наг"
+        },
+        {
+          "line": 3884,
+          "text": "rvice', 'name' => \"Отмостка вокруг цокольного этажа\", 'serviceType' => \"Отмостка вокруг цокольного этажа\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Отмостка вокруг здания с цокольным этажом должна работать совместно с гидроизоляцией подземной части, вертикальной планировкой и системой отвода дождевой воды. Для такого дома особенно важны отметки грунта относительно окон"
+        },
+        {
+          "line": 3977,
+          "text": "'#service', 'name' => \"Парковка под машину на участке\", 'serviceType' => \"Парковка под машину на участке\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Парковка под одну машину должна выдерживать вес автомобиля, сохранять ровную поверхность и обеспечивать безопасный въезд в разную погоду. При устройстве площадки учитывают не только площадь кузова: нужны место для открывани"
+        },
+        {
+          "line": 4018,
+          "text": ". '#service', 'name' => \"Парковка из б/у дорожных плит\", 'serviceType' => \"Парковка из б/у дорожных плит\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Бывшие в употреблении дорожные плиты могут использоваться для устройства парковочной площадки, если их состояние, геометрия и характеристики подходят для предполагаемой нагрузки. Такой вариант требует тщательной проверки са"
+        },
+        {
+          "line": 4059,
+          "text": "Url . '#service', 'name' => \"Стоянка из щебня на участке\", 'serviceType' => \"Стоянка из щебня на участке\", 'description' => $pageDescription, 'url' => $pageCanonicalUrl];\n        $pageBodyHtml = <<<'SGHTML'\n<main>\n<p>Щебёночная стоянка — практичный вариант площадки для автомобиля, если правильно подготовить основание и подобрать конструкцию под грунт и нагрузку. Сам по себе слой щебня не гарантирует устойчивость: без удаления слабого гр"
+        },
+        {
+          "line": 8056,
+          "text": " пней экскаватором</a></li><li><a href=\"/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/\">Удаление корней пней</a></li></ul></main>\nSGHTML;\n    }\n\n    $pageBodyHtml = $category === null\n\n\n        ? '<div class=\"sg-service-layout sg-service-layout--catalog\"><div class=\"sg-service-main sg-service-main--full\">' . $main . '</div></div>'\n\n\n        : '<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-se"
+        },
+        {
+          "line": 8167,
+          "text": "an><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED"
+        }
+      ]
+    },
+    "foundation-related": {
+      "occurrences": 15,
+      "contexts": [
+        {
+          "line": 6493,
+          "text": "ужно вскрывать фундамент самостоятельно ради замера: скрытые элементы и коммуникации безопаснее оценивать в рамках подготовки работ.</p>\n<h2>Связанные услуги</h2>\n<ul id=\"concrete-foundation-related\">\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\">Демонтаж фундамента</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/\">Способы демонтажа фундамента</a></li>\n<li><a href=\"/uslugi"
+        },
+        {
+          "line": 6558,
+          "text": "ли удалить только отдельные пролёты, это также меняет последовательность. Поэтому оценку дают после уточнения состава работ и осмотра участка.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\">Демонтаж фундамента</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/\">Способы демонтажа фундамента</a></li>\n<li><a href=\"/uslugi/"
+        },
+        {
+          "line": 6623,
+          "text": " осмотра. Чем точнее определены границы работ, тем меньше вероятность расхождения между ожидаемым результатом и фактическим объёмом демонтажа.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\">Демонтаж фундамента</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/\">Способы демонтажа фундамента</a></li>\n<li><a href=\"/uslugi/"
+        },
+        {
+          "line": 6686,
+          "text": "нировка. Корректное сравнение возможно при одинаковых границах работ и сопоставимом составе услуг, а не только по названию применяемой машины.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\">Демонтаж фундамента</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/\">Демонтаж бетонного фундамента</a></li>\n<li><a href=\"/uslug"
+        },
+        {
+          "line": 6751,
+          "text": "чше описать заранее: например, оставить основание на месте, убрать бетонные остатки или подготовить площадку для следующих строительных работ.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 6818,
+          "text": "езд к участку и ближайшие соседние строения. Эти сведения помогают заранее определить вопросы, которые следует проверить при выездном осмотре.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 6885,
+          "text": "ончательный объём уточняют после осмотра. Чем точнее определены материалы для сохранения и границы демонтажа, тем понятнее будет состав работ.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 6953,
+          "text": "ьных фотографий. Окончательную последовательность и состав операций определяют после профессиональной оценки состояния конструкций и площадки.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 7021,
+          "text": ". Фотографии фасадов и подъезда помогают понять ограничения. Если внутри есть неизвестные ёмкости или материалы, это стоит сообщить до выезда.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 7088,
+          "text": "т удаление грунта, засыпку и планировку. Итоговое состояние фасада и площадки нужно определить до начала работ, чтобы не возникло разночтений.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\">Демонтаж домов и сооружений</a></li>\n<li><a href=\"/uslugi/snos-i-dem"
+        },
+        {
+          "line": 7153,
+          "text": "ериал, который требуется сохранить. Это помогает определить, нужен ли только транспорт или полный комплекс демонтажных и погрузочных операций.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/\">Демонтаж стяжки</a></li>\n<li><a href=\"/uslugi/snos-i"
+        },
+        {
+          "line": 7218,
+          "text": "аккуратную границу и сохранить соседний слой. Предварительную оценку уточняют после обследования пола и согласования следующей стадии ремонта.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/\">Вывоз бетонных плит с участка</a></li>\n"
+        },
+        {
+          "line": 7285,
+          "text": "о покажите люки, лотки и коммуникационные элементы. Эти сведения помогут определить объём, но окончательную технологию уточняют после осмотра.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/\">Вывоз бетонных плит с участка</a></li>\n"
+        },
+        {
+          "line": 7352,
+          "text": ", сохранить часть покрытия или подготовить место под новую конструкцию. Это поможет сформировать корректный перечень операций до начала работ.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/\">Демонтаж тротуарной плитки</a></li>\n<li><a "
+        },
+        {
+          "line": 7418,
+          "text": "нужно сохранить. Не разбирайте конструкцию самостоятельно ради дополнительных фотографий: состояние узлов и доступность проверяют при осмотре.</p>\n<h2>Связанные услуги</h2><ul id=\"foundation-related\"><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\">Другие демонтажные работы</a></li>\n<li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/\">Демонтаж бани</a></li>\n<li><a href=\"/uslugi/snos-i-demon"
+        }
+      ]
+    },
+    "service-related": {
+      "occurrences": 0,
+      "contexts": []
+    }
+  },
+  "pages": [
+    {
+      "slug": "otmostka-iz-trotuarnoy-plitki",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+      "http_status": 200,
+      "dom": {
+        "title": "Отмостка из тротуарной плитки — устройство покрытия вокруг дома",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "h1": [
+          "Отмостка из тротуарной плитки"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 102,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтмостка из тротуарной плитки\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nЩебень и гравий\nБетонная отмостка\nУстройство утеплённой отмостки\nОтмостка из тротуарной плитки\nОтмостка вокруг ленточного фундамента\nОтмостка вокруг плиты фундамента\nОтмостка вокруг свайно-винтового фундамента\nОтмостка вокруг цокольного этажа\nМягкая отмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "otmostka-vokrug-lentochnogo-fundamenta",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+      "http_status": 200,
+      "dom": {
+        "title": "Отмостка вокруг ленточного фундамента — устройство и водоотведение",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "h1": [
+          "Отмостка вокруг ленточного фундамента"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 102,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтмостка вокруг ленточного фундамента\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nЩебень и гравий\nБетонная отмостка\nУстройство утеплённой отмостки\nОтмостка из тротуарной плитки\nОтмостка вокруг ленточного фундамента\nОтмостка вокруг плиты фундамента\nОтмостка вокруг свайно-винтового фундамента\nОтмостка вокруг цокольного этажа\nМягкая отмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "otmostka-vokrug-plity-fundamenta",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+      "http_status": 200,
+      "dom": {
+        "title": "Отмостка вокруг плитного фундамента — защита края плиты и водоотвод",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "h1": [
+          "Отмостка вокруг плиты фундамента"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 102,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтмостка вокруг плиты фундамента\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nЩебень и гравий\nБетонная отмостка\nУстройство утеплённой отмостки\nОтмостка из тротуарной плитки\nОтмостка вокруг ленточного фундамента\nОтмостка вокруг плиты фундамента\nОтмостка вокруг свайно-винтового фундамента\nОтмостка вокруг цокольного этажа\nМягкая отмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "otmostka-vokrug-svayno-vintovogo-fundamenta",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+      "http_status": 200,
+      "dom": {
+        "title": "Отмостка вокруг свайно-винтового фундамента — устройство и водоотвод",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+        "h1": [
+          "Отмостка вокруг свайно-винтового фундамента"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 102,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтмостка вокруг свайно-винтового фундамента\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nЩебень и гравий\nБетонная отмостка\nУстройство утеплённой отмостки\nОтмостка из тротуарной плитки\nОтмостка вокруг ленточного фундамента\nОтмостка вокруг плиты фундамента\nОтмостка вокруг свайно-винтового фундамента\nОтмостка вокруг цокольного этажа\nМягкая отмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "otmostka-vokrug-tsokolnogo-etazha",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+      "http_status": 200,
+      "dom": {
+        "title": "Отмостка вокруг цокольного этажа — защита стен и водоотведение",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+        "h1": [
+          "Отмостка вокруг цокольного этажа"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 102,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтмостка вокруг цокольного этажа\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nЩебень и гравий\nБетонная отмостка\nУстройство утеплённой отмостки\nОтмостка из тротуарной плитки\nОтмостка вокруг ленточного фундамента\nОтмостка вокруг плиты фундамента\nОтмостка вокруг свайно-винтового фундамента\nОтмостка вокруг цокольного этажа\nМягкая отмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "parkovka-iz-bu-dorozhnykh-plit",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+      "http_status": 200,
+      "dom": {
+        "title": "Парковка из б/у дорожных плит — подготовка и укладка",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "h1": [
+          "Парковка из б/у дорожных плит"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 99,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nПарковка из б/у дорожных плит\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nПарковки и заезды\nПарковка под машину\nПарковка из б/у дорожных плит\nСтоянка из щебня\nПарковка из бетона\nПлощадка под автомобиль из тротуарной плитки\nЭкопарковка из газонной решётки\nУстройство заезда на участок\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "parkovka-pod-mashinu",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+      "http_status": 200,
+      "dom": {
+        "title": "Парковка под машину — устройство площадки на участке",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "h1": [
+          "Парковка под машину на участке"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 99,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nПарковка под машину на участке\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nПарковки и заезды\nПарковка под машину\nПарковка из б/у дорожных плит\nСтоянка из щебня\nПарковка из бетона\nПлощадка под автомобиль из тротуарной плитки\nЭкопарковка из газонной решётки\nУстройство заезда на участок\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "stoyanka-iz-shchebnya",
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+      "http_status": 200,
+      "dom": {
+        "title": "Стоянка из щебня — устройство щебёночной парковки",
+        "robots": "index,follow,max-image-preview:large",
+        "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "h1": [
+          "Стоянка из щебня на участке"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 99,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nСтоянка из щебня на участке\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nПарковки и заезды\nПарковка под машину\nПарковка из б/у дорожных плит\nСтоянка из щебня\nПарковка из бетона\nПлощадка под автомобиль из тротуарной плитки\nЭкопарковка из газонной решётки\nУстройство заезда на участок\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    },
+    {
+      "slug": "inzhenernyy-zamer",
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+      "http_status": 200,
+      "dom": {
+        "title": "Инженерный замер — Инженерный замер | Строй Гарант",
+        "robots": "noindex,follow",
+        "canonical": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+        "h1": [
+          "Инженерный замер"
+        ],
+        "h2": [],
+        "h3_count": 0,
+        "faq_count": 8,
+        "word_count": 59,
+        "image_count": 0,
+        "images": [],
+        "text_start": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nИнженерный замер\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\nКАТАЛОГ\nК каталогу \nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nГеодезия и измерения\nИнженерный замер\nО компании\nПримеры работ\nОтзывы\nВопросы и ответы\nКонтакты\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка",
+        "viewport_width": 1440,
+        "document_width": 1440
+      }
+    }
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false,
+  "credentials_emitted": false
+}

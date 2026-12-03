@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:58:21.582988+00:00",
+  "finished_at_utc": "2026-12-03T20:59:02.010602+00:00",
+  "total_duration_seconds": 40.428,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "current-nine-pages-render-audit-chrome",
+      "name": "Inspect current page routes and visible DOM in installed Chrome",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 40.416,
+      "started_at_utc": "2026-12-03T20:58:21.593099+00:00",
+      "finished_at_utc": "2026-12-03T20:59:02.010602+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\current-nine-pages-render-audit-chrome\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/current-nine-pages-render-audit-chrome/workspace",
+      "stdout": "tasks/current-nine-pages-render-audit-chrome/stdout.log",
+      "stderr": "tasks/current-nine-pages-render-audit-chrome/stderr.log",
+      "artifacts": [
+        "tasks/current-nine-pages-render-audit-chrome/artifacts/current-nine-pages-render-audit-summary.md",
+        "tasks/current-nine-pages-render-audit-chrome/artifacts/current-nine-pages-render-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

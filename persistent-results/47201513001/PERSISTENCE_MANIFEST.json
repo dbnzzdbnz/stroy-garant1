@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47201513001",
+  "run_attempt": 1,
+  "source_commit": "16cd27eaf03e05d61015fec0c58c93a2367e3994",
+  "results_branch": "sandbox-results/run-47201513001-attempt-1",
+  "published_at_utc": "2026-12-03T20:59:03.955178+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 126948,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 538,
+      "sha256": "492d1ddb8318a8e9cc12145960306ddc35062e1c41be1ef6c0d88908b3259d00"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1604,
+      "sha256": "d7546b53044c4d79d3101cae1fae831700708aee9a486837eb8bab8f6195c6ce"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 942,
+      "sha256": "0b60400b9e0aca2a148b12b1303aa0b5f10a42647e11499987ebd0ae0e19ffb0"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/artifacts/current-nine-pages-render-audit-summary.md",
+      "size_bytes": 46506,
+      "sha256": "b2cb3e669587400c08faa0243879a52c39b06b985c51a11fc6c560ad8218580c"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/artifacts/current-nine-pages-render-audit.json",
+      "size_bytes": 68915,
+      "sha256": "76240ee42249b437245f11ef126c1c5cbb831d7fcd4d3524b923d867fc5bc666"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/result.json",
+      "size_bytes": 1096,
+      "sha256": "35a2879ceb0fb268d24db03bfbd4281b9e5e8781eae990c8474967e7a4ee9dfb"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/stdout.log",
+      "size_bytes": 1643,
+      "sha256": "3827440e9686109b42f1d607e7334bc9eeb4e4d0b7a96f39c02954b695482044"
+    },
+    {
+      "path": "tasks/current-nine-pages-render-audit-chrome/workspace/_cloud_task.py",
+      "size_bytes": 5704,
+      "sha256": "b2b3ba45c48108d5d74a5b5e3d096196dffaed78a9a2e1e608c7eb6a7fef6dcd"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47201513001"
+}
