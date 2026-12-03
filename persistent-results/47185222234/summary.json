@@ -1,0 +1,51 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T19:28:02.971994+00:00",
+  "finished_at_utc": "2026-12-03T19:28:03.037146+00:00",
+  "total_duration_seconds": 0.064,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "parking-engineering-measure-content",
+      "name": "Prepare distinct service drafts for parking variants and engineering measurement",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 630,
+      "duration_seconds": 0.053,
+      "started_at_utc": "2026-12-03T19:28:02.982106+00:00",
+      "finished_at_utc": "2026-12-03T19:28:03.035928+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parking-engineering-measure-content\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parking-engineering-measure-content/workspace",
+      "stdout": "tasks/parking-engineering-measure-content/stdout.log",
+      "stderr": "tasks/parking-engineering-measure-content/stderr.log",
+      "artifacts": [
+        "tasks/parking-engineering-measure-content/artifacts/inzhenernyy-zamer.json",
+        "tasks/parking-engineering-measure-content/artifacts/inzhenernyy-zamer.md",
+        "tasks/parking-engineering-measure-content/artifacts/parking-engineering-measure-content-report.json",
+        "tasks/parking-engineering-measure-content/artifacts/parking-engineering-measure-content-summary.md",
+        "tasks/parking-engineering-measure-content/artifacts/parkovka-iz-bu-dorozhnykh-plit.json",
+        "tasks/parking-engineering-measure-content/artifacts/parkovka-iz-bu-dorozhnykh-plit.md",
+        "tasks/parking-engineering-measure-content/artifacts/parkovka-pod-mashinu.json",
+        "tasks/parking-engineering-measure-content/artifacts/parkovka-pod-mashinu.md",
+        "tasks/parking-engineering-measure-content/artifacts/stoyanka-iz-shchebnya.json",
+        "tasks/parking-engineering-measure-content/artifacts/stoyanka-iz-shchebnya.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

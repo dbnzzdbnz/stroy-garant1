@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47185222234",
+  "run_attempt": 1,
+  "source_commit": "2d930a92dfc88a586b96b42b4587f7982ebe29f8",
+  "results_branch": "sandbox-results/run-47185222234-attempt-1",
+  "published_at_utc": "2026-12-03T19:28:04.525154+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 197840,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "dbd77e01114bdcd9104c629c3a070de97a5e2443f0ec8e2086c1a8238b5d647e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2341,
+      "sha256": "f32ba8e1b96f6436775ab3ee6c01e53bd5dc93b89ae90d600bfd06c66e52a114"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1595,
+      "sha256": "5eac216e36fea35fcb522dae0f423d738f43112687ac35577342c784a1b6d582"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/inzhenernyy-zamer.json",
+      "size_bytes": 16259,
+      "sha256": "78d987e8ae9dc9fbb22b15bddb3bf596592b5618c15c792c84e1005897f5aaac"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/inzhenernyy-zamer.md",
+      "size_bytes": 16108,
+      "sha256": "a0dda93899c461af2fe9494eb6cd87af9ae738e0af99d5a6bdae6c3897316187"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parking-engineering-measure-content-report.json",
+      "size_bytes": 1719,
+      "sha256": "c084bb62eb6712e0d3559b00dfa08440296e64393c221512bf57cffae2dcc0bf"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parking-engineering-measure-content-summary.md",
+      "size_bytes": 661,
+      "sha256": "23048cda98c4c1e2156bfa5b7828b3c54e7cb947acb6c9428f27c1bcd455565d"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parkovka-iz-bu-dorozhnykh-plit.json",
+      "size_bytes": 16220,
+      "sha256": "2f92deb46b6933620a7973e7ca4085a0bcf7bb108d2cc711ebc297bebc2c5f29"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parkovka-iz-bu-dorozhnykh-plit.md",
+      "size_bytes": 16056,
+      "sha256": "ebb167351bd2d4faa523e98dbd78be8cc963acd2c86b990b7bebe7e43812fa45"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parkovka-pod-mashinu.json",
+      "size_bytes": 15190,
+      "sha256": "8c643520bd5d3786d9cb573537949bb927ad621a665a43cd99390e435e361f14"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/parkovka-pod-mashinu.md",
+      "size_bytes": 15036,
+      "sha256": "56799dd270b5559cbfd5f3df0e8393b40c64ea01cb23e7a4471ddabb372a658b"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/stoyanka-iz-shchebnya.json",
+      "size_bytes": 14888,
+      "sha256": "9df4a85ef2b90f2b1dd82d26103f01dd605929fc83ae8c3edc3a6ba2452ce049"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/artifacts/stoyanka-iz-shchebnya.md",
+      "size_bytes": 14733,
+      "sha256": "2cb0e98b18e430441dba6ac8b964ddaa8962888e90c9c9ff561db8a96c6485c5"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/result.json",
+      "size_bytes": 1802,
+      "sha256": "1bf0fd594614c8db507f727bd71bc48dd2c236371353845dcf617817eb8e7c6a"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/stdout.log",
+      "size_bytes": 1721,
+      "sha256": "503cef736b9c7b8f986eb8ed585753cc9e1d8c6722221b4e0db30113fdcce290"
+    },
+    {
+      "path": "tasks/parking-engineering-measure-content/workspace/_cloud_task.py",
+      "size_bytes": 62992,
+      "sha256": "23a5076522cddacfca8040cbff41863cc3921863fa51f26b4b63efec693a5821"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47185222234"
+}
