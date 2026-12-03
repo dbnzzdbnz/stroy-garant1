@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only trace of soft blind area page router variables",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "soft-blind-area-router-variable-trace",
+      "name": "Trace page body assignment and template output path",
+      "timeout_seconds": 300,
+      "code": "from pathlib import Path\nimport json, os, re, sys, hashlib\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nraw=api.read_bytes(\"site-page-router.php\")\ntext=raw.decode(\"utf-8-sig\",errors=\"replace\")\nneedles=[\"myagkaya-otmostka-vokrug-doma\",\"$pageBodyHtml\",\"$main\",\"page-template.php\",\"require __DIR__\"]\nmatches={}\nfor n in needles:\n    poss=[m.start() for m in re.finditer(re.escape(n),text)]\n    matches[n]=[]\n    for p in poss[-25:]:\n        matches[n].append({\"offset\":p,\"context\":text[max(0,p-700):min(len(text),p+1800)]})\n# Isolate actual target if block (find conditional and brace-balance)\nkey=\"if (($service['slug'] ?? '') === 'myagkaya-otmostka-vokrug-doma')\"\nstart=text.find(key)\ntarget=\"\"\nif start>=0:\n    brace=text.find(\"{\",start); depth=0; quote=None; esc=False\n    for i in range(brace,len(text)):\n        ch=text[i]\n        if quote:\n            if esc: esc=False\n            elif ch==\"\\\\\": esc=True\n            elif ch==quote: quote=None\n            continue\n        if ch in (\"'\",'\"'): quote=ch; continue\n        if ch==\"{\": depth+=1\n        elif ch==\"}\":\n            depth-=1\n            if depth==0:\n                target=text[start:i+1]\n                break\nout={\"status\":\"success\",\"site_file_sha256\":hashlib.sha256(raw).hexdigest(),\"size\":len(raw),\"target_branch\":target,\"matches\":matches,\"file_tail\":text[-16000:],\"note\":\"Read-only trace; no site file changes.\"}\na=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);a.mkdir(parents=True,exist_ok=True)\n(a/\"soft-blind-area-router-variable-trace.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"MATCH_COUNTS=\"+json.dumps({k:len(v) for k,v in matches.items()},ensure_ascii=True))\nprint(\"TARGET_BRANCH_BEGIN\\n\"+target[:18000]+\"\\nTARGET_BRANCH_END\")\nprint(\"PAGEBODY_CONTEXT=\"+json.dumps(matches[\"$pageBodyHtml\"][-20:],ensure_ascii=False)[:18000])\nprint(\"ROUTER_TAIL_BEGIN\\n\"+text[-12000:]+\"\\nROUTER_TAIL_END\")\nprint(\"VARIABLE_TRACE=SUCCESS\")\n"
+    }
+  ]
+}
