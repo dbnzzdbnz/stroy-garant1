@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47193706294",
+  "run_attempt": 1,
+  "source_commit": "f381940a93a7f66210c4fd980e624aa717f8e6ec",
+  "results_branch": "sandbox-results/run-47193706294-attempt-1",
+  "published_at_utc": "2026-12-03T20:17:38.830974+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10970567,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "97a64881c1e62d5c714a2e905d6fd11f53c16f6a7cb8d7e6d749236c597014e7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2322,
+      "sha256": "26fb5e761977c45fec9bfe5eaaeb181ea6cb3b6b6abaea99a36a07d1f92fffdb"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1587,
+      "sha256": "b9845d7af547fef04e30ecd35ddbd7f6d346cd3a2d1a015bba34e5d95e2c6be2"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-breaker.webp",
+      "size_bytes": 72290,
+      "sha256": "85aa7137c66aa1cc93961ec8bc94b37cb6c9415cc8fc6d0af8f87ba3899c585c"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-cleared-site.webp",
+      "size_bytes": 100774,
+      "sha256": "1a94fb3713bae10f3f6362791ba9b8f5d0109c2f966fa1751139791950cf9e6a"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-contact-sheet.png",
+      "size_bytes": 2213876,
+      "sha256": "ba03744ca1d620fe63b470d4369111a981721ebffab018b7c75d39ea347f7251"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-deployment-report.json",
+      "size_bytes": 12900,
+      "sha256": "948074b82c934ff716626842f454bfcf409425b5b429468a7ad1d0d70334722c"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-desktop.png",
+      "size_bytes": 4058393,
+      "sha256": "d288a5a24ad1466bbf0f090e51c976be5c280b3b0868ad46c36bccc69575dbd3"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-mobile.png",
+      "size_bytes": 2198404,
+      "sha256": "07efb8ad11936f9e2c695390e04ee3b9e4a6eee9c3c618efc6b73f0cc09546f4"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-overview.webp",
+      "size_bytes": 102406,
+      "sha256": "429d094e608459dcc8c47c3d4eb85306c16184aa4f87be18ce06008bbe2ca61d"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/razbor-derevyannykh-domov-rebar.webp",
+      "size_bytes": 87254,
+      "sha256": "daebf6b6f0d6136e17e033a45f4dfeb443347dac5144eb5594c688aec62cfa9b"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/artifacts/site-page-router-razbor-derevyannykh-domov-candidate.php",
+      "size_bytes": 2075459,
+      "sha256": "14fc37922033b9b0d93e741b3b8700cbe4f77edb8ab678ef458000d24d9f5970"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/result.json",
+      "size_bytes": 1785,
+      "sha256": "5022efcad3ffd78e8d8e348ff21e2dc57d586beb7176948cf6849555877d6d74"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/stdout.log",
+      "size_bytes": 500,
+      "sha256": "9b9e70181bfdaf4be412e9c418210bda29a0e4a20267c7ecc08d372bc9545cea"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/workspace/_cloud_task.py",
+      "size_bytes": 24919,
+      "sha256": "811cc4052124f52f9cc91391f45e2331c9563e6df41f8c943182757bc5e5a9e5"
+    },
+    {
+      "path": "tasks/razbor-derevyannykh-domov-publish/workspace/page.json",
+      "size_bytes": 17190,
+      "sha256": "0f0011d5c06a86ed4730c4f5ce63e344e0ae7fe9546be98ae8835733270aa04a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47193706294"
+}

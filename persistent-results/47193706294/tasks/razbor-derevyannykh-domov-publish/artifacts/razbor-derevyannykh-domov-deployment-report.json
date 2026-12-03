@@ -1,0 +1,326 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "ba03744ca1d620fe63b470d4369111a981721ebffab018b7c75d39ea347f7251"
+  },
+  "images": [
+    {
+      "filename": "razbor-derevyannykh-domov-overview.webp",
+      "path": "assets/razbor-derevyannykh-domov-overview.webp",
+      "alt": "Общий вид старого деревянного дома перед разборкой на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 102406,
+      "sha256": "429d094e608459dcc8c47c3d4eb85306c16184aa4f87be18ce06008bbe2ca61d"
+    },
+    {
+      "filename": "razbor-derevyannykh-domov-breaker.webp",
+      "path": "assets/razbor-derevyannykh-domov-breaker.webp",
+      "alt": "Поэлементная разборка деревянных стен и кровельной конструкции",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 72290,
+      "sha256": "85aa7137c66aa1cc93961ec8bc94b37cb6c9415cc8fc6d0af8f87ba3899c585c"
+    },
+    {
+      "filename": "razbor-derevyannykh-domov-rebar.webp",
+      "path": "assets/razbor-derevyannykh-domov-rebar.webp",
+      "alt": "Детали деревянных балок, угловых соединений и элементов каркаса",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87254,
+      "sha256": "daebf6b6f0d6136e17e033a45f4dfeb443347dac5144eb5594c688aec62cfa9b"
+    },
+    {
+      "filename": "razbor-derevyannykh-domov-cleared-site.webp",
+      "path": "assets/razbor-derevyannykh-domov-cleared-site.webp",
+      "alt": "Расчищенная площадка после разборки деревянного дома и сортировки материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 100774,
+      "sha256": "1a94fb3713bae10f3f6362791ba9b8f5d0109c2f966fa1751139791950cf9e6a"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_231718.f1be81e8.php.bak",
+  "router_before_sha256": "87308e77915fcf6483d6fd8f1739d2713f865c5fadee7e605b72e0536add657a",
+  "router_after_sha256": "14fc37922033b9b0d93e741b3b8700cbe4f77edb8ab678ef458000d24d9f5970",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Разбор деревянного дома — демонтаж с сортировкой материалов | Строй Гарант",
+      "description": "Разбор деревянных домов и срубов: оценка состояния конструкций, поэлементная разборка, демонтаж перекрытий и кровли, сортировка древесины и вывоз остатков.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "h1": [
+        "Разбор деревянных домов"
+      ],
+      "h2": [
+        "Какие деревянные дома разбирают",
+        "Оценка состояния древесины и соединений",
+        "Поэлементная разборка и её назначение",
+        "Демонтаж кровли и чердачных элементов",
+        "Разборка стен из брёвен или бруса",
+        "Каркасные и смешанные деревянные конструкции",
+        "Перекрытия, лестницы и пристройки",
+        "Коммуникации и скрытые материалы",
+        "Сортировка древесины и других остатков",
+        "Работа рядом с соседними объектами",
+        "Что делать с фундаментом после разборки дома",
+        "Как подготовить задание на разборку",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1181,
+      "gallery": [
+        {
+          "src": "/assets/razbor-derevyannykh-domov-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид старого деревянного дома перед разборкой на участке"
+        },
+        {
+          "src": "/assets/razbor-derevyannykh-domov-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Поэлементная разборка деревянных стен и кровельной конструкции"
+        },
+        {
+          "src": "/assets/razbor-derevyannykh-domov-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Детали деревянных балок, угловых соединений и элементов каркаса"
+        },
+        {
+          "src": "/assets/razbor-derevyannykh-domov-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после разборки деревянного дома и сортировки материалов"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-derevyannykh-domov-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-derevyannykh-domov-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-derevyannykh-domov-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/razbor-derevyannykh-domov-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Разбор деревянных домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+      "label": "Демонтаж домов и сооружений"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+      "label": "Другие демонтажные работы"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "label": "Снос дачных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "label": "Разбор сгоревших домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "label": "Демонтаж бани"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "label": "Демонтаж веранды"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "label": "Снос сараев"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\razbor-derevyannykh-domov-publish\\artifacts\\site-page-router-razbor-derevyannykh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/razbor-derevyannykh-domov-overview.webp",
+      "state": "missing",
+      "sha256": "429d094e608459dcc8c47c3d4eb85306c16184aa4f87be18ce06008bbe2ca61d",
+      "write_result": {
+        "written": true,
+        "bytes": 102406,
+        "sha256": "429d094e608459dcc8c47c3d4eb85306c16184aa4f87be18ce06008bbe2ca61d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-derevyannykh-domov-breaker.webp",
+      "state": "missing",
+      "sha256": "85aa7137c66aa1cc93961ec8bc94b37cb6c9415cc8fc6d0af8f87ba3899c585c",
+      "write_result": {
+        "written": true,
+        "bytes": 72290,
+        "sha256": "85aa7137c66aa1cc93961ec8bc94b37cb6c9415cc8fc6d0af8f87ba3899c585c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-derevyannykh-domov-rebar.webp",
+      "state": "missing",
+      "sha256": "daebf6b6f0d6136e17e033a45f4dfeb443347dac5144eb5594c688aec62cfa9b",
+      "write_result": {
+        "written": true,
+        "bytes": 87254,
+        "sha256": "daebf6b6f0d6136e17e033a45f4dfeb443347dac5144eb5594c688aec62cfa9b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/razbor-derevyannykh-domov-cleared-site.webp",
+      "state": "missing",
+      "sha256": "1a94fb3713bae10f3f6362791ba9b8f5d0109c2f966fa1751139791950cf9e6a",
+      "write_result": {
+        "written": true,
+        "bytes": 100774,
+        "sha256": "1a94fb3713bae10f3f6362791ba9b8f5d0109c2f966fa1751139791950cf9e6a",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2075459,
+    "sha256": "14fc37922033b9b0d93e741b3b8700cbe4f77edb8ab678ef458000d24d9f5970",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/razbor-derevyannykh-domov-overview.webp",
+    "assets/razbor-derevyannykh-domov-breaker.webp",
+    "assets/razbor-derevyannykh-domov-rebar.webp",
+    "assets/razbor-derevyannykh-domov-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
