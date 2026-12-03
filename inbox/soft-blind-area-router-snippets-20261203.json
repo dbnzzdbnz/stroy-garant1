@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only extract of live router branch and template for soft blind area page",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "soft-blind-area-router-snippets",
+      "name": "Inspect target route and common template logic",
+      "timeout_seconds": 300,
+      "code": "from pathlib import Path\nimport json, os, re, sys, hashlib\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ntargets=[\"site-page-router.php\",\"page-template.php\",\"css/service-pages.css\",\"js/contact-ui.js\",\"site-header.php\",\"site-footer.php\"]\nreport={}\nfor p in targets:\n    if not api.exists(p): continue\n    st=api.stat(p); raw=api.read_bytes(p)\n    report[p]={\"size\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"modified\":st.get(\"modified\") or st.get(\"modified_at\") or st.get(\"mtime\")}\nrouter=api.read_bytes(\"site-page-router.php\").decode(\"utf-8-sig\",errors=\"replace\")\npatterns=[\n \"if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie')\",\n \"snos-starykh-domov\",\n \"myagkaya-otmostka-vokrug-doma\",\n \"pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ'\",\n \"$pageBodyHtml = ''\",\n]\nsnippets={}\nfor key in patterns:\n    positions=[m.start() for m in re.finditer(re.escape(key),router)]\n    snippets[key]=[]\n    for pos in positions[:10]:\n        snippets[key].append(router[max(0,pos-1800):min(len(router),pos+9000)])\ntemplate=api.read_bytes(\"page-template.php\").decode(\"utf-8-sig\",errors=\"replace\")\nreport[\"page-template.php\"][\"excerpt\"]=template[:9000]\ncss=api.read_bytes(\"css/service-pages.css\").decode(\"utf-8-sig\",errors=\"replace\")\nselectors=[\".sg-service-content\",\".sg-service-page\",\".sg-service-hero\",\".sg-service-faq\"]\ncss_snippets={}\nfor sel in selectors:\n    m=re.search(re.escape(sel),css)\n    css_snippets[sel]=css[max(0,m.start()-250):m.start()+1600] if m else None\nout={\"status\":\"success\",\"mode\":\"read_only\",\"files\":report,\"router_snippets\":snippets,\"css_snippets\":css_snippets,\"note\":\"Read-only inspection; no files or database modified.\"}\na=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);a.mkdir(parents=True,exist_ok=True)\n(a/\"soft-blind-area-router-snippets.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in snippets.items():\n    print(\"\\n=== MATCH \"+k+\" (\"+str(len(v))+\") ===\")\n    for s in v: print(s[:7000])\nprint(\"\\n=== PAGE TEMPLATE ===\\n\"+template[:8000])\nprint(\"\\n=== CSS ===\\n\"+json.dumps(css_snippets,ensure_ascii=False))\nprint(\"ROUTER_SNIPPETS=SUCCESS\")\n"
+    }
+  ]
+}
