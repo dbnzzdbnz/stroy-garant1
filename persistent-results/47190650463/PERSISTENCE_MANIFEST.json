@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47190650463",
+  "run_attempt": 1,
+  "source_commit": "b70dc7c54f3479efed298d266b36339f69d5d045",
+  "results_branch": "sandbox-results/run-47190650463-attempt-1",
+  "published_at_utc": "2026-12-03T20:01:21.304226+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 11307739,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "467585c328f6f9a6dadf7c0587d01721a522b4299e6eb716d20575b0ff8dff7d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2489,
+      "sha256": "34ef3dbfddfa0ac8e6972987e7ae0f143728db74dde584f37cfecc96214fea24"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1747,
+      "sha256": "a710159b545b8a6b50e6887c85acc23dfb3abc8de92d915869f269188d6f744a"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-breaker.webp",
+      "size_bytes": 99570,
+      "sha256": "ff6b23b099b1773ec79012620893f633ca151138fec8c8bf15bbb0bd4e0f742c"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+      "size_bytes": 108708,
+      "sha256": "1567d6daa9110417abe36bde3aae7b816e8f232918cea4b21bba0571fb48c99f"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-contact-sheet.png",
+      "size_bytes": 2296025,
+      "sha256": "13fb6375c8762ddda87db6fdcbd40ca96b01dc02a00601de20c1f5e961c8f06c"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-desktop.png",
+      "size_bytes": 4266842,
+      "sha256": "657df199925a0280b938d40120be05f417f3d94996bc2e1bff609846309b5abe"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-mobile.png",
+      "size_bytes": 2281187,
+      "sha256": "3f09d7295e9808ce2cb1ad3ccf585795273da8ee0827b1742a1dcd0d298a60db"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-overview.webp",
+      "size_bytes": 96666,
+      "sha256": "222779337495c052710554917624aebf50bf9040559ab68392f5f9a738b8c663"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-rebar.webp",
+      "size_bytes": 107458,
+      "sha256": "92e580599b484a9f56b9265a45248682d467f4d44bdbbaa9fbc822f706f01f60"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+      "size_bytes": 12318,
+      "sha256": "49cbb2ff9b72104c573acd1a70be6bb11f42950bfce2552136ad68d88ae4f36e"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/site-page-router-demontazh-kirpichnogo-fundamenta-candidate.php",
+      "size_bytes": 1989453,
+      "sha256": "b7f059cfc4f2a801e655a6a4e68e9ca25aae241ef783aa710949544050cdf457"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/result.json",
+      "size_bytes": 1952,
+      "sha256": "af2489b1a67b8be8358f43e69eaaa0e010400307edcb74a4bd9c9320f8c84276"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/stdout.log",
+      "size_bytes": 501,
+      "sha256": "0113e192f66d9cce0c59d7606af0eb1687cc02db560369394d7c68819a101a90"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/workspace/_cloud_task.py",
+      "size_bytes": 24975,
+      "sha256": "bdf6fcdab247c01ea6cc4695f09cdd392c90f2b2e03be749bd5b288ef617b785"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnogo-fundamenta-publish/workspace/page.json",
+      "size_bytes": 17330,
+      "sha256": "9caf02636901a13db1ccadcf39f04a2e99625d6ad3b654e4937b9f54cf5517a4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47190650463"
+}

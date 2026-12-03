@@ -1,0 +1,307 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "13fb6375c8762ddda87db6fdcbd40ca96b01dc02a00601de20c1f5e961c8f06c"
+  },
+  "images": [
+    {
+      "filename": "demontazh-kirpichnogo-fundamenta-overview.webp",
+      "path": "assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+      "alt": "Общий вид старого кирпичного фундамента с открытой частью кладки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96666,
+      "sha256": "222779337495c052710554917624aebf50bf9040559ab68392f5f9a738b8c663"
+    },
+    {
+      "filename": "demontazh-kirpichnogo-fundamenta-breaker.webp",
+      "path": "assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+      "alt": "Механизированная разборка участка кирпичного фундамента с контролем соседних конструкций",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 99570,
+      "sha256": "ff6b23b099b1773ec79012620893f633ca151138fec8c8bf15bbb0bd4e0f742c"
+    },
+    {
+      "filename": "demontazh-kirpichnogo-fundamenta-rebar.webp",
+      "path": "assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+      "alt": "Кирпичная кладка, растворные швы и бетонная подошва в месте демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107458,
+      "sha256": "92e580599b484a9f56b9265a45248682d467f4d44bdbbaa9fbc822f706f01f60"
+    },
+    {
+      "filename": "demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+      "path": "assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+      "alt": "Очищенное место после разборки кирпичного фундамента на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 108708,
+      "sha256": "1567d6daa9110417abe36bde3aae7b816e8f232918cea4b21bba0571fb48c99f"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261203_230101.597e60e7.php.bak",
+  "router_before_sha256": "30a4ee9c5e91441344466bd256b31b8ed9cd712c6b7a0666c1099b8161a29c4d",
+  "router_after_sha256": "b7f059cfc4f2a801e655a6a4e68e9ca25aae241ef783aa710949544050cdf457",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж кирпичного фундамента — разборка кладки | Строй Гарант",
+      "description": "Как организуют демонтаж кирпичного фундамента: оценка кладки и раствора, ручная и механизированная разборка, работа с комбинированными участками и вывоз материала.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "h1": [
+        "Демонтаж кирпичного фундамента"
+      ],
+      "h2": [
+        "Особенности кирпичного основания",
+        "Как обследуют фундамент перед демонтажем",
+        "Ручная разборка кладки",
+        "Механизированная разборка",
+        "Комбинированные конструкции и бетонная подошва",
+        "Работа вблизи соседних строений",
+        "Коммуникации и подготовка площадки",
+        "Последовательность демонтажа",
+        "Сортировка кирпича, раствора и грунта",
+        "Вывоз и финальная расчистка",
+        "От чего зависит объём работ",
+        "Как подготовить объект к оценке",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 1140,
+      "gallery": [
+        {
+          "src": "/assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий вид старого кирпичного фундамента с открытой частью кладки"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Механизированная разборка участка кирпичного фундамента с контролем соседних конструкций"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Кирпичная кладка, растворные швы и бетонная подошва в месте демонтажа"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Очищенное место после разборки кирпичного фундамента на участке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "/uslugi/snos-i-demontazh/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Демонтаж кирпичного фундамента",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "label": "Способы демонтажа фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+      "label": "Демонтаж бетонного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "label": "Демонтаж ленточного фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/",
+      "label": "Все услуги по сносу и демонтажу"
+    }
+  ],
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-kirpichnogo-fundamenta-publish\\artifacts\\site-page-router-demontazh-kirpichnogo-fundamenta-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+      "state": "missing",
+      "sha256": "222779337495c052710554917624aebf50bf9040559ab68392f5f9a738b8c663",
+      "write_result": {
+        "written": true,
+        "bytes": 96666,
+        "sha256": "222779337495c052710554917624aebf50bf9040559ab68392f5f9a738b8c663",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+      "state": "missing",
+      "sha256": "ff6b23b099b1773ec79012620893f633ca151138fec8c8bf15bbb0bd4e0f742c",
+      "write_result": {
+        "written": true,
+        "bytes": 99570,
+        "sha256": "ff6b23b099b1773ec79012620893f633ca151138fec8c8bf15bbb0bd4e0f742c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+      "state": "missing",
+      "sha256": "92e580599b484a9f56b9265a45248682d467f4d44bdbbaa9fbc822f706f01f60",
+      "write_result": {
+        "written": true,
+        "bytes": 107458,
+        "sha256": "92e580599b484a9f56b9265a45248682d467f4d44bdbbaa9fbc822f706f01f60",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+      "state": "missing",
+      "sha256": "1567d6daa9110417abe36bde3aae7b816e8f232918cea4b21bba0571fb48c99f",
+      "write_result": {
+        "written": true,
+        "bytes": 108708,
+        "sha256": "1567d6daa9110417abe36bde3aae7b816e8f232918cea4b21bba0571fb48c99f",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "upload_id": "ac3c02ec516f5d586093f7fda2c84bf0",
+  "resume_attempts": [
+    {
+      "attempt": 1,
+      "received_bytes": 0,
+      "error_type": "SiteUploadInterruptedError"
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 1989453,
+    "sha256": "b7f059cfc4f2a801e655a6a4e68e9ca25aae241ef783aa710949544050cdf457",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

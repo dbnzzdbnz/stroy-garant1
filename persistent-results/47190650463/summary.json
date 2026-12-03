@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T19:57:48.084352+00:00",
+  "finished_at_utc": "2026-12-03T20:01:19.508355+00:00",
+  "total_duration_seconds": 211.422,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demontazh-kirpichnogo-fundamenta-publish",
+      "name": "Generate dedicated brick-foundation imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 211.409,
+      "started_at_utc": "2026-12-03T19:57:48.091791+00:00",
+      "finished_at_utc": "2026-12-03T20:01:19.506340+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-kirpichnogo-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-kirpichnogo-fundamenta-publish/workspace",
+      "stdout": "tasks/demontazh-kirpichnogo-fundamenta-publish/stdout.log",
+      "stderr": "tasks/demontazh-kirpichnogo-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-breaker.webp",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-contact-sheet.png",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-desktop.png",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-mobile.png",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-overview.webp",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-kirpichnogo-fundamenta-rebar.webp",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/demontazh-lentochnogo-fundamenta-deployment-report.json",
+        "tasks/demontazh-kirpichnogo-fundamenta-publish/artifacts/site-page-router-demontazh-kirpichnogo-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
