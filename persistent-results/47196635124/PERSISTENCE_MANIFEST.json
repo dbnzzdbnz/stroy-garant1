@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47196635124",
+  "run_attempt": 1,
+  "source_commit": "b99fba119c71b94faa0705e1b62cd40ce5b19707",
+  "results_branch": "sandbox-results/run-47196635124-attempt-1",
+  "published_at_utc": "2026-12-03T20:33:54.617830+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10434716,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 500,
+      "sha256": "9d6c92ca5ba652f98e446e250073ed87e0f3f304066c89f977ab39c43a4c6e9f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2306,
+      "sha256": "0063d2611c38979dc492450f8b2543f33ea5ee5d24655ad92a216684c82b6fd0"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1576,
+      "sha256": "d71050685ab39b3ba2b544746f2d6a0ec105f0f5c7872e34075bd63e45f3874f"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/site-page-router-vyvoz-betonnykh-plit-s-uchastka-candidate.php",
+      "size_bytes": 2157102,
+      "sha256": "f5c2a044dde384a6b8bb516ac67497516fae87f4b8730e6a3c2f437fa0624c44"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-breaker.webp",
+      "size_bytes": 56316,
+      "sha256": "3b35aa0e76ad6fba84274a2c9b82f9567ff0e36d41e9e123272d74c2e9578973"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-cleared-site.webp",
+      "size_bytes": 88522,
+      "sha256": "e123b0cf8b2e7308e47096530dfa5a4672e8cfc15c0fd0e473ff6f01cbb36135"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-contact-sheet.png",
+      "size_bytes": 2076175,
+      "sha256": "aa64191a2a97ebd20695d6b269a7339e8600925e7bfe3bfeb30cb6278c9379d1"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-deployment-report.json",
+      "size_bytes": 12594,
+      "sha256": "6a1a72a349c030878c67aadf4300be85a56d86253e359cf36d652cb9ce41c04a"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-desktop.png",
+      "size_bytes": 3772375,
+      "sha256": "427c4fad6b00a0ea84e601a8def0b2eabc1d5fee7d7c7ea0b5cd58ea77ea75c5"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-mobile.png",
+      "size_bytes": 2047730,
+      "sha256": "bd082e59bbb2b56365cc549de66b15e5ef9031ab603fdad65b91bd514b83ece2"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-overview.webp",
+      "size_bytes": 95904,
+      "sha256": "b79da59e2b16c461dc9e9688ba5b2d53c29a137bdd4acee6b828d06fdb800c79"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-rebar.webp",
+      "size_bytes": 81964,
+      "sha256": "f4730c35f5aa27eaa49005e24d457f8a42be703567faa5f502102b769699963d"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/result.json",
+      "size_bytes": 1769,
+      "sha256": "30cb6cf8a97e01a52da204522b5582cd996242e00999dd8b51dcd6cec007ff76"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/stdout.log",
+      "size_bytes": 506,
+      "sha256": "b572ce115df8fa2a247ea0ce0ebedbfe20e1283c20c4ea93cab74f5bf5053819"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/workspace/_cloud_task.py",
+      "size_bytes": 25123,
+      "sha256": "d8ec74c584b11fb3fe76fd3e66c7be08cbeed036c03bbf56f960bc36b0848278"
+    },
+    {
+      "path": "tasks/vyvoz-betonnykh-plit-publish/workspace/page.json",
+      "size_bytes": 14254,
+      "sha256": "a2d12be2514b1694810940f7466a4c6c4752fa13e155308e82ce3f157c11f1b7"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47196635124"
+}

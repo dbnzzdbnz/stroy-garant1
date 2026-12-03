@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T20:30:47.884521+00:00",
+  "finished_at_utc": "2026-12-03T20:33:52.233294+00:00",
+  "total_duration_seconds": 184.344,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "vyvoz-betonnykh-plit-publish",
+      "name": "Generate slab-haulage-specific imagery, publish page and run full Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 184.33,
+      "started_at_utc": "2026-12-03T20:30:47.896683+00:00",
+      "finished_at_utc": "2026-12-03T20:33:52.231600+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-betonnykh-plit-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyvoz-betonnykh-plit-publish/workspace",
+      "stdout": "tasks/vyvoz-betonnykh-plit-publish/stdout.log",
+      "stderr": "tasks/vyvoz-betonnykh-plit-publish/stderr.log",
+      "artifacts": [
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/site-page-router-vyvoz-betonnykh-plit-s-uchastka-candidate.php",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-breaker.webp",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-cleared-site.webp",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-contact-sheet.png",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-deployment-report.json",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-desktop.png",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-mobile.png",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-overview.webp",
+        "tasks/vyvoz-betonnykh-plit-publish/artifacts/vyvoz-betonnykh-plit-s-uchastka-rebar.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
