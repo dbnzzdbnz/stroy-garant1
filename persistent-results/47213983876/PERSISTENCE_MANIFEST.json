@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47213983876",
+  "run_attempt": 1,
+  "source_commit": "b0309046d63370101f057693a341f63e33577240",
+  "results_branch": "sandbox-results/run-47213983876-attempt-1",
+  "published_at_utc": "2026-12-03T22:09:52.059235+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 10734973,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 493,
+      "sha256": "e5b4a8e2b33e5fb0f75873bff62b67da7c8929684a0c2022c93502ffd1972f44"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2334,
+      "sha256": "da5ed1aecaf6b59d714fa9c5ab99cf7c510aea1db2ea07ea721c78b921c4a38d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1600,
+      "sha256": "c9d7b7d46a7957d323377ad7df07f01aa5d1376e85c1476100765f114a34514a"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/site-page-router-vspashka-zemli-traktorom-candidate.php",
+      "size_bytes": 2378570,
+      "sha256": "354e2695473cc2681aa569a0ea4079d8281323c22cd1cd3b42862a8c1dc9c6a4"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-contact-sheet.png",
+      "size_bytes": 2112108,
+      "sha256": "d87d62df99ac89b0cd043810fd29dff285c2b4f09c052dea22d9225988beebdc"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-deployment-report.json",
+      "size_bytes": 12703,
+      "sha256": "608495dc0f38ccae015c528b8f5683b18efbe613156e5f85888aebd532360786"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-desktop.png",
+      "size_bytes": 3844966,
+      "sha256": "0882c465d6546bf9c246286873b45f0b4f30a9ae65e541981266298da6d8da39"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-mobile.png",
+      "size_bytes": 1997275,
+      "sha256": "1471578cc0f7a3a964e7b2096affcd9e6d6e288b0e93e10af4361b8ba16c2885"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-overview.webp",
+      "size_bytes": 71464,
+      "sha256": "206cd4fccf40da766b9f746a5c310c08853794fc47c85b8a66ac63925b616f8b"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-prepared-field.webp",
+      "size_bytes": 95856,
+      "sha256": "96a6db88ae9f68082949459c51d3e09f74d1187308575be4332f17eb7dce06f8"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-soil-turning.webp",
+      "size_bytes": 103816,
+      "sha256": "72cb89870701c780e9b70dda408f7fe99d4c3a6da5eb571160d63a1adf6139c6"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/artifacts/vspashka-zemli-traktorom-tractor-plowing.webp",
+      "size_bytes": 73074,
+      "sha256": "85ea0facd659d44a30e8ae9a6e6e53b54ebc412469fe5681047d8e0a7958dd18"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/result.json",
+      "size_bytes": 1797,
+      "sha256": "f949bd4e0e747cfa0b15640ff1cbc3d40862a3d7e0586d1a3564784ea9f60840"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/stdout.log",
+      "size_bytes": 506,
+      "sha256": "b0971d97024afdbc718e112e8b6b90bcbcba068bd0e235772afc052dc755f166"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/workspace/_cloud_task.py",
+      "size_bytes": 25239,
+      "sha256": "a3d2c187dd473d67cf290efba2140e96f71fb6be27cee37a22dc44319ab94d23"
+    },
+    {
+      "path": "tasks/vspashka-zemli-traktorom-publish/workspace/page.json",
+      "size_bytes": 13172,
+      "sha256": "5a0d9e4adc5aeb2b35eb651807aba81d13a91fcf528475d5d24a0ad7cf9327b8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47213983876"
+}
