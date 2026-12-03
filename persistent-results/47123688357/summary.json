@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T14:11:01.823833+00:00",
+  "finished_at_utc": "2026-12-03T14:11:13.096681+00:00",
+  "total_duration_seconds": 11.271,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "validate-page-content-status-20261203",
+      "name": "Inspect representative page content and robots metadata",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 11.262,
+      "started_at_utc": "2026-12-03T14:11:01.831643+00:00",
+      "finished_at_utc": "2026-12-03T14:11:13.094660+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\validate-page-content-status-20261203\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/validate-page-content-status-20261203/workspace",
+      "stdout": "tasks/validate-page-content-status-20261203/stdout.log",
+      "stderr": "tasks/validate-page-content-status-20261203/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
