@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T16:16:33.472691+00:00",
+  "finished_at_utc": "2026-12-03T16:18:12.539438+00:00",
+  "total_duration_seconds": 99.067,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "soft-blind-area-crazyrouter-images-retry",
+      "name": "Generate and crop four soft blind area photographs through Crazyrouter",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 99.047,
+      "started_at_utc": "2026-12-03T16:16:33.490150+00:00",
+      "finished_at_utc": "2026-12-03T16:18:12.537424+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-crazyrouter-images-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soft-blind-area-crazyrouter-images-retry/workspace",
+      "stdout": "tasks/soft-blind-area-crazyrouter-images-retry/stdout.log",
+      "stderr": "tasks/soft-blind-area-crazyrouter-images-retry/stderr.log",
+      "artifacts": [
+        "tasks/soft-blind-area-crazyrouter-images-retry/artifacts/crazyrouter-image-report.json",
+        "tasks/soft-blind-area-crazyrouter-images-retry/artifacts/soft-blind-area-contact-sheet.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

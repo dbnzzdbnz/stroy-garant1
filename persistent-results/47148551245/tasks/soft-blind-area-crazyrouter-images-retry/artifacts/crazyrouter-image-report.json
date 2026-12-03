@@ -1,0 +1,16 @@
+{
+  "status": "invalid_dimensions_or_format",
+  "provider": "Crazyrouter",
+  "model": "gpt-image-2.5-flare",
+  "endpoint": "https://api.crazyrouter.com/v1/images/generations",
+  "size_requested": "1024x1024",
+  "image_count": 1,
+  "api_key_value_logged": false,
+  "files": [],
+  "actual_format": "JPEG",
+  "actual_dimensions": [
+    1024,
+    1024
+  ],
+  "message": "Expected a 1024x1024 PNG contact sheet; crops were not prepared."
+}

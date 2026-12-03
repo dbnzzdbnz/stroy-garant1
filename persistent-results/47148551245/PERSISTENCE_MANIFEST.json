@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47148551245",
+  "run_attempt": 1,
+  "source_commit": "703d73e1dcee90831cb68df30f9a232b1c5ebe55",
+  "results_branch": "sandbox-results/run-47148551245-attempt-1",
+  "published_at_utc": "2026-12-03T16:18:14.124774+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 703584,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "f4ceba21a68c3888fd634a963f13b882f673af8cbf31bcdf4c225be4a4661058"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1609,
+      "sha256": "310797743adc22d60f5ac9578b06ab2562dbde8b89cd1784f59bf098badc6da5"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 945,
+      "sha256": "ae00909309961163c4739d740dea998d1eb6cb39b890fe7298be8360d3b59ec2"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/artifacts/crazyrouter-image-report.json",
+      "size_bytes": 449,
+      "sha256": "b40d4cfff55a73f807bc141517695a0091b5084d30e592e4092596ed8cbbb5ed"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/artifacts/soft-blind-area-contact-sheet.png",
+      "size_bytes": 688989,
+      "sha256": "df57114032699827951e67a1b63c4596df4b457800e16d35090fae7cc0cbd3f8"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/result.json",
+      "size_bytes": 1101,
+      "sha256": "a745464ec3bda3f69617513c60a4169afe1c6f6ec6e399703eead3bd615da0ec"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/stdout.log",
+      "size_bytes": 68,
+      "sha256": "1acaf347acf0ea7b344f4c220a37b472c8fba58b9a2c43ce13ab553b7bd3518c"
+    },
+    {
+      "path": "tasks/soft-blind-area-crazyrouter-images-retry/workspace/_cloud_task.py",
+      "size_bytes": 9904,
+      "sha256": "b550bd9223a0dca5c67eabc711f9fc19111f6979c602116871d8e3f8549dac94"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47148551245"
+}
