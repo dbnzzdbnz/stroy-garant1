@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b1d23168288c4b3110ed22f1411ecbae520b629e",
+  "run_id": "47126595170",
+  "manifests": [
+    {
+      "path": "inbox/compare-sitemap-and-page-registry-20261203.json",
+      "name": "Compare audited page registry against sitemap",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
