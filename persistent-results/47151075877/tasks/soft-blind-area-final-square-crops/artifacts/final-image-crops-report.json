@@ -1,0 +1,104 @@
+{
+  "status": "success",
+  "provider": "Crazyrouter",
+  "model": "gpt-image-2.5-flare",
+  "source_run_id": 47148551245,
+  "normalized_sheet_run_id": 47150216134,
+  "source_dimensions": [
+    1024,
+    1024
+  ],
+  "removed_centre_strip": {
+    "x": [
+      508,
+      516
+    ],
+    "y": [
+      508,
+      516
+    ]
+  },
+  "original_cell_size": [
+    508,
+    508
+  ],
+  "output_cell_size": [
+    512,
+    512
+  ],
+  "files": [
+    {
+      "name": "soft-blind-area-gravel-finish",
+      "alt": "Мягкая отмостка с аккуратной гравийной засыпкой вдоль фасада частного дома",
+      "source_crop_box": [
+        0,
+        0,
+        508,
+        508
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 511219,
+      "webp_bytes": 79208,
+      "png_sha256": "7a26b821bb4599b57d482651c0c7cbab1dd195dda0176225ae96125f6d25fe89",
+      "webp_sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf"
+    },
+    {
+      "name": "soft-blind-area-membrane-installation",
+      "alt": "Монтаж водоотводящей мембраны на подготовленное основание вокруг дома",
+      "source_crop_box": [
+        516,
+        0,
+        1024,
+        508
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 536583,
+      "webp_bytes": 87934,
+      "png_sha256": "bf9d6a3fe11e499912d3b4e9412bd219a1a2ffe6e5b613ede6423e08d82a99c1",
+      "webp_sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d"
+    },
+    {
+      "name": "soft-blind-area-layer-cutaway",
+      "alt": "Послойная конструкция мягкой отмостки с мембраной и дренирующей засыпкой",
+      "source_crop_box": [
+        0,
+        516,
+        508,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 587207,
+      "webp_bytes": 103062,
+      "png_sha256": "e0842bae6a2721a59159ee1f8cc07022820eb1a214f1ceb07082aea5711844f6",
+      "webp_sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19"
+    },
+    {
+      "name": "soft-blind-area-lawn-finish",
+      "alt": "Скрытая мягкая отмостка с газонным покрытием вокруг дома",
+      "source_crop_box": [
+        516,
+        516,
+        1024,
+        1024
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "png_bytes": 521454,
+      "webp_bytes": 81174,
+      "png_sha256": "1b1811259d0b9dd3d909c6204379cf2e4e8020f814cd2c573a48742e95a6de9b",
+      "webp_sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b"
+    }
+  ],
+  "api_key_value_logged": false
+}

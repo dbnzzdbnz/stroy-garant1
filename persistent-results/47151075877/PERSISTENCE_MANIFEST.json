@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47151075877",
+  "run_attempt": 1,
+  "source_commit": "22e527875f45d08628f50768977bb887c3803f0b",
+  "results_branch": "sandbox-results/run-47151075877-attempt-1",
+  "published_at_utc": "2026-12-03T16:29:27.095095+00:00",
+  "persisted_file_count": 18,
+  "persisted_bytes": 6851402,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "7b460d952dbcec51a14363f7c1051ff8cf26b8ad249a235a9c7945ab1ed544bb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2346,
+      "sha256": "eb33f59704f3b13f769cb2d5e9a75d13a059b0de59e70f7f8eb60eeadefe2504"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1601,
+      "sha256": "eed2c7f8f105f8b0f21bec3e6f780f14b14ec8292ec70b14d07514cc8945f3a6"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/final-image-crops-report.json",
+      "size_bytes": 2882,
+      "sha256": "89a7bb07ad2d353eb9adc08d6a31b643a8fad4a0c2fd676b4e27a6f2d6bbfa35"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-contact-sheet.png",
+      "size_bytes": 2165396,
+      "sha256": "de5e484336b078b9ff641388fe3ca0e1ee421a9365c02e0700676b7212025cd1"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-gravel-finish.png",
+      "size_bytes": 511219,
+      "sha256": "7a26b821bb4599b57d482651c0c7cbab1dd195dda0176225ae96125f6d25fe89"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-gravel-finish.webp",
+      "size_bytes": 79208,
+      "sha256": "14c30795fd394bc46fbc4572030c12d5d40228fa7974e6dd7e8d815b68885dcf"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-lawn-finish.png",
+      "size_bytes": 521454,
+      "sha256": "1b1811259d0b9dd3d909c6204379cf2e4e8020f814cd2c573a48742e95a6de9b"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-lawn-finish.webp",
+      "size_bytes": 81174,
+      "sha256": "cd5036530d82912975fe34db46011c273c0c8310ab0fc71990894a0804d0376b"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-layer-cutaway.png",
+      "size_bytes": 587207,
+      "sha256": "e0842bae6a2721a59159ee1f8cc07022820eb1a214f1ceb07082aea5711844f6"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-layer-cutaway.webp",
+      "size_bytes": 103062,
+      "sha256": "49f43fd08f302df5c3ccf90d841ffa26c5025d50a0f4640195c173f599fb6d19"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-membrane-installation.png",
+      "size_bytes": 536583,
+      "sha256": "bf9d6a3fe11e499912d3b4e9412bd219a1a2ffe6e5b613ede6423e08d82a99c1"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-membrane-installation.webp",
+      "size_bytes": 87934,
+      "sha256": "ecd332e889c2816c540f53c5cfe777b93c10f1790a76a894a7e59930923acf6d"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/result.json",
+      "size_bytes": 1807,
+      "sha256": "e7e467d6985f9fd95b8624401280270bc8a62d8b804ec2720d96029f34e65809"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/stdout.log",
+      "size_bytes": 308,
+      "sha256": "c071d63202d2959d1f8da0787e51dbdc5961b720c10bd3bc038e28c0b3f9ad31"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/workspace/_cloud_task.py",
+      "size_bytes": 3306,
+      "sha256": "a41c364aa4e9bf5d062c607e2212ab025665e75299affeee43fe7b4cd7a410bf"
+    },
+    {
+      "path": "tasks/soft-blind-area-final-square-crops/workspace/input/contact-sheet.bin",
+      "size_bytes": 2165396,
+      "sha256": "de5e484336b078b9ff641388fe3ca0e1ee421a9365c02e0700676b7212025cd1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47151075877"
+}

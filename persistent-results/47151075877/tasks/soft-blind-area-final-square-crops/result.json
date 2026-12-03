@@ -1,0 +1,33 @@
+{
+  "id": "soft-blind-area-final-square-crops",
+  "name": "Remove centre gutter and validate four final website images",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 3.834,
+  "started_at_utc": "2026-12-03T16:29:21.905035+00:00",
+  "finished_at_utc": "2026-12-03T16:29:25.740038+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soft-blind-area-final-square-crops\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soft-blind-area-final-square-crops/workspace",
+  "stdout": "tasks/soft-blind-area-final-square-crops/stdout.log",
+  "stderr": "tasks/soft-blind-area-final-square-crops/stderr.log",
+  "artifacts": [
+    "tasks/soft-blind-area-final-square-crops/artifacts/final-image-crops-report.json",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-contact-sheet.png",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-gravel-finish.png",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-gravel-finish.webp",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-lawn-finish.png",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-lawn-finish.webp",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-layer-cutaway.png",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-layer-cutaway.webp",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-membrane-installation.png",
+    "tasks/soft-blind-area-final-square-crops/artifacts/soft-blind-area-membrane-installation.webp"
+  ],
+  "error": null
+}
