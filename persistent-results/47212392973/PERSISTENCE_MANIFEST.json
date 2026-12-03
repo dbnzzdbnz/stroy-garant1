@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47212392973",
+  "run_attempt": 1,
+  "source_commit": "210ea35857a9f97f60b03bcd1a48bffc9a523f51",
+  "results_branch": "sandbox-results/run-47212392973-attempt-1",
+  "published_at_utc": "2026-12-03T21:59:32.603217+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 64879,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "ddaef886699762e17a005864fcbb4a189a1b4729663b178c9afc5aa10fe211a6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1650,
+      "sha256": "b8b9ed97c9911ad3b66780f455855de6d546a17f57223f1290d3dd3e3b59c7ff"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 986,
+      "sha256": "4e6a4e9e66a0f8cb825fb01b49b0802fab1614f5fb2ca71993c4696bd8f95b74"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/artifacts/remaining-landscaping-main-dom-audit-summary.md",
+      "size_bytes": 8982,
+      "sha256": "f4fe99c8a48e5b38fbc670f996354fdb88f95b7eda36847d3284b5bd9451112d"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/artifacts/remaining-landscaping-main-dom-audit.json",
+      "size_bytes": 42185,
+      "sha256": "d09fc94f568402984b4d4b4808225bc8dcdb82c9ed31f0e9baa9cf4324df8f83"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/result.json",
+      "size_bytes": 1142,
+      "sha256": "8a8057d263c65ec6e4e8de02b5b69429d10d6a09f03dbdd761a5ce85e742e77e"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/stdout.log",
+      "size_bytes": 5029,
+      "sha256": "a0c1b6453a52cf65dfefc24f2e3418f09c7f570587c2f83aafddc69fefd9e7c0"
+    },
+    {
+      "path": "tasks/remaining-tillage-and-planting-dom-audit/workspace/_cloud_task.py",
+      "size_bytes": 4378,
+      "sha256": "10556b5d2dbf6e39f1837016e36674e06422a7106974e73b6369ea9a5cb68154"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47212392973"
+}

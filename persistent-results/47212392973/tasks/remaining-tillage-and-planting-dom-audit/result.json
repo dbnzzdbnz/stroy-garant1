@@ -1,0 +1,25 @@
+{
+  "id": "remaining-tillage-and-planting-dom-audit",
+  "name": "Measure visible main text and placeholder markers in Chrome for ten live service URLs",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 420,
+  "duration_seconds": 23.963,
+  "started_at_utc": "2026-12-03T21:59:07.312480+00:00",
+  "finished_at_utc": "2026-12-03T21:59:31.276226+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\remaining-tillage-and-planting-dom-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/remaining-tillage-and-planting-dom-audit/workspace",
+  "stdout": "tasks/remaining-tillage-and-planting-dom-audit/stdout.log",
+  "stderr": "tasks/remaining-tillage-and-planting-dom-audit/stderr.log",
+  "artifacts": [
+    "tasks/remaining-tillage-and-planting-dom-audit/artifacts/remaining-landscaping-main-dom-audit-summary.md",
+    "tasks/remaining-tillage-and-planting-dom-audit/artifacts/remaining-landscaping-main-dom-audit.json"
+  ],
+  "error": null
+}
