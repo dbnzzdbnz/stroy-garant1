@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler preflight for stroy-garant1.ru",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261203",
+      "name": "Run read-only Site Handler preflight",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 180
+    }
+  ]
+}
