@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "979c9d8ba23c0a9be96f7bfbdb9231568c31b578",
+  "run_id": "47437375075",
+  "manifests": [
+    {
+      "path": "inbox/text-only-service-quality-expansion-r108.json",
+      "name": "Expand four more short service pages about demolition, design and snow removal",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 50042,
+  "worker_exit_code": 0,
+  "finished": true
+}

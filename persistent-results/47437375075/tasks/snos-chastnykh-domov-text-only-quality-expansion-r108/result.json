@@ -1,0 +1,27 @@
+{
+  "id": "snos-chastnykh-domov-text-only-quality-expansion-r108",
+  "name": "Expand existing service page snos-chastnykh-domov with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 35.638,
+  "started_at_utc": "2026-12-04T22:23:33.054619+00:00",
+  "finished_at_utc": "2026-12-04T22:24:08.693617+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-chastnykh-domov-text-only-quality-expansion-r108\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/workspace",
+  "stdout": "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/stdout.log",
+  "stderr": "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/stderr.log",
+  "artifacts": [
+    "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/artifacts/site-page-router-snos-chastnykh-domov-candidate.php",
+    "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/artifacts/snos-chastnykh-domov-deployment-report.json",
+    "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/artifacts/snos-chastnykh-domov-desktop-qa.png",
+    "tasks/snos-chastnykh-domov-text-only-quality-expansion-r108/artifacts/snos-chastnykh-domov-mobile-qa.png"
+  ],
+  "error": null
+}
