@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "91c534f97eda410837e59be21699d6e61399efa48b0eb26009ac9a269f14cd10"
+  },
+  "images": [
+    {
+      "filename": "tseny-na-landshaftnyy-dizayn-overview.webp",
+      "path": "assets/tseny-na-landshaftnyy-dizayn-overview.webp",
+      "alt": "Загородный участок с домом и садом перед оценкой стоимости ландшафтного проекта",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93770,
+      "sha256": "32fabce3b0969697b55878bcf27b66634d9a6fdab90550da9c944279621f3406"
+    },
+    {
+      "filename": "tseny-na-landshaftnyy-dizayn-discussion.webp",
+      "path": "assets/tseny-na-landshaftnyy-dizayn-discussion.webp",
+      "alt": "Обсуждение состава ландшафтного проектирования по плану территории",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 43088,
+      "sha256": "ba42b2fb52168ec46f30e184622c6955e3f8cdc6962e03eb5cb99261184c57b6"
+    },
+    {
+      "filename": "tseny-na-landshaftnyy-dizayn-project.webp",
+      "path": "assets/tseny-na-landshaftnyy-dizayn-project.webp",
+      "alt": "Чертежи концепции генерального плана и озеленения на рабочем столе",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 78998,
+      "sha256": "0bc5faf577e18cced38b0e5e1c0311a1f935856eb4a083b2a2ed8a6729b09d89"
+    },
+    {
+      "filename": "tseny-na-landshaftnyy-dizayn-result.webp",
+      "path": "assets/tseny-na-landshaftnyy-dizayn-result.webp",
+      "alt": "Готовый благоустроенный участок как пример результата проектных решений",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 102052,
+      "sha256": "8b9c174c33a55707f088aab825c0c8b689024eb243713e6aa4a5acc8c29e6549"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_122951.3a5e783d.php.bak",
+  "router_before_sha256": "f273980fda5af2858182e1f901e71a5cb06f0d9916c717344ef36040387a89f7",
+  "router_after_sha256": "d3043cf88f79052419aa46119e7577430c48fa9f050ecf3ad2f03167ccd11fb6",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Цены на ландшафтный дизайн участка — расчёт стоимости | Строй Гарант",
+      "description": "Цены на ландшафтный дизайн: из чего складывается стоимость обследования, концепции, генерального плана, визуализации и технической документации.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+      "h1": [
+        "Цены на ландшафтный дизайн"
+      ],
+      "h2": [
+        "Почему стоимость рассчитывается по заданию",
+        "Обследование и исходные измерения",
+        "Планировочная концепция",
+        "Генеральный план и рабочая детализация",
+        "3D-визуализация и число ракурсов",
+        "Дендроплан и подбор растений",
+        "Инженерные разделы и рельеф",
+        "Факторы, влияющие на сложность проекта",
+        "Как сравнивать предложения проектировщиков",
+        "Порядок подготовки индивидуального расчёта",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 722,
+      "gallery": [
+        {
+          "src": "/assets/tseny-na-landshaftnyy-dizayn-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Загородный участок с домом и садом перед оценкой стоимости ландшафтного проекта"
+        },
+        {
+          "src": "/assets/tseny-na-landshaftnyy-dizayn-discussion.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Обсуждение состава ландшафтного проектирования по плану территории"
+        },
+        {
+          "src": "/assets/tseny-na-landshaftnyy-dizayn-project.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Чертежи концепции генерального плана и озеленения на рабочем столе"
+        },
+        {
+          "src": "/assets/tseny-na-landshaftnyy-dizayn-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Готовый благоустроенный участок как пример результата проектных решений"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-landshaftnyy-dizayn-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-landshaftnyy-dizayn-discussion.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-landshaftnyy-dizayn-project.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-landshaftnyy-dizayn-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Цены на ландшафтный дизайн",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+      "label": "Другие услуги"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+      "label": "Ландшафтный архитектор"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+      "label": "3D-визуализация"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "label": "Технический проект благоустройства участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-landshaftnyy-dizayn-publish\\artifacts\\site-page-router-tseny-na-landshaftnyy-dizayn-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/tseny-na-landshaftnyy-dizayn-overview.webp",
+      "state": "missing",
+      "sha256": "32fabce3b0969697b55878bcf27b66634d9a6fdab90550da9c944279621f3406",
+      "write_result": {
+        "written": true,
+        "bytes": 93770,
+        "sha256": "32fabce3b0969697b55878bcf27b66634d9a6fdab90550da9c944279621f3406",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-landshaftnyy-dizayn-discussion.webp",
+      "state": "missing",
+      "sha256": "ba42b2fb52168ec46f30e184622c6955e3f8cdc6962e03eb5cb99261184c57b6",
+      "write_result": {
+        "written": true,
+        "bytes": 43088,
+        "sha256": "ba42b2fb52168ec46f30e184622c6955e3f8cdc6962e03eb5cb99261184c57b6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-landshaftnyy-dizayn-project.webp",
+      "state": "missing",
+      "sha256": "0bc5faf577e18cced38b0e5e1c0311a1f935856eb4a083b2a2ed8a6729b09d89",
+      "write_result": {
+        "written": true,
+        "bytes": 78998,
+        "sha256": "0bc5faf577e18cced38b0e5e1c0311a1f935856eb4a083b2a2ed8a6729b09d89",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-landshaftnyy-dizayn-result.webp",
+      "state": "missing",
+      "sha256": "8b9c174c33a55707f088aab825c0c8b689024eb243713e6aa4a5acc8c29e6549",
+      "write_result": {
+        "written": true,
+        "bytes": 102052,
+        "sha256": "8b9c174c33a55707f088aab825c0c8b689024eb243713e6aa4a5acc8c29e6549",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2573101,
+    "sha256": "d3043cf88f79052419aa46119e7577430c48fa9f050ecf3ad2f03167ccd11fb6",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/tseny-na-landshaftnyy-dizayn-overview.webp",
+    "assets/tseny-na-landshaftnyy-dizayn-discussion.webp",
+    "assets/tseny-na-landshaftnyy-dizayn-project.webp",
+    "assets/tseny-na-landshaftnyy-dizayn-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

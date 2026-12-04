@@ -1,0 +1,32 @@
+{
+  "id": "landshaftnoe-osveshchenie-uchastka-publish",
+  "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 87.229,
+  "started_at_utc": "2026-12-04T09:30:02.787854+00:00",
+  "finished_at_utc": "2026-12-04T09:31:30.016613+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-uchastka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnoe-osveshchenie-uchastka-publish/workspace",
+  "stdout": "tasks/landshaftnoe-osveshchenie-uchastka-publish/stdout.log",
+  "stderr": "tasks/landshaftnoe-osveshchenie-uchastka-publish/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-contact-sheet.png",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-deployment-report.json",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-desktop.png",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-mobile.png",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-overview.webp",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-plan.webp",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-result.webp",
+    "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php"
+  ],
+  "error": null
+}

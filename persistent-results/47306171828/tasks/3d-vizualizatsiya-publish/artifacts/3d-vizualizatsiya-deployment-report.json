@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "6c5b576fb07bb2a0e205e05fe8d4fc585d196fef2342c56d1edb72d5b9081412"
+  },
+  "images": [
+    {
+      "filename": "3d-vizualizatsiya-overview.webp",
+      "path": "assets/3d-vizualizatsiya-overview.webp",
+      "alt": "Загородный участок с домом как исходная основа для трёхмерной визуализации",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87658,
+      "sha256": "a6720362d5753109b2e0e886f375115026fb5829568eda87543a7757864fe3c4"
+    },
+    {
+      "filename": "3d-vizualizatsiya-model.webp",
+      "path": "assets/3d-vizualizatsiya-model.webp",
+      "alt": "Объёмная цифровая модель рельефа и функциональных зон частного участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 27740,
+      "sha256": "ba64de7dbbb2e4ece3bdb8905d92486ecd57ea6f72b734e3f1e89fd93ca06447"
+    },
+    {
+      "filename": "3d-vizualizatsiya-materials.webp",
+      "path": "assets/3d-vizualizatsiya-materials.webp",
+      "alt": "3D-сцена ландшафтного проекта с подбором покрытий и групп растений",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 89800,
+      "sha256": "8ef441b9b9cb5270c8cf3a26104e54d242bb2a2e8274b17073350d3bac63b2c9"
+    },
+    {
+      "filename": "3d-vizualizatsiya-result.webp",
+      "path": "assets/3d-vizualizatsiya-result.webp",
+      "alt": "Фотореалистичная визуализация готового сада с террасой дорожками и посадками",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106076,
+      "sha256": "2fe19c993a7d534714bab2c019101f577abd06fbe5af355549939fc75b1b182f"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_122608.196f7459.php.bak",
+  "router_before_sha256": "5b70911bc9f883665fc1ea3060603a3756eb40fa8b722187e86fe83c00b9ad72",
+  "router_after_sha256": "fe7dac73957d7dcbfdd4c7cf9d56ffbd2b502eca3e6b84bc4585c43fef5d9aa6",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "3D-визуализация ландшафтного дизайна участка — Строй Гарант",
+      "description": "3D-визуализация участка: объёмная модель рельефа, дома, дорожек, площадок и озеленения для согласования композиции и материалов до начала работ.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+      "h1": [
+        "3D-визуализация ландшафтного проекта"
+      ],
+      "h2": [
+        "Когда полезна трёхмерная визуализация",
+        "Исходные материалы для модели",
+        "Построение рельефа и окружения",
+        "Зонирование и размещение объектов",
+        "Материалы и фактуры покрытий",
+        "Растения и сезонный образ",
+        "Освещение и время суток",
+        "Камеры и точки обзора",
+        "Согласование вариантов и корректировки",
+        "Что получает заказчик и чего визуализация не заменяет",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 778,
+      "gallery": [
+        {
+          "src": "/assets/3d-vizualizatsiya-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Загородный участок с домом как исходная основа для трёхмерной визуализации"
+        },
+        {
+          "src": "/assets/3d-vizualizatsiya-model.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Объёмная цифровая модель рельефа и функциональных зон частного участка"
+        },
+        {
+          "src": "/assets/3d-vizualizatsiya-materials.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "3D-сцена ландшафтного проекта с подбором покрытий и групп растений"
+        },
+        {
+          "src": "/assets/3d-vizualizatsiya-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Фотореалистичная визуализация готового сада с террасой дорожками и посадками"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/3d-vizualizatsiya-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/3d-vizualizatsiya-model.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/3d-vizualizatsiya-materials.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/3d-vizualizatsiya-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "3D-визуализация",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+      "label": "Ландшафтный архитектор"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "label": "План покрытий"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "label": "Технический проект благоустройства участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\3d-vizualizatsiya-publish\\artifacts\\site-page-router-3d-vizualizatsiya-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/3d-vizualizatsiya-overview.webp",
+      "state": "missing",
+      "sha256": "a6720362d5753109b2e0e886f375115026fb5829568eda87543a7757864fe3c4",
+      "write_result": {
+        "written": true,
+        "bytes": 87658,
+        "sha256": "a6720362d5753109b2e0e886f375115026fb5829568eda87543a7757864fe3c4",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/3d-vizualizatsiya-model.webp",
+      "state": "missing",
+      "sha256": "ba64de7dbbb2e4ece3bdb8905d92486ecd57ea6f72b734e3f1e89fd93ca06447",
+      "write_result": {
+        "written": true,
+        "bytes": 27740,
+        "sha256": "ba64de7dbbb2e4ece3bdb8905d92486ecd57ea6f72b734e3f1e89fd93ca06447",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/3d-vizualizatsiya-materials.webp",
+      "state": "missing",
+      "sha256": "8ef441b9b9cb5270c8cf3a26104e54d242bb2a2e8274b17073350d3bac63b2c9",
+      "write_result": {
+        "written": true,
+        "bytes": 89800,
+        "sha256": "8ef441b9b9cb5270c8cf3a26104e54d242bb2a2e8274b17073350d3bac63b2c9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/3d-vizualizatsiya-result.webp",
+      "state": "missing",
+      "sha256": "2fe19c993a7d534714bab2c019101f577abd06fbe5af355549939fc75b1b182f",
+      "write_result": {
+        "written": true,
+        "bytes": 106076,
+        "sha256": "2fe19c993a7d534714bab2c019101f577abd06fbe5af355549939fc75b1b182f",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2572847,
+    "sha256": "fe7dac73957d7dcbfdd4c7cf9d56ffbd2b502eca3e6b84bc4585c43fef5d9aa6",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/3d-vizualizatsiya-overview.webp",
+    "assets/3d-vizualizatsiya-model.webp",
+    "assets/3d-vizualizatsiya-materials.webp",
+    "assets/3d-vizualizatsiya-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

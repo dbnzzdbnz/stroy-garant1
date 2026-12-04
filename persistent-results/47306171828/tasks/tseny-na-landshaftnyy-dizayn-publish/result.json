@@ -1,0 +1,32 @@
+{
+  "id": "tseny-na-landshaftnyy-dizayn-publish",
+  "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 101.303,
+  "started_at_utc": "2026-12-04T09:28:21.483253+00:00",
+  "finished_at_utc": "2026-12-04T09:30:02.785832+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-landshaftnyy-dizayn-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tseny-na-landshaftnyy-dizayn-publish/workspace",
+  "stdout": "tasks/tseny-na-landshaftnyy-dizayn-publish/stdout.log",
+  "stderr": "tasks/tseny-na-landshaftnyy-dizayn-publish/stderr.log",
+  "artifacts": [
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/site-page-router-tseny-na-landshaftnyy-dizayn-candidate.php",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-contact-sheet.png",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-deployment-report.json",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-desktop.png",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-discussion.webp",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-mobile.png",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-overview.webp",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-project.webp",
+    "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-result.webp"
+  ],
+  "error": null
+}

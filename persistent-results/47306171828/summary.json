@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T09:24:57.682440+00:00",
+  "finished_at_utc": "2026-12-04T09:34:37.630297+00:00",
+  "total_duration_seconds": 579.954,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "3d-vizualizatsiya-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 89.767,
+      "started_at_utc": "2026-12-04T09:24:57.692259+00:00",
+      "finished_at_utc": "2026-12-04T09:26:27.460201+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\3d-vizualizatsiya-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/3d-vizualizatsiya-publish/workspace",
+      "stdout": "tasks/3d-vizualizatsiya-publish/stdout.log",
+      "stderr": "tasks/3d-vizualizatsiya-publish/stderr.log",
+      "artifacts": [
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-contact-sheet.png",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-deployment-report.json",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-desktop.png",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-materials.webp",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-mobile.png",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-model.webp",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-overview.webp",
+        "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-result.webp",
+        "tasks/3d-vizualizatsiya-publish/artifacts/site-page-router-3d-vizualizatsiya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tekhnicheskiy-proekt-blagoustroystva-uchastka-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 114.018,
+      "started_at_utc": "2026-12-04T09:26:27.462224+00:00",
+      "finished_at_utc": "2026-12-04T09:28:21.481250+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tekhnicheskiy-proekt-blagoustroystva-uchastka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/workspace",
+      "stdout": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/stdout.log",
+      "stderr": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/stderr.log",
+      "artifacts": [
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-contact-sheet.png",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop.png",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-drawings.webp",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-engineering.webp",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile.png",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-overview.webp",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-landshaftnyy-dizayn-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 101.303,
+      "started_at_utc": "2026-12-04T09:28:21.483253+00:00",
+      "finished_at_utc": "2026-12-04T09:30:02.785832+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-landshaftnyy-dizayn-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-landshaftnyy-dizayn-publish/workspace",
+      "stdout": "tasks/tseny-na-landshaftnyy-dizayn-publish/stdout.log",
+      "stderr": "tasks/tseny-na-landshaftnyy-dizayn-publish/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/site-page-router-tseny-na-landshaftnyy-dizayn-candidate.php",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-contact-sheet.png",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-deployment-report.json",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-desktop.png",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-discussion.webp",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-mobile.png",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-overview.webp",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-project.webp",
+        "tasks/tseny-na-landshaftnyy-dizayn-publish/artifacts/tseny-na-landshaftnyy-dizayn-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landshaftnoe-osveshchenie-uchastka-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 87.229,
+      "started_at_utc": "2026-12-04T09:30:02.787854+00:00",
+      "finished_at_utc": "2026-12-04T09:31:30.016613+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-uchastka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnoe-osveshchenie-uchastka-publish/workspace",
+      "stdout": "tasks/landshaftnoe-osveshchenie-uchastka-publish/stdout.log",
+      "stderr": "tasks/landshaftnoe-osveshchenie-uchastka-publish/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-contact-sheet.png",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-deployment-report.json",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-desktop.png",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-mobile.png",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-overview.webp",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-plan.webp",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/landshaftnoe-osveshchenie-uchastka-result.webp",
+        "tasks/landshaftnoe-osveshchenie-uchastka-publish/artifacts/site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukhod-za-gazonom-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 84.425,
+      "started_at_utc": "2026-12-04T09:31:30.018629+00:00",
+      "finished_at_utc": "2026-12-04T09:32:54.442859+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukhod-za-gazonom-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukhod-za-gazonom-publish/workspace",
+      "stdout": "tasks/ukhod-za-gazonom-publish/stdout.log",
+      "stderr": "tasks/ukhod-za-gazonom-publish/stderr.log",
+      "artifacts": [
+        "tasks/ukhod-za-gazonom-publish/artifacts/site-page-router-ukhod-za-gazonom-candidate.php",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-aeration.webp",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-contact-sheet.png",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-deployment-report.json",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-desktop.png",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-mobile.png",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-mowing.webp",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-overview.webp",
+        "tasks/ukhod-za-gazonom-publish/artifacts/ukhod-za-gazonom-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "gazon-pod-klyuch-publish",
+      "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 103.184,
+      "started_at_utc": "2026-12-04T09:32:54.446901+00:00",
+      "finished_at_utc": "2026-12-04T09:34:37.630297+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gazon-pod-klyuch-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gazon-pod-klyuch-publish/workspace",
+      "stdout": "tasks/gazon-pod-klyuch-publish/stdout.log",
+      "stderr": "tasks/gazon-pod-klyuch-publish/stderr.log",
+      "artifacts": [
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-contact-sheet.png",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-deployment-report.json",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-desktop.png",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-install.webp",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-mobile.png",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-overview.webp",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-result.webp",
+        "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-soil.webp",
+        "tasks/gazon-pod-klyuch-publish/artifacts/site-page-router-gazon-pod-klyuch-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

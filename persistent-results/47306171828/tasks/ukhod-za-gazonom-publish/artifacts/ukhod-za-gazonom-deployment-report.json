@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "761671e941141cacc2300e1f78256562e431a3fc761111cb3deb0a0bd8e5d912"
+  },
+  "images": [
+    {
+      "filename": "ukhod-za-gazonom-overview.webp",
+      "path": "assets/ukhod-za-gazonom-overview.webp",
+      "alt": "Газон на частном участке с участками ослабленного травостоя перед уходом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 118046,
+      "sha256": "d86276688f2d634383b8cecfb853e73bcaa2cc432653bc376f6da19e6e097593"
+    },
+    {
+      "filename": "ukhod-za-gazonom-mowing.webp",
+      "path": "assets/ukhod-za-gazonom-mowing.webp",
+      "alt": "Регулярная стрижка газона газонокосилкой с ровной высотой травы",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 84290,
+      "sha256": "b509951e37f5223474e40be24b76ff0982c1e5c3f58292faeeeddb7de978c001"
+    },
+    {
+      "filename": "ukhod-za-gazonom-aeration.webp",
+      "path": "assets/ukhod-za-gazonom-aeration.webp",
+      "alt": "Аэрация газона для улучшения воздухообмена в уплотнённой почве",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95690,
+      "sha256": "d3b6b648d40d429b9ae390a80785b6b21b39482cbec1b38684e4021769bcae1c"
+    },
+    {
+      "filename": "ukhod-za-gazonom-result.webp",
+      "path": "assets/ukhod-za-gazonom-result.webp",
+      "alt": "Плотный равномерно подстриженный газон после комплексного ухода",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106828,
+      "sha256": "15168d8b39b6a63d48d2d0c906404029cb68dfb12c02280f5b01a8d7736c1574"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_123241.9b9dcec4.php.bak",
+  "router_before_sha256": "ffc87c4b799811768f8d79ab721be8abbd2e87126ab3318f7134bbc06182c3de",
+  "router_after_sha256": "78273ca5828697a2c580f9a5bfec21e9ba16d65f4321f48287cc5fad30625539",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уход за газоном на участке — сезонное обслуживание | Строй Гарант",
+      "description": "Уход за газоном: стрижка, полив, подкормка, аэрация, скарификация, удаление сорняков, восстановление проплешин и сезонная подготовка.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "h1": [
+        "Уход за газоном"
+      ],
+      "h2": [
+        "Оценка состояния газона",
+        "Стрижка и поддержание высоты",
+        "Полив и контроль влажности",
+        "Подкормка по сезону и состоянию",
+        "Аэрация и снижение уплотнения",
+        "Скарификация и удаление войлока",
+        "Борьба с сорняками и мхом",
+        "Локальный ремонт и подсев",
+        "Сезонные работы весной и осенью",
+        "План обслуживания и профилактика",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 734,
+      "gallery": [
+        {
+          "src": "/assets/ukhod-za-gazonom-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Газон на частном участке с участками ослабленного травостоя перед уходом"
+        },
+        {
+          "src": "/assets/ukhod-za-gazonom-mowing.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Регулярная стрижка газона газонокосилкой с ровной высотой травы"
+        },
+        {
+          "src": "/assets/ukhod-za-gazonom-aeration.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Аэрация газона для улучшения воздухообмена в уплотнённой почве"
+        },
+        {
+          "src": "/assets/ukhod-za-gazonom-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Плотный равномерно подстриженный газон после комплексного ухода"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/ukhod-za-gazonom-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukhod-za-gazonom-mowing.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukhod-za-gazonom-aeration.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukhod-za-gazonom-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Уход за газоном",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+      "label": "Обустройство газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "label": "Газон под ключ"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "label": "Устройство посевного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+      "label": "Подготовка почвы под газон"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukhod-za-gazonom-publish\\artifacts\\site-page-router-ukhod-za-gazonom-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/ukhod-za-gazonom-overview.webp",
+      "state": "missing",
+      "sha256": "d86276688f2d634383b8cecfb853e73bcaa2cc432653bc376f6da19e6e097593",
+      "write_result": {
+        "written": true,
+        "bytes": 118046,
+        "sha256": "d86276688f2d634383b8cecfb853e73bcaa2cc432653bc376f6da19e6e097593",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukhod-za-gazonom-mowing.webp",
+      "state": "missing",
+      "sha256": "b509951e37f5223474e40be24b76ff0982c1e5c3f58292faeeeddb7de978c001",
+      "write_result": {
+        "written": true,
+        "bytes": 84290,
+        "sha256": "b509951e37f5223474e40be24b76ff0982c1e5c3f58292faeeeddb7de978c001",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukhod-za-gazonom-aeration.webp",
+      "state": "missing",
+      "sha256": "d3b6b648d40d429b9ae390a80785b6b21b39482cbec1b38684e4021769bcae1c",
+      "write_result": {
+        "written": true,
+        "bytes": 95690,
+        "sha256": "d3b6b648d40d429b9ae390a80785b6b21b39482cbec1b38684e4021769bcae1c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukhod-za-gazonom-result.webp",
+      "state": "missing",
+      "sha256": "15168d8b39b6a63d48d2d0c906404029cb68dfb12c02280f5b01a8d7736c1574",
+      "write_result": {
+        "written": true,
+        "bytes": 106828,
+        "sha256": "15168d8b39b6a63d48d2d0c906404029cb68dfb12c02280f5b01a8d7736c1574",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2580354,
+    "sha256": "78273ca5828697a2c580f9a5bfec21e9ba16d65f4321f48287cc5fad30625539",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/ukhod-za-gazonom-overview.webp",
+    "assets/ukhod-za-gazonom-mowing.webp",
+    "assets/ukhod-za-gazonom-aeration.webp",
+    "assets/ukhod-za-gazonom-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

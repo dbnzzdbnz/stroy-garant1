@@ -1,0 +1,32 @@
+{
+  "id": "gazon-pod-klyuch-publish",
+  "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 103.184,
+  "started_at_utc": "2026-12-04T09:32:54.446901+00:00",
+  "finished_at_utc": "2026-12-04T09:34:37.630297+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gazon-pod-klyuch-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/gazon-pod-klyuch-publish/workspace",
+  "stdout": "tasks/gazon-pod-klyuch-publish/stdout.log",
+  "stderr": "tasks/gazon-pod-klyuch-publish/stderr.log",
+  "artifacts": [
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-contact-sheet.png",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-deployment-report.json",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-desktop.png",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-install.webp",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-mobile.png",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-overview.webp",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-result.webp",
+    "tasks/gazon-pod-klyuch-publish/artifacts/gazon-pod-klyuch-soil.webp",
+    "tasks/gazon-pod-klyuch-publish/artifacts/site-page-router-gazon-pod-klyuch-candidate.php"
+  ],
+  "error": null
+}

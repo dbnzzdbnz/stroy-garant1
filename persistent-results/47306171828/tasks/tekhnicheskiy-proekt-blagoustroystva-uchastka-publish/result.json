@@ -1,0 +1,32 @@
+{
+  "id": "tekhnicheskiy-proekt-blagoustroystva-uchastka-publish",
+  "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 114.018,
+  "started_at_utc": "2026-12-04T09:26:27.462224+00:00",
+  "finished_at_utc": "2026-12-04T09:28:21.481250+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tekhnicheskiy-proekt-blagoustroystva-uchastka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/workspace",
+  "stdout": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/stdout.log",
+  "stderr": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/stderr.log",
+  "artifacts": [
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-contact-sheet.png",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop.png",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-drawings.webp",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-engineering.webp",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile.png",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-overview.webp",
+    "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-publish/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-result.webp"
+  ],
+  "error": null
+}

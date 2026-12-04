@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "33055b61aa64020e713bc2b8ffa880cb0c1b1873e0aa0bf76c40592ade456b83"
+  },
+  "images": [
+    {
+      "filename": "landshaftnoe-osveshchenie-uchastka-overview.webp",
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+      "alt": "Загородный сад в сумерках перед проектированием наружного освещения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 83606,
+      "sha256": "13c7553cac904c15d92ca161c84c6968fe26b717ee5e6cab0489c7c74b85c316"
+    },
+    {
+      "filename": "landshaftnoe-osveshchenie-uchastka-plan.webp",
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+      "alt": "План расположения светильников вдоль дорожек террасы и посадок",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 62514,
+      "sha256": "29b32027c4853bfc2856bad8ec51bc5a8b3013e2578c1e8b37cca5ace3052593"
+    },
+    {
+      "filename": "landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+      "alt": "Наружные садовые светильники и оборудование для подсветки участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 72946,
+      "sha256": "6f593fbaae226a676349d78bc04f1ad1af7fa06572260f177d341bc995796b86"
+    },
+    {
+      "filename": "landshaftnoe-osveshchenie-uchastka-result.webp",
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+      "alt": "Освещённая садовая дорожка с подсветкой растений и зоны отдыха",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95124,
+      "sha256": "65272e2e55ca45858ba813581712b0a456a08215d08a84cf8038cfdb518a7711"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_123118.bb0bd332.php.bak",
+  "router_before_sha256": "d3043cf88f79052419aa46119e7577430c48fa9f050ecf3ad2f03167ccd11fb6",
+  "router_after_sha256": "ffc87c4b799811768f8d79ab721be8abbd2e87126ab3318f7134bbc06182c3de",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Ландшафтное освещение участка — проект и монтаж | Строй Гарант",
+      "description": "Ландшафтное освещение участка: подсветка дорожек, входов, фасада, террасы и растений, сценарии света, размещение светильников и кабельных трасс.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+      "h1": [
+        "Ландшафтное освещение участка"
+      ],
+      "h2": [
+        "Функции наружного освещения",
+        "Анализ участка и вечерних маршрутов",
+        "Сценарии и группы светильников",
+        "Подсветка дорожек и ступеней",
+        "Архитектурная и декоративная подсветка",
+        "Подбор светильников для улицы",
+        "Кабельные трассы и электробезопасность",
+        "Управление и автоматизация",
+        "Согласование с ландшафтом и архитектурой",
+        "Проверка и обслуживание системы",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 723,
+      "gallery": [
+        {
+          "src": "/assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Загородный сад в сумерках перед проектированием наружного освещения"
+        },
+        {
+          "src": "/assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "План расположения светильников вдоль дорожек террасы и посадок"
+        },
+        {
+          "src": "/assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Наружные садовые светильники и оборудование для подсветки участка"
+        },
+        {
+          "src": "/assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Освещённая садовая дорожка с подсветкой растений и зоны отдыха"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Ландшафтное освещение участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+      "label": "Другие услуги"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "label": "План покрытий"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+      "label": "Проектирование малых архитектурных форм"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-uchastka-publish\\artifacts\\site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+      "state": "missing",
+      "sha256": "13c7553cac904c15d92ca161c84c6968fe26b717ee5e6cab0489c7c74b85c316",
+      "write_result": {
+        "written": true,
+        "bytes": 83606,
+        "sha256": "13c7553cac904c15d92ca161c84c6968fe26b717ee5e6cab0489c7c74b85c316",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+      "state": "missing",
+      "sha256": "29b32027c4853bfc2856bad8ec51bc5a8b3013e2578c1e8b37cca5ace3052593",
+      "write_result": {
+        "written": true,
+        "bytes": 62514,
+        "sha256": "29b32027c4853bfc2856bad8ec51bc5a8b3013e2578c1e8b37cca5ace3052593",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+      "state": "missing",
+      "sha256": "6f593fbaae226a676349d78bc04f1ad1af7fa06572260f177d341bc995796b86",
+      "write_result": {
+        "written": true,
+        "bytes": 72946,
+        "sha256": "6f593fbaae226a676349d78bc04f1ad1af7fa06572260f177d341bc995796b86",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+      "state": "missing",
+      "sha256": "65272e2e55ca45858ba813581712b0a456a08215d08a84cf8038cfdb518a7711",
+      "write_result": {
+        "written": true,
+        "bytes": 95124,
+        "sha256": "65272e2e55ca45858ba813581712b0a456a08215d08a84cf8038cfdb518a7711",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2575818,
+    "sha256": "ffc87c4b799811768f8d79ab721be8abbd2e87126ab3318f7134bbc06182c3de",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+    "assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+    "assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+    "assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

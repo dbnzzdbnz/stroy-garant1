@@ -1,0 +1,32 @@
+{
+  "id": "3d-vizualizatsiya-publish",
+  "name": "Publish unique landscape and lawn service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 89.767,
+  "started_at_utc": "2026-12-04T09:24:57.692259+00:00",
+  "finished_at_utc": "2026-12-04T09:26:27.460201+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\3d-vizualizatsiya-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/3d-vizualizatsiya-publish/workspace",
+  "stdout": "tasks/3d-vizualizatsiya-publish/stdout.log",
+  "stderr": "tasks/3d-vizualizatsiya-publish/stderr.log",
+  "artifacts": [
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-contact-sheet.png",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-deployment-report.json",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-desktop.png",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-materials.webp",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-mobile.png",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-model.webp",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-overview.webp",
+    "tasks/3d-vizualizatsiya-publish/artifacts/3d-vizualizatsiya-result.webp",
+    "tasks/3d-vizualizatsiya-publish/artifacts/site-page-router-3d-vizualizatsiya-candidate.php"
+  ],
+  "error": null
+}
