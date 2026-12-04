@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "25916e7578b7bb21e6ffc2dc7b8ca0dd450a4747",
+  "run_id": "47404722435",
+  "manifests": [
+    {
+      "path": "inbox/read-only-router-branches-20261204.json",
+      "name": "Read-only inspect category and group routing branches",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "read-only-router-branches",
+  "name": "Read category and group router branch boundaries without modifying files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 6.376,
+  "started_at_utc": "2026-12-04T19:06:53.615012+00:00",
+  "finished_at_utc": "2026-12-04T19:06:59.991551+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\read-only-router-branches\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/read-only-router-branches/workspace",
+  "stdout": "tasks/read-only-router-branches/stdout.log",
+  "stderr": "tasks/read-only-router-branches/stderr.log",
+  "artifacts": [
+    "tasks/read-only-router-branches/artifacts/router-category-group-flow.json"
+  ],
+  "error": null
+}
