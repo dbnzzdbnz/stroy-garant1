@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T23:43:03.790752+00:00",
+  "finished_at_utc": "2026-12-04T23:45:38.057753+00:00",
+  "total_duration_seconds": 154.266,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116",
+      "name": "Expand existing service page proektirovanie-livnevoy-kanalizatsii with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.316,
+      "started_at_utc": "2026-12-04T23:43:03.804669+00:00",
+      "finished_at_utc": "2026-12-04T23:43:47.120925+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/workspace",
+      "stdout": "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/stdout.log",
+      "stderr": "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/artifacts/proektirovanie-livnevoy-kanalizatsii-deployment-report.json",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/artifacts/proektirovanie-livnevoy-kanalizatsii-desktop-qa.png",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/artifacts/proektirovanie-livnevoy-kanalizatsii-mobile-qa.png",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116/artifacts/site-page-router-proektirovanie-livnevoy-kanalizatsii-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-derevev-text-only-quality-expansion-r116",
+      "name": "Expand existing service page obrezka-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.489,
+      "started_at_utc": "2026-12-04T23:43:47.127020+00:00",
+      "finished_at_utc": "2026-12-04T23:44:24.616146+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-derevev-text-only-quality-expansion-r116\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-derevev-text-only-quality-expansion-r116/workspace",
+      "stdout": "tasks/obrezka-derevev-text-only-quality-expansion-r116/stdout.log",
+      "stderr": "tasks/obrezka-derevev-text-only-quality-expansion-r116/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-derevev-text-only-quality-expansion-r116/artifacts/obrezka-derevev-deployment-report.json",
+        "tasks/obrezka-derevev-text-only-quality-expansion-r116/artifacts/obrezka-derevev-desktop-qa.png",
+        "tasks/obrezka-derevev-text-only-quality-expansion-r116/artifacts/obrezka-derevev-mobile-qa.png",
+        "tasks/obrezka-derevev-text-only-quality-expansion-r116/artifacts/site-page-router-obrezka-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-v-snt-text-only-quality-expansion-r116",
+      "name": "Expand existing service page uborka-snega-v-snt with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 36.27,
+      "started_at_utc": "2026-12-04T23:44:24.622214+00:00",
+      "finished_at_utc": "2026-12-04T23:45:00.893062+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-v-snt-text-only-quality-expansion-r116\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/workspace",
+      "stdout": "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/stdout.log",
+      "stderr": "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/artifacts/site-page-router-uborka-snega-v-snt-candidate.php",
+        "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/artifacts/uborka-snega-v-snt-deployment-report.json",
+        "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/artifacts/uborka-snega-v-snt-desktop-qa.png",
+        "tasks/uborka-snega-v-snt-text-only-quality-expansion-r116/artifacts/uborka-snega-v-snt-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vyrubka-derevev-text-only-quality-expansion-r116",
+      "name": "Expand existing service page vyrubka-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.155,
+      "started_at_utc": "2026-12-04T23:45:00.898884+00:00",
+      "finished_at_utc": "2026-12-04T23:45:38.055734+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyrubka-derevev-text-only-quality-expansion-r116\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyrubka-derevev-text-only-quality-expansion-r116/workspace",
+      "stdout": "tasks/vyrubka-derevev-text-only-quality-expansion-r116/stdout.log",
+      "stderr": "tasks/vyrubka-derevev-text-only-quality-expansion-r116/stderr.log",
+      "artifacts": [
+        "tasks/vyrubka-derevev-text-only-quality-expansion-r116/artifacts/site-page-router-vyrubka-derevev-candidate.php",
+        "tasks/vyrubka-derevev-text-only-quality-expansion-r116/artifacts/vyrubka-derevev-deployment-report.json",
+        "tasks/vyrubka-derevev-text-only-quality-expansion-r116/artifacts/vyrubka-derevev-desktop-qa.png",
+        "tasks/vyrubka-derevev-text-only-quality-expansion-r116/artifacts/vyrubka-derevev-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
