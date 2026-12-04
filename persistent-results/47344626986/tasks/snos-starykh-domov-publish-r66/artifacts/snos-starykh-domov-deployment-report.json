@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "fa249ee092eb1a1a9007bbb7f59a3f4b7c9dda0e7efab49835b45353de589d79"
+  },
+  "images": [
+    {
+      "filename": "snos-starykh-domov-overview-20261204-r66.webp",
+      "path": "assets/snos-starykh-domov-overview-20261204-r66.webp",
+      "alt": "Старый дом перед обследованием и планированием демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86324,
+      "sha256": "91cf97040af7fe87cb4ce93a4df1eae72056ae63c78454656b408431740fa651"
+    },
+    {
+      "filename": "snos-starykh-domov-survey-20261204-r66.webp",
+      "path": "assets/snos-starykh-domov-survey-20261204-r66.webp",
+      "alt": "Оценка конструкции стен, перекрытий и доступной зоны работ",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 72218,
+      "sha256": "fdfe34f0922848ab01634366037321e506aa0e403b5330bd1e4ca4fb252e352e"
+    },
+    {
+      "filename": "snos-starykh-domov-process-20261204-r66.webp",
+      "path": "assets/snos-starykh-domov-process-20261204-r66.webp",
+      "alt": "Поэтапный демонтаж элементов здания с сортировкой материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 84660,
+      "sha256": "04148acc1d6af03db3dc32d272504b96143d4de0d8ae3b35f2f803310edb1639"
+    },
+    {
+      "filename": "snos-starykh-domov-result-20261204-r66.webp",
+      "path": "assets/snos-starykh-domov-result-20261204-r66.webp",
+      "alt": "Расчищенная площадка после вывоза строительных остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 81178,
+      "sha256": "6c3646f3b1b561cbca4bc48c9778f3565a294aec3b512d783d7bfd2c98eaefe2"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_163454.9422896e.php.bak",
+  "router_before_sha256": "b748855c7856995f5a5cd109ee0c11cd1f094b5e31058c702063ad3197537890",
+  "router_after_sha256": "712c732e4e1425e57419169e1389b6a4bba84fbd098d8790f2494a218e71eb18",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Снос старых домов на участке — демонтаж и расчистка | Строй Гарант",
+      "description": "Снос старого дома с оценкой конструкции, отключением коммуникаций, выбором технологии демонтажа, сортировкой материалов и уборкой площадки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+      "h1": [
+        "Снос старых домов"
+      ],
+      "h2": [
+        "Когда требуется снос старого дома",
+        "Обследование здания и участка",
+        "Материалы стен и перекрытий",
+        "Коммуникации и подготовка объекта",
+        "Выбор последовательности демонтажа",
+        "Подъезд техники и защита соседних объектов",
+        "Разборка и сортировка материалов",
+        "Фундамент, подвал и подземные части",
+        "Вывоз строительных остатков",
+        "Приёмка и подготовка площадки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 782,
+      "gallery": [
+        {
+          "src": "/assets/snos-starykh-domov-overview-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Старый дом перед обследованием и планированием демонтажа"
+        },
+        {
+          "src": "/assets/snos-starykh-domov-survey-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Оценка конструкции стен, перекрытий и доступной зоны работ"
+        },
+        {
+          "src": "/assets/snos-starykh-domov-process-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Поэтапный демонтаж элементов здания с сортировкой материалов"
+        },
+        {
+          "src": "/assets/snos-starykh-domov-result-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после вывоза строительных остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-starykh-domov-overview-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-starykh-domov-survey-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-starykh-domov-process-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-starykh-domov-result-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Снос старых домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+      "label": "Демонтаж щитовых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+      "label": "Снос частных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+      "label": "Демонтаж кирпичных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-starykh-domov-publish-r66\\artifacts\\site-page-router-snos-starykh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/snos-starykh-domov-overview-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "91cf97040af7fe87cb4ce93a4df1eae72056ae63c78454656b408431740fa651",
+      "write_result": {
+        "written": true,
+        "bytes": 86324,
+        "sha256": "91cf97040af7fe87cb4ce93a4df1eae72056ae63c78454656b408431740fa651",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-starykh-domov-survey-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "fdfe34f0922848ab01634366037321e506aa0e403b5330bd1e4ca4fb252e352e",
+      "write_result": {
+        "written": true,
+        "bytes": 72218,
+        "sha256": "fdfe34f0922848ab01634366037321e506aa0e403b5330bd1e4ca4fb252e352e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-starykh-domov-process-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "04148acc1d6af03db3dc32d272504b96143d4de0d8ae3b35f2f803310edb1639",
+      "write_result": {
+        "written": true,
+        "bytes": 84660,
+        "sha256": "04148acc1d6af03db3dc32d272504b96143d4de0d8ae3b35f2f803310edb1639",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-starykh-domov-result-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "6c3646f3b1b561cbca4bc48c9778f3565a294aec3b512d783d7bfd2c98eaefe2",
+      "write_result": {
+        "written": true,
+        "bytes": 81178,
+        "sha256": "6c3646f3b1b561cbca4bc48c9778f3565a294aec3b512d783d7bfd2c98eaefe2",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2745700,
+    "sha256": "712c732e4e1425e57419169e1389b6a4bba84fbd098d8790f2494a218e71eb18",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/snos-starykh-domov-overview-20261204-r66.webp",
+    "assets/snos-starykh-domov-survey-20261204-r66.webp",
+    "assets/snos-starykh-domov-process-20261204-r66.webp",
+    "assets/snos-starykh-domov-result-20261204-r66.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

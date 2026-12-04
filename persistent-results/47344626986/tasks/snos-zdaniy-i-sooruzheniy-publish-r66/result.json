@@ -1,0 +1,32 @@
+{
+  "id": "snos-zdaniy-i-sooruzheniy-publish-r66",
+  "name": "Publish building and structure demolition service page with Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 124.955,
+  "started_at_utc": "2026-12-04T13:43:43.380845+00:00",
+  "finished_at_utc": "2026-12-04T13:45:48.338168+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-zdaniy-i-sooruzheniy-publish-r66\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/workspace",
+  "stdout": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/stdout.log",
+  "stderr": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/stderr.log",
+  "artifacts": [
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/site-page-router-snos-zdaniy-i-sooruzheniy-candidate.php",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-contact-sheet.png",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-deployment-report.json",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-desktop.png",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-mobile.png",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+    "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp"
+  ],
+  "error": null
+}

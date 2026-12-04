@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47344626986",
+  "run_attempt": 1,
+  "source_commit": "6b35907be97ac21ae4cd0c5ea394c76468b18e22",
+  "results_branch": "sandbox-results/run-47344626986-attempt-1",
+  "published_at_utc": "2026-12-04T13:45:50.742068+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 65667142,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 573,
+      "sha256": "1365294373ff57e82307b98f71b7f25af31718e0ac5a32b985c607d037f82230"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 12541,
+      "sha256": "0054214a2e0b1527c4174d97878180a72e2ab5534314dfc0962268c9c77cd34b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7864,
+      "sha256": "83ad240a3187acb321747b05dc99cdce43eb787d7bb303d9869a3870f104dc17"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-contact-sheet.png",
+      "size_bytes": 2148291,
+      "sha256": "92b0e59d661a7866b2e2618bbd27b099c55c79337115687510fd43c02e3dce4f"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-deployment-report.json",
+      "size_bytes": 12979,
+      "sha256": "d8b8941347dbfbfe008841e75dc6f24dd8234d30bcea0a740d7ece4054367224"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-desktop.png",
+      "size_bytes": 3838958,
+      "sha256": "7e0600e5a23e51f81e71481b6ffda21a8bf0cd051c8a8c5b508173d515db5028"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-mobile.png",
+      "size_bytes": 2034880,
+      "sha256": "9e0d177e23894d1b04cad311284d94efff919a8583f169e47ef3d883c24d48bc"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-overview-20261204-r66.webp",
+      "size_bytes": 83338,
+      "sha256": "8608944222ead25a2525e5203117d97bf9968a52219c518b93e250ed79b29320"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-process-20261204-r66.webp",
+      "size_bytes": 96586,
+      "sha256": "180f4177b51cdd72c04fc027dd96687c1950bbabd4b80e2b000578cc181f7b8c"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-result-20261204-r66.webp",
+      "size_bytes": 94490,
+      "sha256": "5cd291277a2f7e35d3639eeee090658b3a22e1bbf32042f17e10eb4d2406e813"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/demontazh-karkasnykh-domov-survey-20261204-r66.webp",
+      "size_bytes": 71964,
+      "sha256": "dc319ca2c8fdff76f2f26ea6a1cacca121ed9ca042bdf1f4826bd9901210f5b7"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/artifacts/site-page-router-demontazh-karkasnykh-domov-candidate.php",
+      "size_bytes": 2770467,
+      "sha256": "0314111994624bfff1e13980df11348d35048d31fbb653339e2163dc1f8dc44e"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/result.json",
+      "size_bytes": 1903,
+      "sha256": "37abbb1d6c2c8483f91fd204ea003e758c4aa81446c02bce610109a766c41dc8"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/stdout.log",
+      "size_bytes": 500,
+      "sha256": "bb60e98702f708f17c7eb4f6bc1960217a334382a639b9b5869d8bb662b3a976"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-publish-r66/workspace/page.json",
+      "size_bytes": 14676,
+      "sha256": "e9d99b143d11d8ee971317964a135c14ca6e08769aa8efac32ed31b79e1dc53b"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-contact-sheet.png",
+      "size_bytes": 2073460,
+      "sha256": "2393a0e837e69a75e39d0932a6a35c7b0b2918b9f913c730d61517602f888556"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-deployment-report.json",
+      "size_bytes": 13000,
+      "sha256": "1c80856b043e6bd650b21222fc98c0cc1c66f8282d42ce5057f2a1db75b5753a"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-desktop.png",
+      "size_bytes": 3786772,
+      "sha256": "60ee1ad01b15ea7a09193840c3e61bbcdf436ab3e8cc44a36a7b6102e224e050"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-mobile.png",
+      "size_bytes": 1964966,
+      "sha256": "8d2d8cfafb70bef7402d211a5a5209f51564c75015e59f122d677a60de2ba98b"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+      "size_bytes": 82422,
+      "sha256": "761047a4ddfb7ba4dbb303a2a6d1d57e3c24c1c7c8b043eeea9f252c36129076"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+      "size_bytes": 81606,
+      "sha256": "de1ce08094f56be7916a9eff3a99d837bc4334100d22a9cd4280ff18c9e0c11e"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+      "size_bytes": 88788,
+      "sha256": "8b9b892285e7a9d0b9f09ed7ed60af3975052f90a9ae256c4f81bcb72701be1c"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+      "size_bytes": 71360,
+      "sha256": "a1248d2468df5d53c611edfeac49e80d942a8127eee41087e45fd3eb87f66506"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/artifacts/site-page-router-demontazh-kirpichnykh-domov-candidate.php",
+      "size_bytes": 2763920,
+      "sha256": "26cd5db944b8c185611e779388b3277514cbf11ee86a1b7173ae449ff29213d4"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/result.json",
+      "size_bytes": 1918,
+      "sha256": "fc7e7490edaf806ebd446e0b534c21346766330fc855136c553d831cf582a3d4"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/stdout.log",
+      "size_bytes": 501,
+      "sha256": "c526211f1fadacd3f786f6c8ee3ff7f0f1b963dd7fba7b3b2e52a046d8afd3a2"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-publish-r66/workspace/page.json",
+      "size_bytes": 15055,
+      "sha256": "5707664527615c9fb862cde38e65740f2794bcf530e945c2dd69d40dbea939f3"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-contact-sheet.png",
+      "size_bytes": 1989979,
+      "sha256": "367bdfcf674876050e7775dd1f8b3f701fe6eb38583ec7d9d88a7b642d2b7dcf"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-deployment-report.json",
+      "size_bytes": 12912,
+      "sha256": "fe128158721fb73ecb6caea0b3cf1dab7fe61e3b800e42a1b933fd9f3261aa5d"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-desktop.png",
+      "size_bytes": 3609464,
+      "sha256": "9248e25ada319b5cb4da74b599a7ac3778a7852537a08988ae7f11402c28dbe9"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-mobile.png",
+      "size_bytes": 1923283,
+      "sha256": "77f673e1f6d00134b658f0967296cc53800f2de82a0718af709a7c7393b930a4"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-overview-20261204-r66.webp",
+      "size_bytes": 72160,
+      "sha256": "731ec542e02f1aa315d0cc84c28e7fd8c6a0f63a6331b011dc17ffb883c0c389"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-process-20261204-r66.webp",
+      "size_bytes": 83998,
+      "sha256": "92db25795dba4460f7528446ecf0e1bbc34674662ac8c467611a370ac2b8ab3f"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-result-20261204-r66.webp",
+      "size_bytes": 89090,
+      "sha256": "adaa5f77e7847095e03a5d342e99c856ed43abef7e65df7e6aa3bcb666ed4195"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/demontazh-shchitovykh-domov-survey-20261204-r66.webp",
+      "size_bytes": 45350,
+      "sha256": "887490e9520e006c84d287c2aa59b4721e607935cc9dcd849250c7d6dd544463"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/artifacts/site-page-router-demontazh-shchitovykh-domov-candidate.php",
+      "size_bytes": 2752205,
+      "sha256": "c041d3a3e1bae164987fe449b8162793939700c27499bc85b9bae60296493e7b"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/result.json",
+      "size_bytes": 1919,
+      "sha256": "559c01b0a084e0591b0141478151dd704a96a551dcd87734e05b25a8e39da40f"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/stdout.log",
+      "size_bytes": 501,
+      "sha256": "a07ed59e9a8486109ee23c133cc09c4670f3a874ed0c1aba859bd3f39058dd4c"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/demontazh-shchitovykh-domov-publish-r66/workspace/page.json",
+      "size_bytes": 15105,
+      "sha256": "61afc7bc83add24bc9c942e870341d42ab60c75a555d1544c30a905ed723ee64"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/site-page-router-snos-chastnykh-domov-candidate.php",
+      "size_bytes": 2757621,
+      "sha256": "aa92ff2d228fa96347465084c4fb9024d2b98be73f0a1bb19bb28955e81a70fb"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-contact-sheet.png",
+      "size_bytes": 2034835,
+      "sha256": "f05b105e54b35d785b4258d636dc0fb64c5401bc76e3d132826930c49ea9e86a"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-deployment-report.json",
+      "size_bytes": 12786,
+      "sha256": "5629351c63fc14152a35c2bdd41b39c65e462d983041bec4bdf776ba39dabf45"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-desktop.png",
+      "size_bytes": 3648676,
+      "sha256": "4da4b6ab79f9d370fc5ab7d8c94b5770d5b0e751a011545d4af4fd2bc85988f3"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-mobile.png",
+      "size_bytes": 1951250,
+      "sha256": "60aef2bf395d74a4f5bbf209090a3aad4046b95f6125414b85f843512b343021"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-overview-20261204-r66.webp",
+      "size_bytes": 80184,
+      "sha256": "9a51b54b5f60394310b959ede382a791edda6da8e5d9d0939a77e121442790c6"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-process-20261204-r66.webp",
+      "size_bytes": 82684,
+      "sha256": "1dddc02cffeab4d3dc75b8ca7770ee5fff2c7659de861cbd85a32bb2fe4a5f35"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-result-20261204-r66.webp",
+      "size_bytes": 86576,
+      "sha256": "6b1d3cf1111b20c1397b4ad29384b0f257dea34219c0712c76b5c3c08280cdb7"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/artifacts/snos-chastnykh-domov-survey-20261204-r66.webp",
+      "size_bytes": 63878,
+      "sha256": "c267417c163f3214934bb5822c2c62777ea3dc7a2752df3144d0a49d73aac47b"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/result.json",
+      "size_bytes": 1759,
+      "sha256": "640467c0dd7424bf7d294cde23834a9da6b8db94677e5bd92cbdd338d804adb4"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/stdout.log",
+      "size_bytes": 494,
+      "sha256": "ce8c2f975738d7601c6a3694ba20dac3bf5ce37cf0ccfcc0abd616c20f393171"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/snos-chastnykh-domov-publish-r66/workspace/page.json",
+      "size_bytes": 15005,
+      "sha256": "6155f07de44c7c2884ca1e420c1e7945210d15a49c1b75d86d89ecaad71ac1db"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/site-page-router-snos-starykh-domov-candidate.php",
+      "size_bytes": 2745700,
+      "sha256": "712c732e4e1425e57419169e1389b6a4bba84fbd098d8790f2494a218e71eb18"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-contact-sheet.png",
+      "size_bytes": 2048442,
+      "sha256": "fa249ee092eb1a1a9007bbb7f59a3f4b7c9dda0e7efab49835b45353de589d79"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-deployment-report.json",
+      "size_bytes": 12670,
+      "sha256": "a0f384a908eb60d190e44f76f54e3243913613f5f808e63299cf067496045d07"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-desktop.png",
+      "size_bytes": 3689620,
+      "sha256": "e3a392d54d6ad51f0db7f9932bb98a14170982f7815697135aff221d5edcc717"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-mobile.png",
+      "size_bytes": 1954791,
+      "sha256": "a0339e12f7b0852b21ce273c8890647fae277c49b93f6cc882217c312d112ec1"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-overview-20261204-r66.webp",
+      "size_bytes": 86324,
+      "sha256": "91cf97040af7fe87cb4ce93a4df1eae72056ae63c78454656b408431740fa651"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-process-20261204-r66.webp",
+      "size_bytes": 84660,
+      "sha256": "04148acc1d6af03db3dc32d272504b96143d4de0d8ae3b35f2f803310edb1639"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-result-20261204-r66.webp",
+      "size_bytes": 81178,
+      "sha256": "6c3646f3b1b561cbca4bc48c9778f3565a294aec3b512d783d7bfd2c98eaefe2"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/artifacts/snos-starykh-domov-survey-20261204-r66.webp",
+      "size_bytes": 72218,
+      "sha256": "fdfe34f0922848ab01634366037321e506aa0e403b5330bd1e4ca4fb252e352e"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/result.json",
+      "size_bytes": 1708,
+      "sha256": "d1dd59f86792c26014ea7116e9cda8b6486c2dfd519eab77617974bbef3d262d"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/stdout.log",
+      "size_bytes": 492,
+      "sha256": "3c0a0bab10231bff22bd4986501a8c04a508c11ecfebf60eb7ff295d659c0a5e"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/snos-starykh-domov-publish-r66/workspace/page.json",
+      "size_bytes": 15929,
+      "sha256": "cf486bd74744c8de1f6e000d101d187febd3243ed3d79c30e88d605da8ef064d"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/site-page-router-snos-zdaniy-i-sooruzheniy-candidate.php",
+      "size_bytes": 2776473,
+      "sha256": "75b6b65574bf62ee6966b2d82d2817ace39d5d26c3a5901bb19916bcce6e973e"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-contact-sheet.png",
+      "size_bytes": 2173476,
+      "sha256": "1c8ee3db5c80372ecbd688a2969adb773ffb7a2c7cc5f638f69eae695b308dae"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-deployment-report.json",
+      "size_bytes": 13118,
+      "sha256": "301b80021e5588b993b47d9947e58beb96c2353b16d84958a006c43d5b5a6a90"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-desktop.png",
+      "size_bytes": 3882496,
+      "sha256": "9ce672f17faa3e4784ca849a1651ab5d9fca95a15fc24eab31f43057a3cbb91a"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-mobile.png",
+      "size_bytes": 2037397,
+      "sha256": "8416fea48011869f5a0be67d303c6e678ec59cea38bd32b0a4b1646977fec161"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+      "size_bytes": 94392,
+      "sha256": "112c1751c8739388756761a8ca6bf3b22b7f414b3a96732c35f8ee17bea6d683"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+      "size_bytes": 88558,
+      "sha256": "68b1ad13965fd355e7936315570dcfa74f778b63ba93614c6130ee5dae30596c"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+      "size_bytes": 96464,
+      "sha256": "6d72925804a93a6c12c00153060afba7f8ee88235bbfb345b1c83be315256b93"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/artifacts/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+      "size_bytes": 86362,
+      "sha256": "18d5f79bbc3427d0de22236e53aee14c87861ff8925f41432fa28bdc9179fc46"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/result.json",
+      "size_bytes": 1883,
+      "sha256": "edcd65474f27d6c282d656bfc05f3413b4354c5bbe04244e51689ba8fc4a2007"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/stdout.log",
+      "size_bytes": 499,
+      "sha256": "94475cb49984d2b38524b4aff82e2d0c395239b30a7acbad2daaeb8b1a67ff69"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/snos-zdaniy-i-sooruzheniy-publish-r66/workspace/page.json",
+      "size_bytes": 14504,
+      "sha256": "31f7bec4b1867769a222417ad9aec0a367d944f3956dd4884e3d1f2a0bac5bff"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47344626986"
+}

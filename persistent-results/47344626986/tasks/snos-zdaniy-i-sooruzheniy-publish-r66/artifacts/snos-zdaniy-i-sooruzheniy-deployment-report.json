@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "1c8ee3db5c80372ecbd688a2969adb773ffb7a2c7cc5f638f69eae695b308dae"
+  },
+  "images": [
+    {
+      "filename": "snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+      "path": "assets/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+      "alt": "Здание или сооружение перед оценкой объёма демонтажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94392,
+      "sha256": "112c1751c8739388756761a8ca6bf3b22b7f414b3a96732c35f8ee17bea6d683"
+    },
+    {
+      "filename": "snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+      "path": "assets/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+      "alt": "Осмотр несущих элементов, кровли и прилегающей территории",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86362,
+      "sha256": "18d5f79bbc3427d0de22236e53aee14c87861ff8925f41432fa28bdc9179fc46"
+    },
+    {
+      "filename": "snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+      "path": "assets/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+      "alt": "Контролируемый демонтаж объекта с сортировкой материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88558,
+      "sha256": "68b1ad13965fd355e7936315570dcfa74f778b63ba93614c6130ee5dae30596c"
+    },
+    {
+      "filename": "snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+      "path": "assets/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+      "alt": "Освобождённая площадка после сноса и вывоза остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96464,
+      "sha256": "6d72925804a93a6c12c00153060afba7f8ee88235bbfb345b1c83be315256b93"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_164536.e0e064ee.php.bak",
+  "router_before_sha256": "0314111994624bfff1e13980df11348d35048d31fbb653339e2163dc1f8dc44e",
+  "router_after_sha256": "75b6b65574bf62ee6966b2d82d2817ace39d5d26c3a5901bb19916bcce6e973e",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Снос зданий и сооружений — демонтаж и вывоз | Строй Гарант",
+      "description": "Снос зданий и сооружений с обследованием конструкций, выбором технологии демонтажа, защитой соседних объектов, сортировкой и вывозом материалов.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/",
+      "h1": [
+        "Снос зданий и сооружений"
+      ],
+      "h2": [
+        "Какие объекты можно демонтировать",
+        "Обследование конструкции и состояния",
+        "Инженерные сети и подготовка площадки",
+        "Материалы и способ разборки",
+        "Границы работ и сохранение соседних объектов",
+        "Доступ техники и организация рабочей зоны",
+        "Снятие кровли, стен и опор",
+        "Сортировка и вывоз материалов",
+        "Основание и подземные части",
+        "Приёмка и дальнейшее использование площадки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 723,
+      "gallery": [
+        {
+          "src": "/assets/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Здание или сооружение перед оценкой объёма демонтажа"
+        },
+        {
+          "src": "/assets/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр несущих элементов, кровли и прилегающей территории"
+        },
+        {
+          "src": "/assets/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемый демонтаж объекта с сортировкой материалов"
+        },
+        {
+          "src": "/assets/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Освобождённая площадка после сноса и вывоза остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Снос зданий и сооружений",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+      "label": "Снос старых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+      "label": "Снос частных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+      "label": "Демонтаж кирпичных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+      "label": "Демонтаж щитовых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+      "label": "Демонтаж каркасных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-zdaniy-i-sooruzheniy-publish-r66\\artifacts\\site-page-router-snos-zdaniy-i-sooruzheniy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "112c1751c8739388756761a8ca6bf3b22b7f414b3a96732c35f8ee17bea6d683",
+      "write_result": {
+        "written": true,
+        "bytes": 94392,
+        "sha256": "112c1751c8739388756761a8ca6bf3b22b7f414b3a96732c35f8ee17bea6d683",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "18d5f79bbc3427d0de22236e53aee14c87861ff8925f41432fa28bdc9179fc46",
+      "write_result": {
+        "written": true,
+        "bytes": 86362,
+        "sha256": "18d5f79bbc3427d0de22236e53aee14c87861ff8925f41432fa28bdc9179fc46",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "68b1ad13965fd355e7936315570dcfa74f778b63ba93614c6130ee5dae30596c",
+      "write_result": {
+        "written": true,
+        "bytes": 88558,
+        "sha256": "68b1ad13965fd355e7936315570dcfa74f778b63ba93614c6130ee5dae30596c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "6d72925804a93a6c12c00153060afba7f8ee88235bbfb345b1c83be315256b93",
+      "write_result": {
+        "written": true,
+        "bytes": 96464,
+        "sha256": "6d72925804a93a6c12c00153060afba7f8ee88235bbfb345b1c83be315256b93",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2776473,
+    "sha256": "75b6b65574bf62ee6966b2d82d2817ace39d5d26c3a5901bb19916bcce6e973e",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/snos-zdaniy-i-sooruzheniy-overview-20261204-r66.webp",
+    "assets/snos-zdaniy-i-sooruzheniy-survey-20261204-r66.webp",
+    "assets/snos-zdaniy-i-sooruzheniy-process-20261204-r66.webp",
+    "assets/snos-zdaniy-i-sooruzheniy-result-20261204-r66.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

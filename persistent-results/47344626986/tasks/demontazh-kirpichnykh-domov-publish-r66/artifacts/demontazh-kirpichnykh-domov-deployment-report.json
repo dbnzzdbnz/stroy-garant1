@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "2393a0e837e69a75e39d0932a6a35c7b0b2918b9f913c730d61517602f888556"
+  },
+  "images": [
+    {
+      "filename": "demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+      "path": "assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+      "alt": "Кирпичный дом до начала демонтажа и оценки кладки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82422,
+      "sha256": "761047a4ddfb7ba4dbb303a2a6d1d57e3c24c1c7c8b043eeea9f252c36129076"
+    },
+    {
+      "filename": "demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+      "path": "assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+      "alt": "Осмотр стен, перекрытий и конструктивных примыканий",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 71360,
+      "sha256": "a1248d2468df5d53c611edfeac49e80d942a8127eee41087e45fd3eb87f66506"
+    },
+    {
+      "filename": "demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+      "path": "assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+      "alt": "Контролируемая разборка кирпичной кладки и сортировка материалов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 81606,
+      "sha256": "de1ce08094f56be7916a9eff3a99d837bc4334100d22a9cd4280ff18c9e0c11e"
+    },
+    {
+      "filename": "demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+      "path": "assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+      "alt": "Освобождённая площадка после демонтажа кирпичного здания",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88788,
+      "sha256": "8b9b892285e7a9d0b9f09ed7ed60af3975052f90a9ae256c4f81bcb72701be1c"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_164139.047f113b.php.bak",
+  "router_before_sha256": "aa92ff2d228fa96347465084c4fb9024d2b98be73f0a1bb19bb28955e81a70fb",
+  "router_after_sha256": "26cd5db944b8c185611e779388b3277514cbf11ee86a1b7173ae449ff29213d4",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Демонтаж кирпичного дома — разборка стен и вывоз | Строй Гарант",
+      "description": "Демонтаж кирпичного дома с оценкой кладки, перекрытий и основания, выбором последовательности работ, сортировкой боя и вывозом.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+      "h1": [
+        "Демонтаж кирпичных домов"
+      ],
+      "h2": [
+        "Особенности кирпичного здания",
+        "Обследование кладки и перекрытий",
+        "Отключение сетей и подготовка объекта",
+        "Выбор механизированной или ручной разборки",
+        "Последовательность снятия конструкций",
+        "Кирпичный бой и сортировка материалов",
+        "Подъезд, зона складирования и погрузка",
+        "Фундамент и подвальные конструкции",
+        "Вывоз и обращение с отходами",
+        "Контроль площадки после демонтажа",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 740,
+      "gallery": [
+        {
+          "src": "/assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Кирпичный дом до начала демонтажа и оценки кладки"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр стен, перекрытий и конструктивных примыканий"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Контролируемая разборка кирпичной кладки и сортировка материалов"
+        },
+        {
+          "src": "/assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Освобождённая площадка после демонтажа кирпичного здания"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/uborka-i-raschistka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Демонтаж кирпичных домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+      "label": "Снос старых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+      "label": "Снос частных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+      "label": "Демонтаж щитовых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+      "label": "Демонтаж каркасных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-kirpichnykh-domov-publish-r66\\artifacts\\site-page-router-demontazh-kirpichnykh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "761047a4ddfb7ba4dbb303a2a6d1d57e3c24c1c7c8b043eeea9f252c36129076",
+      "write_result": {
+        "written": true,
+        "bytes": 82422,
+        "sha256": "761047a4ddfb7ba4dbb303a2a6d1d57e3c24c1c7c8b043eeea9f252c36129076",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "a1248d2468df5d53c611edfeac49e80d942a8127eee41087e45fd3eb87f66506",
+      "write_result": {
+        "written": true,
+        "bytes": 71360,
+        "sha256": "a1248d2468df5d53c611edfeac49e80d942a8127eee41087e45fd3eb87f66506",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "de1ce08094f56be7916a9eff3a99d837bc4334100d22a9cd4280ff18c9e0c11e",
+      "write_result": {
+        "written": true,
+        "bytes": 81606,
+        "sha256": "de1ce08094f56be7916a9eff3a99d837bc4334100d22a9cd4280ff18c9e0c11e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "8b9b892285e7a9d0b9f09ed7ed60af3975052f90a9ae256c4f81bcb72701be1c",
+      "write_result": {
+        "written": true,
+        "bytes": 88788,
+        "sha256": "8b9b892285e7a9d0b9f09ed7ed60af3975052f90a9ae256c4f81bcb72701be1c",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2763920,
+    "sha256": "26cd5db944b8c185611e779388b3277514cbf11ee86a1b7173ae449ff29213d4",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

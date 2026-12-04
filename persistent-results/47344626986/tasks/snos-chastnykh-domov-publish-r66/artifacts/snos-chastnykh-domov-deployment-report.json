@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "f05b105e54b35d785b4258d636dc0fb64c5401bc76e3d132826930c49ea9e86a"
+  },
+  "images": [
+    {
+      "filename": "snos-chastnykh-domov-overview-20261204-r66.webp",
+      "path": "assets/snos-chastnykh-domov-overview-20261204-r66.webp",
+      "alt": "Частный дом перед обследованием и планированием сноса",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 80184,
+      "sha256": "9a51b54b5f60394310b959ede382a791edda6da8e5d9d0939a77e121442790c6"
+    },
+    {
+      "filename": "snos-chastnykh-domov-survey-20261204-r66.webp",
+      "path": "assets/snos-chastnykh-domov-survey-20261204-r66.webp",
+      "alt": "Осмотр строительной конструкции и примыкающих объектов",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 63878,
+      "sha256": "c267417c163f3214934bb5822c2c62777ea3dc7a2752df3144d0a49d73aac47b"
+    },
+    {
+      "filename": "snos-chastnykh-domov-process-20261204-r66.webp",
+      "path": "assets/snos-chastnykh-domov-process-20261204-r66.webp",
+      "alt": "Поэтапный демонтаж здания с контролем рабочей зоны",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82684,
+      "sha256": "1dddc02cffeab4d3dc75b8ca7770ee5fff2c7659de861cbd85a32bb2fe4a5f35"
+    },
+    {
+      "filename": "snos-chastnykh-domov-result-20261204-r66.webp",
+      "path": "assets/snos-chastnykh-domov-result-20261204-r66.webp",
+      "alt": "Очищенный участок после сноса и погрузки остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86576,
+      "sha256": "6b1d3cf1111b20c1397b4ad29384b0f257dea34219c0712c76b5c3c08280cdb7"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_163920.6c92ab69.php.bak",
+  "router_before_sha256": "c041d3a3e1bae164987fe449b8162793939700c27499bc85b9bae60296493e7b",
+  "router_after_sha256": "aa92ff2d228fa96347465084c4fb9024d2b98be73f0a1bb19bb28955e81a70fb",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Снос частного дома — демонтаж здания и расчистка участка | Строй Гарант",
+      "description": "Снос частного дома с обследованием здания, проверкой коммуникаций, выбором технологии демонтажа, вывозом материалов и подготовкой площадки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+      "h1": [
+        "Снос частных домов"
+      ],
+      "h2": [
+        "Когда планируют снос частного дома",
+        "Осмотр конструкции и прилегающей территории",
+        "Коммуникации до начала демонтажа",
+        "Подготовка помещений и сохранение имущества",
+        "Выбор технологии сноса",
+        "Рабочая зона, подъезд и безопасность",
+        "Сортировка и погрузка материалов",
+        "Демонтаж фундамента и подвала",
+        "Вывоз отходов и уборка площадки",
+        "Что влияет на смету и итоговую подготовку",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 755,
+      "gallery": [
+        {
+          "src": "/assets/snos-chastnykh-domov-overview-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Частный дом перед обследованием и планированием сноса"
+        },
+        {
+          "src": "/assets/snos-chastnykh-domov-survey-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр строительной конструкции и примыкающих объектов"
+        },
+        {
+          "src": "/assets/snos-chastnykh-domov-process-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Поэтапный демонтаж здания с контролем рабочей зоны"
+        },
+        {
+          "src": "/assets/snos-chastnykh-domov-result-20261204-r66.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Очищенный участок после сноса и погрузки остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "/uslugi/uborka-i-raschistka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-chastnykh-domov-overview-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-chastnykh-domov-survey-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-chastnykh-domov-process-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/snos-chastnykh-domov-result-20261204-r66.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Снос частных домов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+      "label": "Снос старых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+      "label": "Демонтаж щитовых домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+      "label": "Демонтаж кирпичных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+      "label": "Демонтаж каркасных домов"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+      "label": "Демонтаж фундамента"
+    },
+    {
+      "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+      "label": "Демонтаж заборов"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-chastnykh-domov-publish-r66\\artifacts\\site-page-router-snos-chastnykh-domov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/snos-chastnykh-domov-overview-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "9a51b54b5f60394310b959ede382a791edda6da8e5d9d0939a77e121442790c6",
+      "write_result": {
+        "written": true,
+        "bytes": 80184,
+        "sha256": "9a51b54b5f60394310b959ede382a791edda6da8e5d9d0939a77e121442790c6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-chastnykh-domov-survey-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "c267417c163f3214934bb5822c2c62777ea3dc7a2752df3144d0a49d73aac47b",
+      "write_result": {
+        "written": true,
+        "bytes": 63878,
+        "sha256": "c267417c163f3214934bb5822c2c62777ea3dc7a2752df3144d0a49d73aac47b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-chastnykh-domov-process-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "1dddc02cffeab4d3dc75b8ca7770ee5fff2c7659de861cbd85a32bb2fe4a5f35",
+      "write_result": {
+        "written": true,
+        "bytes": 82684,
+        "sha256": "1dddc02cffeab4d3dc75b8ca7770ee5fff2c7659de861cbd85a32bb2fe4a5f35",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/snos-chastnykh-domov-result-20261204-r66.webp",
+      "state": "missing",
+      "sha256": "6b1d3cf1111b20c1397b4ad29384b0f257dea34219c0712c76b5c3c08280cdb7",
+      "write_result": {
+        "written": true,
+        "bytes": 86576,
+        "sha256": "6b1d3cf1111b20c1397b4ad29384b0f257dea34219c0712c76b5c3c08280cdb7",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2757621,
+    "sha256": "aa92ff2d228fa96347465084c4fb9024d2b98be73f0a1bb19bb28955e81a70fb",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/snos-chastnykh-domov-overview-20261204-r66.webp",
+    "assets/snos-chastnykh-domov-survey-20261204-r66.webp",
+    "assets/snos-chastnykh-domov-process-20261204-r66.webp",
+    "assets/snos-chastnykh-domov-result-20261204-r66.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
