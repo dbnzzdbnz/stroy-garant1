@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T23:54:29.883839+00:00",
+  "finished_at_utc": "2026-12-04T23:55:35.428159+00:00",
+  "total_duration_seconds": 65.545,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "full-registry-content-quality-audit-after-fifty-six-expansions-r119",
+      "name": "Read-only audit all 192 service registry URLs after fifty-six service page expansions",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 65.53,
+      "started_at_utc": "2026-12-04T23:54:29.897544+00:00",
+      "finished_at_utc": "2026-12-04T23:55:35.426122+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\full-registry-content-quality-audit-after-fifty-six-expansions-r119\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/workspace",
+      "stdout": "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/stdout.log",
+      "stderr": "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/stderr.log",
+      "artifacts": [
+        "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/artifacts/full-service-registry-dom-audit-summary.json",
+        "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/artifacts/full-service-registry-dom-audit-summary.md",
+        "tasks/full-registry-content-quality-audit-after-fifty-six-expansions-r119/artifacts/full-service-registry-dom-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
