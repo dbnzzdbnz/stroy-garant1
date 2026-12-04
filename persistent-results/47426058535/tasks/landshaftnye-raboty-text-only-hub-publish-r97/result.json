@@ -1,0 +1,27 @@
+{
+  "id": "landshaftnye-raboty-text-only-hub-publish-r97",
+  "name": "Publish text-only category page landshaftnye-raboty and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 123.189,
+  "started_at_utc": "2026-12-04T21:12:01.530326+00:00",
+  "finished_at_utc": "2026-12-04T21:14:04.714895+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnye-raboty-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/workspace",
+  "stdout": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stdout.log",
+  "stderr": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-deployment-report.json",
+    "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-desktop-qa.png",
+    "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-mobile-qa.png",
+    "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/site-page-router-landshaftnye-raboty-candidate.php"
+  ],
+  "error": null
+}

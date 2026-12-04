@@ -1,0 +1,27 @@
+{
+  "id": "blagoustroystvo-text-only-hub-publish-r97",
+  "name": "Publish text-only category page blagoustroystvo and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 76.744,
+  "started_at_utc": "2026-12-04T21:16:15.418510+00:00",
+  "finished_at_utc": "2026-12-04T21:17:32.157821+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\blagoustroystvo-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/blagoustroystvo-text-only-hub-publish-r97/workspace",
+  "stdout": "tasks/blagoustroystvo-text-only-hub-publish-r97/stdout.log",
+  "stderr": "tasks/blagoustroystvo-text-only-hub-publish-r97/stderr.log",
+  "artifacts": [
+    "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-deployment-report.json",
+    "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-desktop-qa.png",
+    "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-mobile-qa.png",
+    "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/site-page-router-blagoustroystvo-candidate.php"
+  ],
+  "error": null
+}

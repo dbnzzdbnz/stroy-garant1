@@ -1,0 +1,27 @@
+{
+  "id": "inzhenernye-kommunikatsii-text-only-hub-publish-r97",
+  "name": "Publish text-only category page inzhenernye-kommunikatsii and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 66.544,
+  "started_at_utc": "2026-12-04T21:14:04.720739+00:00",
+  "finished_at_utc": "2026-12-04T21:15:11.262281+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernye-kommunikatsii-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/workspace",
+  "stdout": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stdout.log",
+  "stderr": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stderr.log",
+  "artifacts": [
+    "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-deployment-report.json",
+    "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-desktop-qa.png",
+    "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-mobile-qa.png",
+    "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/site-page-router-inzhenernye-kommunikatsii-candidate.php"
+  ],
+  "error": null
+}

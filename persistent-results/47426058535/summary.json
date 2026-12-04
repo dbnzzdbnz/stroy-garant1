@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:12:01.474737+00:00",
+  "finished_at_utc": "2026-12-04T21:17:32.159850+00:00",
+  "total_duration_seconds": 330.703,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "landshaftnye-raboty-text-only-hub-publish-r97",
+      "name": "Publish text-only category page landshaftnye-raboty and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 123.189,
+      "started_at_utc": "2026-12-04T21:12:01.530326+00:00",
+      "finished_at_utc": "2026-12-04T21:14:04.714895+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnye-raboty-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/workspace",
+      "stdout": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stdout.log",
+      "stderr": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-deployment-report.json",
+        "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-desktop-qa.png",
+        "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-mobile-qa.png",
+        "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/site-page-router-landshaftnye-raboty-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "inzhenernye-kommunikatsii-text-only-hub-publish-r97",
+      "name": "Publish text-only category page inzhenernye-kommunikatsii and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 66.544,
+      "started_at_utc": "2026-12-04T21:14:04.720739+00:00",
+      "finished_at_utc": "2026-12-04T21:15:11.262281+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernye-kommunikatsii-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/workspace",
+      "stdout": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stdout.log",
+      "stderr": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stderr.log",
+      "artifacts": [
+        "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-deployment-report.json",
+        "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-desktop-qa.png",
+        "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-mobile-qa.png",
+        "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/site-page-router-inzhenernye-kommunikatsii-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ozelenenie-text-only-hub-publish-r97",
+      "name": "Publish text-only category page ozelenenie and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 64.151,
+      "started_at_utc": "2026-12-04T21:15:11.266065+00:00",
+      "finished_at_utc": "2026-12-04T21:16:15.414462+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ozelenenie-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ozelenenie-text-only-hub-publish-r97/workspace",
+      "stdout": "tasks/ozelenenie-text-only-hub-publish-r97/stdout.log",
+      "stderr": "tasks/ozelenenie-text-only-hub-publish-r97/stderr.log",
+      "artifacts": [
+        "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-deployment-report.json",
+        "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-desktop-qa.png",
+        "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-mobile-qa.png",
+        "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/site-page-router-ozelenenie-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "blagoustroystvo-text-only-hub-publish-r97",
+      "name": "Publish text-only category page blagoustroystvo and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 76.744,
+      "started_at_utc": "2026-12-04T21:16:15.418510+00:00",
+      "finished_at_utc": "2026-12-04T21:17:32.157821+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\blagoustroystvo-text-only-hub-publish-r97\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/blagoustroystvo-text-only-hub-publish-r97/workspace",
+      "stdout": "tasks/blagoustroystvo-text-only-hub-publish-r97/stdout.log",
+      "stderr": "tasks/blagoustroystvo-text-only-hub-publish-r97/stderr.log",
+      "artifacts": [
+        "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-deployment-report.json",
+        "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-desktop-qa.png",
+        "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-mobile-qa.png",
+        "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/site-page-router-blagoustroystvo-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

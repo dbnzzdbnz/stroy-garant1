@@ -1,0 +1,149 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/",
+  "slug": "blagoustroystvo",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "47cd79f5084268a397e2d680d86babda6af469a04e2bb73eee6bc624e1483e2c",
+  "router_after_sha256": "10f4208243be1a37348e7e7030c8a820120b52d76c7c4e6134874a08205da20e",
+  "router_backup": "private-backups/site-page-router.20261205_001722.4caaa127.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Благоустройство — работы на участке и услуги | Строй Гарант",
+      "description": "Благоустройство: обзор подразделов, этапы выполнения, подготовка участка и факторы стоимости. Подбор состава работ с учётом рельефа и задач объекта.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/",
+      "h1": [
+        "Благоустройство"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Что входит в направление",
+        "Как выбрать нужную услугу",
+        "Осмотр и исходные данные",
+        "Выбор технологии и состава работ",
+        "Подготовка территории",
+        "Последовательность выполнения",
+        "Связь с другими этапами благоустройства",
+        "Контроль результата",
+        "От чего зависит стоимость",
+        "Как подготовить заявку на расчёт",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1030,
+      "main_image_count": 0,
+      "svg_count": 12,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 12,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "page_kind": "category",
+  "registry_title": "Благоустройство",
+  "route_update_mode": "extend_category_exact_url_chain",
+  "route_match_count_before": 1,
+  "route_match_count_after": 2,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\blagoustroystvo-text-only-hub-publish-r97\\artifacts\\site-page-router-blagoustroystvo-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 4002963,
+    "sha256": "10f4208243be1a37348e7e7030c8a820120b52d76c7c4e6134874a08205da20e",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

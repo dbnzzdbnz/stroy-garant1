@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47426058535",
+  "run_attempt": 1,
+  "source_commit": "ac6052526bff5c8a9d960238812828986e10f30e",
+  "results_branch": "sandbox-results/run-47426058535-attempt-1",
+  "published_at_utc": "2026-12-04T21:17:34.067486+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 30602748,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 520,
+      "sha256": "794869f8dc8f934b948293625af36547b68983252666636a72a25009282639c3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6485,
+      "sha256": "683d84e40dfdd94778c04a6bca293d6b43fd121c31de5b8ed81932dd8695991a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3574,
+      "sha256": "58fc1505558023859a6703055af86aec3872e4092308aec56a7129841b11c593"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-deployment-report.json",
+      "size_bytes": 6149,
+      "sha256": "5cf33630f8bde36d4fd7d8b17e9b8c31344686b4fa3e9c93641ba7806579cfce"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-desktop-qa.png",
+      "size_bytes": 2375380,
+      "sha256": "e6e53829a53a5fe23f641d4370bd55ea21dd5e4eb315a86a1f9b3204f39d9583"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/blagoustroystvo-mobile-qa.png",
+      "size_bytes": 1262297,
+      "sha256": "ee3b445b8600d1c9b3f4dc4445af4624892dbc51045a44b7c5db6d3a22c067a0"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/artifacts/site-page-router-blagoustroystvo-candidate.php",
+      "size_bytes": 4002963,
+      "sha256": "10f4208243be1a37348e7e7030c8a820120b52d76c7c4e6134874a08205da20e"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/result.json",
+      "size_bytes": 1338,
+      "sha256": "d28ec2af957b1a77e4b2f60a0fa519af2226ebb15dcaa442548d7a225e28be8d"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/stdout.log",
+      "size_bytes": 444,
+      "sha256": "5a49b3ad8e32dfb5189f9f61cdbb4728b9197412d18418b3dc4d2636a5d2e795"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-hub-publish-r97/workspace/page.json",
+      "size_bytes": 14761,
+      "sha256": "f916ef810636af188d6458b55059e80988c54aabaad7280e49ab5613accd765d"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-deployment-report.json",
+      "size_bytes": 6088,
+      "sha256": "64498e96d1b665be27ba8e143a15ccb1331675ef4cff14b45a47775013eba92e"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-desktop-qa.png",
+      "size_bytes": 2502423,
+      "sha256": "4430e7cde29a43d5e181b0ea69a5c9fe94bc11dbbf8ff1fe650a79312d8a336e"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/inzhenernye-kommunikatsii-mobile-qa.png",
+      "size_bytes": 1281744,
+      "sha256": "05eb95517b746e937a5b1b2bd011e6ecbcef58c7489f259ddbac18438f38df0d"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/artifacts/site-page-router-inzhenernye-kommunikatsii-candidate.php",
+      "size_bytes": 3944572,
+      "sha256": "a9c80c2bf2c2c56d2b1e98748c7dcf583b6c83b84c8392415e1bbf90063f3653"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/result.json",
+      "size_bytes": 1478,
+      "sha256": "8740efc8b030cf7af49f8759b079556f3a86d01c97b44e5f908f72a8961c02a8"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/stdout.log",
+      "size_bytes": 453,
+      "sha256": "6c7b15160b62fef3ad490dbb36a4dcf3734da8e85ca36b9c41e0f54746223095"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-hub-publish-r97/workspace/page.json",
+      "size_bytes": 14506,
+      "sha256": "bcea58ba32832149bcabc970402a45c915c3c1a692dc83232da7f4bed2a0870d"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-deployment-report.json",
+      "size_bytes": 6169,
+      "sha256": "f11711804120cab5d14662452aff2c329d744a5e1e1e641c4289ff5977c0bb62"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-desktop-qa.png",
+      "size_bytes": 2354222,
+      "sha256": "a02cfe2b5509fb6672826e1659b07cb1205d87435da309ceb637475f15720a3e"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/landshaftnye-raboty-mobile-qa.png",
+      "size_bytes": 1267334,
+      "sha256": "a72fdd84865a25bc623c10927f00968b30c8ab4e19e834f3c7357177a0e60de3"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/artifacts/site-page-router-landshaftnye-raboty-candidate.php",
+      "size_bytes": 3914229,
+      "sha256": "aa8748124a03b9f1981669da347ee77c238be93a1cd46a049fa43b594dee3252"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/result.json",
+      "size_bytes": 1395,
+      "sha256": "79730a5fed3ca37523465340c53b04082416a40f1d997062729453da85e352cf"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/stdout.log",
+      "size_bytes": 448,
+      "sha256": "cc0f2105e8870612b78ea25bcb49866f4cc350aeeae0f5e47960ac50ec3082b5"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-hub-publish-r97/workspace/page.json",
+      "size_bytes": 14320,
+      "sha256": "c9be7d3f7ae6a8f654fff5537682413aec40c71728b848eea5a648bb58068493"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-deployment-report.json",
+      "size_bytes": 5113,
+      "sha256": "f936313101555be39e2355a88c97549f429ca2b43d16122545694155a7381925"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-desktop-qa.png",
+      "size_bytes": 2258059,
+      "sha256": "460828697500d85635f4201fcecd005fcb9a79644024df57b37e21e90f6da966"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/ozelenenie-mobile-qa.png",
+      "size_bytes": 1199229,
+      "sha256": "ac7497de424d016e8610500ab9116ad080a2be8b7f96bd42bb16bfdcb47fe701"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/artifacts/site-page-router-ozelenenie-candidate.php",
+      "size_bytes": 3972457,
+      "sha256": "47cd79f5084268a397e2d680d86babda6af469a04e2bb73eee6bc624e1483e2c"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/result.json",
+      "size_bytes": 1268,
+      "sha256": "022ef913c53b3724f6b5e863b05c3510b5da425fdce725c6646318aa3ba62aab"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/stdout.log",
+      "size_bytes": 437,
+      "sha256": "290d6483dc1dc78b96c61d67c60bd042dd3e65c5e8bfc8b826dd70bff62c0852"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-hub-publish-r97/workspace/page.json",
+      "size_bytes": 13029,
+      "sha256": "aeae2757eeb05a1e8eb1d0edc725a065d2d1766301c84dc481bc96b874e830f3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47426058535"
+}
