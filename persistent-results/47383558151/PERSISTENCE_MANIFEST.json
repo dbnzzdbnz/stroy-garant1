@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47383558151",
+  "run_attempt": 1,
+  "source_commit": "96fcd38fda3e0f290974626b673110c0ac2593e9",
+  "results_branch": "sandbox-results/run-47383558151-attempt-1",
+  "published_at_utc": "2026-12-04T17:09:14.008612+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 6382568,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 577,
+      "sha256": "ab4d3cf306f18309da56a0a79bcd8ad980a5b23cef5c855e1e8acb979c9a317c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1967,
+      "sha256": "ff7304302e414d84361b47295885dbbca9d3cfb470825c2f470a21652ce6432f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1271,
+      "sha256": "2440059dde0dea97619b7319417e624d46f959df3b2d3a3c8109dc199fa326f0"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-deployment-report.json",
+      "size_bytes": 6088,
+      "sha256": "292186d63da136ddd8d50d79ac6a8420d76782735c425cb224b409ac1216120b"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-desktop-qa.png",
+      "size_bytes": 2268029,
+      "sha256": "19d6333734afaf54d37448e88005d8ff38c19db1a5b0da72e13a5421004af0ce"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-mobile-qa.png",
+      "size_bytes": 1208280,
+      "sha256": "5136a530964e00afe579688667e458723e725334391a396ca56ca068757cce47"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/site-page-router-parkovka-iz-betona-candidate.php",
+      "size_bytes": 2845089,
+      "sha256": "fd77d09313de6a32314f38e73d5077ad1b6233b5d712d3b5d6b6620e223e5964"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/result.json",
+      "size_bytes": 1452,
+      "sha256": "fecfbc13d71ee377b85f9f2fb1d80fb9d2ac19cd97de88c0b899b6d72e7256a7"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/stdout.log",
+      "size_bytes": 480,
+      "sha256": "45f06f01e63da29edbb42175497fb59e6e06aca24337f28833ebc3aee64753c7"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/workspace/page.json",
+      "size_bytes": 14512,
+      "sha256": "3ef305038467d76957b9ef9e3d3ffd0c7013d452ad3844aad7cf8b332266f216"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47383558151"
+}

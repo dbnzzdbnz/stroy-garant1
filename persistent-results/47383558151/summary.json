@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T17:08:17.020340+00:00",
+  "finished_at_utc": "2026-12-04T17:09:12.560081+00:00",
+  "total_duration_seconds": 55.54,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "parkovka-iz-betona-text-only-layout-fix-smoke-r81",
+      "name": "Verify corrected div wrapper, computed CSS grid and mobile responsiveness after restored Site Handler connectivity",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 55.512,
+      "started_at_utc": "2026-12-04T17:08:17.046423+00:00",
+      "finished_at_utc": "2026-12-04T17:09:12.560081+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-betona-text-only-layout-fix-smoke-r81\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/workspace",
+      "stdout": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/stdout.log",
+      "stderr": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/stderr.log",
+      "artifacts": [
+        "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-deployment-report.json",
+        "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-desktop-qa.png",
+        "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/parkovka-iz-betona-mobile-qa.png",
+        "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r81/artifacts/site-page-router-parkovka-iz-betona-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
