@@ -1,0 +1,32 @@
+{
+  "id": "ukladka-dorozhnogo-bordyura-publish-v2",
+  "name": "Publish unique paving and blind-area service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 89.896,
+  "started_at_utc": "2026-12-04T10:19:54.441462+00:00",
+  "finished_at_utc": "2026-12-04T10:21:24.338846+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhnogo-bordyura-publish-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/workspace",
+  "stdout": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/stdout.log",
+  "stderr": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-base-refresh-20261204.webp",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-contact-sheet.png",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-desktop.png",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-install-refresh-20261204.webp",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-mobile.png",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-overview-refresh-20261204.webp",
+    "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-result-refresh-20261204.webp"
+  ],
+  "error": null
+}

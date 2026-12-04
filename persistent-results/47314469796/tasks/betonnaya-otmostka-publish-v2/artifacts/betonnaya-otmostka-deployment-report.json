@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "06d89269e307794c3f9489735de5923d923a23dfa39f6527fec4dff8775b29cf"
+  },
+  "images": [
+    {
+      "filename": "betonnaya-otmostka-overview-refresh-20261204.webp",
+      "path": "assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+      "alt": "Бетонная отмостка вокруг частного дома вдоль фасада и цоколя",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 60090,
+      "sha256": "345bdbd7702835ba4f9d33bd6457ce6dedaab903d068a1349b7f4ec7cee2a11b"
+    },
+    {
+      "filename": "betonnaya-otmostka-base-refresh-20261204.webp",
+      "path": "assets/betonnaya-otmostka-base-refresh-20261204.webp",
+      "alt": "Подготовка основания и опалубки перед устройством бетонной отмостки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 85024,
+      "sha256": "a8732a5561838a5b618d4e091168c4160f5769601559cea0eb9077668b5d4fac"
+    },
+    {
+      "filename": "betonnaya-otmostka-pouring-refresh-20261204.webp",
+      "path": "assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+      "alt": "Распределение бетонной смеси по подготовленной полосе отмостки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 60258,
+      "sha256": "3ff571993a3a39620630efe4840a5f648912cdc8bb8d7421c260ff322d91b909"
+    },
+    {
+      "filename": "betonnaya-otmostka-result-refresh-20261204.webp",
+      "path": "assets/betonnaya-otmostka-result-refresh-20261204.webp",
+      "alt": "Завершённая бетонная отмостка с ровной поверхностью и уклоном от здания",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 54274,
+      "sha256": "0aa5e300a7d2755c10459b723b5be30d202a30dd6b9fc7e740c840354e02f497"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_132618.db1f71d4.php.bak",
+  "router_before_sha256": "518b5bda38443e6fcae7d9f29177bf01d871427623e071644cda0be7a059c06e",
+  "router_after_sha256": "7118be7873595963e2d4c08722e718b9ce08dc852d7008a6b0703f4ac3c691c5",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Бетонная отмостка вокруг дома — устройство и основание | Строй Гарант",
+      "description": "Устройство бетонной отмостки: подготовка грунта, основание, опалубка, армирование по проекту, бетонирование, формирование уклона и швы.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+      "h1": [
+        "Бетонная отмостка"
+      ],
+      "h2": [
+        "Назначение бетонной отмостки",
+        "Осмотр здания и участка",
+        "Подготовка грунта и основания",
+        "Опалубка и геометрия полосы",
+        "Армирование и конструктивные слои",
+        "Бетонирование и отделка поверхности",
+        "Швы и примыкание к зданию",
+        "Отвод дождевой и талой воды",
+        "Уход за бетоном и приёмка",
+        "Когда нужна утеплённая отмостка",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 704,
+      "gallery": [
+        {
+          "src": "/assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Бетонная отмостка вокруг частного дома вдоль фасада и цоколя"
+        },
+        {
+          "src": "/assets/betonnaya-otmostka-base-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовка основания и опалубки перед устройством бетонной отмостки"
+        },
+        {
+          "src": "/assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Распределение бетонной смеси по подготовленной полосе отмостки"
+        },
+        {
+          "src": "/assets/betonnaya-otmostka-result-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Завершённая бетонная отмостка с ровной поверхностью и уклоном от здания"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/betonnaya-otmostka-base-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/betonnaya-otmostka-result-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Бетонная отмостка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+      "label": "Щебень и гравий"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+      "label": "Устройство утеплённой отмостки"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+      "label": "Дренаж фундамента"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "label": "Монтаж водостоков"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\betonnaya-otmostka-publish-v2\\artifacts\\site-page-router-betonnaya-otmostka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "345bdbd7702835ba4f9d33bd6457ce6dedaab903d068a1349b7f4ec7cee2a11b",
+      "write_result": {
+        "written": true,
+        "bytes": 60090,
+        "sha256": "345bdbd7702835ba4f9d33bd6457ce6dedaab903d068a1349b7f4ec7cee2a11b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/betonnaya-otmostka-base-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "a8732a5561838a5b618d4e091168c4160f5769601559cea0eb9077668b5d4fac",
+      "write_result": {
+        "written": true,
+        "bytes": 85024,
+        "sha256": "a8732a5561838a5b618d4e091168c4160f5769601559cea0eb9077668b5d4fac",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "3ff571993a3a39620630efe4840a5f648912cdc8bb8d7421c260ff322d91b909",
+      "write_result": {
+        "written": true,
+        "bytes": 60258,
+        "sha256": "3ff571993a3a39620630efe4840a5f648912cdc8bb8d7421c260ff322d91b909",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/betonnaya-otmostka-result-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "0aa5e300a7d2755c10459b723b5be30d202a30dd6b9fc7e740c840354e02f497",
+      "write_result": {
+        "written": true,
+        "bytes": 54274,
+        "sha256": "0aa5e300a7d2755c10459b723b5be30d202a30dd6b9fc7e740c840354e02f497",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2632860,
+    "sha256": "7118be7873595963e2d4c08722e718b9ce08dc852d7008a6b0703f4ac3c691c5",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-base-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-result-refresh-20261204.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "da7be063abb6bb5815807293db2e0824adcb84d8fe9e664b80098fa9e929a028"
+  },
+  "images": [
+    {
+      "filename": "shcheben-i-graviy-overview-refresh-20261204.webp",
+      "path": "assets/shcheben-i-graviy-overview-refresh-20261204.webp",
+      "alt": "Щебёночная отмостка вдоль фасада частного дома с аккуратным оформлением края",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82388,
+      "sha256": "68b1edba334195fc214adfb24d668f29c890644de511a6d0fc689b9a46fd2f76"
+    },
+    {
+      "filename": "shcheben-i-graviy-base-refresh-20261204.webp",
+      "path": "assets/shcheben-i-graviy-base-refresh-20261204.webp",
+      "alt": "Подготовленное основание с разделительным слоем перед устройством гравийной отмостки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87256,
+      "sha256": "224163b2ca25b342639156f76528b43764081d38a460e814e9ecaa75a7a0ed0c"
+    },
+    {
+      "filename": "shcheben-i-graviy-install-refresh-20261204.webp",
+      "path": "assets/shcheben-i-graviy-install-refresh-20261204.webp",
+      "alt": "Распределение щебня и выравнивание поверхности отмостки вокруг здания",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 81224,
+      "sha256": "5cc3c1b66a2078c5272dbf13c13467f5f545102af0ad8ef0020d54436ef2196c"
+    },
+    {
+      "filename": "shcheben-i-graviy-result-refresh-20261204.webp",
+      "path": "assets/shcheben-i-graviy-result-refresh-20261204.webp",
+      "alt": "Завершённая гравийная отмостка с уклоном от стены загородного дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 83204,
+      "sha256": "711587aa73dc79d502aff3c15bfba1dd320369d51f35df96cbd34b6c0a6c5533"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_132433.672c2dec.php.bak",
+  "router_before_sha256": "7a23906957c853d8f3d188bf80700a62123cd3da473885edc5fd37d13d9e5b9b",
+  "router_after_sha256": "518b5bda38443e6fcae7d9f29177bf01d871427623e071644cda0be7a059c06e",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Щебёночная и гравийная отмостка вокруг дома — устройство | Строй Гарант",
+      "description": "Устройство отмостки со щебнем и гравием: подготовка основания, разделительные слои, формирование уклона, оформление края и организация отвода воды.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+      "h1": [
+        "Щебень и гравий"
+      ],
+      "h2": [
+        "Назначение щебёночной отмостки",
+        "Оценка периметра и грунта",
+        "Подготовка и разделение слоёв",
+        "Подбор щебня и гравия",
+        "Формирование уклона от здания",
+        "Ограничение края и примыкания",
+        "Связь с водостоками и водоотводом",
+        "Уход и восстановление поверхности",
+        "Ограничения гравийного покрытия",
+        "Когда выбрать бетон или утеплённую конструкцию",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 699,
+      "gallery": [
+        {
+          "src": "/assets/shcheben-i-graviy-overview-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Щебёночная отмостка вдоль фасада частного дома с аккуратным оформлением края"
+        },
+        {
+          "src": "/assets/shcheben-i-graviy-base-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленное основание с разделительным слоем перед устройством гравийной отмостки"
+        },
+        {
+          "src": "/assets/shcheben-i-graviy-install-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Распределение щебня и выравнивание поверхности отмостки вокруг здания"
+        },
+        {
+          "src": "/assets/shcheben-i-graviy-result-refresh-20261204.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Завершённая гравийная отмостка с уклоном от стены загородного дома"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/shcheben-i-graviy-overview-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/shcheben-i-graviy-base-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/shcheben-i-graviy-install-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/shcheben-i-graviy-result-refresh-20261204.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Щебень и гравий",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+      "label": "Бетонная отмостка"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+      "label": "Устройство утеплённой отмостки"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+      "label": "Дренаж фундамента"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "label": "Монтаж водостоков"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\shcheben-i-graviy-publish-v2\\artifacts\\site-page-router-shcheben-i-graviy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/shcheben-i-graviy-overview-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "68b1edba334195fc214adfb24d668f29c890644de511a6d0fc689b9a46fd2f76",
+      "write_result": {
+        "written": true,
+        "bytes": 82388,
+        "sha256": "68b1edba334195fc214adfb24d668f29c890644de511a6d0fc689b9a46fd2f76",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/shcheben-i-graviy-base-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "224163b2ca25b342639156f76528b43764081d38a460e814e9ecaa75a7a0ed0c",
+      "write_result": {
+        "written": true,
+        "bytes": 87256,
+        "sha256": "224163b2ca25b342639156f76528b43764081d38a460e814e9ecaa75a7a0ed0c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/shcheben-i-graviy-install-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "5cc3c1b66a2078c5272dbf13c13467f5f545102af0ad8ef0020d54436ef2196c",
+      "write_result": {
+        "written": true,
+        "bytes": 81224,
+        "sha256": "5cc3c1b66a2078c5272dbf13c13467f5f545102af0ad8ef0020d54436ef2196c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/shcheben-i-graviy-result-refresh-20261204.webp",
+      "state": "missing",
+      "sha256": "711587aa73dc79d502aff3c15bfba1dd320369d51f35df96cbd34b6c0a6c5533",
+      "write_result": {
+        "written": true,
+        "bytes": 83204,
+        "sha256": "711587aa73dc79d502aff3c15bfba1dd320369d51f35df96cbd34b6c0a6c5533",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2628593,
+    "sha256": "518b5bda38443e6fcae7d9f29177bf01d871427623e071644cda0be7a059c06e",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/shcheben-i-graviy-overview-refresh-20261204.webp",
+    "assets/shcheben-i-graviy-base-refresh-20261204.webp",
+    "assets/shcheben-i-graviy-install-refresh-20261204.webp",
+    "assets/shcheben-i-graviy-result-refresh-20261204.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

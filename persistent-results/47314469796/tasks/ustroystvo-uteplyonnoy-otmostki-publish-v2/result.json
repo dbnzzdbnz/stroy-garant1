@@ -1,0 +1,32 @@
+{
+  "id": "ustroystvo-uteplyonnoy-otmostki-publish-v2",
+  "name": "Publish unique paving and blind-area service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 102.792,
+  "started_at_utc": "2026-12-04T10:26:29.039725+00:00",
+  "finished_at_utc": "2026-12-04T10:28:11.833504+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-uteplyonnoy-otmostki-publish-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/workspace",
+  "stdout": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/stdout.log",
+  "stderr": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/stderr.log",
+  "artifacts": [
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/site-page-router-ustroystvo-uteplyonnoy-otmostki-candidate.php",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-base-refresh-20261204.webp",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-contact-sheet.png",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-deployment-report.json",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-desktop.png",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-insulation-refresh-20261204.webp",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-mobile.png",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-overview-refresh-20261204.webp",
+    "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-result-refresh-20261204.webp"
+  ],
+  "error": null
+}

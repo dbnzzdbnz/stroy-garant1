@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47314469796",
+  "run_attempt": 1,
+  "source_commit": "81336230cda404a5ef5c2f9afac1f833a30cacca",
+  "results_branch": "sandbox-results/run-47314469796-attempt-1",
+  "published_at_utc": "2026-12-04T10:28:13.845832+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 63190787,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 511,
+      "sha256": "152472e9ff18039aadea456d5956780a54b6245f957c21246830b17b40b35744"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 13028,
+      "sha256": "52b3dff2330bcf223a8141cd019849292740b7405f52a084cdb2dcb40f90e6f3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 8344,
+      "sha256": "e5068d4c89d59d722bfa58d89af7660f1744e60ee3a9036347bb5a0ec11539fa"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-base-refresh-20261204.webp",
+      "size_bytes": 85024,
+      "sha256": "a8732a5561838a5b618d4e091168c4160f5769601559cea0eb9077668b5d4fac"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-contact-sheet.png",
+      "size_bytes": 1973291,
+      "sha256": "06d89269e307794c3f9489735de5923d923a23dfa39f6527fec4dff8775b29cf"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-deployment-report.json",
+      "size_bytes": 11885,
+      "sha256": "9fc0a21dc140e014e4714de92db5098315fbddb69ff73114413bc190dbce1695"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-desktop.png",
+      "size_bytes": 3245140,
+      "sha256": "aadb0db800a0b6adab6eae4552be990ee5338697f68778ba610001862257565f"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-mobile.png",
+      "size_bytes": 1535794,
+      "sha256": "b01571210a61757d8b49b4ff7cb5ad95d30b0b5ae78a94737e6265c9fccd0d5c"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-overview-refresh-20261204.webp",
+      "size_bytes": 60090,
+      "sha256": "345bdbd7702835ba4f9d33bd6457ce6dedaab903d068a1349b7f4ec7cee2a11b"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-pouring-refresh-20261204.webp",
+      "size_bytes": 60258,
+      "sha256": "3ff571993a3a39620630efe4840a5f648912cdc8bb8d7421c260ff322d91b909"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/betonnaya-otmostka-result-refresh-20261204.webp",
+      "size_bytes": 54274,
+      "sha256": "0aa5e300a7d2755c10459b723b5be30d202a30dd6b9fc7e740c840354e02f497"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/artifacts/site-page-router-betonnaya-otmostka-candidate.php",
+      "size_bytes": 2632860,
+      "sha256": "7118be7873595963e2d4c08722e718b9ce08dc852d7008a6b0703f4ac3c691c5"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/result.json",
+      "size_bytes": 1745,
+      "sha256": "2035e52b5c1ec420cdd454572bcb7cc33de6f912fc3383fdda3888f8f9f66234"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/stdout.log",
+      "size_bytes": 482,
+      "sha256": "b06d1069224c59b85f155cfef48f1195171262c78d467f25e379f92eb75c7a12"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-publish-v2/workspace/page.json",
+      "size_bytes": 12026,
+      "sha256": "121295a2b27e458f8fdfec1660127616a02bdd3cfc4691ac1f2ed8934ab4d519"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-base-refresh-20261204.webp",
+      "size_bytes": 87256,
+      "sha256": "224163b2ca25b342639156f76528b43764081d38a460e814e9ecaa75a7a0ed0c"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-contact-sheet.png",
+      "size_bytes": 2169690,
+      "sha256": "da7be063abb6bb5815807293db2e0824adcb84d8fe9e664b80098fa9e929a028"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-deployment-report.json",
+      "size_bytes": 12065,
+      "sha256": "876d56b57f1f960ca2fb10d58bf0012b126639775ac2e44d520ff403c5cd82c4"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-desktop.png",
+      "size_bytes": 3649545,
+      "sha256": "fe2d2316332b0a754d7409303b3f123ae2878b0e0f0f6caa765836eb87dd3bf7"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-install-refresh-20261204.webp",
+      "size_bytes": 81224,
+      "sha256": "5cc3c1b66a2078c5272dbf13c13467f5f545102af0ad8ef0020d54436ef2196c"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-mobile.png",
+      "size_bytes": 1642993,
+      "sha256": "9c7bd91110e289d8b002dd84f6006bcf864668b47d566c726a55d79b543747de"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-overview-refresh-20261204.webp",
+      "size_bytes": 82388,
+      "sha256": "68b1edba334195fc214adfb24d668f29c890644de511a6d0fc689b9a46fd2f76"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/shcheben-i-graviy-result-refresh-20261204.webp",
+      "size_bytes": 83204,
+      "sha256": "711587aa73dc79d502aff3c15bfba1dd320369d51f35df96cbd34b6c0a6c5533"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/artifacts/site-page-router-shcheben-i-graviy-candidate.php",
+      "size_bytes": 2628593,
+      "sha256": "518b5bda38443e6fcae7d9f29177bf01d871427623e071644cda0be7a059c06e"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/result.json",
+      "size_bytes": 1722,
+      "sha256": "d7cc2af44fe10a0ecf462f058160d25117e56c9df9821e8d30445137ca0c1ab5"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/stdout.log",
+      "size_bytes": 481,
+      "sha256": "9aa29cfdb401c2dc32115f424211423eb16a94c0336aafda8590b1bc36a11b3b"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-publish-v2/workspace/page.json",
+      "size_bytes": 12337,
+      "sha256": "6d53873931508829ac946330bebe71bb95390e3627d2bc67d0951a97b6e5859a"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/site-page-router-tsena-ukladki-trotuarnoy-plitki-za-m2-candidate.php",
+      "size_bytes": 2623025,
+      "sha256": "7a23906957c853d8f3d188bf80700a62123cd3da473885edc5fd37d13d9e5b9b"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-base-refresh-20261204.webp",
+      "size_bytes": 116168,
+      "sha256": "beb55c03b8f23349480471769255780bb52416767a0ab870a688226899d13165"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-contact-sheet.png",
+      "size_bytes": 2261948,
+      "sha256": "f217a2ffd6b43582e83fc9ef471ae01ebec6eede6421ed0e00e7e596938bf570"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-deployment-report.json",
+      "size_bytes": 12842,
+      "sha256": "4ddbb4ada8e5a84f9224ccc885f4e2a25b14c0ab06b77a529225e8e029fe8076"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-desktop.png",
+      "size_bytes": 3751869,
+      "sha256": "309805042af0d6ad447d9bb018be99d55c4b1da8ab5f64b48df5951eed943865"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-material-refresh-20261204.webp",
+      "size_bytes": 97672,
+      "sha256": "aa5f23fcdb5638e391f53039b6020ae1c18c78ab2d14184f42bb38da1a5489cf"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-mobile.png",
+      "size_bytes": 1983446,
+      "sha256": "eeebc66b8fc84a37b6c51f56e12fef5a222046949e120448569ecb4637713a7d"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-overview-refresh-20261204.webp",
+      "size_bytes": 75804,
+      "sha256": "562dd236342393ebdef3388587e1071e73039ab09768ed1e6535ba4e7d95dcfe"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-result-refresh-20261204.webp",
+      "size_bytes": 80934,
+      "sha256": "b36366dfa29cef10cc27c925517dd5ce605d9b0a5a3962db00d68bd5c4004000"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/result.json",
+      "size_bytes": 2182,
+      "sha256": "1e5e4d6cdf29a328d41cb55dc9e360f72a01750e706415959badc9c83f125db3"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/stdout.log",
+      "size_bytes": 500,
+      "sha256": "bf8f4a5d4c2e9bd3d77764f36224c2ddd43836378f8c9707227c755eaed365cf"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-publish-v2/workspace/page.json",
+      "size_bytes": 12501,
+      "sha256": "2956301ff63176bb010cc243248ed9605888dcf1ca2e4aec2abd201d7929655a"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/site-page-router-ukladka-bordyurnogo-kamnya-candidate.php",
+      "size_bytes": 2613765,
+      "sha256": "41a7ee1d443550d98ef5619263fe0943f447de1eba7fe8cf6decc78e4079f6e7"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-base-refresh-20261204.webp",
+      "size_bytes": 102554,
+      "sha256": "97ec306b48b58dd389445ecd0f9f0bfa2c1fce5dbff16a4effc7eb5a1a071b2d"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-contact-sheet.png",
+      "size_bytes": 2118180,
+      "sha256": "80a66c0f3bc3af64eb9cee9e06f81a92ae73179eff24a26f3a6fe01b8bb6f0f4"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-deployment-report.json",
+      "size_bytes": 12461,
+      "sha256": "a36d69a6decb0fcdb4ceb338bcb18078237ee89614adde5067dea6825bee8488"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-desktop.png",
+      "size_bytes": 3744700,
+      "sha256": "d1f6477d1a1612989319690e88de5d14c22fb613ea935d50f4dd55aa12502914"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-install-refresh-20261204.webp",
+      "size_bytes": 81012,
+      "sha256": "8810b6f313b1dd0e993839a71b75a5022cc53208337baf11b9cca78d877b759c"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-mobile.png",
+      "size_bytes": 1962974,
+      "sha256": "b7e7af4f7d1b039164fba906a1b245d9f1a6c6ad72f54662c9e92a834caa303b"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-overview-refresh-20261204.webp",
+      "size_bytes": 76060,
+      "sha256": "04fe39287d879f5d7c0b4b85f068e6caa9bdc79bba343baabec7eae020936a04"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/artifacts/ukladka-bordyurnogo-kamnya-result-refresh-20261204.webp",
+      "size_bytes": 70388,
+      "sha256": "3ce343d8b61ac4fb97404a2a59820b15111db8794d81aa164babb905b9900bba"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/result.json",
+      "size_bytes": 1929,
+      "sha256": "8fd9e381fa52b5cb654da1de155689a5e9061a4c5bc1a370c1955ef6840842c6"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/stdout.log",
+      "size_bytes": 489,
+      "sha256": "bc104d5b174f35aede9afbc8221b39fe6c22dd06d110a389aa473466862257a8"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ukladka-bordyurnogo-kamnya-publish-v2/workspace/page.json",
+      "size_bytes": 12614,
+      "sha256": "497f1400941020d18a58fd044967c98561f0310fdfd9be0b8d4248c264040d31"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+      "size_bytes": 2618854,
+      "sha256": "4a3464f47ccaa784e7418e3445aed4a16ccb5da71b399906d168283f377350eb"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-base-refresh-20261204.webp",
+      "size_bytes": 105320,
+      "sha256": "b29f8100404812913e4dfdb1a251bbe16a3053702defb8db1e7fb2fd51f00665"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-contact-sheet.png",
+      "size_bytes": 2108368,
+      "sha256": "b0c0bf3e1aedbf68a2a3efbedf60eccad6c4d62ef3697dfedb2a5de30517117c"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+      "size_bytes": 12489,
+      "sha256": "4558ed4682a19d0db7037e89d710cbd2ba93c13662a78db82349356dc76852e5"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-desktop.png",
+      "size_bytes": 3571541,
+      "sha256": "3caa4bb6873779e14afb52ca70378947aa737377a9f1259362e478a0dadf2a20"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-install-refresh-20261204.webp",
+      "size_bytes": 87558,
+      "sha256": "6c8f0e8e1723fc0a8a30da70adb811ee1715c23a5c2a8a66e9324f9450933637"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-mobile.png",
+      "size_bytes": 1928267,
+      "sha256": "3fc9552845187c3738f94c007502d088d872c877980c13d5334093df397397bc"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-overview-refresh-20261204.webp",
+      "size_bytes": 62020,
+      "sha256": "dab1bfbbbf123127838964169d5c758090d8186c266c8fc60cf3e6d8386e1e6e"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/artifacts/ukladka-dorozhnogo-bordyura-result-refresh-20261204.webp",
+      "size_bytes": 62740,
+      "sha256": "a51bc1d78ca94cb12a6074ef7672a59b7aa08010f896777f8d2d27cc3f7aeb9f"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/result.json",
+      "size_bytes": 1951,
+      "sha256": "895ed0988b646851e6c92e12cec0950aa71a24cf99ce41785034de43f1014b63"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/stdout.log",
+      "size_bytes": 490,
+      "sha256": "55865b005c43001fc44e30717cc284c9ca15e7e0aeaca67a9eb1c761f207b9e1"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ukladka-dorozhnogo-bordyura-publish-v2/workspace/page.json",
+      "size_bytes": 12861,
+      "sha256": "9bfa8eb21960d762f77930f02df61739a5bbaddfee73758870d210a1f886f0f8"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/site-page-router-ustroystvo-uteplyonnoy-otmostki-candidate.php",
+      "size_bytes": 2636861,
+      "sha256": "8984d82e0648d5c1a6f5fdacaa7962d322455565d380b4e93d10b37e680893b1"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-base-refresh-20261204.webp",
+      "size_bytes": 85338,
+      "sha256": "16b1001c0de897cf7a0f33cd5e8de252273c63716dcab844b47bf6e4404c670f"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-contact-sheet.png",
+      "size_bytes": 2091638,
+      "sha256": "b8d40edc98327241fa812a3d11bd576ecbd99f2eb496487f4ada6e1a4b013e0e"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-deployment-report.json",
+      "size_bytes": 12510,
+      "sha256": "73d68158aabe6dbb5cf0f24826eea85c287d19b5e877c1ae9e72e8cd3b536ca5"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-desktop.png",
+      "size_bytes": 3561160,
+      "sha256": "67075da96d85ed3beb785e716a1d7b91a73ddd0fdd726a74c3bc83847ea5893b"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-insulation-refresh-20261204.webp",
+      "size_bytes": 74080,
+      "sha256": "b1bfbe91aff9e6f05725b99c685d0c81d9724bb72524ffa0509b4fc2f9502e57"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-mobile.png",
+      "size_bytes": 1898710,
+      "sha256": "f0815f51d4f2b7da87ca68cdd239bb68ef27d45aefd3c718d843af4df335d223"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-overview-refresh-20261204.webp",
+      "size_bytes": 60622,
+      "sha256": "f5b0ec8ae95702bb16ef15bcc7492756a2d30569744a53b0567fd89e2092b06d"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/artifacts/ustroystvo-uteplyonnoy-otmostki-result-refresh-20261204.webp",
+      "size_bytes": 86312,
+      "sha256": "b023885301f6e178b9da1fc0864e0149d5fb268a206deabe707f7b82d2de6d0d"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/result.json",
+      "size_bytes": 2047,
+      "sha256": "a37aa3cb213795f2e2b494128e3786bc5b131943783975c190e87ff938dd5888"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/stdout.log",
+      "size_bytes": 495,
+      "sha256": "42d2cbd8a142e9894317872dfe6558b0dd6792a09defc919bb375b43e58dbbbc"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-publish-v2/workspace/page.json",
+      "size_bytes": 12704,
+      "sha256": "35ddb3411d11ee0d4e73d66e7f13e0b42b15021716d34bd203067cccc272304c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47314469796"
+}

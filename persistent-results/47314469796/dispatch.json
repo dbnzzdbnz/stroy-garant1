@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "81336230cda404a5ef5c2f9afac1f833a30cacca",
+  "run_id": "47314469796",
+  "manifests": [
+    {
+      "path": "inbox/paving-and-blind-area-six-pages-publish-20261204-58.json",
+      "name": "Publish six paving and blind-area service pages",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
