@@ -1,0 +1,440 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47335210901",
+  "run_attempt": 1,
+  "source_commit": "5ade2d005f35af333c8fb77663329afe7ea2ca22",
+  "results_branch": "sandbox-results/run-47335210901-attempt-1",
+  "published_at_utc": "2026-12-04T12:43:29.303777+00:00",
+  "persisted_file_count": 84,
+  "persisted_bytes": 57056494,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 562,
+      "sha256": "81d24c6245edd3e47f0a72b02c9cf4205bafa542ad0c5c71e46365510cfc7dfd"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 11834,
+      "sha256": "1ae866a5fc4cef3f756bf58139c84a6fc65ed11d301588542eb4be97e67eff9c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7253,
+      "sha256": "68f5362c1130aaa3a8bd20d2475749aaac9bd35e4c9db5017423a187c0c90adc"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-contact-sheet.png",
+      "size_bytes": 2314727,
+      "sha256": "f7bcecc641fd271d4bbfc311adc9b6e07cb23f8e4a18561b15648633dbbcc6d5"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+      "size_bytes": 9756,
+      "sha256": "a39bcbd2c39d1d6e1de134d933e5a6982ec193380a1fbbd947e5b527175a16d9"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-desktop.png",
+      "size_bytes": 1831030,
+      "sha256": "635e8b7038b054d7d87002f6de253669e6547e3e10ce8fb264ab4c6988dc1a19"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-overview-20261204-r64.webp",
+      "size_bytes": 106486,
+      "sha256": "6165cce19815ae58955c8a58a2d1fdfc99f3235be0cc1780cd94a14c178d610c"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-process-20261204-r64.webp",
+      "size_bytes": 107948,
+      "sha256": "632e03285984f6746bb5a2ccb6be1ac2e4f1dc698e107d62a1d233c21a2ff04e"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-result-20261204-r64.webp",
+      "size_bytes": 112392,
+      "sha256": "77dafb78617d60ae0c2fce1fa777f3f7f3ed1204395666bb848df104c35ed529"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/korchyovka-pney-ekskavatorom-survey-20261204-r64.webp",
+      "size_bytes": 93774,
+      "sha256": "39122b89cdf3c3b7eb96dcc1510a418de1c10888925ebd9d241bfba50ece6485"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php",
+      "size_bytes": 2699567,
+      "sha256": "6552fd481d5f5479b8a02c1cece00404d6f6b25c56dd0879ede53e122a8cbcc7"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/result.json",
+      "size_bytes": 1867,
+      "sha256": "d33bc09d009133922160333f27361773e2c1bf13a0a2e6c78a6d7fda40fed455"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/stderr.log",
+      "size_bytes": 867,
+      "sha256": "e2e78b4581bd13d193936efc43c794d1a9a92dfe30307cb85b4b8c4c6de55504"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/stdout.log",
+      "size_bytes": 9790,
+      "sha256": "bdba3c71ec56c776c49b9ee31489c57d40fdbc4533deba2bab7a6d957fc6de64"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r64/workspace/page.json",
+      "size_bytes": 17259,
+      "sha256": "3ec69e7ad6b13a7b71b70d9c4adb8c3d0290a277230ca298cbcbe4389a440af7"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/site-page-router-spil-derevev-candidate.php",
+      "size_bytes": 2698621,
+      "sha256": "8e525a1103bde551064d1d71090e5ee7b6b4f3b1660e5913bdbc7a5894fb7aee"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-contact-sheet.png",
+      "size_bytes": 2199307,
+      "sha256": "24dc203a8d6c2770a4dfc65e7213e2ef37a5c19d98d4d2b3c2a21232ae5f741d"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-deployment-report.json",
+      "size_bytes": 10419,
+      "sha256": "399560fd723e13b9340ec8679700a56da6c3d1fe3ac7e9691fd19fa02c355b03"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-desktop.png",
+      "size_bytes": 1842830,
+      "sha256": "c1f657f552a7e9d877037e65580ad53e218301834f14fbd322a5a97869c74a43"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-overview-20261204-r64.webp",
+      "size_bytes": 102502,
+      "sha256": "4c8438d8521710e9a176400f6686567e813e9636e1b73d6ccd2d6fbc5009b5a9"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-process-20261204-r64.webp",
+      "size_bytes": 100486,
+      "sha256": "bc90c939bd8b80a6535486279adf16c07b80b24f99f15c5d85e5123b8504e800"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-result-20261204-r64.webp",
+      "size_bytes": 92690,
+      "sha256": "349ef06c86c3d0d9ac8cd85412da27e646b25f6f502ffecceb2635d0decb9d38"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-survey-20261204-r64.webp",
+      "size_bytes": 84382,
+      "sha256": "2d6e6388fefb96fec8c3b1791da23cd443a569adeb2282f5eaa941a4a3d159c7"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/result.json",
+      "size_bytes": 1525,
+      "sha256": "74b11d40e3ddadfe1beeb2efff1639fb9b6c01d009f4d9d25a6ba7107056a8c0"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/stderr.log",
+      "size_bytes": 852,
+      "sha256": "e2d4043fe5c9d447d99ab20cb7b2157020630288049a72f3e9f2356395854df3"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/stdout.log",
+      "size_bytes": 10453,
+      "sha256": "b0edd6fc67b63781ad8564fb72505ab7a984e4463eee56c151848bfb6f5746e1"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r64/workspace/page.json",
+      "size_bytes": 16310,
+      "sha256": "175fcbb95e760ddf4950c297a6011f544d1293571761b3825d3114659ab42958"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/site-page-router-uborka-i-raschistka-uchastka-candidate.php",
+      "size_bytes": 2716220,
+      "sha256": "f52f22126661477ce4d4270b2aaf7f05d3aa4c76890bc9a2963fecaaa2adfe3e"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-contact-sheet.png",
+      "size_bytes": 2443317,
+      "sha256": "c2ff2531126130ce6a502eb0ebaa1244d302ada0a7ea6caf131b6fecac8e5f3f"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-deployment-report.json",
+      "size_bytes": 10745,
+      "sha256": "87eef4b5fb15feee1db8591e3ddb3836f45a095a818ebd43ea58b0f09399abc1"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-desktop.png",
+      "size_bytes": 1975414,
+      "sha256": "6bccb31edf0a2641d230b53bd0ab73c1abf21b7e12579c783907f957054a45e6"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+      "size_bytes": 125464,
+      "sha256": "ce5605b0c34ee34f1a0a3c6f5717ad31f15ffe869154652af6e9bbfde4acafb3"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+      "size_bytes": 122312,
+      "sha256": "45d952d07817ed4935cc49c16ee54651e81299dcaad551b0db028d0e200cef3a"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+      "size_bytes": 120092,
+      "sha256": "ae717ed8aff1d1c8d15d18e9c40974cb7491d16b8f330c1a2dc07cb8dd6d53e1"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-survey-20261204-r64.webp",
+      "size_bytes": 118026,
+      "sha256": "656eb988e5bf9269f812a081b1287f6b3197521e93144275b79f31bc23b9f117"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/result.json",
+      "size_bytes": 1878,
+      "sha256": "0d890f3fe8bb57407555afd4cda4962e9a9a5ee3707f267a18b579a15ca68516"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/stderr.log",
+      "size_bytes": 868,
+      "sha256": "dbc82bd84918e04498066eab06ad04aac96993ec4d607b2b740be5a3de523218"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/stdout.log",
+      "size_bytes": 10779,
+      "sha256": "d2439bd148455eb6ee1901793b1f43a2b5253f922a315beabf68c75e8effde19"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r64/workspace/page.json",
+      "size_bytes": 15646,
+      "sha256": "e4c30b7f5c22b2381e2ff24ab18f7ea33804ae30985c5e12c5fdd5009c3eb484"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/site-page-router-valka-derevev-candidate.php",
+      "size_bytes": 2687250,
+      "sha256": "8c491f0f169625f0cd5eda5f79f85f282332f5f68ad82df550fca93d535ae9a6"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-contact-sheet.png",
+      "size_bytes": 2082648,
+      "sha256": "b6e216af9ac39b7f1b1f718b57f16d40ab198302228d437ec0877f4a1d8d7ac6"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-deployment-report.json",
+      "size_bytes": 12328,
+      "sha256": "1996c5935647d67534d9a78b2505c1d9bedcb1aa1fc506c135ce718671a69508"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-desktop.png",
+      "size_bytes": 3748194,
+      "sha256": "9da63e87c1739d982239d3e16ef754b2ad3be724af520c9fa9578eac3b147b6c"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-mobile.png",
+      "size_bytes": 1985290,
+      "sha256": "7ec84c5e8a20eb6831d06114f2be27506690980b3d43eb771cbe41139d1eadcc"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-overview-20261204-r64.webp",
+      "size_bytes": 80270,
+      "sha256": "75f2a9591d49c6a6d73974d8535af4edbdd766ff385fec67b61bbce97e271db7"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-process-20261204-r64.webp",
+      "size_bytes": 79074,
+      "sha256": "bbe7aba8232baa68febd8c1f4ea2d29c33c588c12fa7afe6db549102fb154430"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-result-20261204-r64.webp",
+      "size_bytes": 90178,
+      "sha256": "7fdb1942f9b99710f51224b2a0de61ad481e95f86f0b02ed371c2323ea046fa3"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-survey-20261204-r64.webp",
+      "size_bytes": 96504,
+      "sha256": "3a3b4324721acb6c9e13b844d63313ef060b018a22d5370eb9c005bcf39c78cc"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/result.json",
+      "size_bytes": 1603,
+      "sha256": "907e2e9105cb43934e3ef489ba8c375f01d27269b2af72923988e14f1b04f43b"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/stdout.log",
+      "size_bytes": 477,
+      "sha256": "2f39cf3cc901f76900e7147288841b60fa5308a0ca6d7017c44a1cb4f344cfdd"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/valka-derevev-publish-r64/workspace/page.json",
+      "size_bytes": 16023,
+      "sha256": "ce8eb64112affd302e146115abb8fa23366c3c780b0c025595690c90cf6c7bbd"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/site-page-router-vyrubka-derevev-candidate.php",
+      "size_bytes": 2699145,
+      "sha256": "3cb08422decc3cb2008ea0505aac26a6844f93f0c03465c825c06fde2a80b2af"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-contact-sheet.png",
+      "size_bytes": 2432843,
+      "sha256": "7d4e37d55f617b7e17d24c6294007d765c05f31ac4dbfa97eee50908b78ec782"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-deployment-report.json",
+      "size_bytes": 12597,
+      "sha256": "9df6e67af623a2c14ff9cebed424297f78e6a248905bab7a8db62e7d15bb8650"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-desktop.png",
+      "size_bytes": 4278305,
+      "sha256": "4b2a7eb77f73a1a56c7f9e74934e3869e063e95b95605a35bd2a771e5cae57b4"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-mobile.png",
+      "size_bytes": 2212549,
+      "sha256": "b2e9dabc041f01edd01d86ebb7e666835c256197a0f4ca3feb8b5034fec64398"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-overview-20261204-r64.webp",
+      "size_bytes": 130442,
+      "sha256": "54f8c9aa6b470127aae41a9b5a52ac5448b3cf2746a1220f0708e3bd6b79f2c6"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-process-20261204-r64.webp",
+      "size_bytes": 112232,
+      "sha256": "494a0b6395373441ff62c057796138526cda45cf27736c08cd43ed291851b2a8"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-result-20261204-r64.webp",
+      "size_bytes": 114308,
+      "sha256": "4aa270ee8beec3ed0bcb4a15eac8ea84c4cfefbceb17d4627c8b473185dc8203"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-survey-20261204-r64.webp",
+      "size_bytes": 117082,
+      "sha256": "f06f5bd56f97902f645222803ab750323cd4c8b1cda6a669286513f3acd36fda"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/result.json",
+      "size_bytes": 1658,
+      "sha256": "eb91683d0704eebd9cf7164d725dc5cb54ca899628b5a0fcb638740242604d4a"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/stdout.log",
+      "size_bytes": 479,
+      "sha256": "2b9f8480066fe4f61b083c3e5cb5c920f3459e0a6d829e954f0d6d30b3b23d74"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/vyrubka-derevev-publish-r64/workspace/page.json",
+      "size_bytes": 15953,
+      "sha256": "dd7153a9099ea46a013ff36d66782c27c70208bd2717326a01db31f011dd90cb"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+      "size_bytes": 2693031,
+      "sha256": "67889de96303df1c469e4f9d69e838e7c53815d40a10e410124b82c1a3aa169d"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-contact-sheet.png",
+      "size_bytes": 2302275,
+      "sha256": "e8ea11fe455fe08d4ea3152ae951ed72808ae93e1f77cecd02e3b2eee5082d99"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+      "size_bytes": 12515,
+      "sha256": "0173ab8cfa43baf6793bdc090f03536b1842b8343cdab06af5a9b72c7575ab62"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-desktop.png",
+      "size_bytes": 4173952,
+      "sha256": "024a407dcadd01267b2b639784fbed8db29071a9a28ae31b19303ca7d1364149"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-mobile.png",
+      "size_bytes": 2157417,
+      "sha256": "6b21b6b5ec769589add39b9f6037a5a50a698aef94025157b8fd5990d8c7efd7"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+      "size_bytes": 114850,
+      "sha256": "b93454c913f7e3ddb9a49a7daed7343dc62c7b06479726d8a10a77cd0bca0703"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+      "size_bytes": 93192,
+      "sha256": "90ecd71e8324325564db8cc148d2c0d9325d133e030a1e105b555c25236f678b"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+      "size_bytes": 110376,
+      "sha256": "625cf4a99e3407719be9905acbe784b0fd5d4d0b6baed8d334d95cea114434e3"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/artifacts/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+      "size_bytes": 88232,
+      "sha256": "f6c622f11f3258fc459a8fc2635a9d93142c1d11717aeaa9279cacaabd0dd47b"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/result.json",
+      "size_bytes": 1864,
+      "sha256": "f4ec7e9f091938a1416179d66f553abad81cf5814b867c36d82a116755aae006"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/stdout.log",
+      "size_bytes": 488,
+      "sha256": "d0bedec30aee0426aaf3f62b7719e832f9e2fd9bf4f59a1f6a6b5f491f40084f"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/workspace/_cloud_task.py",
+      "size_bytes": 23321,
+      "sha256": "7fb4fd409066deccfe4691c51fcd6a442d11064486116474ee2b3aa1d3fc299a"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-publish-r64/workspace/page.json",
+      "size_bytes": 14694,
+      "sha256": "827c667f8aac8ede5ac574fc8fe4e1470b53945d4b7f2d07d9cce37a5372a7f0"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47335210901"
+}

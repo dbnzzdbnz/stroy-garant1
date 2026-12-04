@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "5ade2d005f35af333c8fb77663329afe7ea2ca22",
+  "run_id": "47335210901",
+  "manifests": [
+    {
+      "path": "inbox/tree-removal-and-site-clearing-six-pages-publish-20261204-67.json",
+      "name": "Retry two tree services and publish four adjacent site clearing pages with enhanced QA",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 95885,
+  "worker_exit_code": 1,
+  "finished": true
+}

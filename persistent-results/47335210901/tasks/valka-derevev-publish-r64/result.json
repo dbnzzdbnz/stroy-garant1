@@ -1,0 +1,32 @@
+{
+  "id": "valka-derevev-publish-r64",
+  "name": "Publish tree felling service with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 79.787,
+  "started_at_utc": "2026-12-04T12:36:43.698222+00:00",
+  "finished_at_utc": "2026-12-04T12:38:03.484497+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\valka-derevev-publish-r64\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/valka-derevev-publish-r64/workspace",
+  "stdout": "tasks/valka-derevev-publish-r64/stdout.log",
+  "stderr": "tasks/valka-derevev-publish-r64/stderr.log",
+  "artifacts": [
+    "tasks/valka-derevev-publish-r64/artifacts/site-page-router-valka-derevev-candidate.php",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-contact-sheet.png",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-deployment-report.json",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-desktop.png",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-mobile.png",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-overview-20261204-r64.webp",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-process-20261204-r64.webp",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-result-20261204-r64.webp",
+    "tasks/valka-derevev-publish-r64/artifacts/valka-derevev-survey-20261204-r64.webp"
+  ],
+  "error": null
+}

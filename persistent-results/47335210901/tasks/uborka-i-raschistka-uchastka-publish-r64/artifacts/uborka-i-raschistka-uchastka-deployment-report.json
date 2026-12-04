@@ -1,0 +1,270 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "c2ff2531126130ce6a502eb0ebaa1244d302ada0a7ea6caf131b6fecac8e5f3f"
+  },
+  "images": [
+    {
+      "filename": "uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+      "path": "assets/uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+      "alt": "Заросшая территория до начала расчистки участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 125464,
+      "sha256": "ce5605b0c34ee34f1a0a3c6f5717ad31f15ffe869154652af6e9bbfde4acafb3"
+    },
+    {
+      "filename": "uborka-i-raschistka-uchastka-survey-20261204-r64.webp",
+      "path": "assets/uborka-i-raschistka-uchastka-survey-20261204-r64.webp",
+      "alt": "Осмотр границ работ и зон с сохраняемыми насаждениями",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 118026,
+      "sha256": "656eb988e5bf9269f812a081b1287f6b3197521e93144275b79f31bc23b9f117"
+    },
+    {
+      "filename": "uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+      "path": "assets/uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+      "alt": "Сбор растительных остатков после механизированной расчистки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 122312,
+      "sha256": "45d952d07817ed4935cc49c16ee54651e81299dcaad551b0db028d0e200cef3a"
+    },
+    {
+      "filename": "uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+      "path": "assets/uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+      "alt": "Освобождённая площадка после уборки и вывоза мусора",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 120092,
+      "sha256": "ae717ed8aff1d1c8d15d18e9c40974cb7491d16b8f330c1a2dc07cb8dd6d53e1"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_154316.724131ed.php.bak",
+  "router_before_sha256": "3cb08422decc3cb2008ea0505aac26a6844f93f0c03465c825c06fde2a80b2af",
+  "router_after_sha256": "f52f22126661477ce4d4270b2aaf7f05d3aa4c76890bc9a2963fecaaa2adfe3e",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уборка и расчистка участка — очистка территории | Строй Гарант",
+      "description": "Уборка и расчистка участка: сбор веток и мусора, удаление сорной растительности, вывоз остатков и подготовка территории к дальнейшим работам.",
+      "robots": "index,follow,max-image-preview:large",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "h1": [
+        "Уборка и расчистка участка"
+      ],
+      "h2": [
+        "Этапы и иллюстрации",
+        "С чего начинается расчистка",
+        "Какие работы можно объединить",
+        "Этапы выполнения",
+        "Сортировка и вывоз отходов",
+        "Подготовка к благоустройству или строительству",
+        "От чего зависит стоимость",
+        "Частые вопросы",
+        "Связанные работы"
+      ],
+      "faq_count": 16,
+      "main_words": 536,
+      "gallery": [
+        {
+          "src": "/assets/site-clearing-01.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Осмотр территории"
+        },
+        {
+          "src": "/assets/site-clearing-02.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Сбор растительных остатков"
+        },
+        {
+          "src": "/assets/site-clearing-03.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Расчистка заросших зон"
+        },
+        {
+          "src": "/assets/site-clearing-04.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Чистая рабочая площадка"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": false,
+      "has_old_brand": false,
+      "related_links": [],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": false,
+      "enough_faq": true,
+      "enough_words": false,
+      "four_gallery_images": true,
+      "valid_gallery_images": false,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": false,
+      "canonical_matches": true,
+      "robots_noindex_follow": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_154316.724131ed.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "3cb08422decc3cb2008ea0505aac26a6844f93f0c03465c825c06fde2a80b2af",
+      "previous_version_backup": "private-backups/site-page-router.20261204_154323.2354689b.php.bak"
+    },
+    "restored_sha256": "3cb08422decc3cb2008ea0505aac26a6844f93f0c03465c825c06fde2a80b2af",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Уборка и расчистка участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+      "label": "Раскорчёвка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "label": "Покос травы"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+      "label": "Вырубка кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+      "label": "Измельчение веток в щепу"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    }
+  ],
+  "route_update_mode": "insert_new",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-uchastka-publish-r64\\artifacts\\site-page-router-uborka-i-raschistka-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "ce5605b0c34ee34f1a0a3c6f5717ad31f15ffe869154652af6e9bbfde4acafb3",
+      "write_result": {
+        "written": true,
+        "bytes": 125464,
+        "sha256": "ce5605b0c34ee34f1a0a3c6f5717ad31f15ffe869154652af6e9bbfde4acafb3",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-i-raschistka-uchastka-survey-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "656eb988e5bf9269f812a081b1287f6b3197521e93144275b79f31bc23b9f117",
+      "write_result": {
+        "written": true,
+        "bytes": 118026,
+        "sha256": "656eb988e5bf9269f812a081b1287f6b3197521e93144275b79f31bc23b9f117",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "45d952d07817ed4935cc49c16ee54651e81299dcaad551b0db028d0e200cef3a",
+      "write_result": {
+        "written": true,
+        "bytes": 122312,
+        "sha256": "45d952d07817ed4935cc49c16ee54651e81299dcaad551b0db028d0e200cef3a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "ae717ed8aff1d1c8d15d18e9c40974cb7491d16b8f330c1a2dc07cb8dd6d53e1",
+      "write_result": {
+        "written": true,
+        "bytes": 120092,
+        "sha256": "ae717ed8aff1d1c8d15d18e9c40974cb7491d16b8f330c1a2dc07cb8dd6d53e1",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2716220,
+    "sha256": "f52f22126661477ce4d4270b2aaf7f05d3aa4c76890bc9a2963fecaaa2adfe3e",
+    "backup_created": true
+  },
+  "error": "RuntimeError: Published page failed content/metadata/robots/gallery QA: {\"one_h1\": true, \"enough_h2\": false, \"enough_faq\": true, \"enough_words\": false, \"four_gallery_images\": true, \"valid_gallery_images\": false, \"not_placeholder\": true, \"no_old_brand\": true, \"has_cta\": false, \"canonical_matches\": true, \"robots_noindex_follow\": false}",
+  "site_files_modified": [
+    "assets/uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+    "assets/uborka-i-raschistka-uchastka-survey-20261204-r64.webp",
+    "assets/uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+    "assets/uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+    "site-page-router.php"
+  ]
+}

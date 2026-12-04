@@ -1,0 +1,274 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "24dc203a8d6c2770a4dfc65e7213e2ef37a5c19d98d4d2b3c2a21232ae5f741d"
+  },
+  "images": [
+    {
+      "filename": "spil-derevev-overview-20261204-r64.webp",
+      "path": "assets/spil-derevev-overview-20261204-r64.webp",
+      "alt": "Дерево на участке перед оценкой способа удаления",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 102502,
+      "sha256": "4c8438d8521710e9a176400f6686567e813e9636e1b73d6ccd2d6fbc5009b5a9"
+    },
+    {
+      "filename": "spil-derevev-survey-20261204-r64.webp",
+      "path": "assets/spil-derevev-survey-20261204-r64.webp",
+      "alt": "Специалист оценивает наклон, высоту и окружающие препятствия",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 84382,
+      "sha256": "2d6e6388fefb96fec8c3b1791da23cd443a569adeb2282f5eaa941a4a3d159c7"
+    },
+    {
+      "filename": "spil-derevev-process-20261204-r64.webp",
+      "path": "assets/spil-derevev-process-20261204-r64.webp",
+      "alt": "Контролируемое поэтапное удаление ветвей и секций ствола",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 100486,
+      "sha256": "bc90c939bd8b80a6535486279adf16c07b80b24f99f15c5d85e5123b8504e800"
+    },
+    {
+      "filename": "spil-derevev-result-20261204-r64.webp",
+      "path": "assets/spil-derevev-result-20261204-r64.webp",
+      "alt": "Освобождённая площадка после спила и сбора древесины",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 92690,
+      "sha256": "349ef06c86c3d0d9ac8cd85412da27e646b25f6f502ffecceb2635d0decb9d38"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_153633.c83566d5.php.bak",
+  "router_before_sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+  "router_after_sha256": "8e525a1103bde551064d1d71090e5ee7b6b4f3b1660e5913bdbc7a5894fb7aee",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Спил деревьев на участке — безопасное удаление и разборка | Строй Гарант",
+      "description": "Спил деревьев на участке: оценка состояния и окружения, выбор способа удаления, безопасная разборка кроны и ствола, уборка древесины.",
+      "robots": "index,follow,max-image-preview:large",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+      "h1": [
+        "Спил деревьев"
+      ],
+      "h2": [
+        "Иллюстрации и этапы работ",
+        "Предварительная оценка",
+        "Целиком или по частям",
+        "Как организуются работы",
+        "Безопасность и ограничения",
+        "Что делать с древесиной и пнём",
+        "От чего зависит стоимость",
+        "Частые вопросы",
+        "Связанные работы"
+      ],
+      "faq_count": 16,
+      "main_words": 572,
+      "gallery": [
+        {
+          "src": "/assets/tree-felling-01.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Осмотр дерева и окружения"
+        },
+        {
+          "src": "/assets/tree-felling-02.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Планирование удаления"
+        },
+        {
+          "src": "/assets/tree-felling-03.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Поэтапная разборка"
+        },
+        {
+          "src": "/assets/tree-felling-04.svg",
+          "width": 1200,
+          "height": 800,
+          "linked": false,
+          "alt": "Уборка после спила"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": false,
+      "has_old_brand": false,
+      "related_links": [],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": false,
+      "enough_faq": true,
+      "enough_words": false,
+      "four_gallery_images": true,
+      "valid_gallery_images": false,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": false,
+      "canonical_matches": true,
+      "robots_noindex_follow": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_153633.c83566d5.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+      "previous_version_backup": "private-backups/site-page-router.20261204_153640.72bbe048.php.bak"
+    },
+    "restored_sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Спил деревьев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "label": "Валка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+      "label": "Вывоз спиленных деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "label": "Корчёвка пней экскаватором"
+    }
+  ],
+  "route_update_mode": "insert_new",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-publish-r64\\artifacts\\site-page-router-spil-derevev-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/spil-derevev-overview-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "4c8438d8521710e9a176400f6686567e813e9636e1b73d6ccd2d6fbc5009b5a9",
+      "write_result": {
+        "written": true,
+        "bytes": 102502,
+        "sha256": "4c8438d8521710e9a176400f6686567e813e9636e1b73d6ccd2d6fbc5009b5a9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/spil-derevev-survey-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "2d6e6388fefb96fec8c3b1791da23cd443a569adeb2282f5eaa941a4a3d159c7",
+      "write_result": {
+        "written": true,
+        "bytes": 84382,
+        "sha256": "2d6e6388fefb96fec8c3b1791da23cd443a569adeb2282f5eaa941a4a3d159c7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/spil-derevev-process-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "bc90c939bd8b80a6535486279adf16c07b80b24f99f15c5d85e5123b8504e800",
+      "write_result": {
+        "written": true,
+        "bytes": 100486,
+        "sha256": "bc90c939bd8b80a6535486279adf16c07b80b24f99f15c5d85e5123b8504e800",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/spil-derevev-result-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "349ef06c86c3d0d9ac8cd85412da27e646b25f6f502ffecceb2635d0decb9d38",
+      "write_result": {
+        "written": true,
+        "bytes": 92690,
+        "sha256": "349ef06c86c3d0d9ac8cd85412da27e646b25f6f502ffecceb2635d0decb9d38",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2698621,
+    "sha256": "8e525a1103bde551064d1d71090e5ee7b6b4f3b1660e5913bdbc7a5894fb7aee",
+    "backup_created": true
+  },
+  "error": "RuntimeError: Published page failed content/metadata/robots/gallery QA: {\"one_h1\": true, \"enough_h2\": false, \"enough_faq\": true, \"enough_words\": false, \"four_gallery_images\": true, \"valid_gallery_images\": false, \"not_placeholder\": true, \"no_old_brand\": true, \"has_cta\": false, \"canonical_matches\": true, \"robots_noindex_follow\": false}",
+  "site_files_modified": [
+    "assets/spil-derevev-overview-20261204-r64.webp",
+    "assets/spil-derevev-survey-20261204-r64.webp",
+    "assets/spil-derevev-process-20261204-r64.webp",
+    "assets/spil-derevev-result-20261204-r64.webp",
+    "site-page-router.php"
+  ]
+}

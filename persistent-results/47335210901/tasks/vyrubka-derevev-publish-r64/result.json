@@ -1,0 +1,32 @@
+{
+  "id": "vyrubka-derevev-publish-r64",
+  "name": "Publish selective tree removal service with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 91.96,
+  "started_at_utc": "2026-12-04T12:40:14.280419+00:00",
+  "finished_at_utc": "2026-12-04T12:41:46.241156+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyrubka-derevev-publish-r64\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyrubka-derevev-publish-r64/workspace",
+  "stdout": "tasks/vyrubka-derevev-publish-r64/stdout.log",
+  "stderr": "tasks/vyrubka-derevev-publish-r64/stderr.log",
+  "artifacts": [
+    "tasks/vyrubka-derevev-publish-r64/artifacts/site-page-router-vyrubka-derevev-candidate.php",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-contact-sheet.png",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-deployment-report.json",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-desktop.png",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-mobile.png",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-overview-20261204-r64.webp",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-process-20261204-r64.webp",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-result-20261204-r64.webp",
+    "tasks/vyrubka-derevev-publish-r64/artifacts/vyrubka-derevev-survey-20261204-r64.webp"
+  ],
+  "error": null
+}

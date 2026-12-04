@@ -1,0 +1,241 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "f7bcecc641fd271d4bbfc311adc9b6e07cb23f8e4a18561b15648633dbbcc6d5"
+  },
+  "images": [
+    {
+      "filename": "korchyovka-pney-ekskavatorom-overview-20261204-r64.webp",
+      "path": "assets/korchyovka-pney-ekskavatorom-overview-20261204-r64.webp",
+      "alt": "Экскаватор удаляет крупный пень на открытой площадке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106486,
+      "sha256": "6165cce19815ae58955c8a58a2d1fdfc99f3235be0cc1780cd94a14c178d610c"
+    },
+    {
+      "filename": "korchyovka-pney-ekskavatorom-survey-20261204-r64.webp",
+      "path": "assets/korchyovka-pney-ekskavatorom-survey-20261204-r64.webp",
+      "alt": "Оценка размеров пня и пространства для безопасного манёвра техники",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93774,
+      "sha256": "39122b89cdf3c3b7eb96dcc1510a418de1c10888925ebd9d241bfba50ece6485"
+    },
+    {
+      "filename": "korchyovka-pney-ekskavatorom-process-20261204-r64.webp",
+      "path": "assets/korchyovka-pney-ekskavatorom-process-20261204-r64.webp",
+      "alt": "Извлечение пня с основной корневой системой из грунта",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107948,
+      "sha256": "632e03285984f6746bb5a2ccb6be1ac2e4f1dc698e107d62a1d233c21a2ff04e"
+    },
+    {
+      "filename": "korchyovka-pney-ekskavatorom-result-20261204-r64.webp",
+      "path": "assets/korchyovka-pney-ekskavatorom-result-20261204-r64.webp",
+      "alt": "Расчищенная площадка после корчёвки и сбора древесных остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 112392,
+      "sha256": "77dafb78617d60ae0c2fce1fa777f3f7f3ed1204395666bb848df104c35ed529"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_153452.780004a0.php.bak",
+  "router_before_sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+  "router_after_sha256": "6552fd481d5f5479b8a02c1cece00404d6f6b25c56dd0879ede53e122a8cbcc7",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Корчёвка пней экскаватором — удаление пней и корней | Строй Гарант",
+      "description": "Корчёвка пней экскаватором: оценка размера и корней, подготовка подъезда, безопасная выемка, удаление древесных остатков и планировка.",
+      "robots": "index,follow,max-image-preview:large",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "h1": [
+        "Корчёвка пней экскаватором"
+      ],
+      "h2": [
+        "Когда выбирают экскаватор",
+        "Осмотр и подготовка",
+        "Удаление пня и корней",
+        "Обратная засыпка и восстановление",
+        "Этапы корчёвки",
+        "Стоимость работ",
+        "Частые вопросы",
+        "Запросить расчёт",
+        "Связанные работы"
+      ],
+      "faq_count": 14,
+      "main_words": 617,
+      "gallery": [],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 3,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": false,
+      "enough_faq": true,
+      "enough_words": false,
+      "four_gallery_images": false,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_153452.780004a0.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+      "previous_version_backup": "private-backups/site-page-router.20261204_153512.e1f121fd.php.bak"
+    },
+    "restored_sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Корчёвка пней экскаватором",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/",
+      "label": "Удаление корней пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/",
+      "label": "Фрезерование пней"
+    }
+  ],
+  "route_update_mode": "insert_new",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-pney-ekskavatorom-publish-r64\\artifacts\\site-page-router-korchyovka-pney-ekskavatorom-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/korchyovka-pney-ekskavatorom-overview-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "6165cce19815ae58955c8a58a2d1fdfc99f3235be0cc1780cd94a14c178d610c",
+      "write_result": {
+        "written": true,
+        "bytes": 106486,
+        "sha256": "6165cce19815ae58955c8a58a2d1fdfc99f3235be0cc1780cd94a14c178d610c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/korchyovka-pney-ekskavatorom-survey-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "39122b89cdf3c3b7eb96dcc1510a418de1c10888925ebd9d241bfba50ece6485",
+      "write_result": {
+        "written": true,
+        "bytes": 93774,
+        "sha256": "39122b89cdf3c3b7eb96dcc1510a418de1c10888925ebd9d241bfba50ece6485",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/korchyovka-pney-ekskavatorom-process-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "632e03285984f6746bb5a2ccb6be1ac2e4f1dc698e107d62a1d233c21a2ff04e",
+      "write_result": {
+        "written": true,
+        "bytes": 107948,
+        "sha256": "632e03285984f6746bb5a2ccb6be1ac2e4f1dc698e107d62a1d233c21a2ff04e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/korchyovka-pney-ekskavatorom-result-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "77dafb78617d60ae0c2fce1fa777f3f7f3ed1204395666bb848df104c35ed529",
+      "write_result": {
+        "written": true,
+        "bytes": 112392,
+        "sha256": "77dafb78617d60ae0c2fce1fa777f3f7f3ed1204395666bb848df104c35ed529",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2699567,
+    "sha256": "6552fd481d5f5479b8a02c1cece00404d6f6b25c56dd0879ede53e122a8cbcc7",
+    "backup_created": true
+  },
+  "error": "RuntimeError: Published page failed content/metadata/robots/gallery QA: {\"one_h1\": true, \"enough_h2\": false, \"enough_faq\": true, \"enough_words\": false, \"four_gallery_images\": false, \"valid_gallery_images\": true, \"not_placeholder\": true, \"no_old_brand\": true, \"has_cta\": true, \"canonical_matches\": true, \"robots_noindex_follow\": false}",
+  "site_files_modified": [
+    "assets/korchyovka-pney-ekskavatorom-overview-20261204-r64.webp",
+    "assets/korchyovka-pney-ekskavatorom-survey-20261204-r64.webp",
+    "assets/korchyovka-pney-ekskavatorom-process-20261204-r64.webp",
+    "assets/korchyovka-pney-ekskavatorom-result-20261204-r64.webp",
+    "site-page-router.php"
+  ]
+}

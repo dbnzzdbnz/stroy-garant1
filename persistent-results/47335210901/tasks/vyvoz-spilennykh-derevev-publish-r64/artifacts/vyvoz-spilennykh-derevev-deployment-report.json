@@ -1,0 +1,330 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "e8ea11fe455fe08d4ea3152ae951ed72808ae93e1f77cecd02e3b2eee5082d99"
+  },
+  "images": [
+    {
+      "filename": "vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+      "path": "assets/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+      "alt": "Стволы и ветви после удаления дерева перед оценкой объёма",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 114850,
+      "sha256": "b93454c913f7e3ddb9a49a7daed7343dc62c7b06479726d8a10a77cd0bca0703"
+    },
+    {
+      "filename": "vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+      "path": "assets/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+      "alt": "Подготовка древесины к распиловке и погрузке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88232,
+      "sha256": "f6c622f11f3258fc459a8fc2635a9d93142c1d11717aeaa9279cacaabd0dd47b"
+    },
+    {
+      "filename": "vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+      "path": "assets/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+      "alt": "Сбор ветвей и порубочных остатков в рабочей зоне",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93192,
+      "sha256": "90ecd71e8324325564db8cc148d2c0d9325d133e030a1e105b555c25236f678b"
+    },
+    {
+      "filename": "vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+      "path": "assets/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+      "alt": "Освобождённая площадка после вывоза древесины",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110376,
+      "sha256": "625cf4a99e3407719be9905acbe784b0fd5d4d0b6baed8d334d95cea114434e3"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_153957.cdbe2497.php.bak",
+  "router_before_sha256": "8c491f0f169625f0cd5eda5f79f85f282332f5f68ad82df550fca93d535ae9a6",
+  "router_after_sha256": "67889de96303df1c469e4f9d69e838e7c53815d40a10e410124b82c1a3aa169d",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Вывоз спиленных деревьев и веток с участка | Строй Гарант",
+      "description": "Вывоз спиленных деревьев, стволов и ветвей с участка: оценка объёма, распиловка, сбор, погрузка и освобождение территории.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+      "h1": [
+        "Вывоз спиленных деревьев"
+      ],
+      "h2": [
+        "Какие древесные остатки можно вывезти",
+        "Осмотр объёма и места складирования",
+        "Подготовка стволов и крупных ветвей",
+        "Проверка подъезда и места для транспорта",
+        "Сбор древесины по территории",
+        "Погрузка и размещение материалов",
+        "Измельчение веток или вывоз целиком",
+        "Что делать с пнями и корнями",
+        "Уборка после погрузки",
+        "От чего зависит стоимость и сроки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 790,
+      "gallery": [
+        {
+          "src": "/assets/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Стволы и ветви после удаления дерева перед оценкой объёма"
+        },
+        {
+          "src": "/assets/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовка древесины к распиловке и погрузке"
+        },
+        {
+          "src": "/assets/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Сбор ветвей и порубочных остатков в рабочей зоне"
+        },
+        {
+          "src": "/assets/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Освобождённая площадка после вывоза древесины"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Вывоз спиленных деревьев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+      "label": "Спил деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "label": "Валка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+      "label": "Вырубка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+      "label": "Измельчение веток в щепу"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-spilennykh-derevev-publish-r64\\artifacts\\site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "b93454c913f7e3ddb9a49a7daed7343dc62c7b06479726d8a10a77cd0bca0703",
+      "write_result": {
+        "written": true,
+        "bytes": 114850,
+        "sha256": "b93454c913f7e3ddb9a49a7daed7343dc62c7b06479726d8a10a77cd0bca0703",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "f6c622f11f3258fc459a8fc2635a9d93142c1d11717aeaa9279cacaabd0dd47b",
+      "write_result": {
+        "written": true,
+        "bytes": 88232,
+        "sha256": "f6c622f11f3258fc459a8fc2635a9d93142c1d11717aeaa9279cacaabd0dd47b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "90ecd71e8324325564db8cc148d2c0d9325d133e030a1e105b555c25236f678b",
+      "write_result": {
+        "written": true,
+        "bytes": 93192,
+        "sha256": "90ecd71e8324325564db8cc148d2c0d9325d133e030a1e105b555c25236f678b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "625cf4a99e3407719be9905acbe784b0fd5d4d0b6baed8d334d95cea114434e3",
+      "write_result": {
+        "written": true,
+        "bytes": 110376,
+        "sha256": "625cf4a99e3407719be9905acbe784b0fd5d4d0b6baed8d334d95cea114434e3",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2693031,
+    "sha256": "67889de96303df1c469e4f9d69e838e7c53815d40a10e410124b82c1a3aa169d",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/vyvoz-spilennykh-derevev-overview-20261204-r64.webp",
+    "assets/vyvoz-spilennykh-derevev-survey-20261204-r64.webp",
+    "assets/vyvoz-spilennykh-derevev-process-20261204-r64.webp",
+    "assets/vyvoz-spilennykh-derevev-result-20261204-r64.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

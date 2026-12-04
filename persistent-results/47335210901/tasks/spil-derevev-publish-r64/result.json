@@ -1,0 +1,31 @@
+{
+  "id": "spil-derevev-publish-r64",
+  "name": "Retry tree felling service page with enhanced Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 87.332,
+  "started_at_utc": "2026-12-04T12:35:16.364595+00:00",
+  "finished_at_utc": "2026-12-04T12:36:43.696214+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-publish-r64\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/spil-derevev-publish-r64/workspace",
+  "stdout": "tasks/spil-derevev-publish-r64/stdout.log",
+  "stderr": "tasks/spil-derevev-publish-r64/stderr.log",
+  "artifacts": [
+    "tasks/spil-derevev-publish-r64/artifacts/site-page-router-spil-derevev-candidate.php",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-contact-sheet.png",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-deployment-report.json",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-desktop.png",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-overview-20261204-r64.webp",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-process-20261204-r64.webp",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-result-20261204-r64.webp",
+    "tasks/spil-derevev-publish-r64/artifacts/spil-derevev-survey-20261204-r64.webp"
+  ],
+  "error": "Task process exited with code 1."
+}

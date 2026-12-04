@@ -1,0 +1,31 @@
+{
+  "id": "uborka-i-raschistka-uchastka-publish-r64",
+  "name": "Publish property clearing service with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 101.224,
+  "started_at_utc": "2026-12-04T12:41:46.243176+00:00",
+  "finished_at_utc": "2026-12-04T12:43:27.466389+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-uchastka-publish-r64\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-i-raschistka-uchastka-publish-r64/workspace",
+  "stdout": "tasks/uborka-i-raschistka-uchastka-publish-r64/stdout.log",
+  "stderr": "tasks/uborka-i-raschistka-uchastka-publish-r64/stderr.log",
+  "artifacts": [
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/site-page-router-uborka-i-raschistka-uchastka-candidate.php",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-contact-sheet.png",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-deployment-report.json",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-desktop.png",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-overview-20261204-r64.webp",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-process-20261204-r64.webp",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-result-20261204-r64.webp",
+    "tasks/uborka-i-raschistka-uchastka-publish-r64/artifacts/uborka-i-raschistka-uchastka-survey-20261204-r64.webp"
+  ],
+  "error": "Task process exited with code 1."
+}

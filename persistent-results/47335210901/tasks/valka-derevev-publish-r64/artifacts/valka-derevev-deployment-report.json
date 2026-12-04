@@ -1,0 +1,330 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "b6e216af9ac39b7f1b1f718b57f16d40ab198302228d437ec0877f4a1d8d7ac6"
+  },
+  "images": [
+    {
+      "filename": "valka-derevev-overview-20261204-r64.webp",
+      "path": "assets/valka-derevev-overview-20261204-r64.webp",
+      "alt": "Дерево на участке перед оценкой направления валки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 80270,
+      "sha256": "75f2a9591d49c6a6d73974d8535af4edbdd766ff385fec67b61bbce97e271db7"
+    },
+    {
+      "filename": "valka-derevev-survey-20261204-r64.webp",
+      "path": "assets/valka-derevev-survey-20261204-r64.webp",
+      "alt": "Специалист проверяет наклон ствола и свободный сектор",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96504,
+      "sha256": "3a3b4324721acb6c9e13b844d63313ef060b018a22d5370eb9c005bcf39c78cc"
+    },
+    {
+      "filename": "valka-derevev-process-20261204-r64.webp",
+      "path": "assets/valka-derevev-process-20261204-r64.webp",
+      "alt": "Подготовка рабочей зоны перед контролируемым удалением дерева",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 79074,
+      "sha256": "bbe7aba8232baa68febd8c1f4ea2d29c33c588c12fa7afe6db549102fb154430"
+    },
+    {
+      "filename": "valka-derevev-result-20261204-r64.webp",
+      "path": "assets/valka-derevev-result-20261204-r64.webp",
+      "alt": "Участок после валки и сбора древесных остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 90178,
+      "sha256": "7fdb1942f9b99710f51224b2a0de61ad481e95f86f0b02ed371c2323ea046fa3"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_153752.b555a639.php.bak",
+  "router_before_sha256": "ecdddfd4115ee3958d5d53b287b12c67a778d3520e9a3f232ece024f0a442320",
+  "router_after_sha256": "8c491f0f169625f0cd5eda5f79f85f282332f5f68ad82df550fca93d535ae9a6",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Валка деревьев на участке — оценка и безопасное удаление | Строй Гарант",
+      "description": "Валка деревьев на участке с оценкой наклона, кроны, препятствий и пространства для контролируемого удаления ствола и уборки древесины.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "h1": [
+        "Валка деревьев"
+      ],
+      "h2": [
+        "Когда выбирают валку целого дерева",
+        "Осмотр ствола и кроны",
+        "Определение направления и свободного сектора",
+        "Подготовка территории и зоны безопасности",
+        "Когда требуется удаление по частям",
+        "Коммуникации и соседние конструкции",
+        "Распиловка ствола и ветвей после валки",
+        "Пень и дальнейшее использование площадки",
+        "Уборка древесных остатков и вывоз",
+        "Что подготовить для расчёта",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 831,
+      "gallery": [
+        {
+          "src": "/assets/valka-derevev-overview-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дерево на участке перед оценкой направления валки"
+        },
+        {
+          "src": "/assets/valka-derevev-survey-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Специалист проверяет наклон ствола и свободный сектор"
+        },
+        {
+          "src": "/assets/valka-derevev-process-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовка рабочей зоны перед контролируемым удалением дерева"
+        },
+        {
+          "src": "/assets/valka-derevev-result-20261204-r64.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок после валки и сбора древесных остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/valka-derevev-overview-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/valka-derevev-survey-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/valka-derevev-process-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/valka-derevev-result-20261204-r64.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Валка деревьев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+      "label": "Спил деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+      "label": "Вывоз спиленных деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+      "label": "Вырубка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\valka-derevev-publish-r64\\artifacts\\site-page-router-valka-derevev-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/valka-derevev-overview-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "75f2a9591d49c6a6d73974d8535af4edbdd766ff385fec67b61bbce97e271db7",
+      "write_result": {
+        "written": true,
+        "bytes": 80270,
+        "sha256": "75f2a9591d49c6a6d73974d8535af4edbdd766ff385fec67b61bbce97e271db7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/valka-derevev-survey-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "3a3b4324721acb6c9e13b844d63313ef060b018a22d5370eb9c005bcf39c78cc",
+      "write_result": {
+        "written": true,
+        "bytes": 96504,
+        "sha256": "3a3b4324721acb6c9e13b844d63313ef060b018a22d5370eb9c005bcf39c78cc",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/valka-derevev-process-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "bbe7aba8232baa68febd8c1f4ea2d29c33c588c12fa7afe6db549102fb154430",
+      "write_result": {
+        "written": true,
+        "bytes": 79074,
+        "sha256": "bbe7aba8232baa68febd8c1f4ea2d29c33c588c12fa7afe6db549102fb154430",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/valka-derevev-result-20261204-r64.webp",
+      "state": "missing",
+      "sha256": "7fdb1942f9b99710f51224b2a0de61ad481e95f86f0b02ed371c2323ea046fa3",
+      "write_result": {
+        "written": true,
+        "bytes": 90178,
+        "sha256": "7fdb1942f9b99710f51224b2a0de61ad481e95f86f0b02ed371c2323ea046fa3",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2687250,
+    "sha256": "8c491f0f169625f0cd5eda5f79f85f282332f5f68ad82df550fca93d535ae9a6",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/valka-derevev-overview-20261204-r64.webp",
+    "assets/valka-derevev-survey-20261204-r64.webp",
+    "assets/valka-derevev-process-20261204-r64.webp",
+    "assets/valka-derevev-result-20261204-r64.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
