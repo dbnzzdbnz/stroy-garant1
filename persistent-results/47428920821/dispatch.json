@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "0c966be14d141d991191171262b0ad039941bdd5",
+  "run_id": "47428920821",
+  "manifests": [
+    {
+      "path": "inbox/read-only-verify-category-upload-commit-r99.json",
+      "name": "Read-only verify interrupted category upload and ensure nested service route is preserved",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

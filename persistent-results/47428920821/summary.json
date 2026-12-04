@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:29:31.700695+00:00",
+  "finished_at_utc": "2026-12-04T21:29:53.815000+00:00",
+  "total_duration_seconds": 22.114,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-uborka-raschistka-upload-commit-r99",
+      "name": "Read only inspect router hash and verify category plus child page routes after interrupted upload",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 22.104,
+      "started_at_utc": "2026-12-04T21:29:31.709766+00:00",
+      "finished_at_utc": "2026-12-04T21:29:53.812979+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-uborka-raschistka-upload-commit-r99\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-uborka-raschistka-upload-commit-r99/workspace",
+      "stdout": "tasks/verify-uborka-raschistka-upload-commit-r99/stdout.log",
+      "stderr": "tasks/verify-uborka-raschistka-upload-commit-r99/stderr.log",
+      "artifacts": [
+        "tasks/verify-uborka-raschistka-upload-commit-r99/artifacts/site-page-router-read-only-copy.php",
+        "tasks/verify-uborka-raschistka-upload-commit-r99/artifacts/uborka-i-raschistka-router-state-verification.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

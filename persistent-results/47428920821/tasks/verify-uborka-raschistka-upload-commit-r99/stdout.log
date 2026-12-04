@@ -1,0 +1,65 @@
+{
+  "status": "success",
+  "mode": "read_only_router_and_page_verification",
+  "router_sha256": "133da561c6ab610992f6d81d554c9b62a0f48c5b953f7cb4bd192f5a941ddcb3",
+  "router_bytes": 4143453,
+  "router_contains_category_slug": true,
+  "router_contains_category_exact_url": true,
+  "router_contains_child_service_slug": true,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-uborka-raschistka-upload-commit-r99\\artifacts\\site-page-router-read-only-copy.php",
+    "stderr": ""
+  },
+  "pages": [
+    {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/",
+      "http_status": 200,
+      "title": "Уборка и расчистка — работы на участке и услуги | Строй Гарант",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/",
+      "robots": "noindex,follow",
+      "h1": [
+        "Уборка и расчистка"
+      ],
+      "h2_count": 16,
+      "faq_count": 18,
+      "image_count": 0,
+      "words": 1119,
+      "placeholder_creation": false,
+      "placeholder_development": false,
+      "viewport_width": 1365,
+      "document_width": 1365,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false
+      }
+    },
+    {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "http_status": 200,
+      "title": "Удаление деревьев — виды работ и стоимость | Строй Гарант",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "robots": "noindex,follow",
+      "h1": [
+        "Удаление деревьев"
+      ],
+      "h2_count": 16,
+      "faq_count": 18,
+      "image_count": 0,
+      "words": 1019,
+      "placeholder_creation": false,
+      "placeholder_development": false,
+      "viewport_width": 1365,
+      "document_width": 1365,
+      "mobile": {
+        "viewport_width": 390,
+        "document_width": 390,
+        "horizontal_overflow": false
+      }
+    }
+  ],
+  "site_files_modified": [],
+  "database_modified": false,
+  "sitemap_modified": false
+}
