@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47421434501",
+  "run_attempt": 1,
+  "source_commit": "63c667b687d6903a44581c59df8e4bd877100220",
+  "results_branch": "sandbox-results/run-47421434501-attempt-1",
+  "published_at_utc": "2026-12-04T20:47:17.846099+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 28388389,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 517,
+      "sha256": "25823625be3ec2581065836bd8698934e631d5c5eb319dd421c34f4ae6e0e2a6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6870,
+      "sha256": "5159bc045a252e705e41f194d44add16dfae5eb0026cc459faf692a3d871e282"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3930,
+      "sha256": "d7402cd04c3ba85f4daf86db5ca7dfa9779d4a443dbe352bc1b31de1d53d9105"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-deployment-report.json",
+      "size_bytes": 5125,
+      "sha256": "145380b140e6befefef649b4e1c05d92593702db3e392744c29dc4d1c6889ab6"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-desktop-qa.png",
+      "size_bytes": 2321005,
+      "sha256": "218efa988ebab4a12acac05439cdaa373f88577ee83947088c729cdd8e523540"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-mobile-qa.png",
+      "size_bytes": 1236595,
+      "sha256": "0412feb8ad6de78f3a57ce132770042d083ea265bc74140d07c096d5ee374613"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/site-page-router-avtomaticheskiy-poliv-candidate.php",
+      "size_bytes": 3367257,
+      "sha256": "e3a6e8d39e80ee5318572ad2d299392d02bc77ba7ee82a245154fd5fd0ce9601"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/result.json",
+      "size_bytes": 1417,
+      "sha256": "91a4061c3a42df12ede5ca821cce0b68b9b07d8090c9340791d23f681cad609d"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/stdout.log",
+      "size_bytes": 474,
+      "sha256": "8ad5296a33d16ce95e8083f261ec0425d47a48c54e5e88eedbd64f1bbf32f4bb"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/workspace/page.json",
+      "size_bytes": 12555,
+      "sha256": "1496dff832609e4da20c248220b733302f6b5c32ac80a61f964925875becf2ea"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-deployment-report.json",
+      "size_bytes": 4932,
+      "sha256": "e0795e2a96c1dc25c1aa9b31f7f972499cb97798c9f70bb2eaa4a5646ff0b0a5"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-desktop-qa.png",
+      "size_bytes": 2455031,
+      "sha256": "5d76625c6d9fc9f62d7a266cf3e60272b4509538aa66cc000c485ec6633843a0"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-mobile-qa.png",
+      "size_bytes": 1234020,
+      "sha256": "ecb9f2703333930a647799d1fd68a692fbb8c6d3029ec6ff499276f59209f435"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/site-page-router-dopolnitelnye-raboty-candidate.php",
+      "size_bytes": 3422983,
+      "sha256": "db054b7fa8e8d6ae356d1435c0342cae67c53042f44b1b5c8a3a8342d3456e36"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/result.json",
+      "size_bytes": 1403,
+      "sha256": "0b16df5b4d81addcf6f09b2baf76c86114eff286d0e52d91f3774bdd372bcb82"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/stdout.log",
+      "size_bytes": 473,
+      "sha256": "3ad2621525864f29de780881b852e5714501e5dc8cc22b7ab4d43e8482704a79"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/workspace/page.json",
+      "size_bytes": 12489,
+      "sha256": "960926bb85fbe7918beeae8a34538ab662b2e4d94b5b025af978a023f317533f"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-deployment-report.json",
+      "size_bytes": 5750,
+      "sha256": "b460017a69ce203eab5e84c530124fb2962173a94556dc5f0d668188acf1a965"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-desktop-qa.png",
+      "size_bytes": 2348061,
+      "sha256": "dd65c99b1e71ceec44165152d084840d1051a6edf7b2a24c263fd63b11ab3cda"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-mobile-qa.png",
+      "size_bytes": 1264546,
+      "sha256": "e83a4071051ccc33ed16bb09cdd3c1905798bceaaa82a01ed1fde69b060450e8"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/site-page-router-drenazhnye-sistemy-candidate.php",
+      "size_bytes": 3339931,
+      "sha256": "38155779f1775b4230dd1ac3f24d3af503740ab582d8db9dfdc5abe5299a0bc7"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/result.json",
+      "size_bytes": 1375,
+      "sha256": "cd4f4a4ceb0cab1771c6427a702ed6aa81c680eb97b4b5c7970f3a7402c362a7"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/stdout.log",
+      "size_bytes": 472,
+      "sha256": "f5ad02eaf1fb3d47604098ee6174dc3a228c226202389dce1743b2e8573dee08"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/workspace/page.json",
+      "size_bytes": 13124,
+      "sha256": "74ab7264f0bd941eae2b8901450fea0f7c395e54a870ed1e4057fa87b0560c0b"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-deployment-report.json",
+      "size_bytes": 5965,
+      "sha256": "2d75a138230310a8c432eb5f6020844a3d8d9064bd5aabc3997310a19e42953c"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-desktop-qa.png",
+      "size_bytes": 2471189,
+      "sha256": "16b4476de3b7754fd03980f0018cf5fc74ce29f69a862946d343a26f2c56d69d"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-mobile-qa.png",
+      "size_bytes": 1269586,
+      "sha256": "81b04f8120818f2c7fbf74110919c44768828d0fc208ce5b45559b240e34e9db"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/site-page-router-livnevaya-kanalizatsiya-i-vodootvedenie-candidate.php",
+      "size_bytes": 3395998,
+      "sha256": "790be7e5b4730e833e85481c2135e044e6c609a0e817990f9f35ff01be1db2b0"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/result.json",
+      "size_bytes": 1669,
+      "sha256": "fd24495359fdd69f2ebf0a56ad21076917ab77c1a11cad70e3b78db2e2cdf8fd"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stdout.log",
+      "size_bytes": 493,
+      "sha256": "6468e8c2caff713105fc72c253c17c3924c8a19969b83152d3031bf46ebd10d3"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/workspace/page.json",
+      "size_bytes": 13290,
+      "sha256": "05f3ccc293814f6cd92b0f31aafaf9980a7d97359a6e173814dfbda8f3729bc3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47421434501"
+}

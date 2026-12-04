@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T20:43:58.071942+00:00",
+  "finished_at_utc": "2026-12-04T20:47:16.325566+00:00",
+  "total_duration_seconds": 198.249,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "drenazhnye-sistemy-text-only-hub-publish-r92",
+      "name": "Publish text-only hub page drenazhnye-sistemy and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 68.369,
+      "started_at_utc": "2026-12-04T20:43:58.082548+00:00",
+      "finished_at_utc": "2026-12-04T20:45:06.453289+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazhnye-sistemy-text-only-hub-publish-r92\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/workspace",
+      "stdout": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/stdout.log",
+      "stderr": "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/stderr.log",
+      "artifacts": [
+        "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-deployment-report.json",
+        "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-desktop-qa.png",
+        "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/drenazhnye-sistemy-mobile-qa.png",
+        "tasks/drenazhnye-sistemy-text-only-hub-publish-r92/artifacts/site-page-router-drenazhnye-sistemy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "avtomaticheskiy-poliv-text-only-hub-publish-r92",
+      "name": "Publish text-only hub page avtomaticheskiy-poliv and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 39.491,
+      "started_at_utc": "2026-12-04T20:45:06.457323+00:00",
+      "finished_at_utc": "2026-12-04T20:45:45.948438+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\avtomaticheskiy-poliv-text-only-hub-publish-r92\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/workspace",
+      "stdout": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/stdout.log",
+      "stderr": "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/stderr.log",
+      "artifacts": [
+        "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-deployment-report.json",
+        "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-desktop-qa.png",
+        "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/avtomaticheskiy-poliv-mobile-qa.png",
+        "tasks/avtomaticheskiy-poliv-text-only-hub-publish-r92/artifacts/site-page-router-avtomaticheskiy-poliv-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92",
+      "name": "Publish text-only hub page livnevaya-kanalizatsiya-i-vodootvedenie and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 42.053,
+      "started_at_utc": "2026-12-04T20:45:45.952475+00:00",
+      "finished_at_utc": "2026-12-04T20:46:28.006975+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/workspace",
+      "stdout": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stdout.log",
+      "stderr": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stderr.log",
+      "artifacts": [
+        "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-deployment-report.json",
+        "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-desktop-qa.png",
+        "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-mobile-qa.png",
+        "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/site-page-router-livnevaya-kanalizatsiya-i-vodootvedenie-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dopolnitelnye-raboty-text-only-hub-publish-r92",
+      "name": "Publish text-only hub page dopolnitelnye-raboty and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 48.313,
+      "started_at_utc": "2026-12-04T20:46:28.010406+00:00",
+      "finished_at_utc": "2026-12-04T20:47:16.323803+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dopolnitelnye-raboty-text-only-hub-publish-r92\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/workspace",
+      "stdout": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/stdout.log",
+      "stderr": "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/stderr.log",
+      "artifacts": [
+        "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-deployment-report.json",
+        "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-desktop-qa.png",
+        "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/dopolnitelnye-raboty-mobile-qa.png",
+        "tasks/dopolnitelnye-raboty-text-only-hub-publish-r92/artifacts/site-page-router-dopolnitelnye-raboty-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

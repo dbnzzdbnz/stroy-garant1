@@ -1,0 +1,27 @@
+{
+  "id": "livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92",
+  "name": "Publish text-only hub page livnevaya-kanalizatsiya-i-vodootvedenie and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 42.053,
+  "started_at_utc": "2026-12-04T20:45:45.952475+00:00",
+  "finished_at_utc": "2026-12-04T20:46:28.006975+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/workspace",
+  "stdout": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stdout.log",
+  "stderr": "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/stderr.log",
+  "artifacts": [
+    "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-deployment-report.json",
+    "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-desktop-qa.png",
+    "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/livnevaya-kanalizatsiya-i-vodootvedenie-mobile-qa.png",
+    "tasks/livnevaya-kanalizatsiya-i-vodootvedenie-text-only-hub-publish-r92/artifacts/site-page-router-livnevaya-kanalizatsiya-i-vodootvedenie-candidate.php"
+  ],
+  "error": null
+}
