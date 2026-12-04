@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "0dd659db4df281b50c197701c7e935f1d5f525ab",
+  "run_id": "47427259913",
+  "manifests": [
+    {
+      "path": "inbox/text-only-final-three-categories-publish-r98.json",
+      "name": "Publish final three text-only service categories, including exact URL collision-safe engineer category",
+      "task_count": 3
+    }
+  ],
+  "task_count": 3,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 40013,
+  "worker_exit_code": 1,
+  "finished": true
+}

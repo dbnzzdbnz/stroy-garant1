@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 689, in _finish_upload
+    committed = self.call("upload_commit", upload_id=upload_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 211, in post_json
+    raise error_type(
+site_handler.SiteHandlerError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\uborka-i-raschistka-text-only-category-publish-r98\workspace\_cloud_task.py", line 472, in <module>
+    upload = api.resume_upload(
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 763, in resume_upload
+    return self._finish_upload(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 691, in _finish_upload
+    raise SiteUploadInterruptedError(
+site_handler.SiteUploadInterruptedError: Upload data is complete but commit was not confirmed; check or resume upload_id=42d99146e556e0712b5d987983549f01.

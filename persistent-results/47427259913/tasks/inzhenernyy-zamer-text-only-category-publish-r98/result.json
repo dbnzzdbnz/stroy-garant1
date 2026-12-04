@@ -1,0 +1,27 @@
+{
+  "id": "inzhenernyy-zamer-text-only-category-publish-r98",
+  "name": "Publish text-only category page inzhenernyy-zamer and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 102.861,
+  "started_at_utc": "2026-12-04T21:25:12.798163+00:00",
+  "finished_at_utc": "2026-12-04T21:26:55.658991+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernyy-zamer-text-only-category-publish-r98\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inzhenernyy-zamer-text-only-category-publish-r98/workspace",
+  "stdout": "tasks/inzhenernyy-zamer-text-only-category-publish-r98/stdout.log",
+  "stderr": "tasks/inzhenernyy-zamer-text-only-category-publish-r98/stderr.log",
+  "artifacts": [
+    "tasks/inzhenernyy-zamer-text-only-category-publish-r98/artifacts/inzhenernyy-zamer-deployment-report.json",
+    "tasks/inzhenernyy-zamer-text-only-category-publish-r98/artifacts/inzhenernyy-zamer-desktop-qa.png",
+    "tasks/inzhenernyy-zamer-text-only-category-publish-r98/artifacts/inzhenernyy-zamer-mobile-qa.png",
+    "tasks/inzhenernyy-zamer-text-only-category-publish-r98/artifacts/site-page-router-inzhenernyy-zamer-candidate.php"
+  ],
+  "error": null
+}

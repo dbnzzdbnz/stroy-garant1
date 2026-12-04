@@ -1,0 +1,60 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/",
+  "slug": "uborka-i-raschistka",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [],
+  "router_before_sha256": "10f4208243be1a37348e7e7030c8a820120b52d76c7c4e6134874a08205da20e",
+  "router_after_sha256": null,
+  "router_backup": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "page_kind": "category",
+  "registry_title": "Уборка и расчистка",
+  "route_update_mode": "extend_category_exact_url_chain",
+  "route_match_count_before": 1,
+  "route_match_count_after": 2,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-text-only-category-publish-r98\\artifacts\\site-page-router-uborka-i-raschistka-candidate.php",
+    "stderr": ""
+  },
+  "upload_id": "42d99146e556e0712b5d987983549f01",
+  "resume_attempts": [
+    {
+      "attempt": 1,
+      "received_bytes": 3145728,
+      "error_type": "SiteUploadInterruptedError"
+    },
+    {
+      "attempt": 2,
+      "received_bytes": 4032625,
+      "error_type": "SiteUploadInterruptedError"
+    },
+    {
+      "attempt": 3,
+      "received_bytes": 4032625,
+      "error_type": "SiteUploadInterruptedError"
+    },
+    {
+      "attempt": 4,
+      "received_bytes": 4032625,
+      "error_type": "SiteUploadInterruptedError"
+    }
+  ],
+  "error": "SiteUploadInterruptedError: Upload data is complete but commit was not confirmed; check or resume upload_id=42d99146e556e0712b5d987983549f01."
+}
