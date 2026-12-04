@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47447395349",
+  "run_attempt": 1,
+  "source_commit": "2a2c03a8a827272f7513b704fe5eeaeb75512f8a",
+  "results_branch": "sandbox-results/run-47447395349-attempt-1",
+  "published_at_utc": "2026-12-04T23:33:10.590429+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 675912,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 561,
+      "sha256": "1a92f5883c5996eced5cfb112948907d2d95e780fb49338e0597f08ffd8024b2"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1980,
+      "sha256": "f72f72ace5a7b3a5a03646f62b0e90a3088dac8f5b25e74743862486ae8b65cf"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1276,
+      "sha256": "5dbef8c976240c517f2c51fa43a2e60ba99234b59813d4e7f3c15121b54a4ede"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit-summary.json",
+      "size_bytes": 231,
+      "sha256": "c67a0cb2117651411c2ed71d7cb72c0fca6f1917115199da8113136a60790aaf"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit-summary.md",
+      "size_bytes": 180,
+      "sha256": "4924b1a4436189b52c72a4d19bce5a0817c5d7f6d0197ddf532b0726e2c33acc"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit.json",
+      "size_bytes": 663754,
+      "sha256": "e8006c2119420ea1477bb2c416a0eb1ac42c753a9e2c193841a4a2f966aab610"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/result.json",
+      "size_bytes": 1468,
+      "sha256": "99a77e1d1435d124f07a3748daed9fff5d1dbced11d18ea598eba20477b096f8"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/stdout.log",
+      "size_bytes": 233,
+      "sha256": "57ae4ae2119cd31ae2bf1ca57585467f8e981908de26912f213eb57894ddf2bd"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/workspace/_cloud_task.py",
+      "size_bytes": 107,
+      "sha256": "667ea8042d66150a5c1c0a012eeda0f4e4c16ce7c1786bb73cdcecb718da9397"
+    },
+    {
+      "path": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/workspace/audit.py",
+      "size_bytes": 6122,
+      "sha256": "cb7473a7c37b47fb2a5b8fced51e605ed31c6ecc21d0811dff0e05f40b3b25da"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47447395349"
+}

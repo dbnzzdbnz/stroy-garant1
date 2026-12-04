@@ -1,0 +1,26 @@
+{
+  "id": "full-registry-content-quality-audit-after-forty-four-expansions-r114",
+  "name": "Read-only audit all 192 service registry URLs after forty-four service page expansions",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 67.304,
+  "started_at_utc": "2026-12-04T23:32:01.780942+00:00",
+  "finished_at_utc": "2026-12-04T23:33:09.085161+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\full-registry-content-quality-audit-after-forty-four-expansions-r114\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/workspace",
+  "stdout": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/stdout.log",
+  "stderr": "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/stderr.log",
+  "artifacts": [
+    "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit-summary.json",
+    "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit-summary.md",
+    "tasks/full-registry-content-quality-audit-after-forty-four-expansions-r114/artifacts/full-service-registry-dom-audit.json"
+  ],
+  "error": null
+}
