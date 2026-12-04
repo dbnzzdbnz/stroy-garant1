@@ -1,0 +1,32 @@
+{
+  "id": "moshchenie-trotuarnoy-plitki-publish",
+  "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 93.1,
+  "started_at_utc": "2026-12-04T08:59:43.161889+00:00",
+  "finished_at_utc": "2026-12-04T09:01:16.261814+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-trotuarnoy-plitki-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/moshchenie-trotuarnoy-plitki-publish/workspace",
+  "stdout": "tasks/moshchenie-trotuarnoy-plitki-publish/stdout.log",
+  "stderr": "tasks/moshchenie-trotuarnoy-plitki-publish/stderr.log",
+  "artifacts": [
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-base.webp",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-contact-sheet.png",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-desktop.png",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-layout.webp",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-mobile.png",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-overview.webp",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-result.webp",
+    "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php"
+  ],
+  "error": null
+}

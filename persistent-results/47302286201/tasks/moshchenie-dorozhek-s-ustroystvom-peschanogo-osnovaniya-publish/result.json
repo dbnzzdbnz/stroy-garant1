@@ -1,0 +1,32 @@
+{
+  "id": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish",
+  "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 83.214,
+  "started_at_utc": "2026-12-04T09:02:31.463480+00:00",
+  "finished_at_utc": "2026-12-04T09:03:54.679266+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/workspace",
+  "stdout": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stdout.log",
+  "stderr": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stderr.log",
+  "artifacts": [
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-contact-sheet.png",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-deployment-report.json",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-desktop.png",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-mobile.png",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-overview.webp",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-result.webp",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-sand.webp",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-subbase.webp",
+    "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/site-page-router-moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-candidate.php"
+  ],
+  "error": null
+}

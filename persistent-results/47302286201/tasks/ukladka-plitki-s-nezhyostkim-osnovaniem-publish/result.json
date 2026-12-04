@@ -1,0 +1,32 @@
+{
+  "id": "ukladka-plitki-s-nezhyostkim-osnovaniem-publish",
+  "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 84.139,
+  "started_at_utc": "2026-12-04T09:03:54.684862+00:00",
+  "finished_at_utc": "2026-12-04T09:05:18.823946+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-plitki-s-nezhyostkim-osnovaniem-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/workspace",
+  "stdout": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stdout.log",
+  "stderr": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/site-page-router-ukladka-plitki-s-nezhyostkim-osnovaniem-candidate.php",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-bedding.webp",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-contact-sheet.png",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-deployment-report.json",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-desktop.png",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-layers.webp",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-mobile.png",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-overview.webp",
+    "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-result.webp"
+  ],
+  "error": null
+}

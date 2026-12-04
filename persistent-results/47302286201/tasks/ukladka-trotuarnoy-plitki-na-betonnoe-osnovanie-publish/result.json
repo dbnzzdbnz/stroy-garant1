@@ -1,0 +1,32 @@
+{
+  "id": "ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish",
+  "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 78.245,
+  "started_at_utc": "2026-12-04T09:05:18.825970+00:00",
+  "finished_at_utc": "2026-12-04T09:06:37.073340+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/workspace",
+  "stdout": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stdout.log",
+  "stderr": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-contact-sheet.png",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop.png",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-inspection.webp",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-install.webp",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile.png",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-overview.webp",
+    "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-result.webp"
+  ],
+  "error": null
+}

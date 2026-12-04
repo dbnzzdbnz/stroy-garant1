@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T08:59:43.149733+00:00",
+  "finished_at_utc": "2026-12-04T09:07:54.377319+00:00",
+  "total_duration_seconds": 491.231,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "moshchenie-trotuarnoy-plitki-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 93.1,
+      "started_at_utc": "2026-12-04T08:59:43.161889+00:00",
+      "finished_at_utc": "2026-12-04T09:01:16.261814+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-trotuarnoy-plitki-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/moshchenie-trotuarnoy-plitki-publish/workspace",
+      "stdout": "tasks/moshchenie-trotuarnoy-plitki-publish/stdout.log",
+      "stderr": "tasks/moshchenie-trotuarnoy-plitki-publish/stderr.log",
+      "artifacts": [
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-base.webp",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-contact-sheet.png",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-desktop.png",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-layout.webp",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-mobile.png",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-overview.webp",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-result.webp",
+        "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 75.195,
+      "started_at_utc": "2026-12-04T09:01:16.265863+00:00",
+      "finished_at_utc": "2026-12-04T09:02:31.461454+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/workspace",
+      "stdout": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/stdout.log",
+      "stderr": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-candidate.php",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-check.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-contact-sheet.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-deployment-report.json",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-desktop.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-laying.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-mobile.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-overview.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 83.214,
+      "started_at_utc": "2026-12-04T09:02:31.463480+00:00",
+      "finished_at_utc": "2026-12-04T09:03:54.679266+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/workspace",
+      "stdout": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stdout.log",
+      "stderr": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stderr.log",
+      "artifacts": [
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-contact-sheet.png",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-deployment-report.json",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-desktop.png",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-mobile.png",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-overview.webp",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-result.webp",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-sand.webp",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-subbase.webp",
+        "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/site-page-router-moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-plitki-s-nezhyostkim-osnovaniem-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 84.139,
+      "started_at_utc": "2026-12-04T09:03:54.684862+00:00",
+      "finished_at_utc": "2026-12-04T09:05:18.823946+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-plitki-s-nezhyostkim-osnovaniem-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/workspace",
+      "stdout": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stdout.log",
+      "stderr": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/site-page-router-ukladka-plitki-s-nezhyostkim-osnovaniem-candidate.php",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-bedding.webp",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-contact-sheet.png",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-deployment-report.json",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-desktop.png",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-layers.webp",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-mobile.png",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-overview.webp",
+        "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 78.245,
+      "started_at_utc": "2026-12-04T09:05:18.825970+00:00",
+      "finished_at_utc": "2026-12-04T09:06:37.073340+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/workspace",
+      "stdout": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stdout.log",
+      "stderr": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-contact-sheet.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-inspection.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-install.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile.png",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-overview.webp",
+        "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish",
+      "name": "Publish unique paving and hardscape service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 77.3,
+      "started_at_utc": "2026-12-04T09:06:37.075367+00:00",
+      "finished_at_utc": "2026-12-04T09:07:54.375301+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/workspace",
+      "stdout": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/stdout.log",
+      "stderr": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/stderr.log",
+      "artifacts": [
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-base.webp",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-contact-sheet.png",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-deployment-report.json",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-desktop.png",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-excavation.webp",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-mobile.png",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-overview.webp",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-result.webp",
+        "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/site-page-router-moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

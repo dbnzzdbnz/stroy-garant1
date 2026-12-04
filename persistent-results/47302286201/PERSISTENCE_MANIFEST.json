@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47302286201",
+  "run_attempt": 1,
+  "source_commit": "5214060f1b49900e5a71c1a131471d24fe67486f",
+  "results_branch": "sandbox-results/run-47302286201-attempt-1",
+  "published_at_utc": "2026-12-04T09:07:56.430184+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 65273978,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 506,
+      "sha256": "744951663fd768a8eb4d2b341badcc4cc310162ddcf3f60dc163ec65dc9b12be"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 15005,
+      "sha256": "5a172c04c4c9ed1e870806e6b3d9c1ff1b1b1e92601e22bc4a37504e48695015"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 10224,
+      "sha256": "b6886a39f099fde778c4a27891a2b6f67daeaaad6bad2b90d5304090b58fba8c"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-contact-sheet.png",
+      "size_bytes": 2323050,
+      "sha256": "91693b5a97ffa9c078310519ff32f9d4ed0542bbb075c75705c6333aa1ff0277"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-deployment-report.json",
+      "size_bytes": 12659,
+      "sha256": "21bf0924abf3b27cc3d10284115aa491d262f7d91e0d93274cbc27ef7a98229b"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-desktop.png",
+      "size_bytes": 4276706,
+      "sha256": "5c97ece4bb2fb064a3feebfda62ca973cfcdf1dee03e00c60a33d20bdf3417d2"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-mobile.png",
+      "size_bytes": 1913111,
+      "sha256": "0f6a50fa4ddba59a7aa018db5a7096db73ca8416a17978c7909aaec058d7524f"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-overview.webp",
+      "size_bytes": 107596,
+      "sha256": "09bb8806c3d67bd9a1d9f0c8b8e9756de881c4c3703de79be2ffb4a8e9734ad4"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-result.webp",
+      "size_bytes": 89094,
+      "sha256": "150701ccf4fd28184efecc952029fda7d3f2546f5f5adea713cc49dee6f9f00f"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-sand.webp",
+      "size_bytes": 93984,
+      "sha256": "ad5a3d3f88b4746ff18a11b12738869aa4c0e43ffe04f138b37b698f8931d0d5"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-subbase.webp",
+      "size_bytes": 118506,
+      "sha256": "a738706fca459c6438184aa72e8a194aa144fd7fd3ed331d89d9aef17319d8de"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/artifacts/site-page-router-moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-candidate.php",
+      "size_bytes": 2548509,
+      "sha256": "01d97e105768d303bd5d3ca512b77691c51aaa5ee71955af34d172bfb1e14761"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/result.json",
+      "size_bytes": 2484,
+      "sha256": "401502abebd4ad394e43f9c0c5896e0b5ae5ab49810c2ee6c46cef36a9fa5551"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/stdout.log",
+      "size_bytes": 518,
+      "sha256": "426c4becdc0694edba85c4d24acd8937045c7b249317ae48297b5a1c81135e02"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-publish/workspace/page.json",
+      "size_bytes": 14779,
+      "sha256": "6716ce471193522a4bf0abb024bee61062b25302bef358178124956083f59dc9"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-base.webp",
+      "size_bytes": 107024,
+      "sha256": "22bd3317418a2fbf4b519f304d088376ae7a7890ec1488d19f0802988a75b389"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-contact-sheet.png",
+      "size_bytes": 2163334,
+      "sha256": "60f435197ac2fb5f0054e2dc0249ceb7afe74fc24ea886d6a23cedb3db3e0062"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-deployment-report.json",
+      "size_bytes": 12784,
+      "sha256": "a936bcbd34c947e76398b6ee47bee00d179cabb5bc7acf0d0ea306735d1157f9"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-desktop.png",
+      "size_bytes": 3934400,
+      "sha256": "a15326bb1e6edf8005fd41fab2129d7b3e0756925d06d6a6a9deb1e0d56a035e"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-excavation.webp",
+      "size_bytes": 99042,
+      "sha256": "bfcc50a622348d9fddd875dfb6f504d615890e47d10717ebd88ab37eecfa53f6"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-mobile.png",
+      "size_bytes": 2027069,
+      "sha256": "39024fd63fed620f365dbe65b9e64157ecc7c7efe3154cdf253b82c15dd4e8e3"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-overview.webp",
+      "size_bytes": 77324,
+      "sha256": "70e8cec3f54b64752151b198fa3d115a822fe04552368984fc411ef967182310"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-result.webp",
+      "size_bytes": 66274,
+      "sha256": "876a00eeaebf00903298482ec11807626419c2c637a4e0966cdddaf3dd52ebfc"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/artifacts/site-page-router-moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-candidate.php",
+      "size_bytes": 2568517,
+      "sha256": "b08f2e7fd10a387717b786e27987a8c5472a483e5a07c335a920906d4b396ec5"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/result.json",
+      "size_bytes": 2508,
+      "sha256": "9f91d92b490667b0e90b5fe326804ed9ceafaf2cbf3c08894e3b7f190bd8b591"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/stdout.log",
+      "size_bytes": 519,
+      "sha256": "e7368a85b8779e070d8b6b529c4309372797a4a4440c3f1fd86902826a238ed4"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-publish/workspace/page.json",
+      "size_bytes": 14939,
+      "sha256": "4c251716ec0cc02246fce3d01e7446f3b87d180ce7f316d28b5a95065c993208"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-base.webp",
+      "size_bytes": 108090,
+      "sha256": "03f6955e9e664bfe4a86c2e8f17238731f6625fff9484f3f28e48d582de536a8"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-contact-sheet.png",
+      "size_bytes": 2142658,
+      "sha256": "e3559748df6cceb8f78d36d74997f399f713c32395bc248a7dfa0b4d29df329a"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 11973,
+      "sha256": "3e379bc3aac45cdb5d7d7485baec053aca5ed0aeaf3b0e2f5e4793e1c7b5041e"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-desktop.png",
+      "size_bytes": 3918222,
+      "sha256": "1b54ccb0d58b97169eccb1fa2244e23da840dc6488c1701768262ae7f1b71c51"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-layout.webp",
+      "size_bytes": 57332,
+      "sha256": "39c8414284bd7aa99f7ce86ab8f2489c458d823252db3a4f2255660aa730f0f6"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-mobile.png",
+      "size_bytes": 2058521,
+      "sha256": "a439928a172e84efb5017ec77a643ccfdad8e3dd9232ec9929fc6c00594071de"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-overview.webp",
+      "size_bytes": 107178,
+      "sha256": "aeaa68de7afda106b8fb26dfee95c7eccbecf2f89b0f1621d5821f22f0187ca3"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/moshchenie-trotuarnoy-plitki-result.webp",
+      "size_bytes": 73658,
+      "sha256": "d67fc8fc45d6cbb6c6ec448957d127b06a05b56d8c0c5054c33c3304e8b59c9e"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 2534036,
+      "sha256": "60616f61d4339a0ec6f69d5dd68240536eb0ac1019a46fb5493b5c3d5057a029"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/result.json",
+      "size_bytes": 1860,
+      "sha256": "da0c272188aa724bae10b4c2a683090373e59e8d7ee5f2ffa7d973c08e2cd9d2"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/stdout.log",
+      "size_bytes": 491,
+      "sha256": "7371954affd2c34fbddd5df47f7fbc29ea56e0cc414b5f6490ccbef88ebcfa03"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/moshchenie-trotuarnoy-plitki-publish/workspace/page.json",
+      "size_bytes": 15037,
+      "sha256": "9098c9c4b4271e86819e08aa3592ca9292db927c0a51099fa134fbe474597e68"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/site-page-router-ukladka-plitki-s-nezhyostkim-osnovaniem-candidate.php",
+      "size_bytes": 2555831,
+      "sha256": "87cb4e8714c97f2dedd5bff4adada51ca376b855ca7b970b4d03c695b2de260a"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-bedding.webp",
+      "size_bytes": 102656,
+      "sha256": "10339806cfce9a176effdcf9f29ee665ed47bc583857384fbe864cfef74c53a1"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-contact-sheet.png",
+      "size_bytes": 2317068,
+      "sha256": "aacace40143c01f13ab8069aab11721f432b40c75e4c9f0d21c0acd2252bdb53"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-deployment-report.json",
+      "size_bytes": 12302,
+      "sha256": "1c6a4184b7968e651d2dc2a09716cb409317376faf10cf671ed64dd9a8498f5a"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-desktop.png",
+      "size_bytes": 4075013,
+      "sha256": "8ac697b111ba978c2177c06e1a21eece76469ad2192246e346ce4302038b171b"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-layers.webp",
+      "size_bytes": 112088,
+      "sha256": "8264c9cdb38ed04ddb465059676818363f9c32b2328f87185c51b217d2d28366"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-mobile.png",
+      "size_bytes": 1573521,
+      "sha256": "4702dc1df4452285c210ca5169563f3cacf75918c34af48766bdf15ef4d4ee2a"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-overview.webp",
+      "size_bytes": 106798,
+      "sha256": "0d4d4208016e0cbb5eef8df9eaf708cf0ec2fcba64e6fb0ded2dcb01842dc090"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-result.webp",
+      "size_bytes": 81810,
+      "sha256": "d5eec0e02a3a3eae66215a73ada50520475ccea2c660d8e4baee63d6042a9d3a"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/result.json",
+      "size_bytes": 2118,
+      "sha256": "775732226c3ccebbb6eec8c42f04be8ac8d40ea41cadaa6a2bfe3d8bacc5a059"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/stdout.log",
+      "size_bytes": 502,
+      "sha256": "bafd720cdb6df86552c16d008f952fb25d9c8bd0057caac7b4f43831eca91a3e"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ukladka-plitki-s-nezhyostkim-osnovaniem-publish/workspace/page.json",
+      "size_bytes": 14825,
+      "sha256": "56ca09aad4b68ec9b4ba1943b2f4cf61e6c6c1c7c48be40cb9396f6da8d9db48"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+      "size_bytes": 2562140,
+      "sha256": "571bb932609cdca0d3e7d6cbdf408be88ab2dc6e60271c80341b40e626ec6d81"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-contact-sheet.png",
+      "size_bytes": 1777632,
+      "sha256": "a873284d3ef691606815012cdb4ff6da3add586b558f8d71f641a4e9e0104f1d"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+      "size_bytes": 12323,
+      "sha256": "bf6d6e52dbcdf8b3f032e29f439362b7cde1626658091f23fd531da5796693e5"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop.png",
+      "size_bytes": 3287460,
+      "sha256": "0a8eeda710c2180c9bdd1b1cc9b80af1cf9769fc71930bd52b832faf994459ba"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-inspection.webp",
+      "size_bytes": 52112,
+      "sha256": "cee7b5714442641e80450803dde97bf08599d9f5dd8620b7883361f85400f5bd"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-install.webp",
+      "size_bytes": 48026,
+      "sha256": "acc30b5df5f0b458a466ce412d0a8183848c32eb713db4e9bcaa9be94c274563"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile.png",
+      "size_bytes": 1810878,
+      "sha256": "20c902d88dc48adea18e9cc8c9eb7bd7eeb9c619704bad3414828a4cc964e2b6"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-overview.webp",
+      "size_bytes": 55686,
+      "sha256": "fd691b2d342401fac3da52270e5d301d11fc9250422f9006f549c85d5cc97467"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-result.webp",
+      "size_bytes": 54322,
+      "sha256": "e0ed629f79d3827459bc36912bf205a1582da57d1346b5c6cfa84ca7eede2378"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/result.json",
+      "size_bytes": 2306,
+      "sha256": "d0fd66a29182c7ca9e7f96c5aab0f4d985ef1cce42b2cec2417a38d36da9a388"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/stdout.log",
+      "size_bytes": 510,
+      "sha256": "e918d1bcc626eb93ed6aadf55b13d90b140f722d56ab36943d560ef4ce65d132"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-publish/workspace/page.json",
+      "size_bytes": 14630,
+      "sha256": "96d03cb8a436a79d9d583f798dbdee2189b1e9b325be4c4b39f67c3c4e3523ea"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-candidate.php",
+      "size_bytes": 2541480,
+      "sha256": "f8157d681d9fc4429dc96410b35adf8f516d2112836d7d50441b93cb4e73d486"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-check.webp",
+      "size_bytes": 91322,
+      "sha256": "8b012c72c54088c956027f04b7887fcdae6f51c54ce2ec6f2193a11c29007926"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-contact-sheet.png",
+      "size_bytes": 2108112,
+      "sha256": "cc02a047d20dba5941eb4f0eb31518b65ba7d1cd3aa9baf75d36b0579dd6a795"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-deployment-report.json",
+      "size_bytes": 12426,
+      "sha256": "c54a147d5d0176464b865979ab3401cd150556fd9f3ea6085ee90bcbabf98f1a"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-desktop.png",
+      "size_bytes": 3874506,
+      "sha256": "a4e7c00c378f528b43a5eca5dd4d4f5722b2b6fa94c9f772cdf8750160c8af71"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-laying.webp",
+      "size_bytes": 77558,
+      "sha256": "eadbe4d053b62649e8070c02c06bed42bbad04eb27ff12a421c24d591e635835"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-mobile.png",
+      "size_bytes": 2001171,
+      "sha256": "8238e619e9007cf2d87d0f897685aaebd6da03202be064030d01bea76e843786"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-overview.webp",
+      "size_bytes": 93454,
+      "sha256": "399165344de4f3ebbc6126f4ed102038cc949f3385138f1860920c894e5968ec"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-result.webp",
+      "size_bytes": 60570,
+      "sha256": "32f000ebfb0def81179a0f44cc04a0a0e5f9bc3be2199675c693695d52e34cf7"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/result.json",
+      "size_bytes": 2277,
+      "sha256": "8767ace5c8965b595e6a0647b4c486a3d4c7f4637effa8d69a3e918306452c71"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/stdout.log",
+      "size_bytes": 509,
+      "sha256": "aac54fd9dffdfa4754c6c623436a07a2edcab98d051e7ad9f6a5b2bb2936ed7f"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-publish/workspace/page.json",
+      "size_bytes": 14931,
+      "sha256": "e993cc63606c9fe4aca9abf99e209107a4a58ee901a4b89f7ee9a54cdb84e309"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47302286201"
+}
