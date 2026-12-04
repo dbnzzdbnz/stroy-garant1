@@ -1,0 +1,30 @@
+{
+  "id": "zemlyanye-raboty-vruchnuyu-publish",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 48.438,
+  "started_at_utc": "2026-12-04T09:59:26.757568+00:00",
+  "finished_at_utc": "2026-12-04T10:00:15.198593+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-vruchnuyu-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/zemlyanye-raboty-vruchnuyu-publish/workspace",
+  "stdout": "tasks/zemlyanye-raboty-vruchnuyu-publish/stdout.log",
+  "stderr": "tasks/zemlyanye-raboty-vruchnuyu-publish/stderr.log",
+  "artifacts": [
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-contact-sheet.png",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-excavation.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-marking.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-overview.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-result.webp"
+  ],
+  "error": "Task process exited with code 1."
+}

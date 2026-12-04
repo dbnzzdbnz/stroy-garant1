@@ -1,0 +1,208 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T09:57:53.055443+00:00",
+  "finished_at_utc": "2026-12-04T10:02:35.892083+00:00",
+  "total_duration_seconds": 282.833,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 6,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "rulonnyy-gazon-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 49.623,
+      "started_at_utc": "2026-12-04T09:57:53.065295+00:00",
+      "finished_at_utc": "2026-12-04T09:58:42.688690+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/rulonnyy-gazon-publish/workspace",
+      "stdout": "tasks/rulonnyy-gazon-publish/stdout.log",
+      "stderr": "tasks/rulonnyy-gazon-publish/stderr.log",
+      "artifacts": [
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-contact-sheet.png",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-deployment-report.json",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-install.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-overview.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-result.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-sod.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/site-page-router-rulonnyy-gazon-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-vyravnivanie-uchastka-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 44.061,
+      "started_at_utc": "2026-12-04T09:58:42.692739+00:00",
+      "finished_at_utc": "2026-12-04T09:59:26.755798+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-vyravnivanie-uchastka-publish/workspace",
+      "stdout": "tasks/tseny-na-vyravnivanie-uchastka-publish/stdout.log",
+      "stderr": "tasks/tseny-na-vyravnivanie-uchastka-publish/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-contact-sheet.png",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-earthworks.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-overview.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-result.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-survey.webp"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "zemlyanye-raboty-vruchnuyu-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 48.438,
+      "started_at_utc": "2026-12-04T09:59:26.757568+00:00",
+      "finished_at_utc": "2026-12-04T10:00:15.198593+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-vruchnuyu-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/zemlyanye-raboty-vruchnuyu-publish/workspace",
+      "stdout": "tasks/zemlyanye-raboty-vruchnuyu-publish/stdout.log",
+      "stderr": "tasks/zemlyanye-raboty-vruchnuyu-publish/stderr.log",
+      "artifacts": [
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-contact-sheet.png",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-excavation.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-marking.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-overview.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-result.webp"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "podgotovka-pochvy-pod-gazon-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 46.73,
+      "started_at_utc": "2026-12-04T10:00:15.202635+00:00",
+      "finished_at_utc": "2026-12-04T10:01:01.934184+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\podgotovka-pochvy-pod-gazon-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/podgotovka-pochvy-pod-gazon-publish/workspace",
+      "stdout": "tasks/podgotovka-pochvy-pod-gazon-publish/stdout.log",
+      "stderr": "tasks/podgotovka-pochvy-pod-gazon-publish/stderr.log",
+      "artifacts": [
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-cleaning.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-contact-sheet.png",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-overview.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-result.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-soil.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-vodostokov-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 51.709,
+      "started_at_utc": "2026-12-04T10:01:01.938250+00:00",
+      "finished_at_utc": "2026-12-04T10:01:53.649758+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodostokov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodostokov-publish/workspace",
+      "stdout": "tasks/montazh-vodostokov-publish/stdout.log",
+      "stderr": "tasks/montazh-vodostokov-publish/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-contact-sheet.png",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-deployment-report.json",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-gutters.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-overview.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-pipes.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-result.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/site-page-router-montazh-vodostokov-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-vodootvodnykh-lotkov-publish",
+      "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 42.237,
+      "started_at_utc": "2026-12-04T10:01:53.651788+00:00",
+      "finished_at_utc": "2026-12-04T10:02:35.890302+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodootvodnykh-lotkov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodootvodnykh-lotkov-publish/workspace",
+      "stdout": "tasks/montazh-vodootvodnykh-lotkov-publish/stdout.log",
+      "stderr": "tasks/montazh-vodootvodnykh-lotkov-publish/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-channel.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-contact-sheet.png",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-deployment-report.json",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-install.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-overview.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-result.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/site-page-router-montazh-vodootvodnykh-lotkov-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

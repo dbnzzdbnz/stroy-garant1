@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "38e76bc4fab8b10da47dc1d37109831979a8d96b",
+  "run_id": "47311252116",
+  "manifests": [
+    {
+      "path": "inbox/earthworks-and-stormwater-six-pages-publish-20261204-56.json",
+      "name": "Publish six earthworks, lawn preparation and stormwater service pages",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,116 @@
+FOUNDATION_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "c404fc850a77d535881df64fbb91b5186ee13afa411ae48d210335c7added515"
+  },
+  "images": [
+    {
+      "filename": "tseny-na-vyravnivanie-uchastka-overview.webp",
+      "path": "assets/tseny-na-vyravnivanie-uchastka-overview.webp",
+      "alt": "Частный участок с неровным рельефом перед работами по выравниванию",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93386,
+      "sha256": "6c9a5df9155144027264d13a334b435cd0da141f363cb0e234c1f7b5e6f07503"
+    },
+    {
+      "filename": "tseny-na-vyravnivanie-uchastka-survey.webp",
+      "path": "assets/tseny-na-vyravnivanie-uchastka-survey.webp",
+      "alt": "Специалист оценивает рельеф участка и перепады высот перед планировкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 51688,
+      "sha256": "fa6cb92995c5e14f579037da0a7ed8fed0f02ca55fddc56956ed34ef839d0e40"
+    },
+    {
+      "filename": "tseny-na-vyravnivanie-uchastka-earthworks.webp",
+      "path": "assets/tseny-na-vyravnivanie-uchastka-earthworks.webp",
+      "alt": "Перемещение и распределение грунта техникой при планировке территории",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97340,
+      "sha256": "d7cd42d2f8119c46df37dd3adebc3fcc28563eb8fbbc4d4f2b0703a7fd5cf56a"
+    },
+    {
+      "filename": "tseny-na-vyravnivanie-uchastka-result.webp",
+      "path": "assets/tseny-na-vyravnivanie-uchastka-result.webp",
+      "alt": "Ровная спланированная площадка на загородном участке после земляных работ",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 78200,
+      "sha256": "f4a17496c337eff8102855c9db65289fb0b6198cf2ff218d3dca1671f985e3ff"
+    }
+  ],
+  "router_backup": null,
+  "router_before_sha256": "48baf44f183fbb19d6e507c91c624ce47ab969ab19ffa46dd8d7e6dc6fb605b7",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Цены на выравнивание участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+      "label": "Выравнивание участка"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+      "label": "Выравнивание участка трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/",
+      "label": "Выравнивание земли мотоблоком"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "label": "Поднятие земельного участка"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+      "label": "Отсыпка участка грунтом"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-publish\\artifacts\\site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Existing asset has different content: assets/tseny-na-vyravnivanie-uchastka-overview.webp",
+  "site_files_modified": []
+}

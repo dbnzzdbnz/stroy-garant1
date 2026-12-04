@@ -1,0 +1,116 @@
+FOUNDATION_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "1d0055980bea603dfd8251d1269d186ce64d2cd3dbe6b8bc3e1ce20eafe2b51e"
+  },
+  "images": [
+    {
+      "filename": "rulonnyy-gazon-overview.webp",
+      "path": "assets/rulonnyy-gazon-overview.webp",
+      "alt": "Готовый рулонный газон на частном участке с ровной зелёной поверхностью",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93710,
+      "sha256": "5621b2f1be3b773954b7171c3e9f61d8af4e25f2296d2f578f343059d0868374"
+    },
+    {
+      "filename": "rulonnyy-gazon-sod.webp",
+      "path": "assets/rulonnyy-gazon-sod.webp",
+      "alt": "Свежая рулонная дернина с равномерным травяным покровом и развитой корневой основой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 105036,
+      "sha256": "b4c633a5a59fa9c428bff601d06b39e0f54d8faeb0db9a5619ad37f6ab6306a5"
+    },
+    {
+      "filename": "rulonnyy-gazon-install.webp",
+      "path": "assets/rulonnyy-gazon-install.webp",
+      "alt": "Раскладка полос рулонного газона на подготовленном грунтовом основании",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96052,
+      "sha256": "f360c3edfc701580df2e67e702eacdbc0a3850ce4daf75b1918d7f70bdda6562"
+    },
+    {
+      "filename": "rulonnyy-gazon-result.webp",
+      "path": "assets/rulonnyy-gazon-result.webp",
+      "alt": "Устроенный рулонный газон на благоустроенном участке возле загородного дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 89732,
+      "sha256": "c581a7a1fe3af2d11910de30c818afba9358fd5cb79cfd51f0c3a61c019b4ca6"
+    }
+  ],
+  "router_backup": null,
+  "router_before_sha256": "48baf44f183fbb19d6e507c91c624ce47ab969ab19ffa46dd8d7e6dc6fb605b7",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Рулонный газон",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "label": "Газон под ключ"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "label": "Уход за газоном"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "label": "Устройство посевного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "label": "Поднятие земельного участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish\\artifacts\\site-page-router-rulonnyy-gazon-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Existing asset has different content: assets/rulonnyy-gazon-overview.webp",
+  "site_files_modified": []
+}

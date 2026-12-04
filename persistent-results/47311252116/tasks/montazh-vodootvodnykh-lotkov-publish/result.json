@@ -1,0 +1,30 @@
+{
+  "id": "montazh-vodootvodnykh-lotkov-publish",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 42.237,
+  "started_at_utc": "2026-12-04T10:01:53.651788+00:00",
+  "finished_at_utc": "2026-12-04T10:02:35.890302+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodootvodnykh-lotkov-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/montazh-vodootvodnykh-lotkov-publish/workspace",
+  "stdout": "tasks/montazh-vodootvodnykh-lotkov-publish/stdout.log",
+  "stderr": "tasks/montazh-vodootvodnykh-lotkov-publish/stderr.log",
+  "artifacts": [
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-channel.webp",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-contact-sheet.png",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-deployment-report.json",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-install.webp",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-overview.webp",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-result.webp",
+    "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/site-page-router-montazh-vodootvodnykh-lotkov-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}

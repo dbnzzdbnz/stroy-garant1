@@ -1,0 +1,115 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "7df8f080452282d8f3c1b60320a631210c2e11abd144b7c0cde1c3f416671aaa"
+  },
+  "images": [
+    {
+      "filename": "podgotovka-pochvy-pod-gazon-overview.webp",
+      "path": "assets/podgotovka-pochvy-pod-gazon-overview.webp",
+      "alt": "Участок с грунтовой поверхностью до подготовки основания под газон",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 120038,
+      "sha256": "c9c08257aeb251db4a5a178f1b9b699a48270086566792c770fc5e36c9b4e244"
+    },
+    {
+      "filename": "podgotovka-pochvy-pod-gazon-cleaning.webp",
+      "path": "assets/podgotovka-pochvy-pod-gazon-cleaning.webp",
+      "alt": "Очистка территории и удаление растительных остатков перед подготовкой газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110318,
+      "sha256": "e467971e7b6afcb7dcaf9ce40d9b9134990b1fb6b07f5b3a3b468555fbd04e65"
+    },
+    {
+      "filename": "podgotovka-pochvy-pod-gazon-soil.webp",
+      "path": "assets/podgotovka-pochvy-pod-gazon-soil.webp",
+      "alt": "Рыхление и распределение плодородного грунта на площадке под газон",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 103692,
+      "sha256": "5a41391aa8c9c70b3946247359780b073ba02786439f746f5bf08615d46e4db6"
+    },
+    {
+      "filename": "podgotovka-pochvy-pod-gazon-result.webp",
+      "path": "assets/podgotovka-pochvy-pod-gazon-result.webp",
+      "alt": "Ровное подготовленное основание для посева или укладки рулонного газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95448,
+      "sha256": "affd79f0dc18c64f0fe3775adbfcdf6ab47d88a35f966a2a4114f98362d27992"
+    }
+  ],
+  "router_backup": null,
+  "router_before_sha256": "48baf44f183fbb19d6e507c91c624ce47ab969ab19ffa46dd8d7e6dc6fb605b7",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Подготовка почвы под газон",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "label": "Газон под ключ"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "label": "Уход за газоном"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "label": "Устройство посевного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+      "label": "Культивация земли"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\podgotovka-pochvy-pod-gazon-publish\\artifacts\\site-page-router-podgotovka-pochvy-pod-gazon-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Existing asset has different content: assets/podgotovka-pochvy-pod-gazon-overview.webp",
+  "site_files_modified": []
+}

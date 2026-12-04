@@ -1,0 +1,116 @@
+FOUNDATION_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "49163e12544c0131f91a1e2b2687eb52af6e9da8167e175b11c33c2b82990581"
+  },
+  "images": [
+    {
+      "filename": "montazh-vodootvodnykh-lotkov-overview.webp",
+      "path": "assets/montazh-vodootvodnykh-lotkov-overview.webp",
+      "alt": "Линейный водоотвод вдоль дорожки и мощёной площадки частного участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 80772,
+      "sha256": "b25971cfd1b0daa18953a1a4a768b963a406dd5cb5c9d7acfe0ad2eb786f632f"
+    },
+    {
+      "filename": "montazh-vodootvodnykh-lotkov-channel.webp",
+      "path": "assets/montazh-vodootvodnykh-lotkov-channel.webp",
+      "alt": "Водоотводный лоток с установленной защитной решёткой для сбора поверхностной воды",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 51124,
+      "sha256": "a4b4d0dfeb5ae83a73bb3b46e5acab60667d39b00c2659027eb3a3a9a52fa6b5"
+    },
+    {
+      "filename": "montazh-vodootvodnykh-lotkov-install.webp",
+      "path": "assets/montazh-vodootvodnykh-lotkov-install.webp",
+      "alt": "Монтаж линейного водоотводного лотка на подготовленное основание с выверкой уровня",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82788,
+      "sha256": "db7f76260bc229706e80a57fd0b7abee050691140d028def32d65a4baccee62b"
+    },
+    {
+      "filename": "montazh-vodootvodnykh-lotkov-result.webp",
+      "path": "assets/montazh-vodootvodnykh-lotkov-result.webp",
+      "alt": "Готовая линия водоотводных лотков вдоль покрытия на загородном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 70264,
+      "sha256": "2f52f54e35cdc54e1da39edc1b5c6d9f6b4df7cc37a11554ab08f932a425104e"
+    }
+  ],
+  "router_backup": null,
+  "router_before_sha256": "48baf44f183fbb19d6e507c91c624ce47ab969ab19ffa46dd8d7e6dc6fb605b7",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Монтаж водоотводных лотков",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "label": "Монтаж ливневой канализации"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "label": "Монтаж водостоков"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+      "label": "Обустройство канавы"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+      "label": "Осушение участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodootvodnykh-lotkov-publish\\artifacts\\site-page-router-montazh-vodootvodnykh-lotkov-candidate.php",
+    "stderr": ""
+  },
+  "error": "RuntimeError: Existing asset has different content: assets/montazh-vodootvodnykh-lotkov-overview.webp",
+  "site_files_modified": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rulonnyy-gazon-publish",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 49.623,
+  "started_at_utc": "2026-12-04T09:57:53.065295+00:00",
+  "finished_at_utc": "2026-12-04T09:58:42.688690+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/rulonnyy-gazon-publish/workspace",
+  "stdout": "tasks/rulonnyy-gazon-publish/stdout.log",
+  "stderr": "tasks/rulonnyy-gazon-publish/stderr.log",
+  "artifacts": [
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-contact-sheet.png",
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-deployment-report.json",
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-install.webp",
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-overview.webp",
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-result.webp",
+    "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-sod.webp",
+    "tasks/rulonnyy-gazon-publish/artifacts/site-page-router-rulonnyy-gazon-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}

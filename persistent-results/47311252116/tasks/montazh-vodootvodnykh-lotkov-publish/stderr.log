@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\montazh-vodootvodnykh-lotkov-publish\workspace\_cloud_task.py", line 182, in <module>
+    if meta.get("sha256")!=expected or meta.get("size")!=len(image_data[remote]):raise RuntimeError("Existing asset has different content: "+remote)
+                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Existing asset has different content: assets/montazh-vodootvodnykh-lotkov-overview.webp

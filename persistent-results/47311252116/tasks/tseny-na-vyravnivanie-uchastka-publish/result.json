@@ -1,0 +1,30 @@
+{
+  "id": "tseny-na-vyravnivanie-uchastka-publish",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 44.061,
+  "started_at_utc": "2026-12-04T09:58:42.692739+00:00",
+  "finished_at_utc": "2026-12-04T09:59:26.755798+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tseny-na-vyravnivanie-uchastka-publish/workspace",
+  "stdout": "tasks/tseny-na-vyravnivanie-uchastka-publish/stdout.log",
+  "stderr": "tasks/tseny-na-vyravnivanie-uchastka-publish/stderr.log",
+  "artifacts": [
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-contact-sheet.png",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-earthworks.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-overview.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-result.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-survey.webp"
+  ],
+  "error": "Task process exited with code 1."
+}
