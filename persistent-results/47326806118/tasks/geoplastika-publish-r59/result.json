@@ -1,0 +1,32 @@
+{
+  "id": "geoplastika-publish-r59",
+  "name": "Publish landform design page with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 90.753,
+  "started_at_utc": "2026-12-04T11:41:55.540485+00:00",
+  "finished_at_utc": "2026-12-04T11:43:26.294142+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geoplastika-publish-r59\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/geoplastika-publish-r59/workspace",
+  "stdout": "tasks/geoplastika-publish-r59/stdout.log",
+  "stderr": "tasks/geoplastika-publish-r59/stderr.log",
+  "artifacts": [
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-contact-sheet.png",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-deployment-report.json",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-desktop.png",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-earthworks-20261204-r59.webp",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-mobile.png",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-overview-20261204-r59.webp",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-result-20261204-r59.webp",
+    "tasks/geoplastika-publish-r59/artifacts/geoplastika-survey-20261204-r59.webp",
+    "tasks/geoplastika-publish-r59/artifacts/site-page-router-geoplastika-candidate.php"
+  ],
+  "error": null
+}

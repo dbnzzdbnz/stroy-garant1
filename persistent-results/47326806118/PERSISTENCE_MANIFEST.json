@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47326806118",
+  "run_attempt": 1,
+  "source_commit": "aefb28d9f9e584fc84abefd0a0ce02dec55eb8e7",
+  "results_branch": "sandbox-results/run-47326806118-attempt-1",
+  "published_at_utc": "2026-12-04T11:46:21.321422+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 66680272,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 540,
+      "sha256": "9fcddfaec0c9621e7bd8f1c9a306261de504bea4df1c47a6501822ded6267692"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 12913,
+      "sha256": "730274e9bbcfe9b5ce051638f355446e505b4ff399e2b664e6e80b90850fb2d2"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 8223,
+      "sha256": "90ffca78b67d891d6681e40d72eb5dc6bb1f44b715a030715c56f92bb56193c7"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-contact-sheet.png",
+      "size_bytes": 2173130,
+      "sha256": "d00de285fa914b3674e2604c6e07d8d8686f308b61df1a4265cd08309dc4157a"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-deployment-report.json",
+      "size_bytes": 11815,
+      "sha256": "583d71da0aec9bd832a446a0d0f97882e7927ee1fc7067fe0d39eaad47a26911"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-desktop.png",
+      "size_bytes": 3872903,
+      "sha256": "62ce839332bc4a96df8abfe8fa31299957cdc8ce6e26121fe69661c4307890b9"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-earthworks-20261204-r59.webp",
+      "size_bytes": 90798,
+      "sha256": "8e52ef80d130cd7704a20c25df50ddb2e91ad58fd38e59cfa940c0b0953c1276"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-mobile.png",
+      "size_bytes": 1799657,
+      "sha256": "ec27b929d248f227ed4ae0abb1658572dfc3eb024e8c6f9b0f243288332b6056"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-overview-20261204-r59.webp",
+      "size_bytes": 98774,
+      "sha256": "1cbdb68cc8e16855c7e7edebb42cff2a02f8b9aafc6b85a5d174511f9e0fe0a2"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-result-20261204-r59.webp",
+      "size_bytes": 110910,
+      "sha256": "e8aa7d14e88c51c5c37957602ac844f081e613b842a5cfadb376fe44035213de"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/geoplastika-survey-20261204-r59.webp",
+      "size_bytes": 79910,
+      "sha256": "c54555f2dcc95ff046e99fd1666c82ac80df1dc4866c83bb43ee9257912c7273"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/artifacts/site-page-router-geoplastika-candidate.php",
+      "size_bytes": 2630404,
+      "sha256": "ad03bc28167710b06b47100f229331022e70522ac70e80984a034b45c7050f0e"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/result.json",
+      "size_bytes": 1560,
+      "sha256": "e19cb29d176fe49a4698fdbab3be7ae9296ff319ccf614668111afc7699e623b"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/stdout.log",
+      "size_bytes": 484,
+      "sha256": "1711688b35e09efac43b72bb9950e0bbe4940f549baf8676417676a2bd91ce27"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/workspace/page.json",
+      "size_bytes": 14326,
+      "sha256": "d1fdecd159f79159c05eea9e656c0857a78e47a9501354f51eb78b3b924b0323"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-accent-20261204-r59.webp",
+      "size_bytes": 103090,
+      "sha256": "42bbe9347984290468ff7bba48154c278870e7095102a0ccea38f79e8244b446"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-contact-sheet.png",
+      "size_bytes": 2050501,
+      "sha256": "c33521a74478dd69b33b1dd183fda196936a94f25fa7afc8a1eb8c380c23736a"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-deployment-report.json",
+      "size_bytes": 12207,
+      "sha256": "e4317d2593235b7704a0f85fb3b74f4cdf5701d77d847dd1a617598ce936227e"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-desktop.png",
+      "size_bytes": 3855853,
+      "sha256": "37876d34d27c2d506192b5d30aa470ae53b65f4ce9ebfcdf18d333442a4bbc0e"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-layout-20261204-r59.webp",
+      "size_bytes": 53632,
+      "sha256": "7f612b8d2287c5f87646651c0a33dff449c2d71dc0d61647d0d3a49d58cf155e"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-mobile.png",
+      "size_bytes": 1789308,
+      "sha256": "82bd679ee3708abd83d135f79b711ab4ab7f51299453f2ad11cd210fcea5da6d"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-overview-20261204-r59.webp",
+      "size_bytes": 92586,
+      "sha256": "7499220ae14e2d816a78ec38a39f46bb0d18adc0fe81e95a9af21701c113a791"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-result-20261204-r59.webp",
+      "size_bytes": 88444,
+      "sha256": "77dbcb3b32ea0d909f83e47da5a3a1f63822323755f716e20bc86a5d8e97bb69"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/site-page-router-landshaftnoe-osveshchenie-candidate.php",
+      "size_bytes": 2631876,
+      "sha256": "2525a19aabb522ed2fa0219a4e7cc3a39decbe95be7ec6d4e1b5b6842e1c0877"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/result.json",
+      "size_bytes": 1888,
+      "sha256": "a6153b33f76f4302b780c7c2f4cb5ff541a167f13f2baca62d48925d4a6b3c26"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/stdout.log",
+      "size_bytes": 498,
+      "sha256": "e55b23a95ec0cd9bf533083a049a3bc874c7f144cf5ef17a54e37f787ccf32e0"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace/page.json",
+      "size_bytes": 14932,
+      "sha256": "f11e6c2d3c50d58e379ff0224a13e706c2256f013c60fd88a1c844de52c495c4"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-contact-sheet.png",
+      "size_bytes": 2298126,
+      "sha256": "1ad01c2b28918309ec0c236193e90c15e2f621541b2973759dc385117963c6d2"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-deployment-report.json",
+      "size_bytes": 12196,
+      "sha256": "b07103b55dafb982cca922738b64966655ab11e74f69617384b289fff49b21b9"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-desktop.png",
+      "size_bytes": 4045192,
+      "sha256": "65727102270b4719b204d8d2199f1964efdf0f736c2941c6ba8ca1b563dd61bb"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-install-20261204-r59.webp",
+      "size_bytes": 103620,
+      "sha256": "aff711680d86a0ef14b6d6a794cd235c194ff69a6bd89183fa848036ce3d2228"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-mobile.png",
+      "size_bytes": 2164028,
+      "sha256": "00800b03d0a9603c7174c903a31ea7435cb506b99b6322c6fef148129b671780"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-overview-20261204-r59.webp",
+      "size_bytes": 106274,
+      "sha256": "bcfa4ad50f67662c747094168aa4d67fada1a19c458925a4f766407e62977cb7"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-result-20261204-r59.webp",
+      "size_bytes": 106910,
+      "sha256": "b37284e7d7bd45c3965d48a000e0fe02f8fbd543415e1e5ebaa03772d6192b25"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-survey-20261204-r59.webp",
+      "size_bytes": 95716,
+      "sha256": "db72b66e197922a0d32a7326372ae2bf34a879adf8f00924c285c0c1e8b0dbc4"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/artifacts/site-page-router-obustroystvo-kanavy-candidate.php",
+      "size_bytes": 2634378,
+      "sha256": "c0cf3ee5aa48ea8a8bbdb4f3bafd28db8f4ccf8d2a27912c53f1549ae6260746"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/result.json",
+      "size_bytes": 1752,
+      "sha256": "e4b5a0bb2295044e7d21d6804ae62659e7a78c84715d329249d05948899273ac"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/stdout.log",
+      "size_bytes": 512,
+      "sha256": "9438dce1f51e8430e136575f6d82b70c2e5b7c40a149f5d83343e9e9360dc95d"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/workspace/page.json",
+      "size_bytes": 14595,
+      "sha256": "db264abcf53605e6c4bfcf51fd766da29e6dcfc73971b31bf87e5a8a72128494"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-contact-sheet.png",
+      "size_bytes": 2200513,
+      "sha256": "599c7607bd5ff127ffd1b91acd65b1f910f9e43d5a41f26af8d7b820323617f7"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-deployment-report.json",
+      "size_bytes": 12443,
+      "sha256": "0971aec013a1af24d073210da8b5ec9a016ccbae407abae5c9b937b2148c0183"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-desktop.png",
+      "size_bytes": 3953185,
+      "sha256": "17343d0357aebdea059a2ed60afaf8afc806ea60d361dec8020bea7de7110105"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-install-20261204-r59.webp",
+      "size_bytes": 102284,
+      "sha256": "4ff97b958cb014d23d612422b7571988006ca99421309ba91f1a7b67626c9779"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-mobile.png",
+      "size_bytes": 1817352,
+      "sha256": "8f6401c0e9b30ea0a2ac9fee0cab73145db792f55de682b04e5ec858cbb5e9d4"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-overview-20261204-r59.webp",
+      "size_bytes": 89012,
+      "sha256": "81b91f292a5354c436dd38ca76da85f15ffcf56bd9f1a01924a3ff16e9cddb77"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-plan-20261204-r59.webp",
+      "size_bytes": 75066,
+      "sha256": "3c38d32678c722544f60db22d674838a85c4042c8b0fe473f6b807567c14b71e"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-result-20261204-r59.webp",
+      "size_bytes": 105716,
+      "sha256": "50c2a0ec6a25910955391d6f7dd035d6075696f0d20d9933e87f40ffdccd589d"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/site-page-router-proektirovanie-drenazhnykh-sistem-candidate.php",
+      "size_bytes": 2629796,
+      "sha256": "55b9af339c0acb1eb2b75bd3cc4f1e6b573df3022b5311524359915d5389f6cc"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/result.json",
+      "size_bytes": 2072,
+      "sha256": "c98298afce5446cdee8f6753420314f83fafb8e0350cd6a9a1edb04c5e52ed8b"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stdout.log",
+      "size_bytes": 506,
+      "sha256": "8c3ae761d91681961cf8b50ac90664f73c2238b3f03df4991ae215a5a0b57e7b"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/workspace/page.json",
+      "size_bytes": 14512,
+      "sha256": "022b3617bde31191dfca73dccdafd557c10282371a1c96492f92967fb8e4accd"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-contact-sheet.png",
+      "size_bytes": 2128491,
+      "sha256": "e7b781774617d2da2ed415b3cc1653f7aac79bd8c8b0597eb3f0d98ce44b2f45"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-deployment-report.json",
+      "size_bytes": 12796,
+      "sha256": "a549d9ac0b10ba6daeb27cddbfef2a2139966f4bf00b8fe46dc469f5146b025c"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-desktop.png",
+      "size_bytes": 3722656,
+      "sha256": "d544940e1658df6860fd0bd981046115ae289132e02de6b7c48213242c969a11"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-install-20261204-r59.webp",
+      "size_bytes": 104354,
+      "sha256": "cffc14ea8af46a2848f20dad9de4424cb3716de1c390148ace4d99e384ed02d9"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-layout-20261204-r59.webp",
+      "size_bytes": 58274,
+      "sha256": "c53eb71ee4b4a364f3fcd42a0c83d5762f3ff934f3c0bc01806d5897b16a0625"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-mobile.png",
+      "size_bytes": 1435135,
+      "sha256": "1ec10f11d008fd6d0cb0724d2765b254bf446ef6beff955893fd07026622e6c7"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-overview-20261204-r59.webp",
+      "size_bytes": 70956,
+      "sha256": "f39a16197ad4ed0ccaa7040c2e566d2370d846d276290e466e4e505fbf13a10e"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-result-20261204-r59.webp",
+      "size_bytes": 90510,
+      "sha256": "03f83e2902b7a6bdc160baa871940f561c2ca2a408e46db6662be9eeb2812d3f"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/site-page-router-proektirovanie-livnevoy-kanalizatsii-candidate.php",
+      "size_bytes": 2631513,
+      "sha256": "cf3484c4e162bd45edfbfbe671435347dd87741fdc4fe7b2a183da52a57cf51c"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/result.json",
+      "size_bytes": 2143,
+      "sha256": "9ff87e5510a5f21558d604e82a2dfd2b91e98eaba20a8b62eb9b312758e0b828"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stdout.log",
+      "size_bytes": 509,
+      "sha256": "69ea54ef7990bcc5e4fbdd9c8f7f621ddadf3152ac66d0bb0c2b487e7feeee23"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace/page.json",
+      "size_bytes": 14553,
+      "sha256": "fb9da71892f88309e5faf2fd677ecdd08a93edfeaba5c626614d44e96a6db29b"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-contact-sheet.png",
+      "size_bytes": 2402366,
+      "sha256": "e4161a312543904d691adf822abe6d239abd80eac7fd323390f7e6edcbd343ec"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-deployment-report.json",
+      "size_bytes": 12474,
+      "sha256": "a4d97a97886b1b183630e2a5f91d044997743ffc7db6858dac9fa0b54e4a7f92"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-desktop.png",
+      "size_bytes": 4285678,
+      "sha256": "a426ac7d28643ff9b1999672e3738c85d769e2c66df435375a0aa3bf5bd2f42c"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-drainage-20261204-r59.webp",
+      "size_bytes": 118088,
+      "sha256": "420fdc6cecb256255a44f47c5907d38772b9963889ff53e5f37b22173d4cb8e8"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-mobile.png",
+      "size_bytes": 2287159,
+      "sha256": "5a0807c92950140cb99ef836d0f70a6f47c18a9e35343e9a4076757174d3ba6b"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-overview-20261204-r59.webp",
+      "size_bytes": 117762,
+      "sha256": "6613f70090e912f27f47506c280b0d0248b971a8119297524f7b40ef7df89c38"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-result-20261204-r59.webp",
+      "size_bytes": 117716,
+      "sha256": "1a329073fdbf4895e77b2f9ebf2c9cc33afa46babaade8e3adaf7148e81e49dc"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-survey-20261204-r59.webp",
+      "size_bytes": 94882,
+      "sha256": "a421492098f143365d411f0d915def91f94ab694ba61c5e12d26e1d9c70168e0"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/site-page-router-proektirovanie-podpornykh-stenok-candidate.php",
+      "size_bytes": 2633924,
+      "sha256": "9b8f03102397a3ea4fb747f4e16f5ebfe844b7b3caee24af357c61a1041e43f8"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/result.json",
+      "size_bytes": 2046,
+      "sha256": "cac811bb5009974ea2cc548b0c66fd8981757782ef5d4689137201fac43b3dfe"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stdout.log",
+      "size_bytes": 505,
+      "sha256": "160193c0f9380188089c2a87161f42f6aa223a0a0d7ba1042f0936aee64bc982"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/workspace/page.json",
+      "size_bytes": 15280,
+      "sha256": "7e2ce9b58560a341155030738508fddc0fec5b06d74c25196ee6fab18501946f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47326806118"
+}

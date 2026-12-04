@@ -1,0 +1,32 @@
+{
+  "id": "obustroystvo-kanavy-publish-r59",
+  "name": "Publish drainage ditch improvement page with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 84.106,
+  "started_at_utc": "2026-12-04T11:44:55.733127+00:00",
+  "finished_at_utc": "2026-12-04T11:46:19.838567+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obustroystvo-kanavy-publish-r59\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obustroystvo-kanavy-publish-r59/workspace",
+  "stdout": "tasks/obustroystvo-kanavy-publish-r59/stdout.log",
+  "stderr": "tasks/obustroystvo-kanavy-publish-r59/stderr.log",
+  "artifacts": [
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-contact-sheet.png",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-deployment-report.json",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-desktop.png",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-install-20261204-r59.webp",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-mobile.png",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-overview-20261204-r59.webp",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-result-20261204-r59.webp",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-survey-20261204-r59.webp",
+    "tasks/obustroystvo-kanavy-publish-r59/artifacts/site-page-router-obustroystvo-kanavy-candidate.php"
+  ],
+  "error": null
+}

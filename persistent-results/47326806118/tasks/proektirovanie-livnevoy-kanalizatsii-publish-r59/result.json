@@ -1,0 +1,32 @@
+{
+  "id": "proektirovanie-livnevoy-kanalizatsii-publish-r59",
+  "name": "Publish stormwater drainage design page with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 74.262,
+  "started_at_utc": "2026-12-04T11:40:41.275176+00:00",
+  "finished_at_utc": "2026-12-04T11:41:55.538467+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-livnevoy-kanalizatsii-publish-r59\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace",
+  "stdout": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stdout.log",
+  "stderr": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stderr.log",
+  "artifacts": [
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-contact-sheet.png",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-deployment-report.json",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-desktop.png",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-install-20261204-r59.webp",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-layout-20261204-r59.webp",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-mobile.png",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-overview-20261204-r59.webp",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-result-20261204-r59.webp",
+    "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/site-page-router-proektirovanie-livnevoy-kanalizatsii-candidate.php"
+  ],
+  "error": null
+}

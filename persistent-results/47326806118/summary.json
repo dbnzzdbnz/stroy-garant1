@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T11:37:28.783720+00:00",
+  "finished_at_utc": "2026-12-04T11:46:19.840575+00:00",
+  "total_duration_seconds": 531.059,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "proektirovanie-podpornykh-stenok-publish-r59",
+      "name": "Publish retaining wall design page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 93.57,
+      "started_at_utc": "2026-12-04T11:37:28.791524+00:00",
+      "finished_at_utc": "2026-12-04T11:39:02.363139+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-podpornykh-stenok-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-podpornykh-stenok-publish-r59/workspace",
+      "stdout": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stdout.log",
+      "stderr": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-contact-sheet.png",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-deployment-report.json",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-desktop.png",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-drainage-20261204-r59.webp",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-mobile.png",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-overview-20261204-r59.webp",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-result-20261204-r59.webp",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/proektirovanie-podpornykh-stenok-survey-20261204-r59.webp",
+        "tasks/proektirovanie-podpornykh-stenok-publish-r59/artifacts/site-page-router-proektirovanie-podpornykh-stenok-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landshaftnoe-osveshchenie-publish-r59",
+      "name": "Publish landscape lighting design page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 98.909,
+      "started_at_utc": "2026-12-04T11:39:02.365161+00:00",
+      "finished_at_utc": "2026-12-04T11:40:41.273418+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace",
+      "stdout": "tasks/landshaftnoe-osveshchenie-publish-r59/stdout.log",
+      "stderr": "tasks/landshaftnoe-osveshchenie-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-accent-20261204-r59.webp",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-contact-sheet.png",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-deployment-report.json",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-desktop.png",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-layout-20261204-r59.webp",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-mobile.png",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-overview-20261204-r59.webp",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-result-20261204-r59.webp",
+        "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/site-page-router-landshaftnoe-osveshchenie-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "proektirovanie-livnevoy-kanalizatsii-publish-r59",
+      "name": "Publish stormwater drainage design page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 74.262,
+      "started_at_utc": "2026-12-04T11:40:41.275176+00:00",
+      "finished_at_utc": "2026-12-04T11:41:55.538467+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-livnevoy-kanalizatsii-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace",
+      "stdout": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stdout.log",
+      "stderr": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-contact-sheet.png",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-deployment-report.json",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-desktop.png",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-install-20261204-r59.webp",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-layout-20261204-r59.webp",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-mobile.png",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-overview-20261204-r59.webp",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/proektirovanie-livnevoy-kanalizatsii-result-20261204-r59.webp",
+        "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/artifacts/site-page-router-proektirovanie-livnevoy-kanalizatsii-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "geoplastika-publish-r59",
+      "name": "Publish landform design page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 90.753,
+      "started_at_utc": "2026-12-04T11:41:55.540485+00:00",
+      "finished_at_utc": "2026-12-04T11:43:26.294142+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geoplastika-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geoplastika-publish-r59/workspace",
+      "stdout": "tasks/geoplastika-publish-r59/stdout.log",
+      "stderr": "tasks/geoplastika-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-contact-sheet.png",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-deployment-report.json",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-desktop.png",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-earthworks-20261204-r59.webp",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-mobile.png",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-overview-20261204-r59.webp",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-result-20261204-r59.webp",
+        "tasks/geoplastika-publish-r59/artifacts/geoplastika-survey-20261204-r59.webp",
+        "tasks/geoplastika-publish-r59/artifacts/site-page-router-geoplastika-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "proektirovanie-drenazhnykh-sistem-publish-r59",
+      "name": "Publish subsurface drainage design page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 89.434,
+      "started_at_utc": "2026-12-04T11:43:26.296162+00:00",
+      "finished_at_utc": "2026-12-04T11:44:55.731108+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-drenazhnykh-sistem-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/workspace",
+      "stdout": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stdout.log",
+      "stderr": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-contact-sheet.png",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-deployment-report.json",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-desktop.png",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-install-20261204-r59.webp",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-mobile.png",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-overview-20261204-r59.webp",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-plan-20261204-r59.webp",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/proektirovanie-drenazhnykh-sistem-result-20261204-r59.webp",
+        "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/artifacts/site-page-router-proektirovanie-drenazhnykh-sistem-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obustroystvo-kanavy-publish-r59",
+      "name": "Publish drainage ditch improvement page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 84.106,
+      "started_at_utc": "2026-12-04T11:44:55.733127+00:00",
+      "finished_at_utc": "2026-12-04T11:46:19.838567+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obustroystvo-kanavy-publish-r59\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obustroystvo-kanavy-publish-r59/workspace",
+      "stdout": "tasks/obustroystvo-kanavy-publish-r59/stdout.log",
+      "stderr": "tasks/obustroystvo-kanavy-publish-r59/stderr.log",
+      "artifacts": [
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-contact-sheet.png",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-deployment-report.json",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-desktop.png",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-install-20261204-r59.webp",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-mobile.png",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-overview-20261204-r59.webp",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-result-20261204-r59.webp",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/obustroystvo-kanavy-survey-20261204-r59.webp",
+        "tasks/obustroystvo-kanavy-publish-r59/artifacts/site-page-router-obustroystvo-kanavy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

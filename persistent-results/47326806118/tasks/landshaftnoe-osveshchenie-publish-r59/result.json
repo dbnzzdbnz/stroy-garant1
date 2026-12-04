@@ -1,0 +1,32 @@
+{
+  "id": "landshaftnoe-osveshchenie-publish-r59",
+  "name": "Publish landscape lighting design page with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 98.909,
+  "started_at_utc": "2026-12-04T11:39:02.365161+00:00",
+  "finished_at_utc": "2026-12-04T11:40:41.273418+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-publish-r59\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace",
+  "stdout": "tasks/landshaftnoe-osveshchenie-publish-r59/stdout.log",
+  "stderr": "tasks/landshaftnoe-osveshchenie-publish-r59/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-accent-20261204-r59.webp",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-contact-sheet.png",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-deployment-report.json",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-desktop.png",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-layout-20261204-r59.webp",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-mobile.png",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-overview-20261204-r59.webp",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/landshaftnoe-osveshchenie-result-20261204-r59.webp",
+    "tasks/landshaftnoe-osveshchenie-publish-r59/artifacts/site-page-router-landshaftnoe-osveshchenie-candidate.php"
+  ],
+  "error": null
+}
