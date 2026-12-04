@@ -1,0 +1,143 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+  "slug": "betonnaya-otmostka",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "48da43cc724432a1b5bedc74dbe7d948de40ea288012290f4feb28e3eeee9e3a",
+  "router_after_sha256": "83f707c3700f107a01a6d936529ab4fffdc697550e88bb3ed96891f3b993cddf",
+  "router_backup": "private-backups/site-page-router.20261205_004839.fdac8e9b.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Бетонная отмостка вокруг дома — устройство под ключ",
+      "description": "Устройство бетонной отмостки вокруг дома: подготовка грунта, основание, опалубка, армирование по проекту, заливка, швы и водоотведение.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+      "h1": [
+        "Бетонная отмостка"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Назначение бетонной отмостки",
+        "Осмотр здания и планирование периметра",
+        "Разметка и уклон от стены",
+        "Земляные работы и удаление слабого грунта",
+        "Подготовка щебёночной подушки",
+        "Опалубка и формирование кромки",
+        "Армирование и деформационные швы",
+        "Укладка бетонной смеси и финишная обработка",
+        "Уход за бетоном и защита от раннего высыхания",
+        "Примыкание к цоколю и организация водоотвода",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 985,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Бетонная отмостка",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\betonnaya-otmostka-text-only-quality-expansion-r101\\artifacts\\site-page-router-betonnaya-otmostka-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 4202838,
+    "sha256": "83f707c3700f107a01a6d936529ab4fffdc697550e88bb3ed96891f3b993cddf",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

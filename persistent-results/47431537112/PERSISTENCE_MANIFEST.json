@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47431537112",
+  "run_attempt": 1,
+  "source_commit": "00af8471169d7b1f6324299a77a95d550b5e4da6",
+  "results_branch": "sandbox-results/run-47431537112-attempt-1",
+  "published_at_utc": "2026-12-04T21:48:50.528575+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 31389844,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 542,
+      "sha256": "982ea5bb0dcd25c4371a8f53683f5180979b755a116d5ef9c54a8a10429acc90"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7202,
+      "sha256": "e25418e5bf57d922335b5f306256134351f0224f5f63507c8eb876bb5c6aa72a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4238,
+      "sha256": "7be989a3320b07d11771aa75bc858db2e8a0d06a7b2e64e3f86557447e7a4659"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-deployment-report.json",
+      "size_bytes": 5922,
+      "sha256": "d927f9a64993759f60c3727e6a02100401f1659c7ac579b25ce0bb80023bf2c9"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-desktop-qa.png",
+      "size_bytes": 2279845,
+      "sha256": "0384579e3e9ebb18a66f9d6116ef63db73218d2f9264278ea4402c983a41d6f8"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-mobile-qa.png",
+      "size_bytes": 1218502,
+      "sha256": "c1c0c80f80b653a924ac25aa2e110e4885ad9bb81167fd2dff23de39a412cec8"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/site-page-router-betonnaya-otmostka-candidate.php",
+      "size_bytes": 4202838,
+      "sha256": "83f707c3700f107a01a6d936529ab4fffdc697550e88bb3ed96891f3b993cddf"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/result.json",
+      "size_bytes": 1472,
+      "sha256": "8856f7522e8c8483a3df6a23a011bd9703ab405fb6d3e4166b85d6b8603fade5"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/stdout.log",
+      "size_bytes": 483,
+      "sha256": "452b17be203164b3122d2ec9eb7206cd1da8e04975d8bbd243a616e4f75bc721"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/workspace/page.json",
+      "size_bytes": 13665,
+      "sha256": "88b1a77e1306f91adb91e3f39bb1719811cf50f630993ed5cfc30584106f54d3"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-deployment-report.json",
+      "size_bytes": 5795,
+      "sha256": "d362a6bf8b14920a07077c0d2cc82e2a643f440d66f856015de24407b577168c"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-desktop-qa.png",
+      "size_bytes": 2344776,
+      "sha256": "a2d2a1129234ec16ddf78d3deb1f7c600a356bd49b49d2a9e870c91bde867c80"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-mobile-qa.png",
+      "size_bytes": 1252126,
+      "sha256": "ea6a0a9db6a533afd3fbe6e29940478b6800bf98525e1de32ff85b90cb82f2f5"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/site-page-router-montazh-vodootvodnykh-lotkov-candidate.php",
+      "size_bytes": 4157952,
+      "sha256": "575646f57109756f705d76c5079f898125ce7e2ffa7191b43328dd7d3fce049d"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/result.json",
+      "size_bytes": 1612,
+      "sha256": "5df848b2d0c6c55a041809e1b5473581aaa97cdcf7e43abbd4088c3a0ef8c3fb"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/stdout.log",
+      "size_bytes": 522,
+      "sha256": "d530c4df5838086673b14e6235c1b2359613a5c3dec7e0d5092ed8811620f4ce"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/workspace/page.json",
+      "size_bytes": 14227,
+      "sha256": "276946cf7de11d5c033056efc702ec2750ef5ed8eee84659586b31008e1134d3"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-deployment-report.json",
+      "size_bytes": 5939,
+      "sha256": "4e4d76d251daa984f49c7ba13aa9bc3307d4dd7013beee0b5de023e8091830ac"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-desktop-qa.png",
+      "size_bytes": 2398214,
+      "sha256": "f552ebf26984bc80b6019580966c1cfc61587890025bff2a71dd6e82823c0d2d"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-mobile-qa.png",
+      "size_bytes": 1246644,
+      "sha256": "6d9004e614ebc18096556591f57ef893359aeaccc03f733ba0e4a9939eb865c2"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/site-page-router-shcheben-i-graviy-candidate.php",
+      "size_bytes": 4187918,
+      "sha256": "48da43cc724432a1b5bedc74dbe7d948de40ea288012290f4feb28e3eeee9e3a"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/result.json",
+      "size_bytes": 1458,
+      "sha256": "4f4ba6a7462c8163efa60ee64d015a8e9a983658ad05bfafba53a91c3e409880"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/stdout.log",
+      "size_bytes": 482,
+      "sha256": "f1d69ec54e5cc0c360683a2bbf976363609f945a8626e344bd74071508841d9b"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/workspace/page.json",
+      "size_bytes": 13732,
+      "sha256": "c218f50c53a1ddd3ba8738a60a1db58e19fed58ce22a832d237981f74d86d5cf"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/site-page-router-ustroystvo-uteplyonnoy-otmostki-candidate.php",
+      "size_bytes": 4173103,
+      "sha256": "2e65e2763434ed7ea4721dfedaf98a3a52c3949eb02e24ac17d88b14cb2d3bf8"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-deployment-report.json",
+      "size_bytes": 6006,
+      "sha256": "af70e190f4ba253a5ce814db3f449a9d976d1de4a20d8a801eb960318f985952"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-desktop-qa.png",
+      "size_bytes": 2411547,
+      "sha256": "0a5e68940fc03bf33ef2c0af55aa0b0608dd2c33dcac9fb6cf9de4ba101a8d48"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-mobile-qa.png",
+      "size_bytes": 1277180,
+      "sha256": "c3cf6933aa34f730b8c72a6f726c0aabfb957e9e74de5e6fc33d918edc06e429"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/result.json",
+      "size_bytes": 1654,
+      "sha256": "cef293d139e1b1e4191b988ea57e2a942e18385a0685590bdf354eb9967fd4b6"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/stdout.log",
+      "size_bytes": 497,
+      "sha256": "372108b01835296f890f8edf2ce62bd330045344ad4dce691cc436b98f6f8164"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/workspace/page.json",
+      "size_bytes": 14459,
+      "sha256": "0f5a6fd6072925c06508be8f58463cde17b5ccd671744bf07b3f6220e77d5c47"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47431537112"
+}

@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:45:11.828753+00:00",
+  "finished_at_utc": "2026-12-04T21:48:48.819945+00:00",
+  "total_duration_seconds": 216.987,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101",
+      "name": "Expand existing service page montazh-vodootvodnykh-lotkov with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 60.272,
+      "started_at_utc": "2026-12-04T21:45:11.838585+00:00",
+      "finished_at_utc": "2026-12-04T21:46:12.111452+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/workspace",
+      "stdout": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/stdout.log",
+      "stderr": "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-deployment-report.json",
+        "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-desktop-qa.png",
+        "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/montazh-vodootvodnykh-lotkov-mobile-qa.png",
+        "tasks/montazh-vodootvodnykh-lotkov-text-only-quality-expansion-r101/artifacts/site-page-router-montazh-vodootvodnykh-lotkov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101",
+      "name": "Expand existing service page ustroystvo-uteplyonnoy-otmostki with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 44.558,
+      "started_at_utc": "2026-12-04T21:46:12.115495+00:00",
+      "finished_at_utc": "2026-12-04T21:46:56.674518+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/workspace",
+      "stdout": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/stdout.log",
+      "stderr": "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/stderr.log",
+      "artifacts": [
+        "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/site-page-router-ustroystvo-uteplyonnoy-otmostki-candidate.php",
+        "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-deployment-report.json",
+        "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-desktop-qa.png",
+        "tasks/ustroystvo-uteplyonnoy-otmostki-text-only-quality-expansion-r101/artifacts/ustroystvo-uteplyonnoy-otmostki-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "shcheben-i-graviy-text-only-quality-expansion-r101",
+      "name": "Expand existing service page shcheben-i-graviy with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 54.976,
+      "started_at_utc": "2026-12-04T21:46:56.678557+00:00",
+      "finished_at_utc": "2026-12-04T21:47:51.655972+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\shcheben-i-graviy-text-only-quality-expansion-r101\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/workspace",
+      "stdout": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/stdout.log",
+      "stderr": "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/stderr.log",
+      "artifacts": [
+        "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-deployment-report.json",
+        "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-desktop-qa.png",
+        "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/shcheben-i-graviy-mobile-qa.png",
+        "tasks/shcheben-i-graviy-text-only-quality-expansion-r101/artifacts/site-page-router-shcheben-i-graviy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "betonnaya-otmostka-text-only-quality-expansion-r101",
+      "name": "Expand existing service page betonnaya-otmostka with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 57.158,
+      "started_at_utc": "2026-12-04T21:47:51.660005+00:00",
+      "finished_at_utc": "2026-12-04T21:48:48.818962+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\betonnaya-otmostka-text-only-quality-expansion-r101\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/workspace",
+      "stdout": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/stdout.log",
+      "stderr": "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/stderr.log",
+      "artifacts": [
+        "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-deployment-report.json",
+        "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-desktop-qa.png",
+        "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/betonnaya-otmostka-mobile-qa.png",
+        "tasks/betonnaya-otmostka-text-only-quality-expansion-r101/artifacts/site-page-router-betonnaya-otmostka-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
