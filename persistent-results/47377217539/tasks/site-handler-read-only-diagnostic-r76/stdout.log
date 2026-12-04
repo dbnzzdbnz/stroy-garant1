@@ -1,0 +1,92 @@
+{
+  "host": "stroy-garant1.ru",
+  "mode": "read_only",
+  "site_files_modified": false,
+  "database_modified": false,
+  "checks": [
+    {
+      "name": "site_root",
+      "method": "GET",
+      "url": "https://stroy-garant1.ru/",
+      "ok": true,
+      "reachable": true,
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "body_bytes_sampled": 512
+    },
+    {
+      "name": "handler_get",
+      "method": "GET",
+      "url": "https://stroy-garant1.ru/cloud-agent/handler.php",
+      "ok": true,
+      "reachable": true,
+      "http_error": 405,
+      "content_type": "application/json; charset=utf-8",
+      "body_sample": "{\n    \"ok\": false,\n    \"outcome\": \"error\",\n    \"request_id\": \"7cdf3836fd1b9ba64d6371ddfa151875\",\n    \"message\": \"Разрешён только POST-запрос.\"\n}"
+    },
+    {
+      "name": "handler_post_without_key",
+      "method": "POST",
+      "url": "https://stroy-garant1.ru/cloud-agent/handler.php",
+      "ok": true,
+      "reachable": true,
+      "http_error": 403,
+      "content_type": "application/json; charset=utf-8",
+      "body_sample": "{\n    \"ok\": false,\n    \"outcome\": \"error\",\n    \"request_id\": \"1d3a4ec0a2b1f1a1c64b420352e5c90b\",\n    \"message\": \"Доступ запрещён: неверный или отсутствующий API-ключ.\"\n}"
+    }
+  ],
+  "dns": {
+    "ok": true,
+    "addresses": [
+      "45.130.41.155"
+    ]
+  },
+  "tls": {
+    "ok": true,
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "certificate_subject": [
+      [
+        [
+          "commonName",
+          "stroy-garant1.ru"
+        ]
+      ]
+    ],
+    "certificate_issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR1"
+        ]
+      ]
+    ],
+    "certificate_not_after": "Jan 23 05:37:00 2027 GMT"
+  },
+  "authenticated_site_handler_ping": {
+    "ok": true,
+    "features": [],
+    "handler_version": null
+  },
+  "site_root_reachable": true,
+  "handler_http_reachable": true,
+  "diagnosis": {
+    "dns_ok": true,
+    "tls_ok": true,
+    "site_root_reachable": true,
+    "handler_http_reachable": true,
+    "authenticated_ping_ok": true
+  }
+}
