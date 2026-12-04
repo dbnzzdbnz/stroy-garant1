@@ -1,0 +1,24 @@
+{
+  "id": "site-handler-files-preflight-r80",
+  "name": "Verify authenticated handler ping, capability and current PHP router/registry reads after transient connection failure",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 9.529,
+  "started_at_utc": "2026-12-04T17:07:04.787918+00:00",
+  "finished_at_utc": "2026-12-04T17:07:14.317936+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-handler-files-preflight-r80\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-handler-files-preflight-r80/workspace",
+  "stdout": "tasks/site-handler-files-preflight-r80/stdout.log",
+  "stderr": "tasks/site-handler-files-preflight-r80/stderr.log",
+  "artifacts": [
+    "tasks/site-handler-files-preflight-r80/artifacts/site-handler-files-preflight.json"
+  ],
+  "error": null
+}
