@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "Expand four shortest remaining service pages with original detailed text-only content r116",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "proektirovanie-livnevoy-kanalizatsii-text-only-quality-expansion-r116",
+      "name": "Expand existing service page proektirovanie-livnevoy-kanalizatsii with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r116/proektirovanie-livnevoy-kanalizatsii.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "obrezka-derevev-text-only-quality-expansion-r116",
+      "name": "Expand existing service page obrezka-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r116/obrezka-derevev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "uborka-snega-v-snt-text-only-quality-expansion-r116",
+      "name": "Expand existing service page uborka-snega-v-snt with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r116/uborka-snega-v-snt.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "vyrubka-derevev-text-only-quality-expansion-r116",
+      "name": "Expand existing service page vyrubka-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r116/vyrubka-derevev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
