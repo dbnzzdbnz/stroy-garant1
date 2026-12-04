@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47382748287",
+  "run_attempt": 1,
+  "source_commit": "7c8589ec4adda29925577291ae2560aaa4318bf7",
+  "results_branch": "sandbox-results/run-47382748287-attempt-1",
+  "published_at_utc": "2026-12-04T17:05:53.321621+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 58688,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 558,
+      "sha256": "5a2ba99369a49187a61392e257be95b2146c9fad4c876f21a6f92ea3e8894d48"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1643,
+      "sha256": "2c47b83ab54b678fd5a433c6907e4a7a8476b0a544ae1ae177ef16c7c2c38710"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 994,
+      "sha256": "a602ebf207ee320b0ce34c183dcb7d2a3471de2496d9c557bc8e6280accaf4cf"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/artifacts/parkovka-iz-betona-deployment-report.json",
+      "size_bytes": 1372,
+      "sha256": "eea61d869a2190ff317a79747938e3efea16f98bc615975d53d4e8a2e16d6af8"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/result.json",
+      "size_bytes": 1139,
+      "sha256": "f683e94c6db7d7209efeef9759bdae555e172d8bf11ef4047a8dc2c08fac486c"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/stderr.log",
+      "size_bytes": 2234,
+      "sha256": "5085daa610b32df75104f522f9f4dee39e4c9e757c158b52afba9b0a22802b55"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/stdout.log",
+      "size_bytes": 1413,
+      "sha256": "be5788f2e6169538ddb87c0931f759fd6ae1c2978c5bd1c793d887ddf8e6057a"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/workspace/page.json",
+      "size_bytes": 14512,
+      "sha256": "3ef305038467d76957b9ef9e3d3ffd0c7013d452ad3844aad7cf8b332266f216"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47382748287"
+}

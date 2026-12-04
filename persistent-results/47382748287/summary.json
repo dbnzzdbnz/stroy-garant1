@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T17:04:03.368700+00:00",
+  "finished_at_utc": "2026-12-04T17:05:51.690189+00:00",
+  "total_duration_seconds": 108.319,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "parkovka-iz-betona-text-only-layout-fix-smoke-r79",
+      "name": "Verify corrected non-nested service wrapper, visual CSS and responsive text-only page before batch publication",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 108.142,
+      "started_at_utc": "2026-12-04T17:04:03.543812+00:00",
+      "finished_at_utc": "2026-12-04T17:05:51.690189+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-betona-text-only-layout-fix-smoke-r79\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/workspace",
+      "stdout": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/stdout.log",
+      "stderr": "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/stderr.log",
+      "artifacts": [
+        "tasks/parkovka-iz-betona-text-only-layout-fix-smoke-r79/artifacts/parkovka-iz-betona-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "7c8589ec4adda29925577291ae2560aaa4318bf7",
+  "run_id": "47382748287",
+  "manifests": [
+    {
+      "path": "inbox/text-only-single-page-layout-fix-smoke-20261204-r79.json",
+      "name": "Single-page corrected layout smoke test before publishing remaining text-only service pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 14512,
+  "worker_exit_code": 1,
+  "finished": true
+}
