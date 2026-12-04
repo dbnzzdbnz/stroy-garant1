@@ -1,0 +1,45 @@
+{
+  "host": "stroy-garant1.ru",
+  "checks": [
+    {
+      "name": "site_root",
+      "method": "GET",
+      "url": "https://stroy-garant1.ru/",
+      "ok": true,
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "body_bytes_sampled": 512
+    },
+    {
+      "name": "handler_get",
+      "method": "GET",
+      "url": "https://stroy-garant1.ru/cloud-agent/handler.php",
+      "ok": true,
+      "http_error": 405,
+      "reachable": true,
+      "content_type": "application/json; charset=utf-8",
+      "body_sample": "{\n    \"ok\": false,\n    \"outcome\": \"error\",\n    \"request_id\": \"148e92450c5a973cd4458f651c799f98\",\n    \"message\": \"Разрешён только POST-запрос.\"\n}"
+    },
+    {
+      "name": "handler_post_without_key",
+      "method": "POST",
+      "url": "https://stroy-garant1.ru/cloud-agent/handler.php",
+      "ok": true,
+      "http_error": 403,
+      "reachable": true,
+      "content_type": "application/json; charset=utf-8",
+      "body_sample": "{\n    \"ok\": false,\n    \"outcome\": \"error\",\n    \"request_id\": \"fd9a597fd150bd2babc7f8af1b5fb922\",\n    \"message\": \"Доступ запрещён: неверный или отсутствующий API-ключ.\"\n}"
+    }
+  ],
+  "dns": {
+    "ok": true,
+    "addresses": [
+      "45.130.41.155"
+    ]
+  },
+  "authenticated_site_handler_ping": {
+    "ok": false,
+    "error_type": "ModuleNotFoundError",
+    "error": "No module named 'site_handler'"
+  }
+}

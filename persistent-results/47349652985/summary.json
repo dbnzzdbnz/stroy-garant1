@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T14:03:33.660746+00:00",
+  "finished_at_utc": "2026-12-04T14:03:36.278458+00:00",
+  "total_duration_seconds": 2.616,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-read-only-network-diagnostic",
+      "name": "Read-only DNS TLS and authenticated Site Handler ping diagnostic",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 2,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 2.587,
+      "started_at_utc": "2026-12-04T14:03:33.688458+00:00",
+      "finished_at_utc": "2026-12-04T14:03:36.276945+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-handler-read-only-network-diagnostic\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-handler-read-only-network-diagnostic/workspace",
+      "stdout": "tasks/site-handler-read-only-network-diagnostic/stdout.log",
+      "stderr": "tasks/site-handler-read-only-network-diagnostic/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 2.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

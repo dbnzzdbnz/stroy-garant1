@@ -1,0 +1,22 @@
+{
+  "id": "site-handler-read-only-network-diagnostic",
+  "name": "Read-only DNS TLS and authenticated Site Handler ping diagnostic",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 2,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 2.587,
+  "started_at_utc": "2026-12-04T14:03:33.688458+00:00",
+  "finished_at_utc": "2026-12-04T14:03:36.276945+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-handler-read-only-network-diagnostic\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-handler-read-only-network-diagnostic/workspace",
+  "stdout": "tasks/site-handler-read-only-network-diagnostic/stdout.log",
+  "stderr": "tasks/site-handler-read-only-network-diagnostic/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 2."
+}

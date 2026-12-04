@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a148ad586ae6475cdc340952335c2d70c898ea09",
+  "run_id": "47349652985",
+  "manifests": [
+    {
+      "path": "inbox/site-handler-read-only-diagnostic-20261204-73.json",
+      "name": "Read-only diagnostic of site DNS TLS and Site Handler availability",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
