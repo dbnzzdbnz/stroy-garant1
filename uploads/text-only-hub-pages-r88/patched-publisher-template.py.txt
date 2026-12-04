@@ -252,11 +252,11 @@ try:
                 if not isinstance(group, dict):
                     continue
                 group_entries.append(group)
-                groups.setdefault(group.get("slug"), []).append(group)
+                groups[group.get("slug")] = group
                 for service in group.get("services", []):
                     if isinstance(service, dict):
                         service_entries.append(service)
-                        services.setdefault(service.get("slug"), []).append(service)
+                        services[service.get("slug")] = service
     path_parts = [part for part in EXPECTED_PATH.strip("/").split("/") if part]
     if len(path_parts) == 2 and path_parts[0] == "uslugi":
         PAGE_KIND = "category"
