@@ -1,0 +1,32 @@
+{
+  "id": "drenazh-fundamenta-publish",
+  "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 143.193,
+  "started_at_utc": "2026-12-04T08:48:50.152533+00:00",
+  "finished_at_utc": "2026-12-04T08:51:13.342013+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazh-fundamenta-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/drenazh-fundamenta-publish/workspace",
+  "stdout": "tasks/drenazh-fundamenta-publish/stdout.log",
+  "stderr": "tasks/drenazh-fundamenta-publish/stderr.log",
+  "artifacts": [
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-contact-sheet.png",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-deployment-report.json",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-desktop.png",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-excavation.webp",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-filter.webp",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-finished.webp",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-mobile.png",
+    "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-overview.webp",
+    "tasks/drenazh-fundamenta-publish/artifacts/site-page-router-drenazh-fundamenta-candidate.php"
+  ],
+  "error": null
+}

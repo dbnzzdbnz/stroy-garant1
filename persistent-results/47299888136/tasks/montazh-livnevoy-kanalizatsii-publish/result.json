@@ -1,0 +1,32 @@
+{
+  "id": "montazh-livnevoy-kanalizatsii-publish",
+  "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 108.047,
+  "started_at_utc": "2026-12-04T08:53:23.954131+00:00",
+  "finished_at_utc": "2026-12-04T08:55:11.997865+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-livnevoy-kanalizatsii-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/montazh-livnevoy-kanalizatsii-publish/workspace",
+  "stdout": "tasks/montazh-livnevoy-kanalizatsii-publish/stdout.log",
+  "stderr": "tasks/montazh-livnevoy-kanalizatsii-publish/stderr.log",
+  "artifacts": [
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-contact-sheet.png",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-deployment-report.json",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-desktop.png",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-inlet.webp",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-mobile.png",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-overview.webp",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-trench.webp",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-well.webp",
+    "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/site-page-router-montazh-livnevoy-kanalizatsii-candidate.php"
+  ],
+  "error": null
+}

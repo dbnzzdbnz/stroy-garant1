@@ -1,0 +1,32 @@
+{
+  "id": "koltsevoy-drenazh-vokrug-doma-publish",
+  "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 130.612,
+  "started_at_utc": "2026-12-04T08:51:13.344033+00:00",
+  "finished_at_utc": "2026-12-04T08:53:23.952110+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\koltsevoy-drenazh-vokrug-doma-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/koltsevoy-drenazh-vokrug-doma-publish/workspace",
+  "stdout": "tasks/koltsevoy-drenazh-vokrug-doma-publish/stdout.log",
+  "stderr": "tasks/koltsevoy-drenazh-vokrug-doma-publish/stderr.log",
+  "artifacts": [
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-chamber.webp",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-contact-sheet.png",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-deployment-report.json",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-desktop.png",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-filter.webp",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-mobile.png",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-overview.webp",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-trench.webp",
+    "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/site-page-router-koltsevoy-drenazh-vokrug-doma-candidate.php"
+  ],
+  "error": null
+}

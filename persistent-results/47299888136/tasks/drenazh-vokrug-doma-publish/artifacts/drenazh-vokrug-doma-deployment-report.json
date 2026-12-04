@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "f7f9489db2c28d57410c3cb829a7a71187367a19e4f863664b0d7d2992fb4a65"
+  },
+  "images": [
+    {
+      "filename": "drenazh-vokrug-doma-overview.webp",
+      "path": "assets/drenazh-vokrug-doma-overview.webp",
+      "alt": "Загородный дом и переувлажнённая зона вдоль отмостки перед монтажом дренажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 71540,
+      "sha256": "0a4e8ba1872a0daa0d189f505d412fbdf88a887b517d49057d701b958202f3c3"
+    },
+    {
+      "filename": "drenazh-vokrug-doma-trench.webp",
+      "path": "assets/drenazh-vokrug-doma-trench.webp",
+      "alt": "Подготовленная траншея вдоль стены дома для устройства дренажной линии",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93238,
+      "sha256": "050f0cdfe0f8f16c8c7fe4cbb2519723219631f9e980c62119ff11e2bc8d7bdd"
+    },
+    {
+      "filename": "drenazh-vokrug-doma-pipe.webp",
+      "path": "assets/drenazh-vokrug-doma-pipe.webp",
+      "alt": "Перфорированная дренажная труба в щебёночном фильтре возле фундамента",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 89598,
+      "sha256": "080dd6db59897fdb18f8085d07c0214147be55c625b80a570ab21dcc71bb82da"
+    },
+    {
+      "filename": "drenazh-vokrug-doma-well.webp",
+      "path": "assets/drenazh-vokrug-doma-well.webp",
+      "alt": "Смотровой колодец дренажной системы рядом с домом после благоустройства",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87528,
+      "sha256": "3d42805686edd3ff7bf9b1b8017d897a5274cb9bb837bac34a007fa0a35919ce"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_114702.7614e491.php.bak",
+  "router_before_sha256": "94245deb3b3cf23f6445c3b7040a49890cb9dc65fb57c68e30c95367a1cc86cf",
+  "router_after_sha256": "1e766fe5b8fc42043d208ef4e40e9e012d74c520ab0c117de0eee873db3f49e0",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Дренаж вокруг дома — защита фундамента от грунтовой воды | Строй Гарант",
+      "description": "Дренаж вокруг дома: обследование участка, выбор глубины и трассы, монтаж перфорированных труб, фильтрующей обсыпки, колодцев и безопасного выпуска.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "h1": [
+        "Дренаж вокруг дома"
+      ],
+      "h2": [
+        "Когда нужен дренаж вокруг дома",
+        "Обследование фундамента и участка",
+        "Выбор схемы периметрального дренажа",
+        "Глубина и безопасное выполнение земляных работ",
+        "Фильтрующий контур и дренажная труба",
+        "Гидроизоляция и защита стены",
+        "Смотровые камеры и точка отвода",
+        "Согласование с отмосткой и водостоками",
+        "Контроль монтажа и обратная засыпка",
+        "Эксплуатация и профилактический осмотр",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 873,
+      "gallery": [
+        {
+          "src": "/assets/drenazh-vokrug-doma-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Загородный дом и переувлажнённая зона вдоль отмостки перед монтажом дренажа"
+        },
+        {
+          "src": "/assets/drenazh-vokrug-doma-trench.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная траншея вдоль стены дома для устройства дренажной линии"
+        },
+        {
+          "src": "/assets/drenazh-vokrug-doma-pipe.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Перфорированная дренажная труба в щебёночном фильтре возле фундамента"
+        },
+        {
+          "src": "/assets/drenazh-vokrug-doma-well.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Смотровой колодец дренажной системы рядом с домом после благоустройства"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/drenazh-vokrug-doma-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/drenazh-vokrug-doma-trench.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/drenazh-vokrug-doma-pipe.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/drenazh-vokrug-doma-well.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Дренаж вокруг дома",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+      "label": "Устройство дренажа"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+      "label": "Дренаж фундамента"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+      "label": "Кольцевой дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "label": "Монтаж ливневой канализации"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "label": "Монтаж водостоков"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazh-vokrug-doma-publish\\artifacts\\site-page-router-drenazh-vokrug-doma-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/drenazh-vokrug-doma-overview.webp",
+      "state": "missing",
+      "sha256": "0a4e8ba1872a0daa0d189f505d412fbdf88a887b517d49057d701b958202f3c3",
+      "write_result": {
+        "written": true,
+        "bytes": 71540,
+        "sha256": "0a4e8ba1872a0daa0d189f505d412fbdf88a887b517d49057d701b958202f3c3",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/drenazh-vokrug-doma-trench.webp",
+      "state": "missing",
+      "sha256": "050f0cdfe0f8f16c8c7fe4cbb2519723219631f9e980c62119ff11e2bc8d7bdd",
+      "write_result": {
+        "written": true,
+        "bytes": 93238,
+        "sha256": "050f0cdfe0f8f16c8c7fe4cbb2519723219631f9e980c62119ff11e2bc8d7bdd",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/drenazh-vokrug-doma-pipe.webp",
+      "state": "missing",
+      "sha256": "080dd6db59897fdb18f8085d07c0214147be55c625b80a570ab21dcc71bb82da",
+      "write_result": {
+        "written": true,
+        "bytes": 89598,
+        "sha256": "080dd6db59897fdb18f8085d07c0214147be55c625b80a570ab21dcc71bb82da",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/drenazh-vokrug-doma-well.webp",
+      "state": "missing",
+      "sha256": "3d42805686edd3ff7bf9b1b8017d897a5274cb9bb837bac34a007fa0a35919ce",
+      "write_result": {
+        "written": true,
+        "bytes": 87528,
+        "sha256": "3d42805686edd3ff7bf9b1b8017d897a5274cb9bb837bac34a007fa0a35919ce",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2505292,
+    "sha256": "1e766fe5b8fc42043d208ef4e40e9e012d74c520ab0c117de0eee873db3f49e0",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/drenazh-vokrug-doma-overview.webp",
+    "assets/drenazh-vokrug-doma-trench.webp",
+    "assets/drenazh-vokrug-doma-pipe.webp",
+    "assets/drenazh-vokrug-doma-well.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

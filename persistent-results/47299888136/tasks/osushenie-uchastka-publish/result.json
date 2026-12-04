@@ -1,0 +1,32 @@
+{
+  "id": "osushenie-uchastka-publish",
+  "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 97.439,
+  "started_at_utc": "2026-12-04T08:47:12.714059+00:00",
+  "finished_at_utc": "2026-12-04T08:48:50.150506+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\osushenie-uchastka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/osushenie-uchastka-publish/workspace",
+  "stdout": "tasks/osushenie-uchastka-publish/stdout.log",
+  "stderr": "tasks/osushenie-uchastka-publish/stderr.log",
+  "artifacts": [
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-contact-sheet.png",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-deployment-report.json",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-desktop.png",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-drain.webp",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-grading.webp",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-mobile.png",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-overview.webp",
+    "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-result.webp",
+    "tasks/osushenie-uchastka-publish/artifacts/site-page-router-osushenie-uchastka-candidate.php"
+  ],
+  "error": null
+}

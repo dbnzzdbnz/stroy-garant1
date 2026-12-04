@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "7cb75fada3e13449162a8e27e11cd72b83d152c91531ef29829957696c0aa48f"
+  },
+  "images": [
+    {
+      "filename": "osushenie-uchastka-overview.webp",
+      "path": "assets/osushenie-uchastka-overview.webp",
+      "alt": "Заболоченная низкая часть частного участка до организации водоотвода",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95290,
+      "sha256": "613d4a8a7d3a355eb1597cbde0088992651a7723884ad1ab786024bb7fcf0073"
+    },
+    {
+      "filename": "osushenie-uchastka-grading.webp",
+      "path": "assets/osushenie-uchastka-grading.webp",
+      "alt": "Работы по корректировке рельефа участка для направленного отвода воды",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97360,
+      "sha256": "ab87731b90a3c7447e05a907e1597750db2c6d5ea571d5709325a9e15ae6f70b"
+    },
+    {
+      "filename": "osushenie-uchastka-drain.webp",
+      "path": "assets/osushenie-uchastka-drain.webp",
+      "alt": "Дренажная труба и фильтрующая обсыпка в траншее на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 98720,
+      "sha256": "c7d5515ef451e3c700978a134568ead9e0dff7868e390951d0455227717f9a07"
+    },
+    {
+      "filename": "osushenie-uchastka-result.webp",
+      "path": "assets/osushenie-uchastka-result.webp",
+      "alt": "Подготовленная территория с ровным рельефом и организованным водоотводом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87614,
+      "sha256": "061093dfc108a81a22edde7aaac50bd97ced1c5bdd4efc381b9b134c82837eae"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_114839.5ca1ccaf.php.bak",
+  "router_before_sha256": "1e766fe5b8fc42043d208ef4e40e9e012d74c520ab0c117de0eee873db3f49e0",
+  "router_after_sha256": "e108f997ed6b360acdc968f5c9036c61940c3838b9ff1f358cd57f6616f05eb4",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Осушение участка от воды — дренаж и водоотвод | Строй Гарант",
+      "description": "Осушение участка: поиск причин переувлажнения, обследование рельефа, устройство дренажа и водоотвода, подготовка территории к благоустройству.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+      "h1": [
+        "Осушение участка"
+      ],
+      "h2": [
+        "Признаки переувлажнения территории",
+        "Поиск источника воды",
+        "Планировка рельефа и поверхностный сток",
+        "Открытые канавы и водоотводные лотки",
+        "Глубинный дренаж для переувлажнённого грунта",
+        "Подбор места выпуска и накопления",
+        "Защита дома, дорожек и посадок",
+        "Земляные работы и устройство системы",
+        "Проверка водоотвода после монтажа",
+        "Подготовка к дальнейшему благоустройству",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 855,
+      "gallery": [
+        {
+          "src": "/assets/osushenie-uchastka-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Заболоченная низкая часть частного участка до организации водоотвода"
+        },
+        {
+          "src": "/assets/osushenie-uchastka-grading.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Работы по корректировке рельефа участка для направленного отвода воды"
+        },
+        {
+          "src": "/assets/osushenie-uchastka-drain.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дренажная труба и фильтрующая обсыпка в траншее на участке"
+        },
+        {
+          "src": "/assets/osushenie-uchastka-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная территория с ровным рельефом и организованным водоотводом"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/osushenie-uchastka-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/osushenie-uchastka-grading.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/osushenie-uchastka-drain.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/osushenie-uchastka-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Осушение участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+      "label": "Устройство дренажа"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+      "label": "Обустройство канавы"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+      "label": "Монтаж водоотводных лотков"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "label": "Монтаж ливневой канализации"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\osushenie-uchastka-publish\\artifacts\\site-page-router-osushenie-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/osushenie-uchastka-overview.webp",
+      "state": "missing",
+      "sha256": "613d4a8a7d3a355eb1597cbde0088992651a7723884ad1ab786024bb7fcf0073",
+      "write_result": {
+        "written": true,
+        "bytes": 95290,
+        "sha256": "613d4a8a7d3a355eb1597cbde0088992651a7723884ad1ab786024bb7fcf0073",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/osushenie-uchastka-grading.webp",
+      "state": "missing",
+      "sha256": "ab87731b90a3c7447e05a907e1597750db2c6d5ea571d5709325a9e15ae6f70b",
+      "write_result": {
+        "written": true,
+        "bytes": 97360,
+        "sha256": "ab87731b90a3c7447e05a907e1597750db2c6d5ea571d5709325a9e15ae6f70b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/osushenie-uchastka-drain.webp",
+      "state": "missing",
+      "sha256": "c7d5515ef451e3c700978a134568ead9e0dff7868e390951d0455227717f9a07",
+      "write_result": {
+        "written": true,
+        "bytes": 98720,
+        "sha256": "c7d5515ef451e3c700978a134568ead9e0dff7868e390951d0455227717f9a07",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/osushenie-uchastka-result.webp",
+      "state": "missing",
+      "sha256": "061093dfc108a81a22edde7aaac50bd97ced1c5bdd4efc381b9b134c82837eae",
+      "write_result": {
+        "written": true,
+        "bytes": 87614,
+        "sha256": "061093dfc108a81a22edde7aaac50bd97ced1c5bdd4efc381b9b134c82837eae",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2510629,
+    "sha256": "e108f997ed6b360acdc968f5c9036c61940c3838b9ff1f358cd57f6616f05eb4",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/osushenie-uchastka-overview.webp",
+    "assets/osushenie-uchastka-grading.webp",
+    "assets/osushenie-uchastka-drain.webp",
+    "assets/osushenie-uchastka-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "drenazh-vokrug-doma-publish",
+  "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 93.718,
+  "started_at_utc": "2026-12-04T08:45:38.995337+00:00",
+  "finished_at_utc": "2026-12-04T08:47:12.712044+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazh-vokrug-doma-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/drenazh-vokrug-doma-publish/workspace",
+  "stdout": "tasks/drenazh-vokrug-doma-publish/stdout.log",
+  "stderr": "tasks/drenazh-vokrug-doma-publish/stderr.log",
+  "artifacts": [
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-contact-sheet.png",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-deployment-report.json",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-desktop.png",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-mobile.png",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-overview.webp",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-pipe.webp",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-trench.webp",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-well.webp",
+    "tasks/drenazh-vokrug-doma-publish/artifacts/site-page-router-drenazh-vokrug-doma-candidate.php"
+  ],
+  "error": null
+}

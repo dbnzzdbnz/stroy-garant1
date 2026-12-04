@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "JPEG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "8873748014ae194f01a86befe9b2697aa887653a3a8970fdd41ffad4fe0991f4"
+  },
+  "images": [
+    {
+      "filename": "ustroystvo-drenazha-overview.webp",
+      "path": "assets/ustroystvo-drenazha-overview.webp",
+      "alt": "Переувлажнённый участок с участками скопления воды перед устройством дренажа",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 89076,
+      "sha256": "03ebb12af083da3794ecf45019f0fdf7b1e01d2db2f7512fc0cff93615d1bc43"
+    },
+    {
+      "filename": "ustroystvo-drenazha-trench.webp",
+      "path": "assets/ustroystvo-drenazha-trench.webp",
+      "alt": "Подготовленная траншея под дренажную трубу с фильтрующим основанием",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 108320,
+      "sha256": "7eb8d95ffe9fa2efdc44411359263cd67f86d8b2bd0ff0ddc9d62b38b7cac2f7"
+    },
+    {
+      "filename": "ustroystvo-drenazha-pipe.webp",
+      "path": "assets/ustroystvo-drenazha-pipe.webp",
+      "alt": "Перфорированная дренажная труба в щебёночной обсыпке и геотекстиле",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86868,
+      "sha256": "705486ba42abdf5cacc0b2211d1e0f773efdd94de75f7ff0aa05d71ac275dd15"
+    },
+    {
+      "filename": "ustroystvo-drenazha-well.webp",
+      "path": "assets/ustroystvo-drenazha-well.webp",
+      "alt": "Смотровой дренажный колодец на благоустроенном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107792,
+      "sha256": "82232ccd43c8245637faba081c2e0143cc53d86ab6d0362e2c04928f6628953a"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_114520.d8c98abd.php.bak",
+  "router_before_sha256": "21287e2a73cb71c89bc15b33b61c001679b1b56efe08c6694996b869463207f8",
+  "router_after_sha256": "94245deb3b3cf23f6445c3b7040a49890cb9dc65fb57c68e30c95367a1cc86cf",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Устройство дренажа участка — проектирование и монтаж | Строй Гарант",
+      "description": "Устройство дренажа участка: обследование рельефа и водонасыщения, подбор схемы, монтаж дрен, фильтрующих слоёв, колодцев и организованного отвода воды.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+      "h1": [
+        "Устройство дренажа"
+      ],
+      "h2": [
+        "Когда участку необходим дренаж",
+        "Обследование рельефа и грунтов",
+        "Выбор схемы и расположения дрен",
+        "Перфорированные трубы и фильтрующие материалы",
+        "Уклоны, глубина и отметки системы",
+        "Смотровые и сборные колодцы",
+        "Подготовка траншей и монтаж дрен",
+        "Куда отводить собранную воду",
+        "Проверка работы и обслуживание",
+        "Связь дренажа с благоустройством",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 840,
+      "gallery": [
+        {
+          "src": "/assets/ustroystvo-drenazha-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Переувлажнённый участок с участками скопления воды перед устройством дренажа"
+        },
+        {
+          "src": "/assets/ustroystvo-drenazha-trench.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная траншея под дренажную трубу с фильтрующим основанием"
+        },
+        {
+          "src": "/assets/ustroystvo-drenazha-pipe.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Перфорированная дренажная труба в щебёночной обсыпке и геотекстиле"
+        },
+        {
+          "src": "/assets/ustroystvo-drenazha-well.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Смотровой дренажный колодец на благоустроенном участке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-drenazha-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-drenazha-trench.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-drenazha-pipe.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ustroystvo-drenazha-well.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Устройство дренажа",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+      "label": "Осушение участка"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+      "label": "Дренаж фундамента"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+      "label": "Кольцевой дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+      "label": "Копка траншеи"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-drenazha-publish\\artifacts\\site-page-router-ustroystvo-drenazha-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/ustroystvo-drenazha-overview.webp",
+      "state": "missing",
+      "sha256": "03ebb12af083da3794ecf45019f0fdf7b1e01d2db2f7512fc0cff93615d1bc43",
+      "write_result": {
+        "written": true,
+        "bytes": 89076,
+        "sha256": "03ebb12af083da3794ecf45019f0fdf7b1e01d2db2f7512fc0cff93615d1bc43",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-drenazha-trench.webp",
+      "state": "missing",
+      "sha256": "7eb8d95ffe9fa2efdc44411359263cd67f86d8b2bd0ff0ddc9d62b38b7cac2f7",
+      "write_result": {
+        "written": true,
+        "bytes": 108320,
+        "sha256": "7eb8d95ffe9fa2efdc44411359263cd67f86d8b2bd0ff0ddc9d62b38b7cac2f7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-drenazha-pipe.webp",
+      "state": "missing",
+      "sha256": "705486ba42abdf5cacc0b2211d1e0f773efdd94de75f7ff0aa05d71ac275dd15",
+      "write_result": {
+        "written": true,
+        "bytes": 86868,
+        "sha256": "705486ba42abdf5cacc0b2211d1e0f773efdd94de75f7ff0aa05d71ac275dd15",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ustroystvo-drenazha-well.webp",
+      "state": "missing",
+      "sha256": "82232ccd43c8245637faba081c2e0143cc53d86ab6d0362e2c04928f6628953a",
+      "write_result": {
+        "written": true,
+        "bytes": 107792,
+        "sha256": "82232ccd43c8245637faba081c2e0143cc53d86ab6d0362e2c04928f6628953a",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2499805,
+    "sha256": "94245deb3b3cf23f6445c3b7040a49890cb9dc65fb57c68e30c95367a1cc86cf",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/ustroystvo-drenazha-overview.webp",
+    "assets/ustroystvo-drenazha-trench.webp",
+    "assets/ustroystvo-drenazha-pipe.webp",
+    "assets/ustroystvo-drenazha-well.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

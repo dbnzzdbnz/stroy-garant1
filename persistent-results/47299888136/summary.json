@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T08:43:05.259559+00:00",
+  "finished_at_utc": "2026-12-04T08:55:11.999879+00:00",
+  "total_duration_seconds": 726.771,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "ustroystvo-drenazha-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 153.729,
+      "started_at_utc": "2026-12-04T08:43:05.269984+00:00",
+      "finished_at_utc": "2026-12-04T08:45:38.993317+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-drenazha-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ustroystvo-drenazha-publish/workspace",
+      "stdout": "tasks/ustroystvo-drenazha-publish/stdout.log",
+      "stderr": "tasks/ustroystvo-drenazha-publish/stderr.log",
+      "artifacts": [
+        "tasks/ustroystvo-drenazha-publish/artifacts/site-page-router-ustroystvo-drenazha-candidate.php",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-contact-sheet.png",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-deployment-report.json",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-desktop.png",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-mobile.png",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-overview.webp",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-pipe.webp",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-trench.webp",
+        "tasks/ustroystvo-drenazha-publish/artifacts/ustroystvo-drenazha-well.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "drenazh-vokrug-doma-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 93.718,
+      "started_at_utc": "2026-12-04T08:45:38.995337+00:00",
+      "finished_at_utc": "2026-12-04T08:47:12.712044+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazh-vokrug-doma-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/drenazh-vokrug-doma-publish/workspace",
+      "stdout": "tasks/drenazh-vokrug-doma-publish/stdout.log",
+      "stderr": "tasks/drenazh-vokrug-doma-publish/stderr.log",
+      "artifacts": [
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-contact-sheet.png",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-deployment-report.json",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-desktop.png",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-mobile.png",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-overview.webp",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-pipe.webp",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-trench.webp",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/drenazh-vokrug-doma-well.webp",
+        "tasks/drenazh-vokrug-doma-publish/artifacts/site-page-router-drenazh-vokrug-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "osushenie-uchastka-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 97.439,
+      "started_at_utc": "2026-12-04T08:47:12.714059+00:00",
+      "finished_at_utc": "2026-12-04T08:48:50.150506+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\osushenie-uchastka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/osushenie-uchastka-publish/workspace",
+      "stdout": "tasks/osushenie-uchastka-publish/stdout.log",
+      "stderr": "tasks/osushenie-uchastka-publish/stderr.log",
+      "artifacts": [
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-contact-sheet.png",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-deployment-report.json",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-desktop.png",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-drain.webp",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-grading.webp",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-mobile.png",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-overview.webp",
+        "tasks/osushenie-uchastka-publish/artifacts/osushenie-uchastka-result.webp",
+        "tasks/osushenie-uchastka-publish/artifacts/site-page-router-osushenie-uchastka-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "drenazh-fundamenta-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 143.193,
+      "started_at_utc": "2026-12-04T08:48:50.152533+00:00",
+      "finished_at_utc": "2026-12-04T08:51:13.342013+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drenazh-fundamenta-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/drenazh-fundamenta-publish/workspace",
+      "stdout": "tasks/drenazh-fundamenta-publish/stdout.log",
+      "stderr": "tasks/drenazh-fundamenta-publish/stderr.log",
+      "artifacts": [
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-contact-sheet.png",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-deployment-report.json",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-desktop.png",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-excavation.webp",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-filter.webp",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-finished.webp",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-mobile.png",
+        "tasks/drenazh-fundamenta-publish/artifacts/drenazh-fundamenta-overview.webp",
+        "tasks/drenazh-fundamenta-publish/artifacts/site-page-router-drenazh-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "koltsevoy-drenazh-vokrug-doma-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 130.612,
+      "started_at_utc": "2026-12-04T08:51:13.344033+00:00",
+      "finished_at_utc": "2026-12-04T08:53:23.952110+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\koltsevoy-drenazh-vokrug-doma-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/koltsevoy-drenazh-vokrug-doma-publish/workspace",
+      "stdout": "tasks/koltsevoy-drenazh-vokrug-doma-publish/stdout.log",
+      "stderr": "tasks/koltsevoy-drenazh-vokrug-doma-publish/stderr.log",
+      "artifacts": [
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-chamber.webp",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-contact-sheet.png",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-deployment-report.json",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-desktop.png",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-filter.webp",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-mobile.png",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-overview.webp",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/koltsevoy-drenazh-vokrug-doma-trench.webp",
+        "tasks/koltsevoy-drenazh-vokrug-doma-publish/artifacts/site-page-router-koltsevoy-drenazh-vokrug-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-livnevoy-kanalizatsii-publish",
+      "name": "Publish unique drainage and stormwater service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 108.047,
+      "started_at_utc": "2026-12-04T08:53:23.954131+00:00",
+      "finished_at_utc": "2026-12-04T08:55:11.997865+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-livnevoy-kanalizatsii-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-livnevoy-kanalizatsii-publish/workspace",
+      "stdout": "tasks/montazh-livnevoy-kanalizatsii-publish/stdout.log",
+      "stderr": "tasks/montazh-livnevoy-kanalizatsii-publish/stderr.log",
+      "artifacts": [
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-contact-sheet.png",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-deployment-report.json",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-desktop.png",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-inlet.webp",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-mobile.png",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-overview.webp",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-trench.webp",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/montazh-livnevoy-kanalizatsii-well.webp",
+        "tasks/montazh-livnevoy-kanalizatsii-publish/artifacts/site-page-router-montazh-livnevoy-kanalizatsii-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
