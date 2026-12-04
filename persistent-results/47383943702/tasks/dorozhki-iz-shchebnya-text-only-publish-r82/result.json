@@ -1,0 +1,27 @@
+{
+  "id": "dorozhki-iz-shchebnya-text-only-publish-r82",
+  "name": "Publish dorozhki-iz-shchebnya using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 43.681,
+  "started_at_utc": "2026-12-04T17:14:15.344712+00:00",
+  "finished_at_utc": "2026-12-04T17:14:59.026691+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-shchebnya-text-only-publish-r82\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/workspace",
+  "stdout": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stdout.log",
+  "stderr": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stderr.log",
+  "artifacts": [
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+  ],
+  "error": null
+}

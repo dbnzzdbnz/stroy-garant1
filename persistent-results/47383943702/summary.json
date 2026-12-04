@@ -1,0 +1,161 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T17:10:14.969072+00:00",
+  "finished_at_utc": "2026-12-04T17:14:59.028708+00:00",
+  "total_duration_seconds": 284.053,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 5,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82",
+      "name": "Publish ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 91.338,
+      "started_at_utc": "2026-12-04T17:10:15.101851+00:00",
+      "finished_at_utc": "2026-12-04T17:11:46.443837+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/workspace",
+      "stdout": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stdout.log",
+      "stderr": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stderr.log",
+      "artifacts": [
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-desktop-qa.png",
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-mobile-qa.png",
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/site-page-router-ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82",
+      "name": "Publish ekoparkovka-iz-gazonnoy-reshyotki using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 62.254,
+      "started_at_utc": "2026-12-04T17:11:46.446118+00:00",
+      "finished_at_utc": "2026-12-04T17:12:48.701522+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/workspace",
+      "stdout": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/stdout.log",
+      "stderr": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/stderr.log",
+      "artifacts": [
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-mobile-qa.png",
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ustroystvo-zaezda-na-uchastok-text-only-publish-r82",
+      "name": "Publish ustroystvo-zaezda-na-uchastok using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.963,
+      "started_at_utc": "2026-12-04T17:12:48.703535+00:00",
+      "finished_at_utc": "2026-12-04T17:13:32.668496+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-zaezda-na-uchastok-text-only-publish-r82\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/workspace",
+      "stdout": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stdout.log",
+      "stderr": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stderr.log",
+      "artifacts": [
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-dorozhek-na-dache-text-only-publish-r82",
+      "name": "Publish ukladka-dorozhek-na-dache using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 42.669,
+      "started_at_utc": "2026-12-04T17:13:32.672283+00:00",
+      "finished_at_utc": "2026-12-04T17:14:15.342689+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-na-dache-text-only-publish-r82\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/workspace",
+      "stdout": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stdout.log",
+      "stderr": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-shchebnya-text-only-publish-r82",
+      "name": "Publish dorozhki-iz-shchebnya using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.681,
+      "started_at_utc": "2026-12-04T17:14:15.344712+00:00",
+      "finished_at_utc": "2026-12-04T17:14:59.026691+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-shchebnya-text-only-publish-r82\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/workspace",
+      "stdout": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stdout.log",
+      "stderr": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stderr.log",
+      "artifacts": [
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

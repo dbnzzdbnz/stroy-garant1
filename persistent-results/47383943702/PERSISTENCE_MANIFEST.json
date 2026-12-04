@@ -1,0 +1,260 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47383943702",
+  "run_attempt": 1,
+  "source_commit": "6427c658a00891c7c4f7d6dd68fe288b018be04e",
+  "results_branch": "sandbox-results/run-47383943702-attempt-1",
+  "published_at_utc": "2026-12-04T17:15:00.462732+00:00",
+  "persisted_file_count": 48,
+  "persisted_bytes": 32987949,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 572,
+      "sha256": "006cf9c59f74939d0e3d76b99101b1e7658b982ab8430227fedf4cffb16f0738"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8950,
+      "sha256": "3d908c1a5bb5a5a8afe84ca6c160b1019fa1c916c8799966ae29376a8fcce697"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 5251,
+      "sha256": "214ba51ade108dd91b13646ad0c2c4c61faf28e2724646d13613299488f76db9"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+      "size_bytes": 6177,
+      "sha256": "f2a8fecb950a40358dbfd3df3a10e48c9d9ab8dc9cebdd26ba9f5d90275169da"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+      "size_bytes": 2312978,
+      "sha256": "8a3e010abdac4aea0ef5dd2c5d8f3084a9a11aaafb409a81acb82bb178159110"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+      "size_bytes": 1217847,
+      "sha256": "b31c7dcf74a1d0329ff52126ec6b86ade06157159d2dab78c7db67fc23879cb7"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php",
+      "size_bytes": 2901062,
+      "sha256": "08d477605bd064ee471562501fab2cd4ee7d79d90ffd97b5e076f2b34ece7739"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/result.json",
+      "size_bytes": 1419,
+      "sha256": "eba3a9087cddf27b45d01cde138611b5b76d3b35f0904c1ebe15b0931442269e"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/stdout.log",
+      "size_bytes": 486,
+      "sha256": "b9e7c34398a1313b6b520462f6bc2de33a6dc5c7bfcaefa293a7abfa6441a3ec"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r82/workspace/page.json",
+      "size_bytes": 13488,
+      "sha256": "d11eb0d5fb7f9f61ef43a2740b0eac499cba7ec5768a6d9574a9747e5d55af36"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+      "size_bytes": 6166,
+      "sha256": "5711c97742c7d7bd60263bacf43ee6365e0acd0041037de53de28ac734894dad"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+      "size_bytes": 2388061,
+      "sha256": "064b6347b8844b41092a1024a8713ef177fb1c12b34cd55cfde9c3d00386f2d6"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-mobile-qa.png",
+      "size_bytes": 1225081,
+      "sha256": "88ee435ae34a9bee5cce90d47506020dc1632b6fa5884fca1ab0c6e0000e85fe"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php",
+      "size_bytes": 2867088,
+      "sha256": "7917de2589cc5e68f103697589c119b0c62666144ae240174a5fe74067b7122d"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/result.json",
+      "size_bytes": 1587,
+      "sha256": "04ead2b6ea98f6a1cfca58e135e17d9df59a6fe5d1ba7c926a959846797cb4ab"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/stdout.log",
+      "size_bytes": 495,
+      "sha256": "24875d113321c0ff28cf150d9c8771abadde9f0af9618c68f17dc2349ff1ca08"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r82/workspace/page.json",
+      "size_bytes": 14035,
+      "sha256": "133f15f9208c334049e6bb2549a3b4026fb1c70aa25092877b285c597d25010e"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 6517,
+      "sha256": "da605eace8d465b44c47d8fc8fb82571ee317521107c1b74127ff181d78400eb"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-desktop-qa.png",
+      "size_bytes": 2593913,
+      "sha256": "0595da2489acb039b3485629f4a71b720e9ae1c723bf971969e7beec0fb7eac8"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-mobile-qa.png",
+      "size_bytes": 1254863,
+      "sha256": "679f3f11998588f0a4739d8509117383171cf91b59b4275cc8aaad78583b24d0"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/site-page-router-ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 2855810,
+      "sha256": "645daebfb1757918c65bc8949225c805e2561852c70c818368afa8883341844c"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/result.json",
+      "size_bytes": 1769,
+      "sha256": "c2461678fb9326f7a724c335d443ee8c19553790e14982bea1019a76a4547984"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stdout.log",
+      "size_bytes": 508,
+      "sha256": "66f945c7da44455de4df724004766b7b81dae0a65cac82c50158bb010405a722"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/workspace/page.json",
+      "size_bytes": 14210,
+      "sha256": "d9ede1846b3ba993b4a9522c89ed5ce3298c423eb77777005076e992f80c2ff0"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+      "size_bytes": 2889477,
+      "sha256": "0c8b24750a87126d3426cd010fd73d3ba5c8c4722497c1b6c4e407fe9474f5ec"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+      "size_bytes": 6205,
+      "sha256": "39ce3c91812388357b65983e375e32d0ed75d084d8fe4cf8440700cdaddee0cc"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+      "size_bytes": 2380980,
+      "sha256": "8c1440bf789d215c4efb722d75cca87e444eed73a88f05c259b979c23f04c77a"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png",
+      "size_bytes": 1216380,
+      "sha256": "fea90995b9d2cf3dcfdd737f9103f1f1ee8c3349611d40767dcad92496962e15"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/result.json",
+      "size_bytes": 1475,
+      "sha256": "60c701dbe21caaaccf66911da969b5980c01739fd0fbb6ec196afc5339571ce1"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stdout.log",
+      "size_bytes": 490,
+      "sha256": "34c12c8f642116933510ab71f24c090e8dc4f607ab9316b9f45f111d3c75b427"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/workspace/page.json",
+      "size_bytes": 13586,
+      "sha256": "6f670b6ad419d18aa15d7f7d4ce2ebcbcff0e1a80432d52dc1b6be6321f89178"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+      "size_bytes": 2878055,
+      "sha256": "0aaa9fb6d948c817d0790e60e6dc8e46c929fdb2f8fcd0d0db442fc1af557a81"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+      "size_bytes": 6210,
+      "sha256": "bcd219bce5f72d4c733110dd6faa00ac84ae1d518b10dd08e7bb4445d2842368"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+      "size_bytes": 2458653,
+      "sha256": "173aa9e5eb61cc2211ecb8d6d02015dfe6e0aca204c6ffb2045d76db9f56b04f"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png",
+      "size_bytes": 1247859,
+      "sha256": "e7e4bd70da915bdc645c75ace2694010d18a7d2e995c24894b9b211e1f67dc51"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/result.json",
+      "size_bytes": 1531,
+      "sha256": "d98ef99dec186453116e4cb43d0e9701221594ca0f542a24adf2f4de60e7c44f"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stdout.log",
+      "size_bytes": 491,
+      "sha256": "409b0422dbe4a6e45bea3b957abc3616eafa79bb46eb883322b7508f20677142"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/workspace/page.json",
+      "size_bytes": 14109,
+      "sha256": "41aabde39ba2e13b017b55bf0beeb4547c8b8e5e74e69789855ad48ad8436c8f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47383943702"
+}

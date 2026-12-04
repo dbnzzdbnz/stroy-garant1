@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-dorozhek-na-dache-text-only-publish-r82",
+  "name": "Publish ukladka-dorozhek-na-dache using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 42.669,
+  "started_at_utc": "2026-12-04T17:13:32.672283+00:00",
+  "finished_at_utc": "2026-12-04T17:14:15.342689+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-na-dache-text-only-publish-r82\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/workspace",
+  "stdout": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stdout.log",
+  "stderr": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+    "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+    "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+    "tasks/ukladka-dorozhek-na-dache-text-only-publish-r82/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png"
+  ],
+  "error": null
+}

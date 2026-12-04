@@ -1,0 +1,27 @@
+{
+  "id": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82",
+  "name": "Publish ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 91.338,
+  "started_at_utc": "2026-12-04T17:10:15.101851+00:00",
+  "finished_at_utc": "2026-12-04T17:11:46.443837+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/workspace",
+  "stdout": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stdout.log",
+  "stderr": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/stderr.log",
+  "artifacts": [
+    "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+    "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-desktop-qa.png",
+    "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-mobile-qa.png",
+    "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r82/artifacts/site-page-router-ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-candidate.php"
+  ],
+  "error": null
+}

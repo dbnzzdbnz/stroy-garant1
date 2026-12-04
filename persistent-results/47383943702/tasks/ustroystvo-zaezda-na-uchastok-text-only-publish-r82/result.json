@@ -1,0 +1,27 @@
+{
+  "id": "ustroystvo-zaezda-na-uchastok-text-only-publish-r82",
+  "name": "Publish ustroystvo-zaezda-na-uchastok using corrected non-nested responsive text-and-SVG wrapper; perform desktop/mobile browser QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 43.963,
+  "started_at_utc": "2026-12-04T17:12:48.703535+00:00",
+  "finished_at_utc": "2026-12-04T17:13:32.668496+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-zaezda-na-uchastok-text-only-publish-r82\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/workspace",
+  "stdout": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stdout.log",
+  "stderr": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/stderr.log",
+  "artifacts": [
+    "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+    "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+    "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+    "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r82/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png"
+  ],
+  "error": null
+}
