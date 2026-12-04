@@ -1,0 +1,25 @@
+{
+  "id": "vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89",
+  "name": "Publish text-only hub page vspashka-zemli-na-dachnom-uchastke and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 15.828,
+  "started_at_utc": "2026-12-04T20:33:24.631531+00:00",
+  "finished_at_utc": "2026-12-04T20:33:40.461009+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89/workspace",
+  "stdout": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89/stdout.log",
+  "stderr": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89/artifacts/site-page-router-vspashka-zemli-na-dachnom-uchastke-candidate.php",
+    "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r89/artifacts/vspashka-zemli-na-dachnom-uchastke-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

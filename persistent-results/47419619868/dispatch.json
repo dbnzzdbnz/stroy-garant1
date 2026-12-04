@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "87c72f9e65a873975b83b71e88d19ec56f64a518",
+  "run_id": "47419619868",
+  "manifests": [
+    {
+      "path": "inbox/text-only-group-pages-publish-r89.json",
+      "name": "Publish four prepared text-only group pages sequentially with browser QA",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 53775,
+  "worker_exit_code": 1,
+  "finished": true
+}

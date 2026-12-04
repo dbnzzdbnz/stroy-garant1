@@ -1,0 +1,25 @@
+{
+  "id": "obustroystvo-gazona-text-only-hub-publish-r89",
+  "name": "Publish text-only hub page obustroystvo-gazona and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 9.198,
+  "started_at_utc": "2026-12-04T20:33:40.463530+00:00",
+  "finished_at_utc": "2026-12-04T20:33:49.662256+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obustroystvo-gazona-text-only-hub-publish-r89\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obustroystvo-gazona-text-only-hub-publish-r89/workspace",
+  "stdout": "tasks/obustroystvo-gazona-text-only-hub-publish-r89/stdout.log",
+  "stderr": "tasks/obustroystvo-gazona-text-only-hub-publish-r89/stderr.log",
+  "artifacts": [
+    "tasks/obustroystvo-gazona-text-only-hub-publish-r89/artifacts/obustroystvo-gazona-deployment-report.json",
+    "tasks/obustroystvo-gazona-text-only-hub-publish-r89/artifacts/site-page-router-obustroystvo-gazona-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}
