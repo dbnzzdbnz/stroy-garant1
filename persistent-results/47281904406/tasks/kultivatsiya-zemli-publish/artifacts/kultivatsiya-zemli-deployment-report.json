@@ -1,0 +1,307 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "20b0840207a8d5f9bae2f55ed1041a89f6f8b2444ca1db7dec620b08a7db7918"
+  },
+  "images": [
+    {
+      "filename": "kultivatsiya-zemli-overview.webp",
+      "path": "assets/kultivatsiya-zemli-overview.webp",
+      "alt": "Почвенный участок перед механизированной культивацией",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 121364,
+      "sha256": "42fec2003db31cd51d8fe40ee07b28f6cdea7f36ad6e4a69aeef73c83ed980fb"
+    },
+    {
+      "filename": "kultivatsiya-zemli-equipment.webp",
+      "path": "assets/kultivatsiya-zemli-equipment.webp",
+      "alt": "Культиватор обрабатывает верхний слой почвы на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 109986,
+      "sha256": "09692c28138b8f729d4f25b3ea18952a7607d1bf0ccdc00b6275dae6dd5f87bf"
+    },
+    {
+      "filename": "kultivatsiya-zemli-process.webp",
+      "path": "assets/kultivatsiya-zemli-process.webp",
+      "alt": "Рыхление и разбивка комьев на подготовленной почве",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 83194,
+      "sha256": "8174dd07657a7e9e84446b10d2dd22752d5585d0596456862619daa4a57f2d0c"
+    },
+    {
+      "filename": "kultivatsiya-zemli-result.webp",
+      "path": "assets/kultivatsiya-zemli-result.webp",
+      "alt": "Ровная рыхлая поверхность после культивации земли",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 116540,
+      "sha256": "17a7fce93c0acebc3c64969e504a3d8b5b77f15def2147cf2255261be40a99bd"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_093404.7df6a1cc.php.bak",
+  "router_before_sha256": "fe6b1b811636d5eb8aa6952113094a2d422e90c8341fe64f9a1a67526734347a",
+  "router_after_sha256": "02de0ae8210f63fb94e2fb1c81461172062b2783136901e5bf9ccedaafa8f499",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Культивация земли — рыхление почвы на участке | Строй Гарант",
+      "description": "Культивация земли на участке: рыхление верхнего слоя, разбивка комьев, подготовка грядок и газонных зон с учётом структуры и влажности грунта.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+      "h1": [
+        "Культивация земли"
+      ],
+      "h2": [
+        "Для чего проводят культивацию",
+        "Чем культивация отличается от вспашки",
+        "Оценка структуры и влажности почвы",
+        "Подготовка площадки и удаление препятствий",
+        "Выбор оборудования и глубины обработки",
+        "Культивация огородных грядок",
+        "Подготовка грунта под газон и посадки",
+        "Как проходит работа на участке",
+        "Ограничения и типичные причины переноса",
+        "Контроль результата и дальнейшие этапы",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 884,
+      "gallery": [
+        {
+          "src": "/assets/kultivatsiya-zemli-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Почвенный участок перед механизированной культивацией"
+        },
+        {
+          "src": "/assets/kultivatsiya-zemli-equipment.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Культиватор обрабатывает верхний слой почвы на участке"
+        },
+        {
+          "src": "/assets/kultivatsiya-zemli-process.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Рыхление и разбивка комьев на подготовленной почве"
+        },
+        {
+          "src": "/assets/kultivatsiya-zemli-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ровная рыхлая поверхность после культивации земли"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+        "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/kultivatsiya-zemli-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kultivatsiya-zemli-equipment.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kultivatsiya-zemli-process.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kultivatsiya-zemli-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Культивация земли",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+      "label": "Вспашка земли на дачном участке"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+      "label": "Вспашка земли трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "label": "Вспашка земли мини-трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+      "label": "Вспашка участка под газон"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+      "label": "Вспашка под огород"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+      "label": "Вспашка с выравниванием земли"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kultivatsiya-zemli-publish\\artifacts\\site-page-router-kultivatsiya-zemli-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/kultivatsiya-zemli-overview.webp",
+      "state": "missing",
+      "sha256": "42fec2003db31cd51d8fe40ee07b28f6cdea7f36ad6e4a69aeef73c83ed980fb",
+      "write_result": {
+        "written": true,
+        "bytes": 121364,
+        "sha256": "42fec2003db31cd51d8fe40ee07b28f6cdea7f36ad6e4a69aeef73c83ed980fb",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kultivatsiya-zemli-equipment.webp",
+      "state": "missing",
+      "sha256": "09692c28138b8f729d4f25b3ea18952a7607d1bf0ccdc00b6275dae6dd5f87bf",
+      "write_result": {
+        "written": true,
+        "bytes": 109986,
+        "sha256": "09692c28138b8f729d4f25b3ea18952a7607d1bf0ccdc00b6275dae6dd5f87bf",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kultivatsiya-zemli-process.webp",
+      "state": "missing",
+      "sha256": "8174dd07657a7e9e84446b10d2dd22752d5585d0596456862619daa4a57f2d0c",
+      "write_result": {
+        "written": true,
+        "bytes": 83194,
+        "sha256": "8174dd07657a7e9e84446b10d2dd22752d5585d0596456862619daa4a57f2d0c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kultivatsiya-zemli-result.webp",
+      "state": "missing",
+      "sha256": "17a7fce93c0acebc3c64969e504a3d8b5b77f15def2147cf2255261be40a99bd",
+      "write_result": {
+        "written": true,
+        "bytes": 116540,
+        "sha256": "17a7fce93c0acebc3c64969e504a3d8b5b77f15def2147cf2255261be40a99bd",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2431070,
+    "sha256": "02de0ae8210f63fb94e2fb1c81461172062b2783136901e5bf9ccedaafa8f499",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/kultivatsiya-zemli-overview.webp",
+    "assets/kultivatsiya-zemli-equipment.webp",
+    "assets/kultivatsiya-zemli-process.webp",
+    "assets/kultivatsiya-zemli-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T06:31:29.175017+00:00",
+  "finished_at_utc": "2026-12-04T06:40:39.934193+00:00",
+  "total_duration_seconds": 550.76,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "vspashka-s-vyravnivaniem-zemli-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 88.503,
+      "started_at_utc": "2026-12-04T06:31:29.186155+00:00",
+      "finished_at_utc": "2026-12-04T06:32:57.691284+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-s-vyravnivaniem-zemli-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vspashka-s-vyravnivaniem-zemli-publish/workspace",
+      "stdout": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stdout.log",
+      "stderr": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stderr.log",
+      "artifacts": [
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/site-page-router-vspashka-s-vyravnivaniem-zemli-candidate.php",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-contact-sheet.png",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-deployment-report.json",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-desktop.png",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-equipment.webp",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-leveling.webp",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-mobile.png",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-overview.webp",
+        "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "kultivatsiya-zemli-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 77.963,
+      "started_at_utc": "2026-12-04T06:32:57.693870+00:00",
+      "finished_at_utc": "2026-12-04T06:34:15.658899+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kultivatsiya-zemli-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/kultivatsiya-zemli-publish/workspace",
+      "stdout": "tasks/kultivatsiya-zemli-publish/stdout.log",
+      "stderr": "tasks/kultivatsiya-zemli-publish/stderr.log",
+      "artifacts": [
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-contact-sheet.png",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-deployment-report.json",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-desktop.png",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-equipment.webp",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-mobile.png",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-overview.webp",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-process.webp",
+        "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-result.webp",
+        "tasks/kultivatsiya-zemli-publish/artifacts/site-page-router-kultivatsiya-zemli-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vspashka-zemli-motoblokom-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 83.815,
+      "started_at_utc": "2026-12-04T06:34:15.660921+00:00",
+      "finished_at_utc": "2026-12-04T06:35:39.477556+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-motoblokom-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vspashka-zemli-motoblokom-publish/workspace",
+      "stdout": "tasks/vspashka-zemli-motoblokom-publish/stdout.log",
+      "stderr": "tasks/vspashka-zemli-motoblokom-publish/stderr.log",
+      "artifacts": [
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-contact-sheet.png",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-desktop.png",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-equipment.webp",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-mobile.png",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-overview.webp",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-process.webp",
+        "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "posadka-derevev-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 88.155,
+      "started_at_utc": "2026-12-04T06:35:39.479575+00:00",
+      "finished_at_utc": "2026-12-04T06:37:07.636113+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-derevev-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-derevev-publish/workspace",
+      "stdout": "tasks/posadka-derevev-publish/stdout.log",
+      "stderr": "tasks/posadka-derevev-publish/stderr.log",
+      "artifacts": [
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-contact-sheet.png",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-deployment-report.json",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-desktop.png",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-mobile.png",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-overview.webp",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-planting.webp",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-preparation.webp",
+        "tasks/posadka-derevev-publish/artifacts/posadka-derevev-result.webp",
+        "tasks/posadka-derevev-publish/artifacts/site-page-router-posadka-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "posadka-krupnomerov-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 116.714,
+      "started_at_utc": "2026-12-04T06:37:07.640160+00:00",
+      "finished_at_utc": "2026-12-04T06:39:04.356777+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-krupnomerov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-krupnomerov-publish/workspace",
+      "stdout": "tasks/posadka-krupnomerov-publish/stdout.log",
+      "stderr": "tasks/posadka-krupnomerov-publish/stderr.log",
+      "artifacts": [
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-contact-sheet.png",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-deployment-report.json",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-desktop.png",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-installation.webp",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-mobile.png",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-overview.webp",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-result.webp",
+        "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-rootball.webp",
+        "tasks/posadka-krupnomerov-publish/artifacts/site-page-router-posadka-krupnomerov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "posadka-khvoynykh-rasteniy-publish",
+      "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 95.572,
+      "started_at_utc": "2026-12-04T06:39:04.359623+00:00",
+      "finished_at_utc": "2026-12-04T06:40:39.932167+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-khvoynykh-rasteniy-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-khvoynykh-rasteniy-publish/workspace",
+      "stdout": "tasks/posadka-khvoynykh-rasteniy-publish/stdout.log",
+      "stderr": "tasks/posadka-khvoynykh-rasteniy-publish/stderr.log",
+      "artifacts": [
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-contact-sheet.png",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-deployment-report.json",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-desktop.png",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-mobile.png",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-overview.webp",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-planting.webp",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-preparation.webp",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-result.webp",
+        "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/site-page-router-posadka-khvoynykh-rasteniy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

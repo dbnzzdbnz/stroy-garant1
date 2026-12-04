@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47281904406",
+  "run_attempt": 1,
+  "source_commit": "760d70902bde8657adf48320d281fff5551c8bf3",
+  "results_branch": "sandbox-results/run-47281904406-attempt-1",
+  "published_at_utc": "2026-12-04T06:40:44.123912+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 68361758,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 528,
+      "sha256": "77281e3e0ebc8a39730b500181d62ba364a6c007ec85650ba48a6e3ab9b36e99"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 11818,
+      "sha256": "b8cc8d3bcbff920ee2667f0ce67c93f23de76cfd94c256e1a0edde9be68b9153"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7175,
+      "sha256": "7cc440e4b450723ab05c3d3c5c337bfaf9aa8b1a756a32cd33e6812552a5285c"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-contact-sheet.png",
+      "size_bytes": 2347123,
+      "sha256": "20b0840207a8d5f9bae2f55ed1041a89f6f8b2444ca1db7dec620b08a7db7918"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-deployment-report.json",
+      "size_bytes": 12110,
+      "sha256": "27affd718684372698dd314dc2b02edb44eb284918dafdb627866f980c84fc52"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-desktop.png",
+      "size_bytes": 4107802,
+      "sha256": "cdb71a7af28865ba2b927975db52170c19b493f9e7649f93f3401a5788e5e739"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-equipment.webp",
+      "size_bytes": 109986,
+      "sha256": "09692c28138b8f729d4f25b3ea18952a7607d1bf0ccdc00b6275dae6dd5f87bf"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-mobile.png",
+      "size_bytes": 2163795,
+      "sha256": "96443aff07783cd97bba60d535f2a16c87d0c2438b0320df9de4a6067883e836"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-overview.webp",
+      "size_bytes": 121364,
+      "sha256": "42fec2003db31cd51d8fe40ee07b28f6cdea7f36ad6e4a69aeef73c83ed980fb"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-process.webp",
+      "size_bytes": 83194,
+      "sha256": "8174dd07657a7e9e84446b10d2dd22752d5585d0596456862619daa4a57f2d0c"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-result.webp",
+      "size_bytes": 116540,
+      "sha256": "17a7fce93c0acebc3c64969e504a3d8b5b77f15def2147cf2255261be40a99bd"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/artifacts/site-page-router-kultivatsiya-zemli-candidate.php",
+      "size_bytes": 2431070,
+      "sha256": "02de0ae8210f63fb94e2fb1c81461172062b2783136901e5bf9ccedaafa8f499"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/result.json",
+      "size_bytes": 1630,
+      "sha256": "10e6814caf869cb974a686a30e10aaeb1c0a4e7b101b339bfc27822f942b176f"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/stdout.log",
+      "size_bytes": 500,
+      "sha256": "2926979caaadbcc8725dc209328784b4e9d4adefcba7fb5500a7838712d248dd"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/kultivatsiya-zemli-publish/workspace/page.json",
+      "size_bytes": 15118,
+      "sha256": "ca5575938945df931b29ce163d56467b2a6d5bcb6e6299bb7372b4e0edb69020"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-contact-sheet.png",
+      "size_bytes": 2191647,
+      "sha256": "78bd01d19e9de0b392fa6af064cbf66f0d7b918eb3a7878ad6de0279ed04f6c1"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-deployment-report.json",
+      "size_bytes": 10420,
+      "sha256": "1c46c7a2df4740e217e47c62aa2f92b92dc1b8631c51151400b0e287fdd65fd9"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-desktop.png",
+      "size_bytes": 3902799,
+      "sha256": "4f1b8724a70969e81d3aef1054f0ff3b16f9cc712f4db37965765895c2e25b87"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-mobile.png",
+      "size_bytes": 2079664,
+      "sha256": "a0bf9c7cad16d6f8f919ac4ab3cf7814d63e9686cad4ae2c7fb75b2247b163e4"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-overview.webp",
+      "size_bytes": 88350,
+      "sha256": "a3931ba84adbd192e4be22b7e271ffb6cf3b82eae77dbcb26452dcc1e41b1002"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-planting.webp",
+      "size_bytes": 80758,
+      "sha256": "8f158613232d7168603127f9054aa8107aa73d33ba196474da03fde04764170d"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-preparation.webp",
+      "size_bytes": 96472,
+      "sha256": "ec6283ed86388b0da733d3ee4027bbc6541d7cedf4f1f38671394efe842f436b"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/posadka-derevev-result.webp",
+      "size_bytes": 103762,
+      "sha256": "2f6c5178cba25fceec648f443dfd07f6321d92fd8718162b09a565ed620cfec2"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/artifacts/site-page-router-posadka-derevev-candidate.php",
+      "size_bytes": 2444365,
+      "sha256": "b3a7f6dcab37688ea5018490261aaf45daf7ff9050192559592f4a17b1343eec"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/result.json",
+      "size_bytes": 1564,
+      "sha256": "3a0e4ebea2f0887e4753395f7e192df52840147539e3727fd1806ac7824aa8e3"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/stdout.log",
+      "size_bytes": 470,
+      "sha256": "4315808287fcd9411082ae9e46bc470f866f296381dad9b9eb145cae6bd6e12c"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/posadka-derevev-publish/workspace/page.json",
+      "size_bytes": 14400,
+      "sha256": "5feac91185e4a9adce659e7219b1d0c1f55c4ed0ca1dde5071f9683215974ae6"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-contact-sheet.png",
+      "size_bytes": 2315941,
+      "sha256": "cf6dcc89de257647c97b2d711dab0cc1f9144c1e0ca6325eda8f46ac7f5c0f9b"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-deployment-report.json",
+      "size_bytes": 10674,
+      "sha256": "927d29dddc146623f0d52bfdc7bce076a332ea2094b0a1a022d4d54f181300dd"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-desktop.png",
+      "size_bytes": 4182723,
+      "sha256": "17cef9e90029323bbf28f2d7e7627869fe15cd86c14005373517cbb1591caccd"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-mobile.png",
+      "size_bytes": 2196655,
+      "sha256": "00f1c32eaf3617eaae077b9a50628bd823de666102233a8898e6f540c3bb5d09"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-overview.webp",
+      "size_bytes": 113880,
+      "sha256": "61f058ffd50b77f7351773556fddc82239c826b306385801948b103a44af2ca9"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-planting.webp",
+      "size_bytes": 102916,
+      "sha256": "113852b4a45a728f0b3db722adb462135b6a3c2d066da6577f426bae95407b34"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-preparation.webp",
+      "size_bytes": 88946,
+      "sha256": "73919bc8d350e5861a9065df63e9dcc8559a60f530c60c563c659eeb95749dd8"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-result.webp",
+      "size_bytes": 110832,
+      "sha256": "1ffef673a4f9c6e33d62328d40d966f4b3522fc3dc4bfd7bfe5a3679685c3812"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/site-page-router-posadka-khvoynykh-rasteniy-candidate.php",
+      "size_bytes": 2456644,
+      "sha256": "0b0c97bb4a0b2830d51758ec195733580d8206d8ac877b4f75d9f201587e225c"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/result.json",
+      "size_bytes": 1817,
+      "sha256": "d9f1a8c2d41bdd542632b22830c4158274c0191be60a5d7d0df0949ad7d2ec7a"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/stdout.log",
+      "size_bytes": 481,
+      "sha256": "4efe73e663f2d6a7304fb3ca8ea3cc1c052d11048fddfe188de42095a84d11e8"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-publish/workspace/page.json",
+      "size_bytes": 14032,
+      "sha256": "a9d1868dedbd6b77e19215b591bc74b31f638437109d78322e57eeb0cc063054"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-contact-sheet.png",
+      "size_bytes": 2307880,
+      "sha256": "21fc3d71d4b01864136a0dda751b9766ab188797a5e51b80767a6d1dde0dd834"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-deployment-report.json",
+      "size_bytes": 10507,
+      "sha256": "48278745f28d04591c13903ef848bab59427de62806c84af701f09c4e152d6e6"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-desktop.png",
+      "size_bytes": 4095169,
+      "sha256": "9acdcd4809d5ee5b044795585e9b1d4e4bae81a51643add4f3681ea532e6f208"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-installation.webp",
+      "size_bytes": 103566,
+      "sha256": "936430f113f9cad893aab14506e9fa82a42c111bd8acfb2da68c6e9756b80054"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-mobile.png",
+      "size_bytes": 2237956,
+      "sha256": "8d05e8fe455ff42d43c130020aa0c226999943c2e42a9ed3eca94cb81b582e30"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-overview.webp",
+      "size_bytes": 106808,
+      "sha256": "7e192a7f1373a23e91a7abc2a3131fce8a5463f0cd147bc30d5254654aa2132e"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-result.webp",
+      "size_bytes": 110888,
+      "sha256": "0f517c9ec7306bce6b63be78674e1cae0361ec7d0627bab3d5b51a025362b938"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-rootball.webp",
+      "size_bytes": 117980,
+      "sha256": "5c345c4d97f846bbae995db0d81a86bdd8964c8bbcb3a770e902573cc8a9e36d"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/artifacts/site-page-router-posadka-krupnomerov-candidate.php",
+      "size_bytes": 2450831,
+      "sha256": "1f70c26a53b72c665f22637692bbcd5a062d35830c2e04f14ef8cc2baba6edb6"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/result.json",
+      "size_bytes": 1658,
+      "sha256": "c8f4aa067c61d25fb4b894b71df8169dc3df7749265ba5030698beb425fed293"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/stdout.log",
+      "size_bytes": 474,
+      "sha256": "fdbfcf0adae149e2308c5e9aecac55ee60212be8b3e9f4464c83cdfe76948230"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-publish/workspace/page.json",
+      "size_bytes": 14949,
+      "sha256": "59c8843f1fca215042649998bb178aebfc9a7b16dfe95e3d95008951e1b7d763"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/site-page-router-vspashka-s-vyravnivaniem-zemli-candidate.php",
+      "size_bytes": 2424276,
+      "sha256": "fe6b1b811636d5eb8aa6952113094a2d422e90c8341fe64f9a1a67526734347a"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-contact-sheet.png",
+      "size_bytes": 2310136,
+      "sha256": "019f08d23a78fcbfa70b0b0218877305f78b3837bc571f22842838c1239d1802"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-deployment-report.json",
+      "size_bytes": 12542,
+      "sha256": "c0669af8aa5ab6c8713d35067687ea66180e15b43f01841f999913d9af04a2e9"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-desktop.png",
+      "size_bytes": 4141862,
+      "sha256": "7c1aa05519bf3e95a90f3cd56a72afb6d08cf42d102888d58e57d6d80c8caf1d"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-equipment.webp",
+      "size_bytes": 109066,
+      "sha256": "8fdfbfca4ec2b14b500c851d902f0134293c6d8eac90a3571c86b91dd55a2d0d"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-leveling.webp",
+      "size_bytes": 102074,
+      "sha256": "89615c160371b8eb37ba2667d85e7e5591e5c2b6971133a5ba48239b1ae819a7"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-mobile.png",
+      "size_bytes": 1921061,
+      "sha256": "86994dd370c11b75698407e2157e78e2f68645c0d7e766bf742e3088f2d20ad4"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-overview.webp",
+      "size_bytes": 107040,
+      "sha256": "eef004e16149eb8d4712b56f1dd9ff707719cf63ab5fda2052d839f39df0a836"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-result.webp",
+      "size_bytes": 94158,
+      "sha256": "a4f3e7cf9ea6da55ce565448bd4f733847772efea88003e1baf591491a475a18"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/result.json",
+      "size_bytes": 1907,
+      "sha256": "6fa9954209e7aef82e7840be074e4ac83ae9d55a2293d5b4add335f0c5a41ceb"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stdout.log",
+      "size_bytes": 512,
+      "sha256": "d948afcfa863e9504a1f12c664b09cca3e638b0f565043f40939a4ce422fa010"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/vspashka-s-vyravnivaniem-zemli-publish/workspace/page.json",
+      "size_bytes": 15752,
+      "sha256": "4023912d0186e70223d1015d03f4a5ed67701f420424910a2a17eb90c17c5ed2"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+      "size_bytes": 2438012,
+      "sha256": "f16f5964fc55e01e5a5371c403022b6f12fe130a2b47a75c774208f3dbd7f16a"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-contact-sheet.png",
+      "size_bytes": 2256623,
+      "sha256": "32637028d29a49c6bb3ec709a6531af73d1f2c60b7a38018beeff0573a2b4fbe"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+      "size_bytes": 12286,
+      "sha256": "83e690d9083e7472bd26315c2d70460d32b9b60d84ee6d6d0e415021db487619"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-desktop.png",
+      "size_bytes": 4064015,
+      "sha256": "989432eccc58cb1f44b8028ea5f41726b8624691e7a58b95c1c2e409a7a743fc"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-equipment.webp",
+      "size_bytes": 110824,
+      "sha256": "09ce1dd3331a1dc6a5d716660e255a2fcc2d7723500ec23aeeae990a3e605109"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-mobile.png",
+      "size_bytes": 2110475,
+      "sha256": "021071050a9471eead94bea509b88c5b494ba896f5d2bedf912b062c05200545"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-overview.webp",
+      "size_bytes": 97218,
+      "sha256": "4537e933901f925d2fb725fbabca4ee75ba97798f4f8b63acab13e791af3065f"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-process.webp",
+      "size_bytes": 88662,
+      "sha256": "a8cd376625e7a589fb29eed84e3acfd12c85fc7cc6422668bff072f128c8cc49"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-result.webp",
+      "size_bytes": 93838,
+      "sha256": "f22a933791c2e7e3378700734113b9a2449611e096cc5190910459979d3a2467"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/result.json",
+      "size_bytes": 1791,
+      "sha256": "98c502d9f68b376ff550464f113ed1690386a90572d69fa72b4a90fdf5ecd876"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/stdout.log",
+      "size_bytes": 507,
+      "sha256": "eec4ee26bb97b23a898db7b82081eddca225a08973dd8a858359118cf2517762"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/vspashka-zemli-motoblokom-publish/workspace/page.json",
+      "size_bytes": 14906,
+      "sha256": "3e669f720d28465ffa3928d797093337b9b59c84a233d12522974e96af8c9253"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47281904406"
+}

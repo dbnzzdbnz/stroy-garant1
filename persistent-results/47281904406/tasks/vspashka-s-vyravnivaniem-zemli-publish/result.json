@@ -1,0 +1,32 @@
+{
+  "id": "vspashka-s-vyravnivaniem-zemli-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 88.503,
+  "started_at_utc": "2026-12-04T06:31:29.186155+00:00",
+  "finished_at_utc": "2026-12-04T06:32:57.691284+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-s-vyravnivaniem-zemli-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-s-vyravnivaniem-zemli-publish/workspace",
+  "stdout": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stdout.log",
+  "stderr": "tasks/vspashka-s-vyravnivaniem-zemli-publish/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/site-page-router-vspashka-s-vyravnivaniem-zemli-candidate.php",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-contact-sheet.png",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-deployment-report.json",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-desktop.png",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-equipment.webp",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-leveling.webp",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-mobile.png",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-overview.webp",
+    "tasks/vspashka-s-vyravnivaniem-zemli-publish/artifacts/vspashka-s-vyravnivaniem-zemli-result.webp"
+  ],
+  "error": null
+}

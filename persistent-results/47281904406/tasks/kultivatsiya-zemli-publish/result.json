@@ -1,0 +1,32 @@
+{
+  "id": "kultivatsiya-zemli-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 77.963,
+  "started_at_utc": "2026-12-04T06:32:57.693870+00:00",
+  "finished_at_utc": "2026-12-04T06:34:15.658899+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kultivatsiya-zemli-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/kultivatsiya-zemli-publish/workspace",
+  "stdout": "tasks/kultivatsiya-zemli-publish/stdout.log",
+  "stderr": "tasks/kultivatsiya-zemli-publish/stderr.log",
+  "artifacts": [
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-contact-sheet.png",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-deployment-report.json",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-desktop.png",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-equipment.webp",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-mobile.png",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-overview.webp",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-process.webp",
+    "tasks/kultivatsiya-zemli-publish/artifacts/kultivatsiya-zemli-result.webp",
+    "tasks/kultivatsiya-zemli-publish/artifacts/site-page-router-kultivatsiya-zemli-candidate.php"
+  ],
+  "error": null
+}

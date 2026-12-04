@@ -1,0 +1,280 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "21fc3d71d4b01864136a0dda751b9766ab188797a5e51b80767a6d1dde0dd834"
+  },
+  "images": [
+    {
+      "filename": "posadka-krupnomerov-overview.webp",
+      "path": "assets/posadka-krupnomerov-overview.webp",
+      "alt": "Участок и место для посадки крупномерного дерева",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106808,
+      "sha256": "7e192a7f1373a23e91a7abc2a3131fce8a5463f0cd147bc30d5254654aa2132e"
+    },
+    {
+      "filename": "posadka-krupnomerov-rootball.webp",
+      "path": "assets/posadka-krupnomerov-rootball.webp",
+      "alt": "Крупный корневой ком дерева подготовлен к перемещению",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 117980,
+      "sha256": "5c345c4d97f846bbae995db0d81a86bdd8964c8bbcb3a770e902573cc8a9e36d"
+    },
+    {
+      "filename": "posadka-krupnomerov-installation.webp",
+      "path": "assets/posadka-krupnomerov-installation.webp",
+      "alt": "Установка крупномерного дерева в подготовленную посадочную яму",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 103566,
+      "sha256": "936430f113f9cad893aab14506e9fa82a42c111bd8acfb2da68c6e9756b80054"
+    },
+    {
+      "filename": "posadka-krupnomerov-result.webp",
+      "path": "assets/posadka-krupnomerov-result.webp",
+      "alt": "Высаженное взрослое дерево с системой временной фиксации",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110888,
+      "sha256": "0f517c9ec7306bce6b63be78674e1cae0361ec7d0627bab3d5b51a025362b938"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_093853.5f7956a2.php.bak",
+  "router_before_sha256": "b3a7f6dcab37688ea5018490261aaf45daf7ff9050192559592f4a17b1343eec",
+  "router_after_sha256": "1f70c26a53b72c665f22637692bbcd5a062d35830c2e04f14ef8cc2baba6edb6",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Посадка крупномеров — высадка взрослых деревьев | Строй Гарант",
+      "description": "Посадка крупномеров на участке: оценка дерева и подъезда, подготовка посадочного места, безопасное перемещение, фиксация и уход после высадки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+      "h1": [
+        "Посадка крупномеров"
+      ],
+      "h2": [
+        "Когда выбирают посадку крупномеров",
+        "Оценка дерева и корневого кома",
+        "Проверка маршрута и возможности подъезда",
+        "Подготовка площадки и посадочного места",
+        "Организация разгрузки и перемещения",
+        "Установка дерева и положение корневой шейки",
+        "Засыпка и обеспечение устойчивости",
+        "Полив и уход за крупномером",
+        "Сезонные ограничения и адаптация",
+        "Что согласовать до начала работ",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 838,
+      "gallery": [
+        {
+          "src": "/assets/posadka-krupnomerov-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок и место для посадки крупномерного дерева"
+        },
+        {
+          "src": "/assets/posadka-krupnomerov-rootball.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Крупный корневой ком дерева подготовлен к перемещению"
+        },
+        {
+          "src": "/assets/posadka-krupnomerov-installation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Установка крупномерного дерева в подготовленную посадочную яму"
+        },
+        {
+          "src": "/assets/posadka-krupnomerov-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Высаженное взрослое дерево с системой временной фиксации"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/ozelenenie/posadka-rasteniy/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-krupnomerov-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-krupnomerov-rootball.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-krupnomerov-installation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-krupnomerov-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Посадка крупномеров",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+      "label": "Посадка деревьев"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+      "label": "Посадка хвойных растений"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-krupnomerov-publish\\artifacts\\site-page-router-posadka-krupnomerov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/posadka-krupnomerov-overview.webp",
+      "state": "missing",
+      "sha256": "7e192a7f1373a23e91a7abc2a3131fce8a5463f0cd147bc30d5254654aa2132e",
+      "write_result": {
+        "written": true,
+        "bytes": 106808,
+        "sha256": "7e192a7f1373a23e91a7abc2a3131fce8a5463f0cd147bc30d5254654aa2132e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-krupnomerov-rootball.webp",
+      "state": "missing",
+      "sha256": "5c345c4d97f846bbae995db0d81a86bdd8964c8bbcb3a770e902573cc8a9e36d",
+      "write_result": {
+        "written": true,
+        "bytes": 117980,
+        "sha256": "5c345c4d97f846bbae995db0d81a86bdd8964c8bbcb3a770e902573cc8a9e36d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-krupnomerov-installation.webp",
+      "state": "missing",
+      "sha256": "936430f113f9cad893aab14506e9fa82a42c111bd8acfb2da68c6e9756b80054",
+      "write_result": {
+        "written": true,
+        "bytes": 103566,
+        "sha256": "936430f113f9cad893aab14506e9fa82a42c111bd8acfb2da68c6e9756b80054",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-krupnomerov-result.webp",
+      "state": "missing",
+      "sha256": "0f517c9ec7306bce6b63be78674e1cae0361ec7d0627bab3d5b51a025362b938",
+      "write_result": {
+        "written": true,
+        "bytes": 110888,
+        "sha256": "0f517c9ec7306bce6b63be78674e1cae0361ec7d0627bab3d5b51a025362b938",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2450831,
+    "sha256": "1f70c26a53b72c665f22637692bbcd5a062d35830c2e04f14ef8cc2baba6edb6",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/posadka-krupnomerov-overview.webp",
+    "assets/posadka-krupnomerov-rootball.webp",
+    "assets/posadka-krupnomerov-installation.webp",
+    "assets/posadka-krupnomerov-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

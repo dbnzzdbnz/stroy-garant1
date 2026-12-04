@@ -1,0 +1,280 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "78bd01d19e9de0b392fa6af064cbf66f0d7b918eb3a7878ad6de0279ed04f6c1"
+  },
+  "images": [
+    {
+      "filename": "posadka-derevev-overview.webp",
+      "path": "assets/posadka-derevev-overview.webp",
+      "alt": "Подготовленная часть участка для высадки декоративного дерева",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88350,
+      "sha256": "a3931ba84adbd192e4be22b7e271ffb6cf3b82eae77dbcb26452dcc1e41b1002"
+    },
+    {
+      "filename": "posadka-derevev-preparation.webp",
+      "path": "assets/posadka-derevev-preparation.webp",
+      "alt": "Подготовка посадочного места и корневого кома дерева",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96472,
+      "sha256": "ec6283ed86388b0da733d3ee4027bbc6541d7cedf4f1f38671394efe842f436b"
+    },
+    {
+      "filename": "posadka-derevev-planting.webp",
+      "path": "assets/posadka-derevev-planting.webp",
+      "alt": "Размещение дерева в посадочной яме с сохранением корневого кома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 80758,
+      "sha256": "8f158613232d7168603127f9054aa8107aa73d33ba196474da03fde04764170d"
+    },
+    {
+      "filename": "posadka-derevev-result.webp",
+      "path": "assets/posadka-derevev-result.webp",
+      "alt": "Высаженное дерево с аккуратно оформленной приствольной зоной",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 103762,
+      "sha256": "2f6c5178cba25fceec648f443dfd07f6321d92fd8718162b09a565ed620cfec2"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_093656.61c664fd.php.bak",
+  "router_before_sha256": "f16f5964fc55e01e5a5371c403022b6f12fe130a2b47a75c774208f3dbd7f16a",
+  "router_after_sha256": "b3a7f6dcab37688ea5018490261aaf45daf7ff9050192559592f4a17b1343eec",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Посадка деревьев на участке — озеленение и высадка | Строй Гарант",
+      "description": "Посадка деревьев на участке: подбор места и посадочного материала, подготовка посадочной ямы, размещение корней, полив и уход после высадки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+      "h1": [
+        "Посадка деревьев"
+      ],
+      "h2": [
+        "Выбор подходящего дерева и места",
+        "Оценка участка и условий грунта",
+        "Проверка посадочного материала",
+        "Разметка посадочных мест и расстояний",
+        "Подготовка посадочной ямы",
+        "Размещение дерева и сохранение корней",
+        "Засыпка, уплотнение и первичный полив",
+        "Подвязка и защита молодого дерева",
+        "Мульчирование и дальнейший уход",
+        "Сезонность и контроль приживаемости",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 824,
+      "gallery": [
+        {
+          "src": "/assets/posadka-derevev-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная часть участка для высадки декоративного дерева"
+        },
+        {
+          "src": "/assets/posadka-derevev-preparation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовка посадочного места и корневого кома дерева"
+        },
+        {
+          "src": "/assets/posadka-derevev-planting.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Размещение дерева в посадочной яме с сохранением корневого кома"
+        },
+        {
+          "src": "/assets/posadka-derevev-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Высаженное дерево с аккуратно оформленной приствольной зоной"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/ozelenenie/posadka-rasteniy/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-derevev-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-derevev-preparation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-derevev-planting.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-derevev-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Посадка деревьев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+      "label": "Посадка крупномеров"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+      "label": "Посадка хвойных растений"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-derevev-publish\\artifacts\\site-page-router-posadka-derevev-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/posadka-derevev-overview.webp",
+      "state": "missing",
+      "sha256": "a3931ba84adbd192e4be22b7e271ffb6cf3b82eae77dbcb26452dcc1e41b1002",
+      "write_result": {
+        "written": true,
+        "bytes": 88350,
+        "sha256": "a3931ba84adbd192e4be22b7e271ffb6cf3b82eae77dbcb26452dcc1e41b1002",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-derevev-preparation.webp",
+      "state": "missing",
+      "sha256": "ec6283ed86388b0da733d3ee4027bbc6541d7cedf4f1f38671394efe842f436b",
+      "write_result": {
+        "written": true,
+        "bytes": 96472,
+        "sha256": "ec6283ed86388b0da733d3ee4027bbc6541d7cedf4f1f38671394efe842f436b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-derevev-planting.webp",
+      "state": "missing",
+      "sha256": "8f158613232d7168603127f9054aa8107aa73d33ba196474da03fde04764170d",
+      "write_result": {
+        "written": true,
+        "bytes": 80758,
+        "sha256": "8f158613232d7168603127f9054aa8107aa73d33ba196474da03fde04764170d",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-derevev-result.webp",
+      "state": "missing",
+      "sha256": "2f6c5178cba25fceec648f443dfd07f6321d92fd8718162b09a565ed620cfec2",
+      "write_result": {
+        "written": true,
+        "bytes": 103762,
+        "sha256": "2f6c5178cba25fceec648f443dfd07f6321d92fd8718162b09a565ed620cfec2",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2444365,
+    "sha256": "b3a7f6dcab37688ea5018490261aaf45daf7ff9050192559592f4a17b1343eec",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/posadka-derevev-overview.webp",
+    "assets/posadka-derevev-preparation.webp",
+    "assets/posadka-derevev-planting.webp",
+    "assets/posadka-derevev-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

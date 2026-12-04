@@ -1,0 +1,32 @@
+{
+  "id": "posadka-derevev-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 88.155,
+  "started_at_utc": "2026-12-04T06:35:39.479575+00:00",
+  "finished_at_utc": "2026-12-04T06:37:07.636113+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-derevev-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-derevev-publish/workspace",
+  "stdout": "tasks/posadka-derevev-publish/stdout.log",
+  "stderr": "tasks/posadka-derevev-publish/stderr.log",
+  "artifacts": [
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-contact-sheet.png",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-deployment-report.json",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-desktop.png",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-mobile.png",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-overview.webp",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-planting.webp",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-preparation.webp",
+    "tasks/posadka-derevev-publish/artifacts/posadka-derevev-result.webp",
+    "tasks/posadka-derevev-publish/artifacts/site-page-router-posadka-derevev-candidate.php"
+  ],
+  "error": null
+}

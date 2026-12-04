@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "760d70902bde8657adf48320d281fff5551c8bf3",
+  "run_id": "47281904406",
+  "manifests": [
+    {
+      "path": "inbox/six-remaining-landscaping-service-pages-publish-20261204-49.json",
+      "name": "Publish six remaining tillage and planting service pages",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

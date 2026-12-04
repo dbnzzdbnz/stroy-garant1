@@ -1,0 +1,32 @@
+{
+  "id": "posadka-khvoynykh-rasteniy-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 95.572,
+  "started_at_utc": "2026-12-04T06:39:04.359623+00:00",
+  "finished_at_utc": "2026-12-04T06:40:39.932167+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-khvoynykh-rasteniy-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-khvoynykh-rasteniy-publish/workspace",
+  "stdout": "tasks/posadka-khvoynykh-rasteniy-publish/stdout.log",
+  "stderr": "tasks/posadka-khvoynykh-rasteniy-publish/stderr.log",
+  "artifacts": [
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-contact-sheet.png",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-deployment-report.json",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-desktop.png",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-mobile.png",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-overview.webp",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-planting.webp",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-preparation.webp",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/posadka-khvoynykh-rasteniy-result.webp",
+    "tasks/posadka-khvoynykh-rasteniy-publish/artifacts/site-page-router-posadka-khvoynykh-rasteniy-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "posadka-krupnomerov-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 116.714,
+  "started_at_utc": "2026-12-04T06:37:07.640160+00:00",
+  "finished_at_utc": "2026-12-04T06:39:04.356777+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-krupnomerov-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-krupnomerov-publish/workspace",
+  "stdout": "tasks/posadka-krupnomerov-publish/stdout.log",
+  "stderr": "tasks/posadka-krupnomerov-publish/stderr.log",
+  "artifacts": [
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-contact-sheet.png",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-deployment-report.json",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-desktop.png",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-installation.webp",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-mobile.png",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-overview.webp",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-result.webp",
+    "tasks/posadka-krupnomerov-publish/artifacts/posadka-krupnomerov-rootball.webp",
+    "tasks/posadka-krupnomerov-publish/artifacts/site-page-router-posadka-krupnomerov-candidate.php"
+  ],
+  "error": null
+}

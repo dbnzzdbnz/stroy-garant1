@@ -1,0 +1,32 @@
+{
+  "id": "vspashka-zemli-motoblokom-publish",
+  "name": "Fill service placeholder with unique content, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 83.815,
+  "started_at_utc": "2026-12-04T06:34:15.660921+00:00",
+  "finished_at_utc": "2026-12-04T06:35:39.477556+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vspashka-zemli-motoblokom-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vspashka-zemli-motoblokom-publish/workspace",
+  "stdout": "tasks/vspashka-zemli-motoblokom-publish/stdout.log",
+  "stderr": "tasks/vspashka-zemli-motoblokom-publish/stderr.log",
+  "artifacts": [
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-contact-sheet.png",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-desktop.png",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-equipment.webp",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-mobile.png",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-overview.webp",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-process.webp",
+    "tasks/vspashka-zemli-motoblokom-publish/artifacts/vspashka-zemli-motoblokom-result.webp"
+  ],
+  "error": null
+}

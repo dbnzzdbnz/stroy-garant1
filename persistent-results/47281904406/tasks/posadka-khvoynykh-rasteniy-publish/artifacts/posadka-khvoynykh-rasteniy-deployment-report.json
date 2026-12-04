@@ -1,0 +1,280 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "cf6dcc89de257647c97b2d711dab0cc1f9144c1e0ca6325eda8f46ac7f5c0f9b"
+  },
+  "images": [
+    {
+      "filename": "posadka-khvoynykh-rasteniy-overview.webp",
+      "path": "assets/posadka-khvoynykh-rasteniy-overview.webp",
+      "alt": "Подготовленная зона для посадки хвойных растений в саду",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 113880,
+      "sha256": "61f058ffd50b77f7351773556fddc82239c826b306385801948b103a44af2ca9"
+    },
+    {
+      "filename": "posadka-khvoynykh-rasteniy-preparation.webp",
+      "path": "assets/posadka-khvoynykh-rasteniy-preparation.webp",
+      "alt": "Хвойное растение с сохранённым корневым комом перед высадкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 88946,
+      "sha256": "73919bc8d350e5861a9065df63e9dcc8559a60f530c60c563c659eeb95749dd8"
+    },
+    {
+      "filename": "posadka-khvoynykh-rasteniy-planting.webp",
+      "path": "assets/posadka-khvoynykh-rasteniy-planting.webp",
+      "alt": "Высадка хвойного растения в подготовленное посадочное место",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 102916,
+      "sha256": "113852b4a45a728f0b3db722adb462135b6a3c2d066da6577f426bae95407b34"
+    },
+    {
+      "filename": "posadka-khvoynykh-rasteniy-result.webp",
+      "path": "assets/posadka-khvoynykh-rasteniy-result.webp",
+      "alt": "Посаженные хвойные растения с оформленной приствольной зоной",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110832,
+      "sha256": "1ffef673a4f9c6e33d62328d40d966f4b3522fc3dc4bfd7bfe5a3679685c3812"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_094024.61c6eb0b.php.bak",
+  "router_before_sha256": "1f70c26a53b72c665f22637692bbcd5a062d35830c2e04f14ef8cc2baba6edb6",
+  "router_after_sha256": "0b0c97bb4a0b2830d51758ec195733580d8206d8ac877b4f75d9f201587e225c",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Посадка хвойных растений — озеленение участка | Строй Гарант",
+      "description": "Посадка хвойных растений на участке: выбор места и вида, подготовка корневого кома и грунта, высадка, полив, мульчирование и уход.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+      "h1": [
+        "Посадка хвойных растений"
+      ],
+      "h2": [
+        "Выбор видов и места для хвойных",
+        "Освещённость, ветер и микроклимат",
+        "Оценка почвы и отвода влаги",
+        "Проверка растения и корневой системы",
+        "Размещение в композиции и расстояния",
+        "Подготовка посадочной ямы",
+        "Высадка и сохранение корневого кома",
+        "Полив и мульчирование",
+        "Защита после посадки и сезонный уход",
+        "Контроль приживаемости и дальнейшее обслуживание",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 850,
+      "gallery": [
+        {
+          "src": "/assets/posadka-khvoynykh-rasteniy-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная зона для посадки хвойных растений в саду"
+        },
+        {
+          "src": "/assets/posadka-khvoynykh-rasteniy-preparation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Хвойное растение с сохранённым корневым комом перед высадкой"
+        },
+        {
+          "src": "/assets/posadka-khvoynykh-rasteniy-planting.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Высадка хвойного растения в подготовленное посадочное место"
+        },
+        {
+          "src": "/assets/posadka-khvoynykh-rasteniy-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Посаженные хвойные растения с оформленной приствольной зоной"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/ozelenenie/posadka-rasteniy/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-khvoynykh-rasteniy-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-khvoynykh-rasteniy-preparation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-khvoynykh-rasteniy-planting.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/posadka-khvoynykh-rasteniy-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Посадка хвойных растений",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+      "label": "Посадка растений"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+      "label": "Посадка деревьев"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+      "label": "Посадка крупномеров"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-khvoynykh-rasteniy-publish\\artifacts\\site-page-router-posadka-khvoynykh-rasteniy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/posadka-khvoynykh-rasteniy-overview.webp",
+      "state": "missing",
+      "sha256": "61f058ffd50b77f7351773556fddc82239c826b306385801948b103a44af2ca9",
+      "write_result": {
+        "written": true,
+        "bytes": 113880,
+        "sha256": "61f058ffd50b77f7351773556fddc82239c826b306385801948b103a44af2ca9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-khvoynykh-rasteniy-preparation.webp",
+      "state": "missing",
+      "sha256": "73919bc8d350e5861a9065df63e9dcc8559a60f530c60c563c659eeb95749dd8",
+      "write_result": {
+        "written": true,
+        "bytes": 88946,
+        "sha256": "73919bc8d350e5861a9065df63e9dcc8559a60f530c60c563c659eeb95749dd8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-khvoynykh-rasteniy-planting.webp",
+      "state": "missing",
+      "sha256": "113852b4a45a728f0b3db722adb462135b6a3c2d066da6577f426bae95407b34",
+      "write_result": {
+        "written": true,
+        "bytes": 102916,
+        "sha256": "113852b4a45a728f0b3db722adb462135b6a3c2d066da6577f426bae95407b34",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/posadka-khvoynykh-rasteniy-result.webp",
+      "state": "missing",
+      "sha256": "1ffef673a4f9c6e33d62328d40d966f4b3522fc3dc4bfd7bfe5a3679685c3812",
+      "write_result": {
+        "written": true,
+        "bytes": 110832,
+        "sha256": "1ffef673a4f9c6e33d62328d40d966f4b3522fc3dc4bfd7bfe5a3679685c3812",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2456644,
+    "sha256": "0b0c97bb4a0b2830d51758ec195733580d8206d8ac877b4f75d9f201587e225c",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/posadka-khvoynykh-rasteniy-overview.webp",
+    "assets/posadka-khvoynykh-rasteniy-preparation.webp",
+    "assets/posadka-khvoynykh-rasteniy-planting.webp",
+    "assets/posadka-khvoynykh-rasteniy-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
