@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8e5ccff42a6774d21f8c12c1fa44923d68e9d04a",
+  "run_id": "47399771253",
+  "manifests": [
+    {
+      "path": "inbox/text-only-four-paving-and-retaining-wall-pages-20261204-r86.json",
+      "name": "Publish four text-only paving and retaining wall service pages",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 49180,
+  "worker_exit_code": 0,
+  "finished": true
+}

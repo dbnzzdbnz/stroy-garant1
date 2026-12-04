@@ -1,0 +1,27 @@
+{
+  "id": "ustroystvo-podpornykh-stenok-text-only-publish-r86",
+  "name": "Publish text-only page ustroystvo-podpornykh-stenok and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 69.505,
+  "started_at_utc": "2026-12-04T18:41:23.112399+00:00",
+  "finished_at_utc": "2026-12-04T18:42:32.619187+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-podpornykh-stenok-text-only-publish-r86\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/workspace",
+  "stdout": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/stdout.log",
+  "stderr": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/stderr.log",
+  "artifacts": [
+    "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/site-page-router-ustroystvo-podpornykh-stenok-candidate.php",
+    "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-deployment-report.json",
+    "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-desktop-qa.png",
+    "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-mobile-qa.png"
+  ],
+  "error": null
+}

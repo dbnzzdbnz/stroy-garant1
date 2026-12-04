@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47399771253",
+  "run_attempt": 1,
+  "source_commit": "8e5ccff42a6774d21f8c12c1fa44923d68e9d04a",
+  "results_branch": "sandbox-results/run-47399771253-attempt-1",
+  "published_at_utc": "2026-12-04T18:42:34.547880+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 27142372,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 538,
+      "sha256": "1e80e01d2ce22fe58f2cf6a04403fe1367c311796585caa628c2fc589f797c32"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6780,
+      "sha256": "b31b0ed1b8efb0dfe82e83352236d83cd6d06d0ccd5e9204d975acc35ad5ea33"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3852,
+      "sha256": "228306965e220206829a184ccc561b5be96a2a4af5ab1606da24b5a7231f8978"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/artifacts/site-page-router-ukladka-granitnoy-bruschatki-candidate.php",
+      "size_bytes": 3058506,
+      "sha256": "2f8c26d1941f64739e372596cc67e9baacbdb850a1b3004966a691b69540a56d"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-granitnoy-bruschatki-deployment-report.json",
+      "size_bytes": 5807,
+      "sha256": "19ffd4e0467408d123f0571fac8f2b133fb0620e51a21699a8d492f6e2b7003e"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-granitnoy-bruschatki-desktop-qa.png",
+      "size_bytes": 2444569,
+      "sha256": "e73f3396c9333411434c8ace903bf576b53582b0a6dd394d33bfd63680a5348b"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-granitnoy-bruschatki-mobile-qa.png",
+      "size_bytes": 1242713,
+      "sha256": "d3e631e8eaec9e9f31c16c47912eefc0646c597323e82d1a3dc12d747b1e8812"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/result.json",
+      "size_bytes": 1479,
+      "sha256": "30ad2ec844477269ba51ae2afaab65ae99cf04999f1f951fb0e376468efcae67"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/stdout.log",
+      "size_bytes": 486,
+      "sha256": "e51814ccbd34be081804891acaeab22b37bd73031743aec1ecb9c92d01b7943d"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-granitnoy-bruschatki-text-only-publish-r86/workspace/page.json",
+      "size_bytes": 11754,
+      "sha256": "beafaed0a9585bb69f72a320cf7d3c26234732135d9edb2ba547067ceb132d72"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/site-page-router-ukladka-plitnyaka-candidate.php",
+      "size_bytes": 3035385,
+      "sha256": "cb12324973c8075362301a2cd8b3e6b0af88a8f651fb9be312ef5f183278a2ef"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-deployment-report.json",
+      "size_bytes": 5848,
+      "sha256": "e763abcff639a4ff5f7f59d0d694b6eb60414a1afb18aaffc8a97a5efc83228c"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-desktop-qa.png",
+      "size_bytes": 2328734,
+      "sha256": "282140974fae5084146fda82e16ca82b58b7f83314239bd6b91d9cb767ae61f4"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-mobile-qa.png",
+      "size_bytes": 1250519,
+      "sha256": "1adc5261a24876f671b787fdb74bb6edccd6e34cde6bc47bad9ff4e54f695e10"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/result.json",
+      "size_bytes": 1325,
+      "sha256": "8d7a1da3b23ec848a5ebaa3b461937dfe8a08774c988b362b890f7946f4dce04"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/stdout.log",
+      "size_bytes": 475,
+      "sha256": "025d871aa2b5e8222781d5e58fb93d52ff1b06db35cfeb9983218a09c8bf9f23"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-plitnyaka-text-only-publish-r86/workspace/page.json",
+      "size_bytes": 12825,
+      "sha256": "5ad4fd55df203a5092f7a0cae389a36403c43ba17fa0414b9b38536671478661"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/artifacts/site-page-router-ukladka-trotuarnoy-bruschatki-candidate.php",
+      "size_bytes": 3046754,
+      "sha256": "c17a25b77084ac2469c90fff9288900d76bd1d8f9f83e8fa60e04c6dab3f9e5b"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-trotuarnoy-bruschatki-deployment-report.json",
+      "size_bytes": 5823,
+      "sha256": "22e02ded6d586087702ba734cd523dda70c4585d13455182a904578407f2fee6"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-trotuarnoy-bruschatki-desktop-qa.png",
+      "size_bytes": 2452857,
+      "sha256": "b076544caa1561362414b54e82df0456ac5b8bc2024c23b97b9caaa9b450ee54"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/artifacts/ukladka-trotuarnoy-bruschatki-mobile-qa.png",
+      "size_bytes": 1251234,
+      "sha256": "2d3a1cc9a94c65f9674f247254dcc3ce99fcf5257a65a88a0b60e88b78697c2c"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/result.json",
+      "size_bytes": 1493,
+      "sha256": "6a4ef518d7769fc7123a02670c4887527ff6d4e2cc9d255da6e2bf54033fb9ed"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/stdout.log",
+      "size_bytes": 487,
+      "sha256": "c60c2b2305938990fda6eb8d292bb7ef689a5b67ec069ba649055161d5ce2ae2"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-trotuarnoy-bruschatki-text-only-publish-r86/workspace/page.json",
+      "size_bytes": 12045,
+      "sha256": "15757e8b5cec26899b27c6deb7f25a3369cf1aa55dc20f2011b3448cf106d493"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/site-page-router-ustroystvo-podpornykh-stenok-candidate.php",
+      "size_bytes": 3070066,
+      "sha256": "1198ebbca7e48fc5966a4c5953c4c41079e5ed969fb70e54d02c52c94177f8b3"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-deployment-report.json",
+      "size_bytes": 5810,
+      "sha256": "d13fd8ddd03c1799aa2bc96905eb1c92338848af3b9b3a6ce3a57755a9797318"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-desktop-qa.png",
+      "size_bytes": 2468209,
+      "sha256": "e936a48239758db0d06b3f3a38052d02666661f0ae1d8862c951b3b901f65e44"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/artifacts/ustroystvo-podpornykh-stenok-mobile-qa.png",
+      "size_bytes": 1262186,
+      "sha256": "132b35f13fe03846e1ef1be1bb5458032ab73ee5fda40ae487b1fe8dfbc2eb04"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/result.json",
+      "size_bytes": 1479,
+      "sha256": "68ba004bcc975d40659bc23b6e7851e12f0f9c359ded7040abedde5c3f22850f"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/stdout.log",
+      "size_bytes": 486,
+      "sha256": "a34f6328c4b894bfe15929a259857a9d8b75a67c97103a6b9e1e5a3f1e6a468e"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ustroystvo-podpornykh-stenok-text-only-publish-r86/workspace/page.json",
+      "size_bytes": 12556,
+      "sha256": "a7a128434227beb257ff84cb5194210e454abdb72de6c619fe64a5ee17037577"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47399771253"
+}

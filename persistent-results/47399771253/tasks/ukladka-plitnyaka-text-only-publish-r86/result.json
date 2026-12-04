@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-plitnyaka-text-only-publish-r86",
+  "name": "Publish text-only page ukladka-plitnyaka and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 82.331,
+  "started_at_utc": "2026-12-04T18:38:37.528674+00:00",
+  "finished_at_utc": "2026-12-04T18:39:59.862115+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-plitnyaka-text-only-publish-r86\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-plitnyaka-text-only-publish-r86/workspace",
+  "stdout": "tasks/ukladka-plitnyaka-text-only-publish-r86/stdout.log",
+  "stderr": "tasks/ukladka-plitnyaka-text-only-publish-r86/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/site-page-router-ukladka-plitnyaka-candidate.php",
+    "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-deployment-report.json",
+    "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-desktop-qa.png",
+    "tasks/ukladka-plitnyaka-text-only-publish-r86/artifacts/ukladka-plitnyaka-mobile-qa.png"
+  ],
+  "error": null
+}
