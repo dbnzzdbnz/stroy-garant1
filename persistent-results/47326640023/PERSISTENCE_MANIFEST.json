@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47326640023",
+  "run_attempt": 1,
+  "source_commit": "5190d6ed2344c68543ea4e0ab0f1a61b59c7708d",
+  "results_branch": "sandbox-results/run-47326640023-attempt-1",
+  "published_at_utc": "2026-12-04T11:36:28.154377+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 242664,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 529,
+      "sha256": "77e5f65da92afcea15837a7c05febf44b4cd7d49a2f2b1a441c2f0cf5a4ac73a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7481,
+      "sha256": "54f1e6e9a8e10cc18c94ab1490afc303cc405991830f633fe0ab3a891e38b969"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3428,
+      "sha256": "ab4c342586cee1bd8e9993e0b3216657bfab4159e8069cf2d433d40684423832"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/result.json",
+      "size_bytes": 957,
+      "sha256": "3d94975da55e3f8142381a94cf73219e13dceded802d144e7c8342232a433ac2"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/geoplastika-publish-r59/workspace/page.json",
+      "size_bytes": 14326,
+      "sha256": "d1fdecd159f79159c05eea9e656c0857a78e47a9501354f51eb78b3b924b0323"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/result.json",
+      "size_bytes": 1031,
+      "sha256": "83fc08d379a01b8740ad5fa54e987b47e8f5e68f21bf82e3cf32719d9b673312"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/landshaftnoe-osveshchenie-publish-r59/workspace/page.json",
+      "size_bytes": 14932,
+      "sha256": "f11e6c2d3c50d58e379ff0224a13e706c2256f013c60fd88a1c844de52c495c4"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/result.json",
+      "size_bytes": 997,
+      "sha256": "872510aaca605c99a4d5ed815f3858ca2e9369a813a19d6c6638583837320363"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/stderr.log",
+      "size_bytes": 1039,
+      "sha256": "04f1b55a959dc9035058b91a3c20170c24876e6af9784ce2d8d99a1260276beb"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-publish-r59/workspace/page.json",
+      "size_bytes": 14595,
+      "sha256": "db264abcf53605e6c4bfcf51fd766da29e6dcfc73971b31bf87e5a8a72128494"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/result.json",
+      "size_bytes": 1090,
+      "sha256": "b62626856783f2e4f91d736bf9682580475ad4ef090c115d8406ecf731d0921e"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stderr.log",
+      "size_bytes": 1067,
+      "sha256": "47e8403c09cd244629c2f2da49b57d2c60a63f803d68664b16aa12dd60e52a4a"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-drenazhnykh-sistem-publish-r59/workspace/page.json",
+      "size_bytes": 14512,
+      "sha256": "022b3617bde31191dfca73dccdafd557c10282371a1c96492f92967fb8e4accd"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/result.json",
+      "size_bytes": 1113,
+      "sha256": "a50824e1c3e26380a19bf02c3a5c583838995e2e88948d64bb458da5380dd80d"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-livnevoy-kanalizatsii-publish-r59/workspace/page.json",
+      "size_bytes": 14553,
+      "sha256": "fb9da71892f88309e5faf2fd677ecdd08a93edfeaba5c626614d44e96a6db29b"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/result.json",
+      "size_bytes": 1085,
+      "sha256": "ff140ffec19bff9bd90e0ccb0fc414c72e4b1a90fd7348a56ad0256750ab2e08"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stderr.log",
+      "size_bytes": 1065,
+      "sha256": "7ab807f5447fda4a1ce591136ab3bbee597bb0a865fec24b442b06e9c5d2efd9"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-publish-r59/workspace/page.json",
+      "size_bytes": 15280,
+      "sha256": "7e2ce9b58560a341155030738508fddc0fec5b06d74c25196ee6fab18501946f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47326640023"
+}
