@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "Expand four more short existing service pages with original detailed text-only content",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "vyvoz-spilennykh-derevev-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyvoz-spilennykh-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r113/vyvoz-spilennykh-derevev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyvoz-musora-s-dachnogo-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r113/vyvoz-musora-s-dachnogo-uchastka.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "tseny-na-raschistku-uchastka-text-only-quality-expansion-r113",
+      "name": "Expand existing service page tseny-na-raschistku-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r113/tseny-na-raschistku-uchastka.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "vyrubka-kustarnikov-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyrubka-kustarnikov with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r113/vyrubka-kustarnikov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
