@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "Expand four more short service pages with original detailed text-only content r118",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "uborka-i-raschistka-uchastka-text-only-quality-expansion-r118",
+      "name": "Expand existing service page uborka-i-raschistka-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r118/uborka-i-raschistka-uchastka.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "pokos-travy-text-only-quality-expansion-r118",
+      "name": "Expand existing service page pokos-travy with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r118/pokos-travy.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "raskorchyovka-uchastka-text-only-quality-expansion-r118",
+      "name": "Expand existing service page raskorchyovka-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r118/raskorchyovka-uchastka.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "obrezka-yagodnykh-kustarnikov-text-only-quality-expansion-r118",
+      "name": "Expand existing service page obrezka-yagodnykh-kustarnikov with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r118/obrezka-yagodnykh-kustarnikov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
