@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b07163874c4444ed008598733974539c3a8ce604",
+  "run_id": "47350335215",
+  "manifests": [
+    {
+      "path": "inbox/site-handler-read-only-diagnostic-20261204-74.json",
+      "name": "Read-only DNS TLS and authenticated Site Handler ping diagnostic (corrected import path)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

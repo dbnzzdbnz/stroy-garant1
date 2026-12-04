@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T14:06:25.782135+00:00",
+  "finished_at_utc": "2026-12-04T14:06:28.900009+00:00",
+  "total_duration_seconds": 3.119,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-read-only-network-diagnostic-rerun",
+      "name": "Read-only DNS TLS and authenticated Site Handler ping diagnostic with correct module path",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 3.017,
+      "started_at_utc": "2026-12-04T14:06:25.882584+00:00",
+      "finished_at_utc": "2026-12-04T14:06:28.900009+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-handler-read-only-network-diagnostic-rerun\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-handler-read-only-network-diagnostic-rerun/workspace",
+      "stdout": "tasks/site-handler-read-only-network-diagnostic-rerun/stdout.log",
+      "stderr": "tasks/site-handler-read-only-network-diagnostic-rerun/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
