@@ -1,0 +1,26 @@
+{
+  "id": "full-service-registry-dom-audit",
+  "name": "Audit all category, group and child service URLs in Chrome main DOM without modifying site files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 74.452,
+  "started_at_utc": "2026-12-04T07:45:55.879206+00:00",
+  "finished_at_utc": "2026-12-04T07:47:10.333320+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\full-service-registry-dom-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/full-service-registry-dom-audit/workspace",
+  "stdout": "tasks/full-service-registry-dom-audit/stdout.log",
+  "stderr": "tasks/full-service-registry-dom-audit/stderr.log",
+  "artifacts": [
+    "tasks/full-service-registry-dom-audit/artifacts/full-service-registry-dom-audit-summary.json",
+    "tasks/full-service-registry-dom-audit/artifacts/full-service-registry-dom-audit-summary.md",
+    "tasks/full-service-registry-dom-audit/artifacts/full-service-registry-dom-audit.json"
+  ],
+  "error": null
+}
