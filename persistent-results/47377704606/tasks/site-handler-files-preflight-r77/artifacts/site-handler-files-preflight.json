@@ -1,0 +1,88 @@
+{
+  "mode": "read_only_preflight",
+  "site_files_modified": false,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "ping": {
+    "api": "deepseekchat-site-files",
+    "version": 2,
+    "backward_compatible": true,
+    "operations": [
+      "ping",
+      "capabilities",
+      "list",
+      "walk",
+      "walk_close",
+      "read",
+      "hash",
+      "write",
+      "upload_begin",
+      "upload_chunk",
+      "upload_status",
+      "upload_commit",
+      "upload_abort",
+      "zip_create",
+      "zip_list",
+      "zip_test",
+      "zip_extract",
+      "db_initialize",
+      "db_ping",
+      "db_schema",
+      "db_query",
+      "db_execute",
+      "db_export_create",
+      "db_export_read",
+      "db_export_delete",
+      "db_backup_list",
+      "db_backup_restore",
+      "db_backup_restore_group",
+      "db_backup_delete",
+      "backup_list",
+      "backup_restore",
+      "delete",
+      "mkdir",
+      "rmdir",
+      "copy",
+      "move",
+      "stat"
+    ]
+  },
+  "handler_capabilities": {
+    "handler_version": "2.5.0",
+    "resumable_upload": true,
+    "sha256": true,
+    "features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "file_reads": {
+    "site-page-router.php": {
+      "read_ok": true,
+      "bytes": 2834002,
+      "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+      "utf8_ok": true,
+      "php_open_tag": true
+    },
+    "service-pages.json": {
+      "read_ok": true,
+      "bytes": 47433,
+      "sha256": "74fdbffd6da223e0e1b744dcff8f4349e91d88625a16cd179d5818af7c5345dd",
+      "utf8_ok": true,
+      "json_valid": true
+    }
+  }
+}

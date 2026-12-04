@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T16:36:32.094293+00:00",
+  "finished_at_utc": "2026-12-04T16:36:39.043469+00:00",
+  "total_duration_seconds": 6.949,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-files-preflight-r77",
+      "name": "Verify authorized Site Handler can read router and registry and supports safe uploads",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 6.92,
+      "started_at_utc": "2026-12-04T16:36:32.120222+00:00",
+      "finished_at_utc": "2026-12-04T16:36:39.042181+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-handler-files-preflight-r77\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-handler-files-preflight-r77/workspace",
+      "stdout": "tasks/site-handler-files-preflight-r77/stdout.log",
+      "stderr": "tasks/site-handler-files-preflight-r77/stderr.log",
+      "artifacts": [
+        "tasks/site-handler-files-preflight-r77/artifacts/site-handler-files-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
