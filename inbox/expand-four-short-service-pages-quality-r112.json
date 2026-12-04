@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "Expand four shortest existing service pages with detailed text-only content and inline SVG blocks",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "ukreplenie-otkosov-text-only-quality-expansion-r112",
+      "name": "Expand existing service page ukreplenie-otkosov with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/ukreplenie-otkosov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "3d-vizualizatsiya-text-only-quality-expansion-r112",
+      "name": "Expand existing service page 3d-vizualizatsiya with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/3d-vizualizatsiya.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "snos-starykh-domov-text-only-quality-expansion-r112",
+      "name": "Expand existing service page snos-starykh-domov with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/snos-starykh-domov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "uborka-snega-vruchnuyu-text-only-quality-expansion-r112",
+      "name": "Expand existing service page uborka-snega-vruchnuyu with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/uborka-snega-vruchnuyu.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
