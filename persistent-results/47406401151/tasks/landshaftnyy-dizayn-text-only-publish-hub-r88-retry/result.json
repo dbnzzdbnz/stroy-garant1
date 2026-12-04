@@ -1,0 +1,27 @@
+{
+  "id": "landshaftnyy-dizayn-text-only-publish-hub-r88-retry",
+  "name": "Publish text-only category page landshaftnyy-dizayn using exact URL matching and verify layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 76.439,
+  "started_at_utc": "2026-12-04T19:16:14.587770+00:00",
+  "finished_at_utc": "2026-12-04T19:17:31.029644+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-dizayn-text-only-publish-hub-r88-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/workspace",
+  "stdout": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/stdout.log",
+  "stderr": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/artifacts/landshaftnyy-dizayn-deployment-report.json",
+    "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/artifacts/landshaftnyy-dizayn-desktop-qa.png",
+    "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/artifacts/landshaftnyy-dizayn-mobile-qa.png",
+    "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-retry/artifacts/site-page-router-landshaftnyy-dizayn-candidate.php"
+  ],
+  "error": null
+}
