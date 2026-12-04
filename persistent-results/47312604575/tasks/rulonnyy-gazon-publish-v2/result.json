@@ -1,0 +1,32 @@
+{
+  "id": "rulonnyy-gazon-publish-v2",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA (unique asset names; preserve existing files)",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 91.657,
+  "started_at_utc": "2026-12-04T10:05:59.407924+00:00",
+  "finished_at_utc": "2026-12-04T10:07:31.069379+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/rulonnyy-gazon-publish-v2/workspace",
+  "stdout": "tasks/rulonnyy-gazon-publish-v2/stdout.log",
+  "stderr": "tasks/rulonnyy-gazon-publish-v2/stderr.log",
+  "artifacts": [
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-contact-sheet.png",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-deployment-report.json",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-desktop.png",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-install-refresh-20261204.webp",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-mobile.png",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-overview-refresh-20261204.webp",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-result-refresh-20261204.webp",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/rulonnyy-gazon-sod-refresh-20261204.webp",
+    "tasks/rulonnyy-gazon-publish-v2/artifacts/site-page-router-rulonnyy-gazon-candidate.php"
+  ],
+  "error": null
+}

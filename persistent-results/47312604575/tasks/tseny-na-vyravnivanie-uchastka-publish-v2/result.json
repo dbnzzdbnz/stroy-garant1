@@ -1,0 +1,32 @@
+{
+  "id": "tseny-na-vyravnivanie-uchastka-publish-v2",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA (unique asset names; preserve existing files)",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 77.015,
+  "started_at_utc": "2026-12-04T10:07:31.071402+00:00",
+  "finished_at_utc": "2026-12-04T10:08:48.088599+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-publish-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/workspace",
+  "stdout": "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/stdout.log",
+  "stderr": "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/stderr.log",
+  "artifacts": [
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-contact-sheet.png",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-desktop.png",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-earthworks-refresh-20261204.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-mobile.png",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-overview-refresh-20261204.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-result-refresh-20261204.webp",
+    "tasks/tseny-na-vyravnivanie-uchastka-publish-v2/artifacts/tseny-na-vyravnivanie-uchastka-survey-refresh-20261204.webp"
+  ],
+  "error": null
+}

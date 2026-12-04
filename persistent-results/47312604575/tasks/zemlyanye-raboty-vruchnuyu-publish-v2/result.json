@@ -1,0 +1,32 @@
+{
+  "id": "zemlyanye-raboty-vruchnuyu-publish-v2",
+  "name": "Publish unique earthworks and drainage service page with four Crazyrouter images and Chrome QA (unique asset names; preserve existing files)",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 79.52,
+  "started_at_utc": "2026-12-04T10:08:48.090617+00:00",
+  "finished_at_utc": "2026-12-04T10:10:07.613608+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-vruchnuyu-publish-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/workspace",
+  "stdout": "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/stdout.log",
+  "stderr": "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/stderr.log",
+  "artifacts": [
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-contact-sheet.png",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-desktop.png",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-excavation-refresh-20261204.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-marking-refresh-20261204.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-mobile.png",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-overview-refresh-20261204.webp",
+    "tasks/zemlyanye-raboty-vruchnuyu-publish-v2/artifacts/zemlyanye-raboty-vruchnuyu-result-refresh-20261204.webp"
+  ],
+  "error": null
+}
