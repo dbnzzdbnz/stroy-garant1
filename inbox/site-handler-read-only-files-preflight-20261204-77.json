@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler file access and capabilities preflight before retrying text-only pages",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-files-preflight-r77",
+      "name": "Verify authorized Site Handler can read router and registry and supports safe uploads",
+      "timeout_seconds": 150,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\nimport os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\nOUT=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nOUT.mkdir(parents=True,exist_ok=True)\nresult={\"mode\":\"read_only_preflight\",\"site_files_modified\":False,\"database_modified\":False,\"sitemap_modified\":False}\napi=SiteFilesApiClient.from_environment()\nresult[\"ping\"]=api.ping()\ncaps=api.capabilities(refresh=True)\nfeatures=caps.get(\"features\",{}) if isinstance(caps,dict) else {}\nresult[\"handler_capabilities\"]={\n \"handler_version\":caps.get(\"handler_version\") if isinstance(caps,dict) else None,\n \"resumable_upload\":features.get(\"resumable_upload\") is True,\n \"sha256\":features.get(\"sha256\") is True,\n \"features\":sorted(k for k,v in features.items() if v is True) if isinstance(features,dict) else []\n}\nchecks={}\nfor path in (\"site-page-router.php\",\"service-pages.json\"):\n raw=api.read_bytes(path)\n checks[path]={\n  \"read_ok\":True,\n  \"bytes\":len(raw),\n  \"sha256\":hashlib.sha256(raw).hexdigest(),\n  \"utf8_ok\":True\n }\n if path.endswith(\".json\"):\n  json.loads(raw.decode(\"utf-8-sig\"))\n  checks[path][\"json_valid\"]=True\n else:\n  checks[path][\"php_open_tag\"]=raw.lstrip().startswith(b\"<?php\")\nresult[\"file_reads\"]=checks\nif not result[\"handler_capabilities\"][\"resumable_upload\"] or not result[\"handler_capabilities\"][\"sha256\"]:\n raise RuntimeError(\"The handler is reachable but lacks required upload/hash features.\")\nif not checks[\"site-page-router.php\"][\"php_open_tag\"]:\n raise RuntimeError(\"Router read did not return valid PHP content.\")\n(OUT/\"site-handler-files-preflight.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
