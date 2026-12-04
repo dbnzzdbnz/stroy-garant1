@@ -1,0 +1,28 @@
+TEXT_ONLY_SERVICE_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/",
+  "slug": "blagoustroystvo",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [],
+  "router_before_sha256": "dc65054471b1a76de8b6d392bd1cb405c9d1e8b847810b49b7cc99c06890a74f",
+  "router_after_sha256": null,
+  "router_backup": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "error": "RuntimeError: The live service registry does not confirm the exact page URL."
+}

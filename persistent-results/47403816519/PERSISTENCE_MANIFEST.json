@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47403816519",
+  "run_attempt": 1,
+  "source_commit": "e18533563474a653dbb3fb43c79f81e9ce793c9f",
+  "results_branch": "sandbox-results/run-47403816519-attempt-1",
+  "published_at_utc": "2026-12-04T19:02:27.017485+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 269490,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 503,
+      "sha256": "7d56e7c3cee0c25319450a8a8c4eeea80e59d88d63897ec16caf76bef5cdcfb8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6511,
+      "sha256": "f88d11b03fba3af594924c15ba9d493bbd6a26315cfbcb8d7500d40f8b331e77"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3089,
+      "sha256": "085728864ddecf93e58d9468c25bdc98a92c1f5db11bfb9784e881e76ca76ad2"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/artifacts/blagoustroystvo-deployment-report.json",
+      "size_bytes": 873,
+      "sha256": "5e996b8add71c1e382267985ee00bf38f2f04414da389e006957aac6fd177f83"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/result.json",
+      "size_bytes": 1060,
+      "sha256": "3feb715cba1434a4fc2fc8b6545c46c3611ca1de44718f2d10b9f7d7d00b4884"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/stderr.log",
+      "size_bytes": 364,
+      "sha256": "13d9375f4daae1f45ed0c927af956ff4dd9a5db2f8dd26f7b91d381c584dc94f"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/stdout.log",
+      "size_bytes": 914,
+      "sha256": "6b8a32d0fac78b62ceec7f1ee2d6e7fb01ddfb2820fa5e12dbec9b8a0a026e40"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/blagoustroystvo-text-only-publish-hub-r88/workspace/page.json",
+      "size_bytes": 14218,
+      "sha256": "5a6c046a688daba6b4a198c46bc35a773791dd9b0ad25652dd35afc5acb440a4"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/artifacts/inzhenernye-kommunikatsii-deployment-report.json",
+      "size_bytes": 893,
+      "sha256": "bae67f26ac45b92dfb2e797ca866627f0f7da52e29fa00211be45946636cd274"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/result.json",
+      "size_bytes": 1140,
+      "sha256": "ab04511f5c188864bce2656ae637059e41cd1d0d414a888f7b72363e92cf76c0"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/stderr.log",
+      "size_bytes": 374,
+      "sha256": "19b72c647c70b51a21cc611c6a87432ded6070630fa73a89f8945b8b9d0ac9de"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/stdout.log",
+      "size_bytes": 934,
+      "sha256": "d48df16f06174172281ad896f27e92da8f1503d5769b2a6a924e6e86ce14a02f"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/workspace/page.json",
+      "size_bytes": 14359,
+      "sha256": "c494fb4c251f2ac0802b8d34e492cd487cc94ba5fbf9df62408f83d9122ce602"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/artifacts/landshaftnye-raboty-deployment-report.json",
+      "size_bytes": 881,
+      "sha256": "10d182d669b9a90072cf857abf1ef9232124706d5664fe3b477ab4c5bc1c474a"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/result.json",
+      "size_bytes": 1092,
+      "sha256": "fb1fab8435b98929e6fc67253a01336f73e4638565ff2684c51885392643daf0"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/stderr.log",
+      "size_bytes": 368,
+      "sha256": "1cdb3cb1e556f6465c9fbe406b44652c785fa9b2f98113b798ecb0ca441d50d7"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/stdout.log",
+      "size_bytes": 922,
+      "sha256": "b7274e1f951844579b2cc1ace024d2c41f78dad5dab8544a67d58fa5882e8459"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/workspace/page.json",
+      "size_bytes": 14041,
+      "sha256": "a9b62181e617f023264844ff03434f33dfe3e0c70b8905063706138795f69b01"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/artifacts/landshaftnyy-dizayn-deployment-report.json",
+      "size_bytes": 881,
+      "sha256": "e1234d1dfd9e62c3e420040bbe0f4c14db08ccd0705ac906fb9238e51e6d95e9"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/result.json",
+      "size_bytes": 1092,
+      "sha256": "85ed672cc0789d167c71b987c1f2a351c4f2489cfc8d3b682018c48e5e9ea327"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/stderr.log",
+      "size_bytes": 368,
+      "sha256": "aa35e8bad1f123e6cb49ce26b00945c97192e20d8c3a6c7bfcf8408767819096"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/stdout.log",
+      "size_bytes": 922,
+      "sha256": "8e0303f436dc5f2363a9ed7af917a3e546d2f1e72e624c748a949bb234ed9db1"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/workspace/page.json",
+      "size_bytes": 13592,
+      "sha256": "b0498c5ffcff94d1cded6385a31b293e037b714e005609f52a7d0bfc76045585"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/artifacts/ozelenenie-deployment-report.json",
+      "size_bytes": 863,
+      "sha256": "c708f401164aefa3bf9fd0fbbe76ac1d44fb62a0b3210852cd0ab027452e4ae2"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/result.json",
+      "size_bytes": 1020,
+      "sha256": "5624efa53797e14b7cffbf116323a8ca86b57dde8d7d28ac56815ee61ade2d93"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/stderr.log",
+      "size_bytes": 359,
+      "sha256": "647bc290e4e2d897c7c0f9b44f7c714936ad19c9afc5aedd5d755c943e72835f"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/stdout.log",
+      "size_bytes": 904,
+      "sha256": "cbf6c1a067fd0999c877e1bbfc05563cc2eacc1419df5977cc1b70f297fb4336"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ozelenenie-text-only-publish-hub-r88/workspace/page.json",
+      "size_bytes": 12838,
+      "sha256": "1069804eb4d7fd8e3bfe554420b77d334ddd50c61aaf65beb5fe94b5cb8b6bf2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47403816519"
+}

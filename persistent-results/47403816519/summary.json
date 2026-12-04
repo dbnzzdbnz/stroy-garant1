@@ -1,0 +1,146 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T19:01:51.389354+00:00",
+  "finished_at_utc": "2026-12-04T19:02:25.010967+00:00",
+  "total_duration_seconds": 33.621,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 5,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "landshaftnyy-dizayn-text-only-publish-hub-r88",
+      "name": "Publish text-only category page landshaftnyy-dizayn and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 7.288,
+      "started_at_utc": "2026-12-04T19:01:51.401468+00:00",
+      "finished_at_utc": "2026-12-04T19:01:58.689392+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-dizayn-text-only-publish-hub-r88\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/workspace",
+      "stdout": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/stdout.log",
+      "stderr": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88/artifacts/landshaftnyy-dizayn-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landshaftnye-raboty-text-only-publish-hub-r88",
+      "name": "Publish text-only category page landshaftnye-raboty and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 7.062,
+      "started_at_utc": "2026-12-04T19:01:58.693195+00:00",
+      "finished_at_utc": "2026-12-04T19:02:05.756197+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnye-raboty-text-only-publish-hub-r88\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/workspace",
+      "stdout": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/stdout.log",
+      "stderr": "tasks/landshaftnye-raboty-text-only-publish-hub-r88/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnye-raboty-text-only-publish-hub-r88/artifacts/landshaftnye-raboty-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "inzhenernye-kommunikatsii-text-only-publish-hub-r88",
+      "name": "Publish text-only category page inzhenernye-kommunikatsii and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 6.106,
+      "started_at_utc": "2026-12-04T19:02:05.760239+00:00",
+      "finished_at_utc": "2026-12-04T19:02:11.866052+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernye-kommunikatsii-text-only-publish-hub-r88\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/workspace",
+      "stdout": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/stdout.log",
+      "stderr": "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/stderr.log",
+      "artifacts": [
+        "tasks/inzhenernye-kommunikatsii-text-only-publish-hub-r88/artifacts/inzhenernye-kommunikatsii-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ozelenenie-text-only-publish-hub-r88",
+      "name": "Publish text-only category page ozelenenie and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 6.123,
+      "started_at_utc": "2026-12-04T19:02:11.870099+00:00",
+      "finished_at_utc": "2026-12-04T19:02:17.993162+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ozelenenie-text-only-publish-hub-r88\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ozelenenie-text-only-publish-hub-r88/workspace",
+      "stdout": "tasks/ozelenenie-text-only-publish-hub-r88/stdout.log",
+      "stderr": "tasks/ozelenenie-text-only-publish-hub-r88/stderr.log",
+      "artifacts": [
+        "tasks/ozelenenie-text-only-publish-hub-r88/artifacts/ozelenenie-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "blagoustroystvo-text-only-publish-hub-r88",
+      "name": "Publish text-only category page blagoustroystvo and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 7.012,
+      "started_at_utc": "2026-12-04T19:02:17.997210+00:00",
+      "finished_at_utc": "2026-12-04T19:02:25.009201+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\blagoustroystvo-text-only-publish-hub-r88\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/blagoustroystvo-text-only-publish-hub-r88/workspace",
+      "stdout": "tasks/blagoustroystvo-text-only-publish-hub-r88/stdout.log",
+      "stderr": "tasks/blagoustroystvo-text-only-publish-hub-r88/stderr.log",
+      "artifacts": [
+        "tasks/blagoustroystvo-text-only-publish-hub-r88/artifacts/blagoustroystvo-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
