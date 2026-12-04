@@ -1,0 +1,27 @@
+{
+  "id": "topograficheskaya-syomka-text-only-quality-expansion-r107",
+  "name": "Expand existing service page topograficheskaya-syomka with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 30.695,
+  "started_at_utc": "2026-12-04T22:18:08.099136+00:00",
+  "finished_at_utc": "2026-12-04T22:18:38.792915+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\topograficheskaya-syomka-text-only-quality-expansion-r107\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/workspace",
+  "stdout": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/stdout.log",
+  "stderr": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/stderr.log",
+  "artifacts": [
+    "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+    "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-deployment-report.json",
+    "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-desktop-qa.png",
+    "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-mobile-qa.png"
+  ],
+  "error": null
+}

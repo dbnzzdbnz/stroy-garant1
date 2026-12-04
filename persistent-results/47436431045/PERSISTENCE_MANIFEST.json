@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47436431045",
+  "run_attempt": 1,
+  "source_commit": "8ef3fe31b4f5f850921cd7308ff3d8ff530d20d6",
+  "results_branch": "sandbox-results/run-47436431045-attempt-1",
+  "published_at_utc": "2026-12-04T22:18:40.363252+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 32525520,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 546,
+      "sha256": "3559983c0011d80e349c1a876d95587dda209a839e2653726eaa4178cc68bc60"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7160,
+      "sha256": "e40b460050ba75a5d9bff9c3e1daf03d797cc140b2f1e7c7e6c5ccd35731499c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4199,
+      "sha256": "3b1c958955a8f4659956d31c1e46f563309e7900dd02491e1ba31d69267b453c"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/artifacts/demontazh-kirpichnykh-domov-deployment-report.json",
+      "size_bytes": 6162,
+      "sha256": "bce40c7bb512cc505544cdfda3dfd8bc15df2dfa8d846e5b06fe9dab5f3243e4"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/artifacts/demontazh-kirpichnykh-domov-desktop-qa.png",
+      "size_bytes": 2463137,
+      "sha256": "275160c5a42f5495b2e042aa295615f68c1794849de0d9e2c9200dd63f633abe"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/artifacts/demontazh-kirpichnykh-domov-mobile-qa.png",
+      "size_bytes": 1243077,
+      "sha256": "c4c69b94bb75fb45a4dfb6f641e4b77cda364a714392c3b53505150acff24e94"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/artifacts/site-page-router-demontazh-kirpichnykh-domov-candidate.php",
+      "size_bytes": 4423398,
+      "sha256": "3250bdbf34b7f7500ce79e0b30daa0d22aea050150062a13cd5d1381c2378812"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/result.json",
+      "size_bytes": 1598,
+      "sha256": "37ce02102da2b3d4254535461c029732b29469cdbf14d808c086779e08c39727"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/stdout.log",
+      "size_bytes": 502,
+      "sha256": "c11e84bf54955dfa11cf7e9c193f6fb72219ec5e76c215ca71a14ae2e8b0740e"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/demontazh-kirpichnykh-domov-text-only-quality-expansion-r107/workspace/page.json",
+      "size_bytes": 12987,
+      "sha256": "bf418efec1057388ab0cd41abc18c7191bf50730527ed952dad0bde162c4915a"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/artifacts/gazon-pod-klyuch-deployment-report.json",
+      "size_bytes": 5945,
+      "sha256": "a576fd312b62a878c49c295d25a2c392aa7ce872c866d0f9b1bb368b76ced741"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/artifacts/gazon-pod-klyuch-desktop-qa.png",
+      "size_bytes": 2316458,
+      "sha256": "4b84b106fac12d442906058ef26b6cf2039ee203d393c58d693af1071c9ecf64"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/artifacts/gazon-pod-klyuch-mobile-qa.png",
+      "size_bytes": 1210111,
+      "sha256": "694ec47d374d7256f6c1a71ca8bfceaa81ef3dfb3b5fcea910c92e5b9db22805"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/artifacts/site-page-router-gazon-pod-klyuch-candidate.php",
+      "size_bytes": 4435989,
+      "sha256": "4727240aa3c4d30fece79efcbe5580f578b4625b7fe975dacf3e933467c15eb8"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/result.json",
+      "size_bytes": 1444,
+      "sha256": "498832bae1f7ab5fa17e36a4f08082b14957832a62dbaaa8363353bb5b5f2db7"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/stdout.log",
+      "size_bytes": 484,
+      "sha256": "1e5d76a53e67da1f21313c11f9991acaf17ecbb1ecbaa5432cc4df8c17a6aa3e"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/gazon-pod-klyuch-text-only-quality-expansion-r107/workspace/page.json",
+      "size_bytes": 12523,
+      "sha256": "ff6fd32751a366de19f347ea0043ede9b5911307d7fa465ccbfe5f628bde76cf"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+      "size_bytes": 4461123,
+      "sha256": "c105cecaf553c2f18adb9e84b2b4cbacd88d6fbc334fd97c959a0ae2919d4e23"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-deployment-report.json",
+      "size_bytes": 6125,
+      "sha256": "3a406af00bd98d7a5511cd315601fe0b8e035ac677c4f4fc7d46cf3fe61b4fd2"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-desktop-qa.png",
+      "size_bytes": 2472391,
+      "sha256": "20b7918b7b1dc0766534fad0d926310a5da206ea779b4f7fdbd3c4243fcd95ce"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/artifacts/topograficheskaya-syomka-mobile-qa.png",
+      "size_bytes": 1269644,
+      "sha256": "4b07d9a3da9100eb3b1926ae127d1bcdeaee983fed88d711991b43450a0728b4"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/result.json",
+      "size_bytes": 1556,
+      "sha256": "9a6aecabdff2b1b34aa2434a759236d0732fbe9c0373ad97b5a5d3ac2a453423"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/stdout.log",
+      "size_bytes": 498,
+      "sha256": "a9744086691fa400a12e5f790e348fdc690e9f526569b1249f54ade133ccab0e"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-text-only-quality-expansion-r107/workspace/page.json",
+      "size_bytes": 13576,
+      "sha256": "712a4305fab89cc54b02092ac21270dfb25cd8061a8ddd47da51e18d7ab53ca2"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/site-page-router-uborka-snega-na-uchastke-candidate.php",
+      "size_bytes": 4448026,
+      "sha256": "801be80374b853d8dbe14a96d32dd83d9de268b6aa3820b7212b24647cbfa171"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+      "size_bytes": 5845,
+      "sha256": "9bfb848a4038a996e0ad8c73db8e03bb3e352762cf20bd5cc285b120798fc6b9"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-desktop-qa.png",
+      "size_bytes": 2318303,
+      "sha256": "2557f292b5e9912a559c16bfe3a9619de68f511fade770cc9ec37a32596ee315"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-mobile-qa.png",
+      "size_bytes": 1229287,
+      "sha256": "1b7104e63c68c6b1709ea7250d2192da0b2f801dbd7bbcb4c040a744e0667c45"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/result.json",
+      "size_bytes": 1556,
+      "sha256": "4bcba1bfd2d61adc3401085539bfaea2ddbe230829d1241c30e50e6c035e35e9"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/stdout.log",
+      "size_bytes": 485,
+      "sha256": "532e0c9f520d19d4cf6af08fec4ac4522e7dbec00d28ec8302505676e295be6e"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/workspace/page.json",
+      "size_bytes": 12093,
+      "sha256": "0fc1d4e6e4b098bff2192e092c10a09d1b1e0fc518147f6f85126d5644557f50"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47436431045"
+}

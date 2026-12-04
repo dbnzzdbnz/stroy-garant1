@@ -1,0 +1,27 @@
+{
+  "id": "uborka-snega-na-uchastke-text-only-quality-expansion-r107",
+  "name": "Expand existing service page uborka-snega-na-uchastke with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.045,
+  "started_at_utc": "2026-12-04T22:17:35.051244+00:00",
+  "finished_at_utc": "2026-12-04T22:18:08.095331+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-na-uchastke-text-only-quality-expansion-r107\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/workspace",
+  "stdout": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/stdout.log",
+  "stderr": "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/stderr.log",
+  "artifacts": [
+    "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/site-page-router-uborka-snega-na-uchastke-candidate.php",
+    "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+    "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-desktop-qa.png",
+    "tasks/uborka-snega-na-uchastke-text-only-quality-expansion-r107/artifacts/uborka-snega-na-uchastke-mobile-qa.png"
+  ],
+  "error": null
+}

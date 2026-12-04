@@ -1,0 +1,143 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+  "slug": "uborka-snega-na-uchastke",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "4727240aa3c4d30fece79efcbe5580f578b4625b7fe975dacf3e933467c15eb8",
+  "router_after_sha256": "801be80374b853d8dbe14a96d32dd83d9de268b6aa3820b7212b24647cbfa171",
+  "router_backup": "private-backups/site-page-router.20261205_011758.7fe467a6.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уборка снега на участке — расчистка дорожек и проездов",
+      "description": "Зимняя уборка снега на частном участке: расчистка дорожек, въездов и двора, выбор ручного или механизированного способа, складирование и вывоз.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+      "h1": [
+        "Уборка снега на участке"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Какие зоны входят в уборку снега",
+        "Осмотр участка и планирование расчистки",
+        "Выбор ручного или механизированного способа",
+        "Рыхлый, мокрый и слежавшийся снег",
+        "Расчистка въезда и парковки",
+        "Дорожки, ступени и входные зоны",
+        "Складирование снега на территории",
+        "Вывоз снега при ограниченном пространстве",
+        "Безопасность и защита благоустройства",
+        "Регулярность и обслуживание в течение сезона",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 930,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Уборка снега на участке",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-na-uchastke-text-only-quality-expansion-r107\\artifacts\\site-page-router-uborka-snega-na-uchastke-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 4448026,
+    "sha256": "801be80374b853d8dbe14a96d32dd83d9de268b6aa3820b7212b24647cbfa171",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}
