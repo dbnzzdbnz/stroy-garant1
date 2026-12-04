@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry",
+  "name": "Publish text-only page ukladka-dorozhek-iz-plitki and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 49.882,
+  "started_at_utc": "2026-12-04T18:28:51.709037+00:00",
+  "finished_at_utc": "2026-12-04T18:29:41.591394+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/workspace",
+  "stdout": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stdout.log",
+  "stderr": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/site-page-router-ukladka-dorozhek-iz-plitki-candidate.php",
+    "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-deployment-report.json",
+    "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-desktop-qa.png",
+    "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-mobile-qa.png"
+  ],
+  "error": null
+}

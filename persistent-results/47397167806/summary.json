@@ -1,0 +1,161 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T18:24:04.109957+00:00",
+  "finished_at_utc": "2026-12-04T18:29:41.593168+00:00",
+  "total_duration_seconds": 337.484,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 5,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "dorozhki-iz-spilov-dereva-text-only-publish-r84-retry",
+      "name": "Publish text-only page dorozhki-iz-spilov-dereva and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 94.822,
+      "started_at_utc": "2026-12-04T18:24:04.120065+00:00",
+      "finished_at_utc": "2026-12-04T18:25:38.942579+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-spilov-dereva-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/workspace",
+      "stdout": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stdout.log",
+      "stderr": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stderr.log",
+      "artifacts": [
+        "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-deployment-report.json",
+        "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-desktop-qa.png",
+        "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-mobile-qa.png",
+        "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-spilov-dereva-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-betona-text-only-publish-r84-retry",
+      "name": "Publish text-only page dorozhki-iz-betona and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 52.604,
+      "started_at_utc": "2026-12-04T18:25:38.946636+00:00",
+      "finished_at_utc": "2026-12-04T18:26:31.551761+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-betona-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/workspace",
+      "stdout": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/stdout.log",
+      "stderr": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/stderr.log",
+      "artifacts": [
+        "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-deployment-report.json",
+        "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-desktop-qa.png",
+        "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-mobile-qa.png",
+        "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-betona-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-dosok-text-only-publish-r84-retry",
+      "name": "Publish text-only page dorozhki-iz-dosok and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 86.704,
+      "started_at_utc": "2026-12-04T18:26:31.555814+00:00",
+      "finished_at_utc": "2026-12-04T18:27:58.262098+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-dosok-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/workspace",
+      "stdout": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stdout.log",
+      "stderr": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stderr.log",
+      "artifacts": [
+        "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-deployment-report.json",
+        "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-desktop-qa.png",
+        "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-mobile-qa.png",
+        "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-dosok-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry",
+      "name": "Publish text-only page sadovye-dorozhki-iz-bruschatki and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 53.438,
+      "started_at_utc": "2026-12-04T18:27:58.266097+00:00",
+      "finished_at_utc": "2026-12-04T18:28:51.705229+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/workspace",
+      "stdout": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/stdout.log",
+      "stderr": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/stderr.log",
+      "artifacts": [
+        "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-deployment-report.json",
+        "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-desktop-qa.png",
+        "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-mobile-qa.png",
+        "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/site-page-router-sadovye-dorozhki-iz-bruschatki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry",
+      "name": "Publish text-only page ukladka-dorozhek-iz-plitki and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 49.882,
+      "started_at_utc": "2026-12-04T18:28:51.709037+00:00",
+      "finished_at_utc": "2026-12-04T18:29:41.591394+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/workspace",
+      "stdout": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stdout.log",
+      "stderr": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/site-page-router-ukladka-dorozhek-iz-plitki-candidate.php",
+        "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-deployment-report.json",
+        "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-desktop-qa.png",
+        "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

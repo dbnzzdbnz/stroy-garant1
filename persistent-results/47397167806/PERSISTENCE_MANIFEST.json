@@ -1,0 +1,260 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47397167806",
+  "run_attempt": 1,
+  "source_commit": "167a42d9e7ba0ebbddc167519f18969f1e47d872",
+  "results_branch": "sandbox-results/run-47397167806-attempt-1",
+  "published_at_utc": "2026-12-04T18:29:43.744964+00:00",
+  "persisted_file_count": 48,
+  "persisted_bytes": 33396187,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 537,
+      "sha256": "a34f132e78a5689a994ecce9ae9668fc39283a0f84a331f026f804af1ebc2635"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8498,
+      "sha256": "4a9596360c13717d1b0182abdeac31a150467b9c62407e105e160fcad00e4641"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4807,
+      "sha256": "e7d8de7f81645a94e9eb10311be0eb4fe75e8d33a6316c17c33fb3a2089edc79"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-deployment-report.json",
+      "size_bytes": 5869,
+      "sha256": "3bf75847b7184d2f52823df48281484559f089abce408dfe044beb964cf4e65c"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-desktop-qa.png",
+      "size_bytes": 2356418,
+      "sha256": "4fc93677e748a591764c83fbea55dae78ac5aeab6cf1d57b32cb176c37c16eb6"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/dorozhki-iz-betona-mobile-qa.png",
+      "size_bytes": 1247605,
+      "sha256": "5e030cf871ee428222c3025f78793c0ed89645a8ebc156727fb970454b7f5a54"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-betona-candidate.php",
+      "size_bytes": 2926461,
+      "sha256": "7ef96055bcb6ff14b662fa5fa8254613b45401c32985b0bc268ede1099eb216e"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/result.json",
+      "size_bytes": 1393,
+      "sha256": "4634abb1200963071dfd1b03642c221e57500d31a721207eb34c1718167469de"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/stdout.log",
+      "size_bytes": 483,
+      "sha256": "cbbe601c575570fd5898f93d5be7ed057e6f1259aa5c8a43592d36af05d6003a"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84-retry/workspace/page.json",
+      "size_bytes": 13433,
+      "sha256": "c01c829891d32bdf9636e1b53879cce2faf4d5644268a6085437643005ac42a0"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-deployment-report.json",
+      "size_bytes": 5879,
+      "sha256": "9ed1ba65079475b31a83b670862e185aedb15138e2cd6e3eefaa970de2d86738"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-desktop-qa.png",
+      "size_bytes": 2347903,
+      "sha256": "2033f7c6968b222d9b81c26a03ebd41f5887e9133314f62cb7bef3a8ec4b948c"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-mobile-qa.png",
+      "size_bytes": 1241440,
+      "sha256": "9b2c5218ee14f9434e5993d6462dc077f3ada9b9d47275be20f4a09b27bc51d4"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-dosok-candidate.php",
+      "size_bytes": 2938989,
+      "sha256": "8b5b7ee82c060296f3f9b341fcdbfcc404f93e52f37bee8ccb6dc8b291d16015"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/result.json",
+      "size_bytes": 1379,
+      "sha256": "e8daf1bbc4b143f4cb0e42a2449fe93b8129605850b1560f430d37d22400614a"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stdout.log",
+      "size_bytes": 482,
+      "sha256": "9d2efd19def2c925fedb044b65fc5e07831a2e3ae35482ec8dd8e2592686cfa4"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/workspace/page.json",
+      "size_bytes": 12907,
+      "sha256": "2204469b8f87bee68a899bdb108701ddec362db00561cf0c369638efca0fb6b9"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-deployment-report.json",
+      "size_bytes": 5947,
+      "sha256": "b0f2290c4e4c2bb9841fae633e043fb49ad864355b1e56d02f981b4567759c87"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-desktop-qa.png",
+      "size_bytes": 2481813,
+      "sha256": "1afc4d714727299dd86ae62da8e2910b96e9155790bd7f0bce11b3d9b95452f1"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-mobile-qa.png",
+      "size_bytes": 1281049,
+      "sha256": "79c7df77a29c518d75bf172a77f77087fdb4352c95b77fd2926c05c6bf1b3f5c"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-spilov-dereva-candidate.php",
+      "size_bytes": 2914104,
+      "sha256": "a1d055cb02db77d845f93052b84f0ef14a7fa2fc633364f881ece57e6cbcc5e2"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/result.json",
+      "size_bytes": 1491,
+      "sha256": "cd0ce6f964fa437fe64844b24ba7e738dd537d3246ec875fa91866a5463ad705"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stdout.log",
+      "size_bytes": 491,
+      "sha256": "cb2499e1bf621403fc0153c354f5a44a24abe5265a40cc18295396696bea2a71"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/workspace/page.json",
+      "size_bytes": 13913,
+      "sha256": "7c887850b1538bf4021116681c9e1ba95222b14a4e86dbef650511164ff4b345"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-deployment-report.json",
+      "size_bytes": 5867,
+      "sha256": "b1e183db86b0b0a40fecb980c20e6a98aba41d6130944337f6d4b4bb92633c2c"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-desktop-qa.png",
+      "size_bytes": 2472758,
+      "sha256": "9c0217fa3d0cf62ba9e4aedc891f8cdfbe358f9d93d58836309c4fba7aa9fee1"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/sadovye-dorozhki-iz-bruschatki-mobile-qa.png",
+      "size_bytes": 1256095,
+      "sha256": "feedc86046131e808e1b926ab5f56ffd8f2246770240cee98eed7f9fd21b3774"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/artifacts/site-page-router-sadovye-dorozhki-iz-bruschatki-candidate.php",
+      "size_bytes": 2950679,
+      "sha256": "a8b0867b5a062a5f76f4ca398c869675354506d630c000bda95ff8e6d3c0a902"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/result.json",
+      "size_bytes": 1561,
+      "sha256": "ba1a4dc6cc6d423c63445cccf6e49cc604808360b3860031fc58cacdd1faa79d"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/stdout.log",
+      "size_bytes": 495,
+      "sha256": "c41f9a19ea645710972531668d2988d1281fba79998fa32eba4c589bb32cea35"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84-retry/workspace/page.json",
+      "size_bytes": 12478,
+      "sha256": "a3b1a1aad2cbbbe800ed3521966cc0f71d1cf1798ca9b3fafca7f75b3936264f"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/site-page-router-ukladka-dorozhek-iz-plitki-candidate.php",
+      "size_bytes": 2963069,
+      "sha256": "03292cb9d225d424540d4af9891cc258e42dfb4202ccd3b7bbe7225862467ab4"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-deployment-report.json",
+      "size_bytes": 5936,
+      "sha256": "b37ea0ea3e074a730fbfe9480b335d7b667dd99d56a2661608dbc37492ed51b1"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-desktop-qa.png",
+      "size_bytes": 2467814,
+      "sha256": "1132657f84a135569ccffadbb81a53e517979ca22e8d067941f8844d1248678c"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/artifacts/ukladka-dorozhek-iz-plitki-mobile-qa.png",
+      "size_bytes": 1257403,
+      "sha256": "e52b579348aee723347fded9342d9f4e87b1ee69fdd55f7f83a6bd634a689cfe"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/result.json",
+      "size_bytes": 1505,
+      "sha256": "c3211bd54ec21da1f5fc36fc65bbcdc796e954e223940bfeab2ab2edc0534684"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/stdout.log",
+      "size_bytes": 491,
+      "sha256": "31fcad79ba181c3dd20269f54a6943939fec3bc73b7490bc01097b6d3b8b657b"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry/workspace/page.json",
+      "size_bytes": 12630,
+      "sha256": "53236e8824aa547463219b72224eec624fddf64b10adcc7257cce1e53166469b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47397167806"
+}

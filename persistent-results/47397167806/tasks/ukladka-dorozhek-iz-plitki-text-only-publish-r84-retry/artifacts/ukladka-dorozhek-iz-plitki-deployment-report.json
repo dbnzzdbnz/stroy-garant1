@@ -1,0 +1,143 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/",
+  "slug": "ukladka-dorozhek-iz-plitki",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "a8b0867b5a062a5f76f4ca398c869675354506d630c000bda95ff8e6d3c0a902",
+  "router_after_sha256": "03292cb9d225d424540d4af9891cc258e42dfb4202ccd3b7bbe7225862467ab4",
+  "router_backup": "private-backups/site-page-router.20261204_212932.b5ac004e.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Укладка плитки для садовых дорожек — подготовка и мощение | Строй Гарант",
+      "description": "Укладка плитки на садовых дорожках: подбор элементов, разметка, подготовка основания, бордюры, заполнение швов и водоотведение.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/",
+      "h1": [
+        "Укладка дорожек из плитки"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Подбор плитки под назначение маршрута",
+        "Планировка и раскладка элементов",
+        "Подготовка участка и удаление грунта",
+        "Основание и разделительный слой",
+        "Бордюр и боковая фиксация",
+        "Выравнивающий слой и укладка плитки",
+        "Подрезка, заполнение швов и уплотнение",
+        "Уклоны, ливневый сток и защита фундамента",
+        "Примыкания и переходы между покрытиями",
+        "Стоимость и эксплуатация плиточной дорожки",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 12,
+      "main_words": 947,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Укладка дорожек из плитки",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-iz-plitki-text-only-publish-r84-retry\\artifacts\\site-page-router-ukladka-dorozhek-iz-plitki-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 2963069,
+    "sha256": "03292cb9d225d424540d4af9891cc258e42dfb4202ccd3b7bbe7225862467ab4",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

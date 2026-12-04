@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "167a42d9e7ba0ebbddc167519f18969f1e47d872",
+  "run_id": "47397167806",
+  "manifests": [
+    {
+      "path": "inbox/text-only-five-garden-path-pages-20261204-r84-retry.json",
+      "name": "Retry five text-only garden pathway pages with ASCII-only task labels",
+      "task_count": 5
+    }
+  ],
+  "task_count": 5,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 65361,
+  "worker_exit_code": 0,
+  "finished": true
+}

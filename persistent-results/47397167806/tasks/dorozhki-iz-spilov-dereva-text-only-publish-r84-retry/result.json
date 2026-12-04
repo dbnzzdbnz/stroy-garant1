@@ -1,0 +1,27 @@
+{
+  "id": "dorozhki-iz-spilov-dereva-text-only-publish-r84-retry",
+  "name": "Publish text-only page dorozhki-iz-spilov-dereva and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 94.822,
+  "started_at_utc": "2026-12-04T18:24:04.120065+00:00",
+  "finished_at_utc": "2026-12-04T18:25:38.942579+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-spilov-dereva-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/workspace",
+  "stdout": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stdout.log",
+  "stderr": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/stderr.log",
+  "artifacts": [
+    "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-deployment-report.json",
+    "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-desktop-qa.png",
+    "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/dorozhki-iz-spilov-dereva-mobile-qa.png",
+    "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-spilov-dereva-candidate.php"
+  ],
+  "error": null
+}

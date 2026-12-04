@@ -1,0 +1,27 @@
+{
+  "id": "dorozhki-iz-dosok-text-only-publish-r84-retry",
+  "name": "Publish text-only page dorozhki-iz-dosok and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 86.704,
+  "started_at_utc": "2026-12-04T18:26:31.555814+00:00",
+  "finished_at_utc": "2026-12-04T18:27:58.262098+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-dosok-text-only-publish-r84-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/workspace",
+  "stdout": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stdout.log",
+  "stderr": "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/stderr.log",
+  "artifacts": [
+    "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-deployment-report.json",
+    "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-desktop-qa.png",
+    "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/dorozhki-iz-dosok-mobile-qa.png",
+    "tasks/dorozhki-iz-dosok-text-only-publish-r84-retry/artifacts/site-page-router-dorozhki-iz-dosok-candidate.php"
+  ],
+  "error": null
+}
