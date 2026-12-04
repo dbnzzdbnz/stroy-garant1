@@ -1,0 +1,27 @@
+{
+  "id": "demontazh-zaborov-text-only-hub-publish-r96",
+  "name": "Publish text-only hub page demontazh-zaborov and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 31.066,
+  "started_at_utc": "2026-12-04T21:08:56.215678+00:00",
+  "finished_at_utc": "2026-12-04T21:09:27.281585+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-zaborov-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/demontazh-zaborov-text-only-hub-publish-r96/workspace",
+  "stdout": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stdout.log",
+  "stderr": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stderr.log",
+  "artifacts": [
+    "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-deployment-report.json",
+    "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-desktop-qa.png",
+    "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-mobile-qa.png",
+    "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-zaborov-candidate.php"
+  ],
+  "error": null
+}

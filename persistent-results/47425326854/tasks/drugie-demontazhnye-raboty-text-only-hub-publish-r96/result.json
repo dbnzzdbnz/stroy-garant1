@@ -1,0 +1,27 @@
+{
+  "id": "drugie-demontazhnye-raboty-text-only-hub-publish-r96",
+  "name": "Publish text-only hub page drugie-demontazhnye-raboty and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 30.12,
+  "started_at_utc": "2026-12-04T21:09:27.285631+00:00",
+  "finished_at_utc": "2026-12-04T21:09:57.405967+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drugie-demontazhnye-raboty-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/workspace",
+  "stdout": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stdout.log",
+  "stderr": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stderr.log",
+  "artifacts": [
+    "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-deployment-report.json",
+    "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-desktop-qa.png",
+    "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-mobile-qa.png",
+    "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/site-page-router-drugie-demontazhnye-raboty-candidate.php"
+  ],
+  "error": null
+}

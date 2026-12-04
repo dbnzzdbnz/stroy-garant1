@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:08:20.476393+00:00",
+  "finished_at_utc": "2026-12-04T21:10:26.243689+00:00",
+  "total_duration_seconds": 125.766,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "demontazh-fundamenta-text-only-hub-publish-r96",
+      "name": "Publish text-only hub page demontazh-fundamenta and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.726,
+      "started_at_utc": "2026-12-04T21:08:20.484465+00:00",
+      "finished_at_utc": "2026-12-04T21:08:56.211641+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-fundamenta-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/workspace",
+      "stdout": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stdout.log",
+      "stderr": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-deployment-report.json",
+        "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-desktop-qa.png",
+        "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-mobile-qa.png",
+        "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "demontazh-zaborov-text-only-hub-publish-r96",
+      "name": "Publish text-only hub page demontazh-zaborov and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 31.066,
+      "started_at_utc": "2026-12-04T21:08:56.215678+00:00",
+      "finished_at_utc": "2026-12-04T21:09:27.281585+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-zaborov-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-zaborov-text-only-hub-publish-r96/workspace",
+      "stdout": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stdout.log",
+      "stderr": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-deployment-report.json",
+        "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-desktop-qa.png",
+        "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-mobile-qa.png",
+        "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-zaborov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "drugie-demontazhnye-raboty-text-only-hub-publish-r96",
+      "name": "Publish text-only hub page drugie-demontazhnye-raboty and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 30.12,
+      "started_at_utc": "2026-12-04T21:09:27.285631+00:00",
+      "finished_at_utc": "2026-12-04T21:09:57.405967+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drugie-demontazhnye-raboty-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/workspace",
+      "stdout": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stdout.log",
+      "stderr": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stderr.log",
+      "artifacts": [
+        "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-deployment-report.json",
+        "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-desktop-qa.png",
+        "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-mobile-qa.png",
+        "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/site-page-router-drugie-demontazhnye-raboty-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "geodeziya-i-izmereniya-text-only-hub-publish-r96",
+      "name": "Publish text-only hub page geodeziya-i-izmereniya and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 28.832,
+      "started_at_utc": "2026-12-04T21:09:57.409755+00:00",
+      "finished_at_utc": "2026-12-04T21:10:26.243689+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geodeziya-i-izmereniya-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/workspace",
+      "stdout": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stdout.log",
+      "stderr": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stderr.log",
+      "artifacts": [
+        "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-deployment-report.json",
+        "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-desktop-qa.png",
+        "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-mobile-qa.png",
+        "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/site-page-router-geodeziya-i-izmereniya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

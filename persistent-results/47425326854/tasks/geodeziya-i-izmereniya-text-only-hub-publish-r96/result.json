@@ -1,0 +1,27 @@
+{
+  "id": "geodeziya-i-izmereniya-text-only-hub-publish-r96",
+  "name": "Publish text-only hub page geodeziya-i-izmereniya and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 28.832,
+  "started_at_utc": "2026-12-04T21:09:57.409755+00:00",
+  "finished_at_utc": "2026-12-04T21:10:26.243689+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geodeziya-i-izmereniya-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/workspace",
+  "stdout": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stdout.log",
+  "stderr": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stderr.log",
+  "artifacts": [
+    "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-deployment-report.json",
+    "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-desktop-qa.png",
+    "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-mobile-qa.png",
+    "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/site-page-router-geodeziya-i-izmereniya-candidate.php"
+  ],
+  "error": null
+}

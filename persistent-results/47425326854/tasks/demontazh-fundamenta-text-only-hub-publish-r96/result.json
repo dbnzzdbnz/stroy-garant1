@@ -1,0 +1,27 @@
+{
+  "id": "demontazh-fundamenta-text-only-hub-publish-r96",
+  "name": "Publish text-only hub page demontazh-fundamenta and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 35.726,
+  "started_at_utc": "2026-12-04T21:08:20.484465+00:00",
+  "finished_at_utc": "2026-12-04T21:08:56.211641+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-fundamenta-text-only-hub-publish-r96\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/workspace",
+  "stdout": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stdout.log",
+  "stderr": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stderr.log",
+  "artifacts": [
+    "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-deployment-report.json",
+    "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-desktop-qa.png",
+    "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-mobile-qa.png",
+    "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-fundamenta-candidate.php"
+  ],
+  "error": null
+}

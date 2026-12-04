@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47425326854",
+  "run_attempt": 1,
+  "source_commit": "c349491d91243bd04a3ca3d3d2a3e0c078e73623",
+  "results_branch": "sandbox-results/run-47425326854-attempt-1",
+  "published_at_utc": "2026-12-04T21:10:27.828468+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 30164893,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "22a8f9a18c5ff147c0ecf9641fc270a6957fcbc293fd44ee4074f3be9e994b9d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6687,
+      "sha256": "9e499463cb295e1088bfb9909ef1e3e842c23558ba712e29a24c3a47c6b63ad9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3760,
+      "sha256": "f280a6321a5fc60635b30e36e685defe9d34a8d52ca70fdcd6f53d2f778f5222"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-deployment-report.json",
+      "size_bytes": 5545,
+      "sha256": "49d282ea782611e5f08b5681ba87b36fdffca80e56b029d6631df25ec0484190"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-desktop-qa.png",
+      "size_bytes": 2342892,
+      "sha256": "f2fb71b986cfddd1298bbbb661640e89d5ef0be78ccee718cec8998421c12941"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/demontazh-fundamenta-mobile-qa.png",
+      "size_bytes": 1259823,
+      "sha256": "c2070355fdd7794ca62d102a815e7c4c39365f570d37c4673ab59db7b640ec1a"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-fundamenta-candidate.php",
+      "size_bytes": 3798487,
+      "sha256": "5172f8bcae589c6eef761c3b3a14d7024ba37f1271bc4238876ac2d95803b942"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/result.json",
+      "size_bytes": 1403,
+      "sha256": "f8dff4d2136cc72142d34ce08a549020d3a6663508753063f9e14e08d361071e"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/stdout.log",
+      "size_bytes": 465,
+      "sha256": "2ba58d6cc44051036bb7a6597fa0afe4df125c8bb36da1f17c08ac6416609df0"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/demontazh-fundamenta-text-only-hub-publish-r96/workspace/page.json",
+      "size_bytes": 13141,
+      "sha256": "60f311efb25e64355a8b52f3a6fa3dd58253bf5ff17a7bfc3a30d78ca267c038"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-deployment-report.json",
+      "size_bytes": 5942,
+      "sha256": "977545bf7e3b280a4a870bf8b3ecab6bf6a6080f4e0ab2052f61ee18f353393d"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-desktop-qa.png",
+      "size_bytes": 2359603,
+      "sha256": "07652c40d2390f43cc9622f7e0d4a86d62746d8cc83e120d140d544271624d11"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/demontazh-zaborov-mobile-qa.png",
+      "size_bytes": 1250706,
+      "sha256": "dc210349bed16ead7bdc53ffa688a7fc09b31e0e2f6762f64fb0ae26ec76c78b"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/artifacts/site-page-router-demontazh-zaborov-candidate.php",
+      "size_bytes": 3827826,
+      "sha256": "78737c1f0c98f361b445cf1edc11029375828c775eda072fe07eab603c8d366e"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/result.json",
+      "size_bytes": 1361,
+      "sha256": "751a3e7022112dd24598c2195781a04a2a0d34020c29e8218dad241fa5d53ceb"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/stdout.log",
+      "size_bytes": 462,
+      "sha256": "1ebb2e6026b3d7d9bb31ca09f0466fc28eedfa7c4c9c2f7cb1d3c3974fb33ba0"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/demontazh-zaborov-text-only-hub-publish-r96/workspace/page.json",
+      "size_bytes": 13577,
+      "sha256": "fddcf04a0e252931af867f6ec4708855787e18ff5373fdb4fcd52a7a776a8211"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-deployment-report.json",
+      "size_bytes": 6005,
+      "sha256": "daf7bc61c2302e20d20c1806f3f3e1feb9ff6aef8d200af4fa43c51482cebb5c"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-desktop-qa.png",
+      "size_bytes": 2504436,
+      "sha256": "319c7876ee5c676878744be2164c6a76137d65f345a2eae5bd59f007e5c44652"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/drugie-demontazhnye-raboty-mobile-qa.png",
+      "size_bytes": 1313261,
+      "sha256": "3150d5f301eaec11176feec8c8f4003e1e3ed84f456375d52e16253888ba36dc"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/artifacts/site-page-router-drugie-demontazhnye-raboty-candidate.php",
+      "size_bytes": 3857497,
+      "sha256": "5133272aea4fb162d794b3dc1a35b40218cf402435828d37cb97ea19d7a278c3"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/result.json",
+      "size_bytes": 1486,
+      "sha256": "60881ac28fb73dbd9981fc900fa4f583ecb773fb1d460fb32916fc877dcaee64"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/stdout.log",
+      "size_bytes": 471,
+      "sha256": "cb4fc319357c353b3cda515700e3deeec3283bc4f0786c3062ce322bf45141a8"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/drugie-demontazhnye-raboty-text-only-hub-publish-r96/workspace/page.json",
+      "size_bytes": 13832,
+      "sha256": "541265b9c7b5af2d0c2bfab1ed21472093c8944eb8fcfade5a735af195051bb6"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-deployment-report.json",
+      "size_bytes": 4761,
+      "sha256": "b4aa50a03bb9bc4a67a7c16b797fbb78ba4e34ef91b2c261d93fbb3e05e5a7b1"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-desktop-qa.png",
+      "size_bytes": 2304337,
+      "sha256": "6c302fb94da966c9dc6c642dc99a0c33b504718af83863165111464796c29dac"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/geodeziya-i-izmereniya-mobile-qa.png",
+      "size_bytes": 1198629,
+      "sha256": "105eccf3c40fef3583d45fa153955739adc6d732389b2dfbc93945d502059086"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/artifacts/site-page-router-geodeziya-i-izmereniya-candidate.php",
+      "size_bytes": 3884038,
+      "sha256": "9bfcba4e5343270fd27c1ab7d925cb4cb4c49843d8c905b4e15e6b866edfbefe"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/result.json",
+      "size_bytes": 1431,
+      "sha256": "5acddccdf5682e2379ef76ed19d4952d311bf3766b588ddbb74dfadb7b705308"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/stdout.log",
+      "size_bytes": 467,
+      "sha256": "ee1c1df37b6393c5fd29a8d51d80687f07a6c52495abe266f27d06ddb560b5a8"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/geodeziya-i-izmereniya-text-only-hub-publish-r96/workspace/page.json",
+      "size_bytes": 12171,
+      "sha256": "164dafc4274f2ceb226fae955432f3a7705b1bd72914fac42459cecefc7cb730"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47425326854"
+}
