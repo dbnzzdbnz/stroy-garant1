@@ -1,0 +1,161 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T18:30:54.599636+00:00",
+  "finished_at_utc": "2026-12-04T18:37:15.934290+00:00",
+  "total_duration_seconds": 381.329,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 5,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "ustanovka-zaborov-pod-klyuch-text-only-publish-r85",
+      "name": "Publish text-only page ustanovka-zaborov-pod-klyuch and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 121.586,
+      "started_at_utc": "2026-12-04T18:30:54.609969+00:00",
+      "finished_at_utc": "2026-12-04T18:32:56.196477+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustanovka-zaborov-pod-klyuch-text-only-publish-r85\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/workspace",
+      "stdout": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/stdout.log",
+      "stderr": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/stderr.log",
+      "artifacts": [
+        "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/site-page-router-ustanovka-zaborov-pod-klyuch-candidate.php",
+        "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-deployment-report.json",
+        "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-desktop-qa.png",
+        "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "zabory-iz-profnastila-text-only-publish-r85",
+      "name": "Publish text-only page zabory-iz-profnastila and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 77.153,
+      "started_at_utc": "2026-12-04T18:32:56.200195+00:00",
+      "finished_at_utc": "2026-12-04T18:34:13.354251+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zabory-iz-profnastila-text-only-publish-r85\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/zabory-iz-profnastila-text-only-publish-r85/workspace",
+      "stdout": "tasks/zabory-iz-profnastila-text-only-publish-r85/stdout.log",
+      "stderr": "tasks/zabory-iz-profnastila-text-only-publish-r85/stderr.log",
+      "artifacts": [
+        "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/site-page-router-zabory-iz-profnastila-candidate.php",
+        "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-deployment-report.json",
+        "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-desktop-qa.png",
+        "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "kirpichnye-zabory-text-only-publish-r85",
+      "name": "Publish text-only page kirpichnye-zabory and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 53.069,
+      "started_at_utc": "2026-12-04T18:34:13.356269+00:00",
+      "finished_at_utc": "2026-12-04T18:35:06.428138+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kirpichnye-zabory-text-only-publish-r85\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/kirpichnye-zabory-text-only-publish-r85/workspace",
+      "stdout": "tasks/kirpichnye-zabory-text-only-publish-r85/stdout.log",
+      "stderr": "tasks/kirpichnye-zabory-text-only-publish-r85/stderr.log",
+      "artifacts": [
+        "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-deployment-report.json",
+        "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-desktop-qa.png",
+        "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-mobile-qa.png",
+        "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/site-page-router-kirpichnye-zabory-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85",
+      "name": "Publish text-only page zabory-iz-metallicheskogo-shtaketnika and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 63.553,
+      "started_at_utc": "2026-12-04T18:35:06.430155+00:00",
+      "finished_at_utc": "2026-12-04T18:36:09.984062+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/workspace",
+      "stdout": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/stdout.log",
+      "stderr": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/stderr.log",
+      "artifacts": [
+        "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/site-page-router-zabory-iz-metallicheskogo-shtaketnika-candidate.php",
+        "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-deployment-report.json",
+        "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-desktop-qa.png",
+        "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-prirodnogo-kamnya-text-only-publish-r85",
+      "name": "Publish text-only page ukladka-prirodnogo-kamnya and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 65.945,
+      "started_at_utc": "2026-12-04T18:36:09.986082+00:00",
+      "finished_at_utc": "2026-12-04T18:37:15.932279+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-prirodnogo-kamnya-text-only-publish-r85\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/workspace",
+      "stdout": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stdout.log",
+      "stderr": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/site-page-router-ukladka-prirodnogo-kamnya-candidate.php",
+        "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-deployment-report.json",
+        "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-desktop-qa.png",
+        "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47398418549",
+  "run_attempt": 1,
+  "source_commit": "ab7df84269c58aef37b28d23708c9089e1b3f6b8",
+  "results_branch": "sandbox-results/run-47398418549-attempt-1",
+  "published_at_utc": "2026-12-04T18:37:17.197749+00:00",
+  "persisted_file_count": 48,
+  "persisted_bytes": 33839459,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 529,
+      "sha256": "9354b3cc99cf73b8da19d7a81f4a6dbceb1b75b9eafd044cbd8daea26c568590"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8397,
+      "sha256": "03d4c35e4c73ead0a90645e549b38b6fee741bacaf30d77cc7cfcc9f9cfe3b7e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4724,
+      "sha256": "9db33c54e1258ae5acbe740bbc282a8e1d7f7dd42ca722d1316ac06b698c3c0d"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-deployment-report.json",
+      "size_bytes": 5735,
+      "sha256": "b16c2ee41011de9f03b0906566ea84065683406f16913057fb6806ab0a40bc6f"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-desktop-qa.png",
+      "size_bytes": 2317497,
+      "sha256": "4c0cd4f449fc50cf8e2713763b58532e3e52a69cd6ce8cd3968bc03998bb1a4b"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/kirpichnye-zabory-mobile-qa.png",
+      "size_bytes": 1223325,
+      "sha256": "9e251ad4e1bd87824775d8a1c041e7f79d1c56700918d622a1ab5a3388cbc4ac"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/artifacts/site-page-router-kirpichnye-zabory-candidate.php",
+      "size_bytes": 2999058,
+      "sha256": "d80b7a6def55449c44fba19c573409bf0fe048f2516f16f76ca1432ae6fd87bf"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/result.json",
+      "size_bytes": 1325,
+      "sha256": "2652071530f6672259f72243e5f764c6f0b239f042e12fc5b957df0946ae917d"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/stdout.log",
+      "size_bytes": 475,
+      "sha256": "aef5e3d1acbcb0e3008371f4488a0f2ec7e1fc97a8232046b1f36ddeb50c5ff8"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/kirpichnye-zabory-text-only-publish-r85/workspace/page.json",
+      "size_bytes": 12320,
+      "sha256": "ee71a465cdf6857b50a9c817d5f579b195ff89865814edabd8351e8260130d9a"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/site-page-router-ukladka-prirodnogo-kamnya-candidate.php",
+      "size_bytes": 3023613,
+      "sha256": "366503f181ebb054dd72f549cb180e4c912e04c6cc9c1e4fbfe90211f30b670c"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-deployment-report.json",
+      "size_bytes": 5790,
+      "sha256": "329132476f4a7e4053d4102bc27c31584594435429175d3ed07a75e010e49c18"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-desktop-qa.png",
+      "size_bytes": 2460025,
+      "sha256": "463a8b5dd68f55fd95671656641d39c122d85fc152b372a88aceaa7665b790b2"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-mobile-qa.png",
+      "size_bytes": 1254603,
+      "sha256": "7ffdc6f3c76aced8fd3513d5ea79c8acba84583048be89a9a76c850c63ec0364"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/result.json",
+      "size_bytes": 1437,
+      "sha256": "2a6f878978bad045ef612f13070559db2b5cf17aeac697bf230fc2ec7b2b6335"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stdout.log",
+      "size_bytes": 483,
+      "sha256": "d053e6f6fbe1a489d6bd659a2645141a7e5bcf6cf407cdc115646d9bbf1bf946"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/workspace/page.json",
+      "size_bytes": 12414,
+      "sha256": "be57f32f992e946016efbbb26b3089d3d63ad77fc484cecbae58109fb27810c3"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/site-page-router-ustanovka-zaborov-pod-klyuch-candidate.php",
+      "size_bytes": 2974754,
+      "sha256": "b2b08416b782dcbdcfae19b0faf745164657ab7cecc853ac2930a1b87bd360c6"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-deployment-report.json",
+      "size_bytes": 5926,
+      "sha256": "8482af66541fb3c2214618c4d1d596116c778da6806a7c0e9aa1347b73d5a764"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-desktop-qa.png",
+      "size_bytes": 2453203,
+      "sha256": "3567ea0a80490b1ef584434d42d8e2e716721622dd202ba2d15324009dab16c7"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/artifacts/ustanovka-zaborov-pod-klyuch-mobile-qa.png",
+      "size_bytes": 1270878,
+      "sha256": "df9fe61b6b75f6f14d573dc1a5fcae472bc555be85cde4ad8cd3ac5292523114"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/result.json",
+      "size_bytes": 1480,
+      "sha256": "47a7ee08a2313d128860d97b0db297b38c3a92f9f9aaaf555af5e48ed9e24a5a"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/stdout.log",
+      "size_bytes": 486,
+      "sha256": "27cb6da562e18d94dfa0ebd8ab6824bd6490bfd82aea783739c85f824bc653b6"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ustanovka-zaborov-pod-klyuch-text-only-publish-r85/workspace/page.json",
+      "size_bytes": 12736,
+      "sha256": "75b26c2bf15cf77bce3fc11e0a026b267c001a8b7c4ac91d3665e00cacd588e0"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/site-page-router-zabory-iz-metallicheskogo-shtaketnika-candidate.php",
+      "size_bytes": 3012038,
+      "sha256": "eb2a461500bd52cb9dd62fb0c4f78375061cbad70c56622ab9bc082cf4d9437e"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-deployment-report.json",
+      "size_bytes": 5860,
+      "sha256": "7a681f66308009396e33690dbe7054dc96b255108efc50063f8b12c48a0f486d"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-desktop-qa.png",
+      "size_bytes": 2604934,
+      "sha256": "c488b81d3fa3f60c2f2621cbc05c7be5e7265be8f44a811a89cb3a85e5a43ae8"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/artifacts/zabory-iz-metallicheskogo-shtaketnika-mobile-qa.png",
+      "size_bytes": 1273410,
+      "sha256": "3ba79050d206b36ecbec1831898482272e387f7c60a664735bccdbbcefac817a"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/result.json",
+      "size_bytes": 1605,
+      "sha256": "0b7678ff3b57d5cd53d8bf74eb293f2b0f0ee64a98db7ce9634dde7d4067a68a"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/stdout.log",
+      "size_bytes": 495,
+      "sha256": "7ab6025ce2012107843e9f71ad41df7bb42da704f0f6c26d225e6b8fd56026f7"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/zabory-iz-metallicheskogo-shtaketnika-text-only-publish-r85/workspace/page.json",
+      "size_bytes": 12136,
+      "sha256": "191da57d3db9438ec299b76437ab37b5330873e6344d01c57423ebe73e60f176"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/site-page-router-zabory-iz-profnastila-candidate.php",
+      "size_bytes": 2986534,
+      "sha256": "ee57b1407f6f069de3b8f6f43fc052ad636132b55bdb3386366dbf4e1e40e64f"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-deployment-report.json",
+      "size_bytes": 5773,
+      "sha256": "f6e5f6af004cfd44c109f12fe790561882805113d520c3e82c7d778de24b6475"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-desktop-qa.png",
+      "size_bytes": 2449418,
+      "sha256": "c160c14db7bb7c080bfc333f21b7d2b87789c528394fcfd07c1267c12814fc11"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-mobile-qa.png",
+      "size_bytes": 1248023,
+      "sha256": "d0dbed1fd30a249a5512b7717d6f782ccb3d71f2945ff071be0b5e77cbbd49d4"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/result.json",
+      "size_bytes": 1381,
+      "sha256": "d7805090f4685daea2c6ff671dabb92864ce5d9a9308562d3b0d4f996cf07170"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/stdout.log",
+      "size_bytes": 479,
+      "sha256": "31234c8a62df9ae1be2b9c96241ee464f0f604e56bce8f2aa10b784a5a3cbc8c"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/zabory-iz-profnastila-text-only-publish-r85/workspace/page.json",
+      "size_bytes": 12045,
+      "sha256": "3630c26d453b18f705581480ca30d8c816cc4a31abba7579def64968b1e9d625"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47398418549"
+}

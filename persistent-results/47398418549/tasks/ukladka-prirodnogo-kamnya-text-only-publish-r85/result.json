@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-prirodnogo-kamnya-text-only-publish-r85",
+  "name": "Publish text-only page ukladka-prirodnogo-kamnya and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 65.945,
+  "started_at_utc": "2026-12-04T18:36:09.986082+00:00",
+  "finished_at_utc": "2026-12-04T18:37:15.932279+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-prirodnogo-kamnya-text-only-publish-r85\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/workspace",
+  "stdout": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stdout.log",
+  "stderr": "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/site-page-router-ukladka-prirodnogo-kamnya-candidate.php",
+    "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-deployment-report.json",
+    "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-desktop-qa.png",
+    "tasks/ukladka-prirodnogo-kamnya-text-only-publish-r85/artifacts/ukladka-prirodnogo-kamnya-mobile-qa.png"
+  ],
+  "error": null
+}

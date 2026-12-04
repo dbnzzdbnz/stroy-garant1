@@ -1,0 +1,27 @@
+{
+  "id": "zabory-iz-profnastila-text-only-publish-r85",
+  "name": "Publish text-only page zabory-iz-profnastila and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 77.153,
+  "started_at_utc": "2026-12-04T18:32:56.200195+00:00",
+  "finished_at_utc": "2026-12-04T18:34:13.354251+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zabory-iz-profnastila-text-only-publish-r85\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/zabory-iz-profnastila-text-only-publish-r85/workspace",
+  "stdout": "tasks/zabory-iz-profnastila-text-only-publish-r85/stdout.log",
+  "stderr": "tasks/zabory-iz-profnastila-text-only-publish-r85/stderr.log",
+  "artifacts": [
+    "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/site-page-router-zabory-iz-profnastila-candidate.php",
+    "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-deployment-report.json",
+    "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-desktop-qa.png",
+    "tasks/zabory-iz-profnastila-text-only-publish-r85/artifacts/zabory-iz-profnastila-mobile-qa.png"
+  ],
+  "error": null
+}
