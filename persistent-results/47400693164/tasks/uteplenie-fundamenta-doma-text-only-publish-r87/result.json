@@ -1,0 +1,27 @@
+{
+  "id": "uteplenie-fundamenta-doma-text-only-publish-r87",
+  "name": "Publish text-only page uteplenie-fundamenta-doma and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 59.518,
+  "started_at_utc": "2026-12-04T18:47:38.833746+00:00",
+  "finished_at_utc": "2026-12-04T18:48:38.353262+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uteplenie-fundamenta-doma-text-only-publish-r87\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/workspace",
+  "stdout": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stdout.log",
+  "stderr": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stderr.log",
+  "artifacts": [
+    "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+    "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+    "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+    "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-mobile-qa.png"
+  ],
+  "error": null
+}

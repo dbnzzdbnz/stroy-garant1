@@ -1,0 +1,143 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+  "slug": "fundamentnaya-plita-pod-garazh",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "02437ee9e21545f78d19334b97f162488796860ab21b8b04205a156ea4bab071",
+  "router_after_sha256": "510db7612252ba2d5452c21bc99e30c8674979bf0767821dc5c4b67e5c3f37d5",
+  "router_backup": "private-backups/site-page-router.20261204_214730.b12ab776.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Фундаментная плита под гараж — устройство монолитного основания | Строй Гарант",
+      "description": "Устройство фундаментной плиты под гараж: оценка грунта и нагрузок, подготовка основания, опалубка, армирование, бетонирование и водоотведение.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+      "h1": [
+        "Фундаментная плита под гараж"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Назначение плитного основания",
+        "Грунт, вода и условия участка",
+        "Размеры гаража и отметка въезда",
+        "Подготовка площадки и выемка",
+        "Подстилающие слои и уплотнение",
+        "Опалубка и закладные элементы",
+        "Армирование и бетонная смесь",
+        "Бетонирование и формирование поверхности",
+        "Швы, уход и дальнейшая отделка",
+        "Стоимость фундаментной плиты под гараж",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 12,
+      "main_words": 877,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+        "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Фундаментная плита под гараж",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fundamentnaya-plita-pod-garazh-text-only-publish-r87\\artifacts\\site-page-router-fundamentnaya-plita-pod-garazh-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 3110146,
+    "sha256": "510db7612252ba2d5452c21bc99e30c8674979bf0767821dc5c4b67e5c3f37d5",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fundamentnaya-plita-pod-garazh-text-only-publish-r87",
+  "name": "Publish text-only page fundamentnaya-plita-pod-garazh and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 46.008,
+  "started_at_utc": "2026-12-04T18:46:52.820087+00:00",
+  "finished_at_utc": "2026-12-04T18:47:38.829957+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fundamentnaya-plita-pod-garazh-text-only-publish-r87\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/workspace",
+  "stdout": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stdout.log",
+  "stderr": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stderr.log",
+  "artifacts": [
+    "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+    "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+    "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+    "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87",
+  "name": "Publish text-only page novogodnee-osveshchenie-zagorodnogo-doma and verify the desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 102.735,
+  "started_at_utc": "2026-12-04T18:44:00.892955+00:00",
+  "finished_at_utc": "2026-12-04T18:45:43.630339+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/workspace",
+  "stdout": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stdout.log",
+  "stderr": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stderr.log",
+  "artifacts": [
+    "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+    "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+    "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+    "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php"
+  ],
+  "error": null
+}

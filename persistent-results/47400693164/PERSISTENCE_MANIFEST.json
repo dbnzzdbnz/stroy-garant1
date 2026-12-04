@@ -1,0 +1,260 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47400693164",
+  "run_attempt": 1,
+  "source_commit": "3fbc7c2c8c319c3a6237c3fd31a501c357f61ac3",
+  "results_branch": "sandbox-results/run-47400693164-attempt-1",
+  "published_at_utc": "2026-12-04T18:49:58.567308+00:00",
+  "persisted_file_count": 48,
+  "persisted_bytes": 34384718,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "c300745e9f2cfe16b9e0a1f6a4c66c5d77f4c3b8edea3d063ab836a93496a216"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8550,
+      "sha256": "3fdeb20ae1174dab24469dd4fa91dd71e4a68a325204c1e8c312d4d1b62b2a47"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4866,
+      "sha256": "6092e265acae1dbfdc56e1da7026718c570d69bf44e2ee4d881995201cd2dc7c"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+      "size_bytes": 5873,
+      "sha256": "250d3efb547e823c5b472314731505da0e44b52cc68ea4a47b2f94d23d4fe1d2"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+      "size_bytes": 2435940,
+      "sha256": "4a661cdb0e4fa5002ca52256d708874c359e7611a69ce3db5e496476117a8f15"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+      "size_bytes": 1249722,
+      "sha256": "9519faf2efb0de914a64e1713ee83b6b6345d7053dbc557e152c199f711cbdfc"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php",
+      "size_bytes": 3110146,
+      "sha256": "510db7612252ba2d5452c21bc99e30c8674979bf0767821dc5c4b67e5c3f37d5"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/result.json",
+      "size_bytes": 1507,
+      "sha256": "54ed42603b76589dad9ca4214bccb41edb77d2ea0241788fdf00a5916570025e"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stdout.log",
+      "size_bytes": 488,
+      "sha256": "4f72b7ba61b900018dcf55f2724965f3e5d52b6d537d0189200a32bffb92fce8"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/workspace/page.json",
+      "size_bytes": 11846,
+      "sha256": "7bce7281c4323950dc03c74b59adbfbb8a7075da30aac8f0279f318764787e83"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-deployment-report.json",
+      "size_bytes": 5848,
+      "sha256": "e6a803cd33951d0239c69a81565d3480b8ea8438a1d401342bce0429b688d015"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-desktop-qa.png",
+      "size_bytes": 2458087,
+      "sha256": "45857313becd8a391f99ec209b4957fa981e33d1ed27b3b61abab866e0597c49"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-mobile-qa.png",
+      "size_bytes": 1262978,
+      "sha256": "f5529d71d3295df531bd1bcf7adda337334da1769aae3e018335d277da7ca05a"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/site-page-router-monolitnyy-fundament-candidate.php",
+      "size_bytes": 3098760,
+      "sha256": "02437ee9e21545f78d19334b97f162488796860ab21b8b04205a156ea4bab071"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/result.json",
+      "size_bytes": 1367,
+      "sha256": "a6ee284294e40570a69b5c415c646ac84560ae88eac6e367b11640487f90174c"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/stdout.log",
+      "size_bytes": 478,
+      "sha256": "54d32985c022d0c3cf5ad8f800d5661d1d35b91b57326bccb3148a37c11e29b2"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/monolitnyy-fundament-text-only-publish-r87/workspace/page.json",
+      "size_bytes": 12517,
+      "sha256": "acd29b0aa4a91ee9688612262076a01e72971f9f98462cd5b1fdd26f7e561df7"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+      "size_bytes": 6247,
+      "sha256": "f19dc134bdbe5012302ecfb5b1e8c95ce272c89a8a2829828c6906918346506b"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+      "size_bytes": 2460293,
+      "sha256": "dc8a1a11d9034e8b6891ce4bb257a47a54306a0753a33a80e1d48d1d2dceb810"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+      "size_bytes": 1264375,
+      "sha256": "acad66d97c0f08ec029606c9257dd52d830b51ac9e812cd490310f841a423548"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php",
+      "size_bytes": 3087067,
+      "sha256": "268e68427fa340c485537c22d893e6bbfcf11c4c51abec0fa902f26dbd1bb9cf"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/result.json",
+      "size_bytes": 1648,
+      "sha256": "9e21cdb8d84b3966b977d43fdefe1b8273598ab96e4d9d51d89e8d40bc2c834a"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stdout.log",
+      "size_bytes": 515,
+      "sha256": "720419d1bf2365558d7bd7e14af5f4f9aac1e52f87c038983ee2ae13ca5350f8"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/workspace/page.json",
+      "size_bytes": 13296,
+      "sha256": "1405888c6a3a66a96f0a76de74a9001a0ed7daf44bdd92bab372dcb517106c89"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/site-page-router-tseny-na-blagoustroystvo-candidate.php",
+      "size_bytes": 3134492,
+      "sha256": "dc65054471b1a76de8b6d392bd1cb405c9d1e8b847810b49b7cc99c06890a74f"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-deployment-report.json",
+      "size_bytes": 5994,
+      "sha256": "a8123ac2142094cd16109f5be46e273fa73fa78cfdfa67494947d4b98bb2b159"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-desktop-qa.png",
+      "size_bytes": 2455487,
+      "sha256": "39ffc37f0e5668e7a27ca6b731f826da9102478b97e02fb914cdb14319cfd53a"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-mobile-qa.png",
+      "size_bytes": 1254878,
+      "sha256": "8c1a6db685bb3fd1b815d38fbfa66a0eb603ba6d5e73fc5fca54351dc7033bfa"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/result.json",
+      "size_bytes": 1422,
+      "sha256": "37cb015e112e4ec45a6138a9d869a586a2b61b973f63438d86fdbf940692b04d"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/stdout.log",
+      "size_bytes": 482,
+      "sha256": "f8e68db814b61010ac87baa6792e2d6727a27a971201ac9c3325ad1ce7507519"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/workspace/page.json",
+      "size_bytes": 12424,
+      "sha256": "7ca9327de5318be799e00797a508d87ded57250377b3cd53b0b8dd83c68a2b2d"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+      "size_bytes": 3121883,
+      "sha256": "f5bcfee68243696fe26d459058d90103985f37a5754fa2338619f8ae699a660a"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+      "size_bytes": 6020,
+      "sha256": "c30ae0a2fd16aa9a4fdcdb345c99c905c411595102ae7cb32b985329ef569b93"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+      "size_bytes": 2448094,
+      "sha256": "76d78da66c86207053c9d687fb67cbc58560d0591b00f67e1eaf693397c1a048"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-mobile-qa.png",
+      "size_bytes": 1252363,
+      "sha256": "5dc1d8b887b129fe7f8a1518736aa113c91354a1a11de7de6dc2cd8a0b5645f4"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/result.json",
+      "size_bytes": 1437,
+      "sha256": "7fd24e0ea012c187355f2b022377ecb756ec3b9eabb3841e2e2dab5c5fad7f5b"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stdout.log",
+      "size_bytes": 483,
+      "sha256": "8f2fef9742b58429e9bed57c70111f89c63c3b3e8dc6ccf6cd2f42992dedcfe2"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/workspace/page.json",
+      "size_bytes": 12178,
+      "sha256": "4e7f2ca3cb66eabae0b21046b18b4415ae126fcb90d4d7512424853e4f44b231"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47400693164"
+}

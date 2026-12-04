@@ -1,0 +1,161 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T18:44:00.883441+00:00",
+  "finished_at_utc": "2026-12-04T18:49:56.971322+00:00",
+  "total_duration_seconds": 356.079,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 5,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87",
+      "name": "Publish text-only page novogodnee-osveshchenie-zagorodnogo-doma and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 102.735,
+      "started_at_utc": "2026-12-04T18:44:00.892955+00:00",
+      "finished_at_utc": "2026-12-04T18:45:43.630339+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/workspace",
+      "stdout": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stdout.log",
+      "stderr": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/stderr.log",
+      "artifacts": [
+        "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+        "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+        "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+        "tasks/novogodnee-osveshchenie-zagorodnogo-doma-text-only-publish-r87/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "monolitnyy-fundament-text-only-publish-r87",
+      "name": "Publish text-only page monolitnyy-fundament and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 69.182,
+      "started_at_utc": "2026-12-04T18:45:43.634384+00:00",
+      "finished_at_utc": "2026-12-04T18:46:52.818065+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\monolitnyy-fundament-text-only-publish-r87\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/monolitnyy-fundament-text-only-publish-r87/workspace",
+      "stdout": "tasks/monolitnyy-fundament-text-only-publish-r87/stdout.log",
+      "stderr": "tasks/monolitnyy-fundament-text-only-publish-r87/stderr.log",
+      "artifacts": [
+        "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-deployment-report.json",
+        "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-desktop-qa.png",
+        "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/monolitnyy-fundament-mobile-qa.png",
+        "tasks/monolitnyy-fundament-text-only-publish-r87/artifacts/site-page-router-monolitnyy-fundament-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "fundamentnaya-plita-pod-garazh-text-only-publish-r87",
+      "name": "Publish text-only page fundamentnaya-plita-pod-garazh and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 46.008,
+      "started_at_utc": "2026-12-04T18:46:52.820087+00:00",
+      "finished_at_utc": "2026-12-04T18:47:38.829957+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fundamentnaya-plita-pod-garazh-text-only-publish-r87\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/workspace",
+      "stdout": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stdout.log",
+      "stderr": "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/stderr.log",
+      "artifacts": [
+        "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+        "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+        "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+        "tasks/fundamentnaya-plita-pod-garazh-text-only-publish-r87/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uteplenie-fundamenta-doma-text-only-publish-r87",
+      "name": "Publish text-only page uteplenie-fundamenta-doma and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 59.518,
+      "started_at_utc": "2026-12-04T18:47:38.833746+00:00",
+      "finished_at_utc": "2026-12-04T18:48:38.353262+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uteplenie-fundamenta-doma-text-only-publish-r87\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/workspace",
+      "stdout": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stdout.log",
+      "stderr": "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/stderr.log",
+      "artifacts": [
+        "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+        "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+        "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+        "tasks/uteplenie-fundamenta-doma-text-only-publish-r87/artifacts/uteplenie-fundamenta-doma-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-blagoustroystvo-text-only-publish-r87",
+      "name": "Publish text-only page tseny-na-blagoustroystvo and verify the desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 78.61,
+      "started_at_utc": "2026-12-04T18:48:38.357298+00:00",
+      "finished_at_utc": "2026-12-04T18:49:56.969307+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-blagoustroystvo-text-only-publish-r87\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/workspace",
+      "stdout": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/stdout.log",
+      "stderr": "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/site-page-router-tseny-na-blagoustroystvo-candidate.php",
+        "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-deployment-report.json",
+        "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-desktop-qa.png",
+        "tasks/tseny-na-blagoustroystvo-text-only-publish-r87/artifacts/tseny-na-blagoustroystvo-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
