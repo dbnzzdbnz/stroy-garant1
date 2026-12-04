@@ -1,0 +1,27 @@
+{
+  "id": "korchyovka-i-udalenie-pney-text-only-hub-publish-r93",
+  "name": "Publish text-only hub page korchyovka-i-udalenie-pney and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 44.156,
+  "started_at_utc": "2026-12-04T20:52:10.413824+00:00",
+  "finished_at_utc": "2026-12-04T20:52:54.570668+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-i-udalenie-pney-text-only-hub-publish-r93\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/workspace",
+  "stdout": "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/stdout.log",
+  "stderr": "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/stderr.log",
+  "artifacts": [
+    "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/artifacts/korchyovka-i-udalenie-pney-deployment-report.json",
+    "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/artifacts/korchyovka-i-udalenie-pney-desktop-qa.png",
+    "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/artifacts/korchyovka-i-udalenie-pney-mobile-qa.png",
+    "tasks/korchyovka-i-udalenie-pney-text-only-hub-publish-r93/artifacts/site-page-router-korchyovka-i-udalenie-pney-candidate.php"
+  ],
+  "error": null
+}

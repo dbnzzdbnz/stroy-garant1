@@ -1,0 +1,27 @@
+{
+  "id": "obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93",
+  "name": "Publish text-only hub page obrezka-derevev-i-kustarnikov and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 56.966,
+  "started_at_utc": "2026-12-04T20:51:13.441051+00:00",
+  "finished_at_utc": "2026-12-04T20:52:10.409786+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/workspace",
+  "stdout": "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/stdout.log",
+  "stderr": "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/stderr.log",
+  "artifacts": [
+    "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/artifacts/obrezka-derevev-i-kustarnikov-deployment-report.json",
+    "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/artifacts/obrezka-derevev-i-kustarnikov-desktop-qa.png",
+    "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/artifacts/obrezka-derevev-i-kustarnikov-mobile-qa.png",
+    "tasks/obrezka-derevev-i-kustarnikov-text-only-hub-publish-r93/artifacts/site-page-router-obrezka-derevev-i-kustarnikov-candidate.php"
+  ],
+  "error": null
+}

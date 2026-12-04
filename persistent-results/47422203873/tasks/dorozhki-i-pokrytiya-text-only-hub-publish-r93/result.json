@@ -1,0 +1,27 @@
+{
+  "id": "dorozhki-i-pokrytiya-text-only-hub-publish-r93",
+  "name": "Publish text-only hub page dorozhki-i-pokrytiya and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 91.064,
+  "started_at_utc": "2026-12-04T20:48:31.383615+00:00",
+  "finished_at_utc": "2026-12-04T20:50:02.451141+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-i-pokrytiya-text-only-hub-publish-r93\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/workspace",
+  "stdout": "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/stdout.log",
+  "stderr": "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/stderr.log",
+  "artifacts": [
+    "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/artifacts/dorozhki-i-pokrytiya-deployment-report.json",
+    "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/artifacts/dorozhki-i-pokrytiya-desktop-qa.png",
+    "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/artifacts/dorozhki-i-pokrytiya-mobile-qa.png",
+    "tasks/dorozhki-i-pokrytiya-text-only-hub-publish-r93/artifacts/site-page-router-dorozhki-i-pokrytiya-candidate.php"
+  ],
+  "error": null
+}
