@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T23:34:33.009440+00:00",
+  "finished_at_utc": "2026-12-04T23:36:39.611339+00:00",
+  "total_duration_seconds": 126.599,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114",
+      "name": "Expand existing service page proektirovanie-drenazhnykh-sistem with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.493,
+      "started_at_utc": "2026-12-04T23:34:33.026806+00:00",
+      "finished_at_utc": "2026-12-04T23:35:10.521315+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/workspace",
+      "stdout": "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/stdout.log",
+      "stderr": "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/artifacts/proektirovanie-drenazhnykh-sistem-deployment-report.json",
+        "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/artifacts/proektirovanie-drenazhnykh-sistem-desktop-qa.png",
+        "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/artifacts/proektirovanie-drenazhnykh-sistem-mobile-qa.png",
+        "tasks/proektirovanie-drenazhnykh-sistem-text-only-quality-expansion-r114/artifacts/site-page-router-proektirovanie-drenazhnykh-sistem-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-sliv-text-only-quality-expansion-r114",
+      "name": "Expand existing service page obrezka-sliv with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 28.93,
+      "started_at_utc": "2026-12-04T23:35:10.526379+00:00",
+      "finished_at_utc": "2026-12-04T23:35:39.457737+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-sliv-text-only-quality-expansion-r114\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-sliv-text-only-quality-expansion-r114/workspace",
+      "stdout": "tasks/obrezka-sliv-text-only-quality-expansion-r114/stdout.log",
+      "stderr": "tasks/obrezka-sliv-text-only-quality-expansion-r114/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-deployment-report.json",
+        "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-desktop-qa.png",
+        "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-mobile-qa.png",
+        "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/site-page-router-obrezka-sliv-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "pokos-travy-trimmerom-text-only-quality-expansion-r114",
+      "name": "Expand existing service page pokos-travy-trimmerom with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 29.085,
+      "started_at_utc": "2026-12-04T23:35:39.462108+00:00",
+      "finished_at_utc": "2026-12-04T23:36:08.547452+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-trimmerom-text-only-quality-expansion-r114\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/workspace",
+      "stdout": "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/stdout.log",
+      "stderr": "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/stderr.log",
+      "artifacts": [
+        "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/artifacts/pokos-travy-trimmerom-deployment-report.json",
+        "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/artifacts/pokos-travy-trimmerom-desktop-qa.png",
+        "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/artifacts/pokos-travy-trimmerom-mobile-qa.png",
+        "tasks/pokos-travy-trimmerom-text-only-quality-expansion-r114/artifacts/site-page-router-pokos-travy-trimmerom-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landshaftnoe-osveshchenie-text-only-quality-expansion-r114",
+      "name": "Expand existing service page landshaftnoe-osveshchenie with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 31.054,
+      "started_at_utc": "2026-12-04T23:36:08.553519+00:00",
+      "finished_at_utc": "2026-12-04T23:36:39.609311+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-text-only-quality-expansion-r114\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/workspace",
+      "stdout": "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/stdout.log",
+      "stderr": "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/artifacts/landshaftnoe-osveshchenie-deployment-report.json",
+        "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/artifacts/landshaftnoe-osveshchenie-desktop-qa.png",
+        "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/artifacts/landshaftnoe-osveshchenie-mobile-qa.png",
+        "tasks/landshaftnoe-osveshchenie-text-only-quality-expansion-r114/artifacts/site-page-router-landshaftnoe-osveshchenie-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

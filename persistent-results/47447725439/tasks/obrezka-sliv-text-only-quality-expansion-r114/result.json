@@ -1,0 +1,27 @@
+{
+  "id": "obrezka-sliv-text-only-quality-expansion-r114",
+  "name": "Expand existing service page obrezka-sliv with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 28.93,
+  "started_at_utc": "2026-12-04T23:35:10.526379+00:00",
+  "finished_at_utc": "2026-12-04T23:35:39.457737+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-sliv-text-only-quality-expansion-r114\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obrezka-sliv-text-only-quality-expansion-r114/workspace",
+  "stdout": "tasks/obrezka-sliv-text-only-quality-expansion-r114/stdout.log",
+  "stderr": "tasks/obrezka-sliv-text-only-quality-expansion-r114/stderr.log",
+  "artifacts": [
+    "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-deployment-report.json",
+    "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-desktop-qa.png",
+    "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/obrezka-sliv-mobile-qa.png",
+    "tasks/obrezka-sliv-text-only-quality-expansion-r114/artifacts/site-page-router-obrezka-sliv-candidate.php"
+  ],
+  "error": null
+}

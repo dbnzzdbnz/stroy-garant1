@@ -1,0 +1,143 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+  "slug": "obrezka-sliv",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "6a7e8d82dbd060bb60917954e6bc476b995fa33f96060e48cc2e1d0310338ccb",
+  "router_after_sha256": "ac8bf863442fe30989cdd50b144d630247b9b6eb6bab6ec0ed67c60967660d3c",
+  "router_backup": "private-backups/site-page-router.20261205_023530.74a758e1.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Обрезка сливовых деревьев — формирование кроны и уход | Строй Гарант",
+      "description": "Обрезка слив: санитарное удаление ветвей, формирование кроны, уход за молодыми и взрослыми деревьями, сбор и вывоз срезанных веток.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+      "h1": [
+        "Обрезка слив"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Зачем обрезают сливовые деревья",
+        "Осмотр дерева перед началом работ",
+        "Санитарная обрезка",
+        "Формирование кроны молодых слив",
+        "Работа со взрослой кроной",
+        "Сезон и погодные условия",
+        "Инструмент и качество срезов",
+        "Ограничение высоты и безопасность",
+        "Сбор веток и уход после обрезки",
+        "Как определить необходимый объём работ",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1138,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 11,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Обрезка слив",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-sliv-text-only-quality-expansion-r114\\artifacts\\site-page-router-obrezka-sliv-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 4753481,
+    "sha256": "ac8bf863442fe30989cdd50b144d630247b9b6eb6bab6ec0ed67c60967660d3c",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}
