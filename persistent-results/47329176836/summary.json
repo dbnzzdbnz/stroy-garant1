@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T11:53:46.021707+00:00",
+  "finished_at_utc": "2026-12-04T12:04:14.409528+00:00",
+  "total_duration_seconds": 628.385,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "obrezka-plodovykh-derevev-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 121.151,
+      "started_at_utc": "2026-12-04T11:53:46.033822+00:00",
+      "finished_at_utc": "2026-12-04T11:55:47.187031+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-plodovykh-derevev-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-plodovykh-derevev-publish-r61/workspace",
+      "stdout": "tasks/obrezka-plodovykh-derevev-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-plodovykh-derevev-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-contact-sheet.png",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-deployment-report.json",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-desktop.png",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-mobile.png",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-overview-20261204-r61.webp",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-pruning-20261204-r61.webp",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-result-20261204-r61.webp",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-survey-20261204-r61.webp",
+        "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/site-page-router-obrezka-plodovykh-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-yablon-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 101.913,
+      "started_at_utc": "2026-12-04T11:55:47.189787+00:00",
+      "finished_at_utc": "2026-12-04T11:57:29.104592+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-yablon-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-yablon-publish-r61/workspace",
+      "stdout": "tasks/obrezka-yablon-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-yablon-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-contact-sheet.png",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-deployment-report.json",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-desktop.png",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-mobile.png",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-overview-20261204-r61.webp",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-pruning-20261204-r61.webp",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-result-20261204-r61.webp",
+        "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-survey-20261204-r61.webp",
+        "tasks/obrezka-yablon-publish-r61/artifacts/site-page-router-obrezka-yablon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-grush-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 101.953,
+      "started_at_utc": "2026-12-04T11:57:29.108157+00:00",
+      "finished_at_utc": "2026-12-04T11:59:11.064056+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-grush-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-grush-publish-r61/workspace",
+      "stdout": "tasks/obrezka-grush-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-grush-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-contact-sheet.png",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-deployment-report.json",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-desktop.png",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-mobile.png",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-overview-20261204-r61.webp",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-pruning-20261204-r61.webp",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-result-20261204-r61.webp",
+        "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-survey-20261204-r61.webp",
+        "tasks/obrezka-grush-publish-r61/artifacts/site-page-router-obrezka-grush-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-sliv-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.085,
+      "started_at_utc": "2026-12-04T11:59:11.066084+00:00",
+      "finished_at_utc": "2026-12-04T12:00:47.152625+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-sliv-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-sliv-publish-r61/workspace",
+      "stdout": "tasks/obrezka-sliv-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-sliv-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-contact-sheet.png",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-deployment-report.json",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-desktop.png",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-mobile.png",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-overview-20261204-r61.webp",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-pruning-20261204-r61.webp",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-result-20261204-r61.webp",
+        "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-survey-20261204-r61.webp",
+        "tasks/obrezka-sliv-publish-r61/artifacts/site-page-router-obrezka-sliv-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-yagodnykh-kustarnikov-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 94.654,
+      "started_at_utc": "2026-12-04T12:00:47.156437+00:00",
+      "finished_at_utc": "2026-12-04T12:02:21.812786+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-yagodnykh-kustarnikov-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/workspace",
+      "stdout": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-contact-sheet.png",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-deployment-report.json",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-desktop.png",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-mobile.png",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-overview-20261204-r61.webp",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-pruning-20261204-r61.webp",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-result-20261204-r61.webp",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-survey-20261204-r61.webp",
+        "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/site-page-router-obrezka-yagodnykh-kustarnikov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-derevev-publish-r61",
+      "name": "Publish tree pruning page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 112.59,
+      "started_at_utc": "2026-12-04T12:02:21.817859+00:00",
+      "finished_at_utc": "2026-12-04T12:04:14.409194+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-derevev-publish-r61\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-derevev-publish-r61/workspace",
+      "stdout": "tasks/obrezka-derevev-publish-r61/stdout.log",
+      "stderr": "tasks/obrezka-derevev-publish-r61/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-contact-sheet.png",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-deployment-report.json",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-desktop.png",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-mobile.png",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-overview-20261204-r61.webp",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-pruning-20261204-r61.webp",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-result-20261204-r61.webp",
+        "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-survey-20261204-r61.webp",
+        "tasks/obrezka-derevev-publish-r61/artifacts/site-page-router-obrezka-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

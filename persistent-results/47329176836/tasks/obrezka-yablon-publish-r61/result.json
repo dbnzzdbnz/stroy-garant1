@@ -1,0 +1,32 @@
+{
+  "id": "obrezka-yablon-publish-r61",
+  "name": "Publish tree pruning page with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 101.913,
+  "started_at_utc": "2026-12-04T11:55:47.189787+00:00",
+  "finished_at_utc": "2026-12-04T11:57:29.104592+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-yablon-publish-r61\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obrezka-yablon-publish-r61/workspace",
+  "stdout": "tasks/obrezka-yablon-publish-r61/stdout.log",
+  "stderr": "tasks/obrezka-yablon-publish-r61/stderr.log",
+  "artifacts": [
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-contact-sheet.png",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-deployment-report.json",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-desktop.png",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-mobile.png",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-overview-20261204-r61.webp",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-pruning-20261204-r61.webp",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-result-20261204-r61.webp",
+    "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-survey-20261204-r61.webp",
+    "tasks/obrezka-yablon-publish-r61/artifacts/site-page-router-obrezka-yablon-candidate.php"
+  ],
+  "error": null
+}

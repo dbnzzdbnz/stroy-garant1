@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47329176836",
+  "run_attempt": 1,
+  "source_commit": "a17f301e664e56c2a804f3b89c4d5fb61b4f5b3d",
+  "results_branch": "sandbox-results/run-47329176836-attempt-1",
+  "published_at_utc": "2026-12-04T12:04:16.406940+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 69529716,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "888868d651938e390cb114df6f1a76f2dd24fc2748993690a372037258d432e0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 11745,
+      "sha256": "a2c7712fe9e79829da627555d6202b4d54449721de69692d4e471349bde677ab"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7103,
+      "sha256": "41409a76c177342e8aa6490b5358c5837cd3adfd4458deb6c84ce46bdb3e471f"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-contact-sheet.png",
+      "size_bytes": 2368217,
+      "sha256": "3fc05c7b324b6171c4ea16aa3489ebdccfa2f7ba1a2b0bc5b419529ee087de5b"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-deployment-report.json",
+      "size_bytes": 12576,
+      "sha256": "88783de61113662ffff04f8bc640f35b5210ce11cdd4a3eaccb1fa75284eed58"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-desktop.png",
+      "size_bytes": 4233578,
+      "sha256": "78abc6d1c339022edfd78aec0752d1996393261605a40a9682ec6c8ecbe4afc0"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-mobile.png",
+      "size_bytes": 2214759,
+      "sha256": "045b4591946bdb9300642fc4d7f59dff0dcd200e6d9f29dcbccb283ed5223f50"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-overview-20261204-r61.webp",
+      "size_bytes": 125060,
+      "sha256": "8964a2c8f58b1749053ab5f074f0d100a8682d224f6bf89949a4963ec573675d"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-pruning-20261204-r61.webp",
+      "size_bytes": 97238,
+      "sha256": "5b6d85271aef93fee52c723fe4e2b0e333ab85c9279b1c9627089cc5f0d29e81"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-result-20261204-r61.webp",
+      "size_bytes": 111546,
+      "sha256": "132ed36763ee729f1cc1e32920c4c440f095bb72e70db8e11a079bf069eb8abf"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/obrezka-derevev-survey-20261204-r61.webp",
+      "size_bytes": 103598,
+      "sha256": "f5c9483bf008565f0f1b067f165a33afa107646f41590d659293d453251e6001"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/artifacts/site-page-router-obrezka-derevev-candidate.php",
+      "size_bytes": 2659908,
+      "sha256": "0dc909b6259580b54dbaa13c2668bd40a47598f283c19de50db5e271560bd786"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/result.json",
+      "size_bytes": 1646,
+      "sha256": "15bdb1f77720e13738b09515c272113a2875c3c92031976f22b72a33afc29709"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/stdout.log",
+      "size_bytes": 492,
+      "sha256": "0f369fccca201ec78153bb7f75ed0d95899ca5d50aa5be6c11c19cd3cf8366f5"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-derevev-publish-r61/workspace/page.json",
+      "size_bytes": 15299,
+      "sha256": "f4e3b52c63e30dc0486a5838e5946abf2eb5f92b4b06c00a3f6673ce0410d956"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-contact-sheet.png",
+      "size_bytes": 2113500,
+      "sha256": "08518f13ed77474b411755cd0299c9d4492f27a4989f1f7d049a5e9abda964e7"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-deployment-report.json",
+      "size_bytes": 12448,
+      "sha256": "bdaf8226758049a9155d96a6d583cea227070a3eccbe3bbe886a77ad5f3ad582"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-desktop.png",
+      "size_bytes": 3975227,
+      "sha256": "9214ff82ebad1a08c70d71bda9c428a2b00c13503632f3d4aeb014f0765912c6"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-mobile.png",
+      "size_bytes": 1750988,
+      "sha256": "e7bb385524ab9992c1816866b2855f40a3776195f529c391f7931d38f232b7fc"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-overview-20261204-r61.webp",
+      "size_bytes": 116334,
+      "sha256": "b1b3fedbca56106c58c9ff1f57b1eb8232733410fc8aa59c137b73b18d1e9fd9"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-pruning-20261204-r61.webp",
+      "size_bytes": 44760,
+      "sha256": "ce73535ddccb6d2b75eabd76d915765a87b4b87205347cef4c70511ced69677b"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-result-20261204-r61.webp",
+      "size_bytes": 110334,
+      "sha256": "b01fee60566dfa4a606930395950b4c26aed81e2cedc0244f93469d72dff4e76"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/obrezka-grush-survey-20261204-r61.webp",
+      "size_bytes": 83978,
+      "sha256": "82eda04e1d3da8fc75b3b9885e1fde879dff0be372cad72452f043c61abda0d1"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/artifacts/site-page-router-obrezka-grush-candidate.php",
+      "size_bytes": 2643910,
+      "sha256": "3fd9c2fc0a186bb3b241328fc3392abbf435ec0ec4b1fb364313c109dde9f289"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/result.json",
+      "size_bytes": 1601,
+      "sha256": "8db5990743177628603ae6f3dddc6afaab0e796c8f1c0781cce3c6600aa02519"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/stdout.log",
+      "size_bytes": 490,
+      "sha256": "ab46f55a3b8ff406fc76cad3cd56fcf58b7af063f1662e1256c9150842601f40"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-grush-publish-r61/workspace/page.json",
+      "size_bytes": 15077,
+      "sha256": "7f84b728d9079a6b561e57383bae5c5584b17abcdbe2250890d1f60596279840"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-contact-sheet.png",
+      "size_bytes": 2153906,
+      "sha256": "a04a0f5d6a148f76227812f37aa87ec1e3065b8edd085c9d6f1e107a4914711a"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-deployment-report.json",
+      "size_bytes": 12524,
+      "sha256": "8c2332755015c589492da05fef20d61003c6c71609b69d3a52c7c36316b502ba"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-desktop.png",
+      "size_bytes": 4177857,
+      "sha256": "91866c5dd56d5a42e5218fe0a10252cdfbe7dfdde4afbf6c22b70e44feb08761"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-mobile.png",
+      "size_bytes": 2111535,
+      "sha256": "19033ab1ea00e9c7298fe0d2de74e4ee423ab7fa43623921f46c01f2d699b280"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-overview-20261204-r61.webp",
+      "size_bytes": 113748,
+      "sha256": "a52bb0bfa80b22f92e8336aaedf33f014b3e0e1710e5881f8c9147d0140609f5"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-pruning-20261204-r61.webp",
+      "size_bytes": 66758,
+      "sha256": "cfff1ba7653d30aa392afa2c818e58cfaeeae89ddf392844771ef7daf5abad72"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-result-20261204-r61.webp",
+      "size_bytes": 110296,
+      "sha256": "bdf8b7151bf3588fd5fa49664e8ea67db7d3fa4624f1d4c4f03e2bf6ee0dd195"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/obrezka-plodovykh-derevev-survey-20261204-r61.webp",
+      "size_bytes": 73448,
+      "sha256": "ee3f140c1470ee5a42b18609834d7a31ef288d137098124f27ee552a29161e1b"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/artifacts/site-page-router-obrezka-plodovykh-derevev-candidate.php",
+      "size_bytes": 2636715,
+      "sha256": "b2f2674455800236cef0f590b873d39ef7a8d4ccc03e32582ca910990cbd1ff1"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/result.json",
+      "size_bytes": 1877,
+      "sha256": "fd639e8f2899c1ed63f8e38d63326d2e3490e1ac7a42d3c7d1433fa863c69951"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/stdout.log",
+      "size_bytes": 502,
+      "sha256": "9e222fa122862d815d933904ce54219170de68ac5583705328e63c0047a3cf23"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-plodovykh-derevev-publish-r61/workspace/page.json",
+      "size_bytes": 16248,
+      "sha256": "eb04282308c4ab728e824408d7130f4710284338bf727f1e515f080417ee8a3d"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-contact-sheet.png",
+      "size_bytes": 2275811,
+      "sha256": "d760c41ff4b6a57cb4089124e85e52bcf0150a80922e29dcdafd11c819283d62"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-deployment-report.json",
+      "size_bytes": 12320,
+      "sha256": "edd7c0782d08a05d875c1f7f7f23d1b30b6c75633eb636eba60f3293049e6b54"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-desktop.png",
+      "size_bytes": 4151845,
+      "sha256": "98916c49b3a9ee535ba4d3708ce12834748715bf34751c8d674265bce5e0a5f1"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-mobile.png",
+      "size_bytes": 2140210,
+      "sha256": "ba36d7828582ce797b012333e3dcbee40ec98b4a3b02787a4ebd995d7158592e"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-overview-20261204-r61.webp",
+      "size_bytes": 117770,
+      "sha256": "0dbf5b4a33d3e3c7beb398d8c51554b9f86b2a1530b4c99036a7034b8577cdb9"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-pruning-20261204-r61.webp",
+      "size_bytes": 60942,
+      "sha256": "f60a5a710da42e305ddc80df9593113a90e105f2659ca351aff185b9187a6f87"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-result-20261204-r61.webp",
+      "size_bytes": 120182,
+      "sha256": "916dbe6d4062293eafd7d489120316493bbe721ab5f880302af14e1d93bdb167"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/obrezka-sliv-survey-20261204-r61.webp",
+      "size_bytes": 107666,
+      "sha256": "60afff35c1adb60431290bb6a7eedfbc63d1090c1ae02ff37757270a8ca89f67"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/artifacts/site-page-router-obrezka-sliv-candidate.php",
+      "size_bytes": 2646218,
+      "sha256": "bae67e9445dc43a2f1317219faab641e955e89817e7156d4b5229b71bc994ee3"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/result.json",
+      "size_bytes": 1577,
+      "sha256": "1e0c5e5600a733060f26c85ada2f13aec695aca9c1ca1cbf8e8795b7dc091588"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/stdout.log",
+      "size_bytes": 489,
+      "sha256": "e39b045dd1d5ddd84398972a0bc28a1585972b4e93f202ddde88325808361a56"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-sliv-publish-r61/workspace/page.json",
+      "size_bytes": 14918,
+      "sha256": "d584427ba1700b9efad5eb9cebb96bcfb6f6a13290ad68fe4ab42b6ef3d5bf2b"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-contact-sheet.png",
+      "size_bytes": 2193822,
+      "sha256": "1cf099ce45ab5bdfd931426660d96a1ed9932e66932649fbe8ae9f0ad2c9c7bc"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-deployment-report.json",
+      "size_bytes": 12393,
+      "sha256": "2818906bf2a5ae6f18f693303941d31b0de003a7d621dab664d12af053458a0b"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-desktop.png",
+      "size_bytes": 4108434,
+      "sha256": "1b06e2d56c7e22a3a3be857a5b2a617a93afe2d1aaf811c14840eecbb900d8a0"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-mobile.png",
+      "size_bytes": 2106176,
+      "sha256": "995c3fcb7644125e25c074dce4fca10cbac970cea592d5208fc9ebab8b989200"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-overview-20261204-r61.webp",
+      "size_bytes": 119456,
+      "sha256": "9254264561ccfefa8db36f2690f50a69296c9e8363098d33a64e6058963224b0"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-pruning-20261204-r61.webp",
+      "size_bytes": 56172,
+      "sha256": "afc4fb63b940e561eb7858ab5e75b3d2ec982b46ec075f93d3c229269f30b244"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-result-20261204-r61.webp",
+      "size_bytes": 113974,
+      "sha256": "f66bb0794c9b599ca00da3a94428a102080cada2326fa3c8cc670db1564c9cc3"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/obrezka-yablon-survey-20261204-r61.webp",
+      "size_bytes": 94422,
+      "sha256": "99ec66ec3d1a5ba08c59d2d8f561c733d6b6c082813c6c5896cb77b223ecb8fd"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/artifacts/site-page-router-obrezka-yablon-candidate.php",
+      "size_bytes": 2640276,
+      "sha256": "455d9d927e7b6fa26105492fa23cf1e5feefdb5f06018c4c45ebc9366e792bb3"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/result.json",
+      "size_bytes": 1624,
+      "sha256": "148994fea9ff673130e5da531ea21e9fa8dbac6f967d397e0b24135d8cd6c7db"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/stdout.log",
+      "size_bytes": 491,
+      "sha256": "9fc8cec6c964d4c360134831f6f9cc4e244acdfbf454a6e88aa84c0d644d895c"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-yablon-publish-r61/workspace/page.json",
+      "size_bytes": 15483,
+      "sha256": "6edf9d4456d4e6be7e78d3ca9b56e0b83032a39ca7634aaa5204da57c98ec781"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-contact-sheet.png",
+      "size_bytes": 2319844,
+      "sha256": "23d3904eeb4ae15d3140eccfd58fb9cc474ddbd7abb4dfc4dc254c7bdf94f038"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-deployment-report.json",
+      "size_bytes": 12752,
+      "sha256": "337a21eac219572445181d7c39b0f11f8f10592696d0bf4c0bdd7a6ccbfd5db9"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-desktop.png",
+      "size_bytes": 4341745,
+      "sha256": "a41cce6b7c94f77fa5fd56f6b6ce7b1ac1a1b8db56899c6421dd713a18acaba5"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-mobile.png",
+      "size_bytes": 2212487,
+      "sha256": "f9c10b2ec811c7789f7d5e2f6e352cf86b264eba2352e66370c9807ccdd37638"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-overview-20261204-r61.webp",
+      "size_bytes": 114942,
+      "sha256": "c2ef6905ce2b61ea9681ed784058a5a78cb2aa3a26bbbe0f2e97017e53791f24"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-pruning-20261204-r61.webp",
+      "size_bytes": 78264,
+      "sha256": "7736ae41f5a69b08dfc4120e85bc4c90008ef23fb90e0dd44b6239bbc1664c2d"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-result-20261204-r61.webp",
+      "size_bytes": 122366,
+      "sha256": "8adeb5d78aef91c480a5c30c753a8d8b7508fef0784ff92a917e19ff74ab9962"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/obrezka-yagodnykh-kustarnikov-survey-20261204-r61.webp",
+      "size_bytes": 102968,
+      "sha256": "65d27311ed9acd29e9bc73b059ced8c6d7f213bfc62244965813c6d2a4664256"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/artifacts/site-page-router-obrezka-yagodnykh-kustarnikov-candidate.php",
+      "size_bytes": 2652950,
+      "sha256": "60f7f344ab3c82e2936a9c4c2186e3ef11be6716d8041b0191fa9beb455f6dd7"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/result.json",
+      "size_bytes": 1968,
+      "sha256": "5152b70c5c8f5cce6e319c97c0ba88817b4d6fba15a9722470bc5daddf680beb"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/stdout.log",
+      "size_bytes": 506,
+      "sha256": "f3bef3b9997f0efe23787f707d9d3cfa24ebe9fcad9f6496e3a42ce904687d71"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/obrezka-yagodnykh-kustarnikov-publish-r61/workspace/page.json",
+      "size_bytes": 15317,
+      "sha256": "1ea1469c69446e0c399dfbf70c8de7f28f70bd7a25a8906605c42a1c991a0d58"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47329176836"
+}

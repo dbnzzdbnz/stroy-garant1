@@ -1,0 +1,325 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "d760c41ff4b6a57cb4089124e85e52bcf0150a80922e29dcdafd11c819283d62"
+  },
+  "images": [
+    {
+      "filename": "obrezka-sliv-overview-20261204-r61.webp",
+      "path": "assets/obrezka-sliv-overview-20261204-r61.webp",
+      "alt": "Сливовые деревья с аккуратными кронами в частном плодовом саду",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 117770,
+      "sha256": "0dbf5b4a33d3e3c7beb398d8c51554b9f86b2a1530b4c99036a7034b8577cdb9"
+    },
+    {
+      "filename": "obrezka-sliv-survey-20261204-r61.webp",
+      "path": "assets/obrezka-sliv-survey-20261204-r61.webp",
+      "alt": "Осмотр состояния ветвей и прикорневой поросли сливового дерева",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107666,
+      "sha256": "60afff35c1adb60431290bb6a7eedfbc63d1090c1ae02ff37757270a8ca89f67"
+    },
+    {
+      "filename": "obrezka-sliv-pruning-20261204-r61.webp",
+      "path": "assets/obrezka-sliv-pruning-20261204-r61.webp",
+      "alt": "Садовый специалист выполняет точный срез ветви сливы",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 60942,
+      "sha256": "f60a5a710da42e305ddc80df9593113a90e105f2659ca351aff185b9187a6f87"
+    },
+    {
+      "filename": "obrezka-sliv-result-20261204-r61.webp",
+      "path": "assets/obrezka-sliv-result-20261204-r61.webp",
+      "alt": "Ухоженная слива с равномерно распределёнными ветвями после обрезки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 120182,
+      "sha256": "916dbe6d4062293eafd7d489120316493bbe721ab5f880302af14e1d93bdb167"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_150035.d923f6bf.php.bak",
+  "router_before_sha256": "3fd9c2fc0a186bb3b241328fc3392abbf435ec0ec4b1fb364313c109dde9f289",
+  "router_after_sha256": "bae67e9445dc43a2f1317219faab641e955e89817e7156d4b5229b71bc994ee3",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Обрезка сливовых деревьев — формирование кроны | Строй Гарант",
+      "description": "Обрезка слив: санитарная очистка, прореживание и формирование кроны с учётом возраста, сорта, плодоношения и состояния дерева.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+      "h1": [
+        "Обрезка слив"
+      ],
+      "h2": [
+        "Особенности роста сливового дерева",
+        "Осмотр кроны и прикорневой зоны",
+        "Формирование молодой сливы",
+        "Прореживание взрослой кроны",
+        "Санитарная обрезка",
+        "Поросль и побеги у основания",
+        "Сроки и интенсивность работ",
+        "Инструмент и аккуратность срезов",
+        "Уборка и уход после обрезки",
+        "Как подготовить сливу к обслуживанию",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 802,
+      "gallery": [
+        {
+          "src": "/assets/obrezka-sliv-overview-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Сливовые деревья с аккуратными кронами в частном плодовом саду"
+        },
+        {
+          "src": "/assets/obrezka-sliv-survey-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр состояния ветвей и прикорневой поросли сливового дерева"
+        },
+        {
+          "src": "/assets/obrezka-sliv-pruning-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Садовый специалист выполняет точный срез ветви сливы"
+        },
+        {
+          "src": "/assets/obrezka-sliv-result-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ухоженная слива с равномерно распределёнными ветвями после обрезки"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-sliv-overview-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-sliv-survey-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-sliv-pruning-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-sliv-result-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Обрезка слив",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+      "label": "Обрезка плодовых деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+      "label": "Обрезка яблонь"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+      "label": "Обрезка груш"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-sliv-publish-r61\\artifacts\\site-page-router-obrezka-sliv-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/obrezka-sliv-overview-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "0dbf5b4a33d3e3c7beb398d8c51554b9f86b2a1530b4c99036a7034b8577cdb9",
+      "write_result": {
+        "written": true,
+        "bytes": 117770,
+        "sha256": "0dbf5b4a33d3e3c7beb398d8c51554b9f86b2a1530b4c99036a7034b8577cdb9",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-sliv-survey-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "60afff35c1adb60431290bb6a7eedfbc63d1090c1ae02ff37757270a8ca89f67",
+      "write_result": {
+        "written": true,
+        "bytes": 107666,
+        "sha256": "60afff35c1adb60431290bb6a7eedfbc63d1090c1ae02ff37757270a8ca89f67",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-sliv-pruning-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "f60a5a710da42e305ddc80df9593113a90e105f2659ca351aff185b9187a6f87",
+      "write_result": {
+        "written": true,
+        "bytes": 60942,
+        "sha256": "f60a5a710da42e305ddc80df9593113a90e105f2659ca351aff185b9187a6f87",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-sliv-result-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "916dbe6d4062293eafd7d489120316493bbe721ab5f880302af14e1d93bdb167",
+      "write_result": {
+        "written": true,
+        "bytes": 120182,
+        "sha256": "916dbe6d4062293eafd7d489120316493bbe721ab5f880302af14e1d93bdb167",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2646218,
+    "sha256": "bae67e9445dc43a2f1317219faab641e955e89817e7156d4b5229b71bc994ee3",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/obrezka-sliv-overview-20261204-r61.webp",
+    "assets/obrezka-sliv-survey-20261204-r61.webp",
+    "assets/obrezka-sliv-pruning-20261204-r61.webp",
+    "assets/obrezka-sliv-result-20261204-r61.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,325 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "1cf099ce45ab5bdfd931426660d96a1ed9932e66932649fbe8ae9f0ad2c9c7bc"
+  },
+  "images": [
+    {
+      "filename": "obrezka-yablon-overview-20261204-r61.webp",
+      "path": "assets/obrezka-yablon-overview-20261204-r61.webp",
+      "alt": "Ухоженные яблони с равномерными кронами в частном саду",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 119456,
+      "sha256": "9254264561ccfefa8db36f2690f50a69296c9e8363098d33a64e6058963224b0"
+    },
+    {
+      "filename": "obrezka-yablon-survey-20261204-r61.webp",
+      "path": "assets/obrezka-yablon-survey-20261204-r61.webp",
+      "alt": "Осмотр центрального проводника и скелетных ветвей яблони",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94422,
+      "sha256": "99ec66ec3d1a5ba08c59d2d8f561c733d6b6c082813c6c5896cb77b223ecb8fd"
+    },
+    {
+      "filename": "obrezka-yablon-pruning-20261204-r61.webp",
+      "path": "assets/obrezka-yablon-pruning-20261204-r61.webp",
+      "alt": "Садовый специалист аккуратно прореживает крону яблони секатором",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 56172,
+      "sha256": "afc4fb63b940e561eb7858ab5e75b3d2ec982b46ec075f93d3c229269f30b244"
+    },
+    {
+      "filename": "obrezka-yablon-result-20261204-r61.webp",
+      "path": "assets/obrezka-yablon-result-20261204-r61.webp",
+      "alt": "Яблоня с открытой сбалансированной кроной после обрезки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 113974,
+      "sha256": "f66bb0794c9b599ca00da3a94428a102080cada2326fa3c8cc670db1564c9cc3"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_145715.9c8c42ec.php.bak",
+  "router_before_sha256": "b2f2674455800236cef0f590b873d39ef7a8d4ccc03e32582ca910990cbd1ff1",
+  "router_after_sha256": "455d9d927e7b6fa26105492fa23cf1e5feefdb5f06018c4c45ebc9366e792bb3",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Обрезка яблонь в саду — формирование кроны и уход | Строй Гарант",
+      "description": "Профессиональная обрезка яблонь: санитарная очистка, прореживание и формирование кроны с учётом возраста дерева, сорта и состояния ветвей.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+      "h1": [
+        "Обрезка яблонь"
+      ],
+      "h2": [
+        "Особенности обрезки яблони",
+        "Оценка возраста и состояния дерева",
+        "Формирование молодой яблони",
+        "Прореживание взрослой кроны",
+        "Санитарная обрезка и повреждённые ветви",
+        "Побеги-конкуренты и волчки",
+        "Сроки работ и погодные условия",
+        "Инструмент и техника среза",
+        "Работы на высоте и уборка кроны",
+        "Подготовка сада и рекомендации после обрезки",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 824,
+      "gallery": [
+        {
+          "src": "/assets/obrezka-yablon-overview-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ухоженные яблони с равномерными кронами в частном саду"
+        },
+        {
+          "src": "/assets/obrezka-yablon-survey-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр центрального проводника и скелетных ветвей яблони"
+        },
+        {
+          "src": "/assets/obrezka-yablon-pruning-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Садовый специалист аккуратно прореживает крону яблони секатором"
+        },
+        {
+          "src": "/assets/obrezka-yablon-result-20261204-r61.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Яблоня с открытой сбалансированной кроной после обрезки"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-yablon-overview-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-yablon-survey-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-yablon-pruning-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/obrezka-yablon-result-20261204-r61.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Обрезка яблонь",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+      "label": "Обрезка плодовых деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+      "label": "Обрезка груш"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+      "label": "Обрезка слив"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-yablon-publish-r61\\artifacts\\site-page-router-obrezka-yablon-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/obrezka-yablon-overview-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "9254264561ccfefa8db36f2690f50a69296c9e8363098d33a64e6058963224b0",
+      "write_result": {
+        "written": true,
+        "bytes": 119456,
+        "sha256": "9254264561ccfefa8db36f2690f50a69296c9e8363098d33a64e6058963224b0",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-yablon-survey-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "99ec66ec3d1a5ba08c59d2d8f561c733d6b6c082813c6c5896cb77b223ecb8fd",
+      "write_result": {
+        "written": true,
+        "bytes": 94422,
+        "sha256": "99ec66ec3d1a5ba08c59d2d8f561c733d6b6c082813c6c5896cb77b223ecb8fd",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-yablon-pruning-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "afc4fb63b940e561eb7858ab5e75b3d2ec982b46ec075f93d3c229269f30b244",
+      "write_result": {
+        "written": true,
+        "bytes": 56172,
+        "sha256": "afc4fb63b940e561eb7858ab5e75b3d2ec982b46ec075f93d3c229269f30b244",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/obrezka-yablon-result-20261204-r61.webp",
+      "state": "missing",
+      "sha256": "f66bb0794c9b599ca00da3a94428a102080cada2326fa3c8cc670db1564c9cc3",
+      "write_result": {
+        "written": true,
+        "bytes": 113974,
+        "sha256": "f66bb0794c9b599ca00da3a94428a102080cada2326fa3c8cc670db1564c9cc3",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2640276,
+    "sha256": "455d9d927e7b6fa26105492fa23cf1e5feefdb5f06018c4c45ebc9366e792bb3",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/obrezka-yablon-overview-20261204-r61.webp",
+    "assets/obrezka-yablon-survey-20261204-r61.webp",
+    "assets/obrezka-yablon-pruning-20261204-r61.webp",
+    "assets/obrezka-yablon-result-20261204-r61.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
