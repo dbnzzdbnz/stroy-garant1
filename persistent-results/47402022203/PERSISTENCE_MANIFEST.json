@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47402022203",
+  "run_attempt": 1,
+  "source_commit": "833eb9e6b2e8ba8d9a61723bffde95ae4d2552c5",
+  "results_branch": "sandbox-results/run-47402022203-attempt-1",
+  "published_at_utc": "2026-12-04T18:53:02.212838+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 668494,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "76466bf14241fa32d280936284bac92980b0ba594d3f7f90e2439862249745fb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1887,
+      "sha256": "7e971478d83c486e8ba61762d38f7606e19b792a588162a4c745c74c0ba12f5a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1196,
+      "sha256": "63d7a6002a886001b64272ff7484e7ee0add54b3ab9df655c8564c7beefd0486"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/artifacts/full-service-registry-dom-audit-summary.json",
+      "size_bytes": 13120,
+      "sha256": "1819bb4d5a5775ce52cc2b6e0aa7175e81e7598a0fdc5a27087071728303477e"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/artifacts/full-service-registry-dom-audit-summary.md",
+      "size_bytes": 11494,
+      "sha256": "1e15f900e20236f9ca29362b301de84e688ad9f73988315a3a6ffe3c652e42c1"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/artifacts/full-service-registry-dom-audit.json",
+      "size_bytes": 619527,
+      "sha256": "e9219c1852fb93883f0e6d5ad768c902b0d281979aa4029abf2d5380eee02b39"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/result.json",
+      "size_bytes": 1375,
+      "sha256": "d2e63125007239396c385a3f04d886ca5273e14af42b005cf55e64acd5c337f1"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/stdout.log",
+      "size_bytes": 13122,
+      "sha256": "b3ab97a95a1aa963f02decd3593578f214be656a70a70dfdda588a93a3e59f8c"
+    },
+    {
+      "path": "tasks/fresh-service-registry-dom-audit-after-all-services-r88/workspace/_cloud_task.py",
+      "size_bytes": 6221,
+      "sha256": "df13af6736cc1367d53099a24f6f4824bf4545466e2d7c603b8f0aebdab4a17f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47402022203"
+}
