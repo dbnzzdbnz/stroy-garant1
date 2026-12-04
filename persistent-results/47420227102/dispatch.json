@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ac355775758d31443c982f1ec8e10f4abc4c2c4e",
+  "run_id": "47420227102",
+  "manifests": [
+    {
+      "path": "inbox/text-only-group-pages-publish-r90.json",
+      "name": "Publish four text-only group pages with multi-page exact URL routing and responsive QA",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 53775,
+  "worker_exit_code": 1,
+  "finished": true
+}

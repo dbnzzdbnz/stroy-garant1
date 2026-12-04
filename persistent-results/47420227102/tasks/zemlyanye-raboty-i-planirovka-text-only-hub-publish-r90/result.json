@@ -1,0 +1,27 @@
+{
+  "id": "zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90",
+  "name": "Publish text-only hub page zemlyanye-raboty-i-planirovka and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 32.431,
+  "started_at_utc": "2026-12-04T20:38:35.915418+00:00",
+  "finished_at_utc": "2026-12-04T20:39:08.346927+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/workspace",
+  "stdout": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/stdout.log",
+  "stderr": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/stderr.log",
+  "artifacts": [
+    "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/site-page-router-zemlyanye-raboty-i-planirovka-candidate.php",
+    "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-deployment-report.json",
+    "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-desktop-qa.png",
+    "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-mobile-qa.png"
+  ],
+  "error": null
+}

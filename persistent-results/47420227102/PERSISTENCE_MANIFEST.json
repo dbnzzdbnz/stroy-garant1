@@ -1,0 +1,210 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47420227102",
+  "run_attempt": 1,
+  "source_commit": "ac355775758d31443c982f1ec8e10f4abc4c2c4e",
+  "results_branch": "sandbox-results/run-47420227102-attempt-1",
+  "published_at_utc": "2026-12-04T20:39:10.466157+00:00",
+  "persisted_file_count": 38,
+  "persisted_bytes": 26770107,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "a4a93b72a037e2fdd8566d807018cb026c0fc5ced234f13650fa4484b53033ac"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6760,
+      "sha256": "ad9c1e30f81dce9c25eef6b5f7bfee6e883106df5e3ebcdf6739e1c2d378d32d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3848,
+      "sha256": "0ec70849271735bb9fb02559106beb1e3f9d32fedcc4e3b816f275b61f8b6596"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/drugie-uslugi-deployment-report.json",
+      "size_bytes": 5365,
+      "sha256": "57f3c0ca227f9ecdbf5ce65492054e4bfd125e8fc8bd75f9eb9fbaa642e31aff"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/drugie-uslugi-desktop-qa.png",
+      "size_bytes": 2319966,
+      "sha256": "8ef19ac2e7fec1e8a2636fcfbe7551d74cddf50bed43c7d87835fa32b1e87223"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/site-page-router-drugie-uslugi-candidate.php",
+      "size_bytes": 3222903,
+      "sha256": "a4e4abd4f776aa80e00042cb5768de984f17578d3081191d3524b0901f12951d"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/result.json",
+      "size_bytes": 1242,
+      "sha256": "f26c9f14118d28177650d933f2a1e4328ae0488d3a965f6eb6529f1bf9675100"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/stderr.log",
+      "size_bytes": 344,
+      "sha256": "fe2eef0be7018ef4cd4c5106daa7df8587ba76e0bb5ea2e25caba1e3258ccb9b"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/stdout.log",
+      "size_bytes": 5406,
+      "sha256": "3058cb16cc95ccbc57fd34d2b065c67a19bfcb0cbd227378e00dc3f78b51aedc"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/workspace/_cloud_task.py",
+      "size_bytes": 42382,
+      "sha256": "c2648bcb3ea0bfdccf97eaf932853bed9fefc46afbb0ea6d13c5cb159f4fd4f5"
+    },
+    {
+      "path": "tasks/drugie-uslugi-text-only-hub-publish-r90/workspace/page.json",
+      "size_bytes": 12529,
+      "sha256": "4be687f24aff48072a6bcc0d06ddc4d13fd7243a35f62f6d3846cf49038bcd2c"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/artifacts/obustroystvo-gazona-deployment-report.json",
+      "size_bytes": 5495,
+      "sha256": "9fe5b50b99eb28d32298f928af5892709d6a1f2f249a03bdc9182724f6df5a93"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/artifacts/obustroystvo-gazona-desktop-qa.png",
+      "size_bytes": 2335591,
+      "sha256": "da68d357f75d0e2945ad507f2cb52c69c167e4b4420920dd65b739339be8de79"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/artifacts/obustroystvo-gazona-mobile-qa.png",
+      "size_bytes": 1261623,
+      "sha256": "8f9dd06b794399a5e9d3854ad7b3b2e910093af927280c50dc52afd797a26884"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/artifacts/site-page-router-obustroystvo-gazona-candidate.php",
+      "size_bytes": 3253801,
+      "sha256": "ea8f4cf3e518d86c3c57270a71b2a1186792a7b0935fb2c670c6e4b65573125e"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/result.json",
+      "size_bytes": 1389,
+      "sha256": "494b0b04fc4cb043507a77b2bea19cc65165c2bf87d651ed937f5c4f3b0095a8"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/stdout.log",
+      "size_bytes": 467,
+      "sha256": "702b95bde676ed00a8c56ad37d6114ea4f3d4279c8842e4adb5456dea1edb119"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/workspace/_cloud_task.py",
+      "size_bytes": 42382,
+      "sha256": "c2648bcb3ea0bfdccf97eaf932853bed9fefc46afbb0ea6d13c5cb159f4fd4f5"
+    },
+    {
+      "path": "tasks/obustroystvo-gazona-text-only-hub-publish-r90/workspace/page.json",
+      "size_bytes": 12959,
+      "sha256": "481ba10dd02c872dea7164b2c035ef1b6698260d5b4f5f3f3cef76d92d91a4bf"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/artifacts/site-page-router-vspashka-zemli-na-dachnom-uchastke-candidate.php",
+      "size_bytes": 3225557,
+      "sha256": "cb72c52f09d378bb6e37f4d3ca50b883e36b9b9d90cd92d5e789c7c903b937d7"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/artifacts/vspashka-zemli-na-dachnom-uchastke-deployment-report.json",
+      "size_bytes": 6311,
+      "sha256": "0a3b7ac807ac94b1fa7abbcb91550aa6b6455f1ddf2211697bae7712f7a54bcc"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/artifacts/vspashka-zemli-na-dachnom-uchastke-desktop-qa.png",
+      "size_bytes": 2495862,
+      "sha256": "9644080a1dcacd237fef516bdaa672c1e5eb0608d5162c4a7bb5c9c7892f6c56"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/artifacts/vspashka-zemli-na-dachnom-uchastke-mobile-qa.png",
+      "size_bytes": 1288701,
+      "sha256": "430f6b2af0a59a607805401729317a07d4841afbde3b44b96c09f7db933b2519"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/result.json",
+      "size_bytes": 1599,
+      "sha256": "af5599e9b7de5da65f7925a2b6b14093d1946886688826a4f1e2f528fa1be196"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/stdout.log",
+      "size_bytes": 483,
+      "sha256": "d7dd70b6663e07ce53af004b97db770ef1aace6781f1529a8ebb0e5eb8e03405"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/workspace/_cloud_task.py",
+      "size_bytes": 42382,
+      "sha256": "c2648bcb3ea0bfdccf97eaf932853bed9fefc46afbb0ea6d13c5cb159f4fd4f5"
+    },
+    {
+      "path": "tasks/vspashka-zemli-na-dachnom-uchastke-text-only-hub-publish-r90/workspace/page.json",
+      "size_bytes": 13985,
+      "sha256": "8c2c820633aeeb29b9d717f2f2d386d07f4c4da9a4e6a46c1fe3685cd694432f"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/site-page-router-zemlyanye-raboty-i-planirovka-candidate.php",
+      "size_bytes": 3283999,
+      "sha256": "0c1a0cd00fdae886d3ce851960605b72e9325ad2ec6949e7c74e83db6f87ffdf"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-deployment-report.json",
+      "size_bytes": 6206,
+      "sha256": "cbade5a68fbeb6a5adb0fcaf6220a7d48f2ab1f2cfab544046aa9760f144779b"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-desktop-qa.png",
+      "size_bytes": 2512197,
+      "sha256": "03a6c17e6169b3b6a2ae324852ef9620dd79e7b2f46938da283f7b72f346a3b5"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/artifacts/zemlyanye-raboty-i-planirovka-mobile-qa.png",
+      "size_bytes": 1299147,
+      "sha256": "f62a6971e884252179d8faacb82fff93c7472ad89791980a0ece58551bf1b1c3"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/result.json",
+      "size_bytes": 1529,
+      "sha256": "9a4c3e004ebc0a1e51e9e41092cc67d48b97264785f7470154e1e326bfaadde9"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/stdout.log",
+      "size_bytes": 478,
+      "sha256": "721601fe53f1d0d29bd6dbc4da42f9f1ce6c01f0d4908c26e828caca25987600"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/workspace/_cloud_task.py",
+      "size_bytes": 42382,
+      "sha256": "c2648bcb3ea0bfdccf97eaf932853bed9fefc46afbb0ea6d13c5cb159f4fd4f5"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-i-planirovka-text-only-hub-publish-r90/workspace/page.json",
+      "size_bytes": 14302,
+      "sha256": "37b748c20ec640488825fdae42aceae89d7617f1d3cac2203cb23cc2967b89f0"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47420227102"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "drugie-uslugi-text-only-hub-publish-r90",
+  "name": "Publish text-only hub page drugie-uslugi and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 36.036,
+  "started_at_utc": "2026-12-04T20:37:00.639934+00:00",
+  "finished_at_utc": "2026-12-04T20:37:36.677286+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\drugie-uslugi-text-only-hub-publish-r90\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/drugie-uslugi-text-only-hub-publish-r90/workspace",
+  "stdout": "tasks/drugie-uslugi-text-only-hub-publish-r90/stdout.log",
+  "stderr": "tasks/drugie-uslugi-text-only-hub-publish-r90/stderr.log",
+  "artifacts": [
+    "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/drugie-uslugi-deployment-report.json",
+    "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/drugie-uslugi-desktop-qa.png",
+    "tasks/drugie-uslugi-text-only-hub-publish-r90/artifacts/site-page-router-drugie-uslugi-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}
