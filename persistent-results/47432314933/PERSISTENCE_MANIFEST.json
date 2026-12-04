@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47432314933",
+  "run_attempt": 1,
+  "source_commit": "db3d60185d48534fcf85ae650935e4c3750c8fd5",
+  "results_branch": "sandbox-results/run-47432314933-attempt-1",
+  "published_at_utc": "2026-12-04T21:53:17.277709+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 31674138,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 544,
+      "sha256": "e9916479469ab206e45899dffb0396b512039e0a781e2970dc2f6dbbdfc57d8d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7327,
+      "sha256": "ad52ce184de0f6c3441f18aa94647bb61cc21b997e740b84e7bbff6cc1b4ff7f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4354,
+      "sha256": "10cca412c53fa57c563f0e7fd95d72a764b990e7b00658cb53994fe6dff0e948"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-deployment-report.json",
+      "size_bytes": 5636,
+      "sha256": "30c3ceef12cf841686c55fc346808d02b137a94c2de53e7e504699a19ee474a0"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-desktop-qa.png",
+      "size_bytes": 2258148,
+      "sha256": "c027c2d8182341bd9ca2a866a7f8f24f8b19ffd00f9a6ee17b435960196d9827"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-mobile-qa.png",
+      "size_bytes": 1225565,
+      "sha256": "cd2f26e1c0e7fc514a4e8370f30f94f950351aa0e12befd509e7c6358c78bcbd"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/site-page-router-montazh-vodostokov-candidate.php",
+      "size_bytes": 4243554,
+      "sha256": "0c36e8d6d448dec1ba8aaf1e6ca02925a31e8d5083780e888ccab196bfffcf10"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/result.json",
+      "size_bytes": 1471,
+      "sha256": "313e83c91adc2a104543c90a55189c6aac133739c6e2ae6d44e85116700e52d0"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/stdout.log",
+      "size_bytes": 511,
+      "sha256": "538fd43801047be01e96f070150ddfe2a0aad9dc8a339faa861f0f42906a182c"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/workspace/page.json",
+      "size_bytes": 13043,
+      "sha256": "b7751f971f1f92fcfe9c0f8c35c47823bdc4dde6e84f221e02c71526bffe4920"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-deployment-report.json",
+      "size_bytes": 5980,
+      "sha256": "6bfc8430de0b16b9350974b37631abea0bf20d205c37940453e86e99d33fe20f"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-desktop-qa.png",
+      "size_bytes": 2406345,
+      "sha256": "7648fcf8fef2df5ff8ab7b7f2332de8698c1fe0a2bef2b1f12c45bd3eb1a6123"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-mobile-qa.png",
+      "size_bytes": 1247038,
+      "sha256": "161d080922d91ad9459f10df4373011571b07beaa9bbc7fda746ac4fa392ec94"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/site-page-router-myagkaya-otmostka-vokrug-doma-candidate.php",
+      "size_bytes": 4258129,
+      "sha256": "9815b9dd6630f468d5ccd9286ad7f0125f19cc510025741681b9032ff8720926"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/result.json",
+      "size_bytes": 1626,
+      "sha256": "151e8596ad41b25c78b4e9c0438d08378afe0a1f7901bf1ea4868db16487c478"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/stdout.log",
+      "size_bytes": 494,
+      "sha256": "c4184ab26b39086831dcb39f57914c827136e3a2c4f57587733ac6494006e9f3"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/workspace/page.json",
+      "size_bytes": 13628,
+      "sha256": "753c2b869fca7a8a271823b90438523b20da1b1f6aea680970bd60c702ce29b2"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+      "size_bytes": 4216850,
+      "sha256": "7a98599466f2dc7e934b16bd37911fdaa6a0480881f79975b61598530528fa77"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+      "size_bytes": 6239,
+      "sha256": "2a810ef5f000f2a74a92a1a3bdab3a6ffc661715fca89500a4b9001d6c05ac3a"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-desktop-qa.png",
+      "size_bytes": 2393819,
+      "sha256": "57579b08ad4d680bbe16e1454603ecbcae61dfb2886fee3e44d48ad6b8a4e8e5"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-mobile-qa.png",
+      "size_bytes": 1248029,
+      "sha256": "a546cc1e05ac36edfcbfd08af2d1c92ba2599aabc9a820de2fdb0af2035927a9"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/result.json",
+      "size_bytes": 1640,
+      "sha256": "3e0985660b066e1dd06dfcbdccc072a5b3e84f523eeeac80bc5f956f0cce3c6b"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/stdout.log",
+      "size_bytes": 508,
+      "sha256": "6cf22424a6e7e2678b4da233816aba7fa9cc324da0a4b8477c53b79e869a3110"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/workspace/page.json",
+      "size_bytes": 13536,
+      "sha256": "d1b72b8b7de557f4debf440df8c80337f637be08980aef225d39395854e79e11"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+      "size_bytes": 4230520,
+      "sha256": "593045be18117e96082fe61ece52b8a069669d67a74bb20eeb004cba99258afc"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+      "size_bytes": 6068,
+      "sha256": "900bd325566219c8b430a2621f82e0f4801b7c6ead17aa5ae7d46e4d45ad6d6b"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-desktop-qa.png",
+      "size_bytes": 2454097,
+      "sha256": "2a7b63cc75eb73458371e31dd7425167d53c11d7407d66ef0b4f32c684806f94"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-mobile-qa.png",
+      "size_bytes": 1254856,
+      "sha256": "7d9d68a8a8f1b7ba5aa09f2f1d2c24185881dd2be5302329e782012f404bacb9"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/result.json",
+      "size_bytes": 1584,
+      "sha256": "6c4103a0bb82e8de2732333faa9a0018fe4e314486eec48d37e71daa90be5d2b"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/stdout.log",
+      "size_bytes": 504,
+      "sha256": "5c95bedee7afda5e4d15f377ba783a72c5a05c2fc6f1d081cdf8c6f5b672d1e5"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/workspace/page.json",
+      "size_bytes": 13203,
+      "sha256": "17481b1192d1254abe479afbccad3c2bf92a38743a2e9595639cf9bb922c4e53"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47432314933"
+}

@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:50:13.719111+00:00",
+  "finished_at_utc": "2026-12-04T21:53:14.949159+00:00",
+  "total_duration_seconds": 181.232,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102",
+      "name": "Expand existing service page tseny-na-vyravnivanie-uchastka with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 42.668,
+      "started_at_utc": "2026-12-04T21:50:13.729214+00:00",
+      "finished_at_utc": "2026-12-04T21:50:56.398943+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/workspace",
+      "stdout": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/stdout.log",
+      "stderr": "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+        "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+        "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-desktop-qa.png",
+        "tasks/tseny-na-vyravnivanie-uchastka-text-only-quality-expansion-r102/artifacts/tseny-na-vyravnivanie-uchastka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102",
+      "name": "Expand existing service page zemlyanye-raboty-vruchnuyu with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 30.491,
+      "started_at_utc": "2026-12-04T21:50:56.400974+00:00",
+      "finished_at_utc": "2026-12-04T21:51:26.893104+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/workspace",
+      "stdout": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/stdout.log",
+      "stderr": "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/stderr.log",
+      "artifacts": [
+        "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+        "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+        "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-desktop-qa.png",
+        "tasks/zemlyanye-raboty-vruchnuyu-text-only-quality-expansion-r102/artifacts/zemlyanye-raboty-vruchnuyu-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-vodostokov-text-only-quality-expansion-r102",
+      "name": "Expand existing service page montazh-vodostokov with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 48.47,
+      "started_at_utc": "2026-12-04T21:51:26.897421+00:00",
+      "finished_at_utc": "2026-12-04T21:52:15.368260+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodostokov-text-only-quality-expansion-r102\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/workspace",
+      "stdout": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/stdout.log",
+      "stderr": "tasks/montazh-vodostokov-text-only-quality-expansion-r102/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-deployment-report.json",
+        "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-desktop-qa.png",
+        "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/montazh-vodostokov-mobile-qa.png",
+        "tasks/montazh-vodostokov-text-only-quality-expansion-r102/artifacts/site-page-router-montazh-vodostokov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102",
+      "name": "Expand existing service page myagkaya-otmostka-vokrug-doma with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 59.576,
+      "started_at_utc": "2026-12-04T21:52:15.372302+00:00",
+      "finished_at_utc": "2026-12-04T21:53:14.949159+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/workspace",
+      "stdout": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/stdout.log",
+      "stderr": "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/stderr.log",
+      "artifacts": [
+        "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-deployment-report.json",
+        "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-desktop-qa.png",
+        "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/myagkaya-otmostka-vokrug-doma-mobile-qa.png",
+        "tasks/myagkaya-otmostka-vokrug-doma-text-only-quality-expansion-r102/artifacts/site-page-router-myagkaya-otmostka-vokrug-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
