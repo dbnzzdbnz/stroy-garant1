@@ -1,0 +1,217 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T12:08:56.220741+00:00",
+  "finished_at_utc": "2026-12-04T12:23:26.000970+00:00",
+  "total_duration_seconds": 869.796,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 2,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "korchyovka-pney-ekskavatorom-publish-r63",
+      "name": "Publish stump extraction by excavator with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 172.999,
+      "started_at_utc": "2026-12-04T12:08:56.228803+00:00",
+      "finished_at_utc": "2026-12-04T12:11:49.226189+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-pney-ekskavatorom-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/korchyovka-pney-ekskavatorom-publish-r63/workspace",
+      "stdout": "tasks/korchyovka-pney-ekskavatorom-publish-r63/stdout.log",
+      "stderr": "tasks/korchyovka-pney-ekskavatorom-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-contact-sheet.png",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-overview-20261204-r63.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-process-20261204-r63.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-result-20261204-r63.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/korchyovka-pney-ekskavatorom-survey-20261204-r63.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r63/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "udalenie-korney-pney-publish-r63",
+      "name": "Publish remaining tree root removal with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 142.471,
+      "started_at_utc": "2026-12-04T12:11:49.228210+00:00",
+      "finished_at_utc": "2026-12-04T12:14:11.698457+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-korney-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/udalenie-korney-pney-publish-r63/workspace",
+      "stdout": "tasks/udalenie-korney-pney-publish-r63/stdout.log",
+      "stderr": "tasks/udalenie-korney-pney-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/site-page-router-udalenie-korney-pney-candidate.php",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-contact-sheet.png",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-deployment-report.json",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-desktop.png",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-mobile.png",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-overview-20261204-r63.webp",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-process-20261204-r63.webp",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-result-20261204-r63.webp",
+        "tasks/udalenie-korney-pney-publish-r63/artifacts/udalenie-korney-pney-survey-20261204-r63.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "udalenie-pney-drobleniem-publish-r63",
+      "name": "Publish stump grinding service with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 133.225,
+      "started_at_utc": "2026-12-04T12:14:11.700479+00:00",
+      "finished_at_utc": "2026-12-04T12:16:24.924679+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-pney-drobleniem-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/udalenie-pney-drobleniem-publish-r63/workspace",
+      "stdout": "tasks/udalenie-pney-drobleniem-publish-r63/stdout.log",
+      "stderr": "tasks/udalenie-pney-drobleniem-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/site-page-router-udalenie-pney-drobleniem-candidate.php",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-contact-sheet.png",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-deployment-report.json",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-desktop.png",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-mobile.png",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-overview-20261204-r63.webp",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-process-20261204-r63.webp",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-result-20261204-r63.webp",
+        "tasks/udalenie-pney-drobleniem-publish-r63/artifacts/udalenie-pney-drobleniem-survey-20261204-r63.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "khimicheskoe-udalenie-pney-publish-r63",
+      "name": "Publish compliant chemical stump treatment service with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 152.92,
+      "started_at_utc": "2026-12-04T12:16:24.927940+00:00",
+      "finished_at_utc": "2026-12-04T12:18:57.845108+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\khimicheskoe-udalenie-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/khimicheskoe-udalenie-pney-publish-r63/workspace",
+      "stdout": "tasks/khimicheskoe-udalenie-pney-publish-r63/stdout.log",
+      "stderr": "tasks/khimicheskoe-udalenie-pney-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-contact-sheet.png",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-deployment-report.json",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-desktop.png",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-mobile.png",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+        "tasks/khimicheskoe-udalenie-pney-publish-r63/artifacts/site-page-router-khimicheskoe-udalenie-pney-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "frezerovanie-pney-publish-r63",
+      "name": "Publish stump milling service with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 147.873,
+      "started_at_utc": "2026-12-04T12:18:57.848902+00:00",
+      "finished_at_utc": "2026-12-04T12:21:25.718095+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\frezerovanie-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/frezerovanie-pney-publish-r63/workspace",
+      "stdout": "tasks/frezerovanie-pney-publish-r63/stdout.log",
+      "stderr": "tasks/frezerovanie-pney-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-contact-sheet.png",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-deployment-report.json",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-desktop.png",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-mobile.png",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-overview-20261204-r63.webp",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-process-20261204-r63.webp",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-result-20261204-r63.webp",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/frezerovanie-pney-survey-20261204-r63.webp",
+        "tasks/frezerovanie-pney-publish-r63/artifacts/site-page-router-frezerovanie-pney-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "spil-derevev-publish-r63",
+      "name": "Publish tree felling service with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 120.28,
+      "started_at_utc": "2026-12-04T12:21:25.721881+00:00",
+      "finished_at_utc": "2026-12-04T12:23:26.000970+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/spil-derevev-publish-r63/workspace",
+      "stdout": "tasks/spil-derevev-publish-r63/stdout.log",
+      "stderr": "tasks/spil-derevev-publish-r63/stderr.log",
+      "artifacts": [
+        "tasks/spil-derevev-publish-r63/artifacts/site-page-router-spil-derevev-candidate.php",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-contact-sheet.png",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-deployment-report.json",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-desktop.png",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-overview-20261204-r63.webp",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-process-20261204-r63.webp",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-result-20261204-r63.webp",
+        "tasks/spil-derevev-publish-r63/artifacts/spil-derevev-survey-20261204-r63.webp"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

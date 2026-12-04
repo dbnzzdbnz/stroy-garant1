@@ -1,0 +1,316 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "cff2545646f6b55641dba6e6735ac3e815302f9419140b93e78c380be21cd941"
+  },
+  "images": [
+    {
+      "filename": "khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+      "path": "assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+      "alt": "Пень на участке перед оценкой способа удаления",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107302,
+      "sha256": "8d1f5fef8fab5f1f24b5a955afceca29affb691bcc437d64f16171be4c3f9fae"
+    },
+    {
+      "filename": "khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+      "path": "assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+      "alt": "Осмотр почвы и окружающих посадок перед выбором метода",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95094,
+      "sha256": "d9a1f60223e3106a7338c5dda3c044b3978f8d09d15da796c12a3416c3c64eca"
+    },
+    {
+      "filename": "khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+      "path": "assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+      "alt": "Специалист проверяет маркировку и допустимость средства для конкретной задачи",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 39310,
+      "sha256": "3f778a1978ae62bc03c78ffb1a7120046e33083faebc82432d80c28cddba84f8"
+    },
+    {
+      "filename": "khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+      "path": "assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+      "alt": "Место после удаления древесных остатков и подготовки поверхности",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 114080,
+      "sha256": "398188be60c45fafca8cd09975b0fc9185f13149d3ba4bebe19fd7158320883c"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_151846.41fddac7.php.bak",
+  "router_before_sha256": "6e79416259d5fb1a10d40522741d20989eda951c4b5d2444d16911820ac38128",
+  "router_after_sha256": "f861602ce63037b1eea84442d9413972b2e8d915718375d32769515969e1aef6",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Химическое удаление пней — безопасная оценка и уход | Строй Гарант",
+      "description": "Оценка возможности химического удаления пней с учётом назначения участка, почвы, соседних растений и требований безопасности. Подбор допустимого способа обработки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/",
+      "h1": [
+        "Химическое удаление пней"
+      ],
+      "h2": [
+        "Когда рассматривают химический способ",
+        "Почему метод подходит не каждому участку",
+        "Осмотр расположения пня и почвы",
+        "Требования к выбору средств",
+        "Защита людей, животных и растений",
+        "Сроки и ожидания от разложения",
+        "Подготовка площадки к будущим работам",
+        "Сравнение с дроблением и корчёвкой",
+        "Уход и контроль после обработки",
+        "Как получить рекомендацию по методу",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 855,
+      "gallery": [
+        {
+          "src": "/assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Пень на участке перед оценкой способа удаления"
+        },
+        {
+          "src": "/assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр почвы и окружающих посадок перед выбором метода"
+        },
+        {
+          "src": "/assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Специалист проверяет маркировку и допустимость средства для конкретной задачи"
+        },
+        {
+          "src": "/assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Место после удаления древесных остатков и подготовки поверхности"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "/uslugi/uborka-i-raschistka/",
+        "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Химическое удаление пней",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+      "label": "Удаление пней дроблением"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "label": "Корчёвка пней экскаватором"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\khimicheskoe-udalenie-pney-publish-r63\\artifacts\\site-page-router-khimicheskoe-udalenie-pney-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+      "state": "missing",
+      "sha256": "8d1f5fef8fab5f1f24b5a955afceca29affb691bcc437d64f16171be4c3f9fae",
+      "write_result": {
+        "written": true,
+        "bytes": 107302,
+        "sha256": "8d1f5fef8fab5f1f24b5a955afceca29affb691bcc437d64f16171be4c3f9fae",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+      "state": "missing",
+      "sha256": "d9a1f60223e3106a7338c5dda3c044b3978f8d09d15da796c12a3416c3c64eca",
+      "write_result": {
+        "written": true,
+        "bytes": 95094,
+        "sha256": "d9a1f60223e3106a7338c5dda3c044b3978f8d09d15da796c12a3416c3c64eca",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+      "state": "missing",
+      "sha256": "3f778a1978ae62bc03c78ffb1a7120046e33083faebc82432d80c28cddba84f8",
+      "write_result": {
+        "written": true,
+        "bytes": 39310,
+        "sha256": "3f778a1978ae62bc03c78ffb1a7120046e33083faebc82432d80c28cddba84f8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+      "state": "missing",
+      "sha256": "398188be60c45fafca8cd09975b0fc9185f13149d3ba4bebe19fd7158320883c",
+      "write_result": {
+        "written": true,
+        "bytes": 114080,
+        "sha256": "398188be60c45fafca8cd09975b0fc9185f13149d3ba4bebe19fd7158320883c",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2675372,
+    "sha256": "f861602ce63037b1eea84442d9413972b2e8d915718375d32769515969e1aef6",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
