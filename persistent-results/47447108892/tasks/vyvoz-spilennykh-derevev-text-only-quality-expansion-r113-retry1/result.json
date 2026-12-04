@@ -1,0 +1,27 @@
+{
+  "id": "vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1",
+  "name": "Retry expansion of felled tree removal page with corrected internal registry links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 41.564,
+  "started_at_utc": "2026-12-04T23:30:07.356398+00:00",
+  "finished_at_utc": "2026-12-04T23:30:48.919951+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/workspace",
+  "stdout": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/stdout.log",
+  "stderr": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/stderr.log",
+  "artifacts": [
+    "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+    "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+    "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-desktop-qa.png",
+    "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-mobile-qa.png"
+  ],
+  "error": null
+}

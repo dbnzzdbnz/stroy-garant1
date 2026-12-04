@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47447108892",
+  "run_attempt": 1,
+  "source_commit": "7db30f01cd06e6b58b37655f05e395cd20237d32",
+  "results_branch": "sandbox-results/run-47447108892-attempt-1",
+  "published_at_utc": "2026-12-04T23:30:51.390699+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 8516556,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "ed7e73e08d51bd5bd013f34bc199e6a52f91d177886c2a8e8a7efc89c14cbe35"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2095,
+      "sha256": "f1ea72b85dd38c5e013c057d7e9db3455a1e40a015e829035eed8b774f0f93db"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1384,
+      "sha256": "da1873de32ccf7b0f93ad9e3124bbdfbaedbd5ee66cd5a1d7e519077f1f5cade"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+      "size_bytes": 4722099,
+      "sha256": "4b7054cf7105faad50a61c67ca5888c5f3bf522684b45f159582635b687c60cc"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+      "size_bytes": 5354,
+      "sha256": "a29596995aebe34dfc9b396ca29aebb61b404fa567dd16d7dac403b45565a760"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-desktop-qa.png",
+      "size_bytes": 2451577,
+      "sha256": "a912d84e8c651059272d75a81a9231ec4a57f14d278df098f5ee2016507a7096"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/artifacts/vyvoz-spilennykh-derevev-mobile-qa.png",
+      "size_bytes": 1282011,
+      "sha256": "9a654a098e08622b71e46d0d524dded85fa2f83cb86fbaa0eda0bc7e9dad4ee7"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/result.json",
+      "size_bytes": 1579,
+      "sha256": "d7d53dfd7bc76d410f35c445553fef09405ea25ea28ce37056ccdafc2e59c2af"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/stdout.log",
+      "size_bytes": 489,
+      "sha256": "33791e8d8af0a9655ca2c44a402e480438998f2c592a780204aaa6d430a8b1cb"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/workspace/page.json",
+      "size_bytes": 14464,
+      "sha256": "5ab060c02ca8a3551fb9ae97b0361d53fd440f4c77179c17e5a5d6b2d61f5fb4"
+    },
+    {
+      "path": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47447108892"
+}
