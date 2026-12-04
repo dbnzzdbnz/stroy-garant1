@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b56e9d412ee84db8183311015d908a35bdeb5f4a",
+  "run_id": "47434118594",
+  "manifests": [
+    {
+      "path": "inbox/text-only-service-quality-expansion-r104.json",
+      "name": "Expand four further short service pages about demolition and lawns with original text-only content",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 50972,
+  "worker_exit_code": 0,
+  "finished": true
+}

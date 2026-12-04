@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47434118594",
+  "run_attempt": 1,
+  "source_commit": "b56e9d412ee84db8183311015d908a35bdeb5f4a",
+  "results_branch": "sandbox-results/run-47434118594-attempt-1",
+  "published_at_utc": "2026-12-04T22:04:16.583811+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 31875016,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 555,
+      "sha256": "df8fb9f300e70132ec9081fc0d076bae604646c9176b91619c4b963e6ff6b13c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7048,
+      "sha256": "132c8fb03107fadbdeb5e7d6cf60d463ae182e44fb553589daec0f0a83aa9b67"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4095,
+      "sha256": "0b6ef5c258a834df47b7a8ed94f8f0d47cdee1066ac1dab6d0b5930454c6b6ca"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/artifacts/demontazh-karkasnykh-domov-deployment-report.json",
+      "size_bytes": 6100,
+      "sha256": "6b416e68565c7f7eb2c9fa6791d9992415b166f87b9b950a3def359428178a04"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/artifacts/demontazh-karkasnykh-domov-desktop-qa.png",
+      "size_bytes": 2467872,
+      "sha256": "fc35bc85fb1b7df01d094ae5eebe228b6f9d1183db04379c0b29565c40635833"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/artifacts/demontazh-karkasnykh-domov-mobile-qa.png",
+      "size_bytes": 1249633,
+      "sha256": "1791a630b8f7985e138de81e62d560862df7452b7801ae36b7e863754cd3a4ee"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/artifacts/site-page-router-demontazh-karkasnykh-domov-candidate.php",
+      "size_bytes": 4322193,
+      "sha256": "b0e2856e1361f71163fa0004f67796f5afb0942d0d547dc6f41f5bc88a344cd2"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/result.json",
+      "size_bytes": 1584,
+      "sha256": "5426d24408dc922119d5e13371f62d988271302a073903311e94a1e9b9c4f7f5"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/stdout.log",
+      "size_bytes": 501,
+      "sha256": "bc95229d997c47ab7fedd793ff33252a636abbc58a719f6b3143035ff0246b73"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/demontazh-karkasnykh-domov-text-only-quality-expansion-r104/workspace/page.json",
+      "size_bytes": 13138,
+      "sha256": "50d819fd93135f0f405d2fe53da4d04dbf4be69f174bdc8a4921b4c0d5f4d2e9"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+      "size_bytes": 6225,
+      "sha256": "918858744bd06c55ce56c5dc431dc5f698d296da266b59c4194bf42be3f7d450"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/artifacts/podgotovka-pochvy-pod-gazon-desktop-qa.png",
+      "size_bytes": 2384421,
+      "sha256": "5246c68fd677062dad4af4cd24a4a9efdf10e9317ff017b6312deaa2b2a27d3c"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/artifacts/podgotovka-pochvy-pod-gazon-mobile-qa.png",
+      "size_bytes": 1218904,
+      "sha256": "658fa798d6eff26f82bc40851ac9ede4a397e59f3f8f978b605312798dd19589"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php",
+      "size_bytes": 4348155,
+      "sha256": "d395066e8294452827ebf4943193b2a446e780131d09984aff103040d2a814b0"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/result.json",
+      "size_bytes": 1598,
+      "sha256": "19f88da2e15fbf65fa6e39757d0eda28682429ff2bc8b84fa707225d10bcf8a3"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/stdout.log",
+      "size_bytes": 505,
+      "sha256": "9650be74bf92f580bc2191cc354e6cf53218510d5283b55ce1f8dff33a97123b"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/podgotovka-pochvy-pod-gazon-text-only-quality-expansion-r104/workspace/page.json",
+      "size_bytes": 13040,
+      "sha256": "7de0cee06cecc47f53a937536f49acb64d6cd4b5d423b60251369a25a2ff030b"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/artifacts/rulonnyy-gazon-deployment-report.json",
+      "size_bytes": 5865,
+      "sha256": "9af7ae4da6eacee72d6c9d5132da78ef6500d3753c08c3e5d8a8a3b63fb82ffd"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/artifacts/rulonnyy-gazon-desktop-qa.png",
+      "size_bytes": 2311280,
+      "sha256": "f256e2c32cde60d9b3784edcad61bafa7961bf338a028de6db7096da30dfdb27"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/artifacts/rulonnyy-gazon-mobile-qa.png",
+      "size_bytes": 1217322,
+      "sha256": "dadba0c239a9c648119af5480aef3896cb8ba26f7a227541c07c644d339a4e94"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/artifacts/site-page-router-rulonnyy-gazon-candidate.php",
+      "size_bytes": 4334962,
+      "sha256": "09aa129f1508f718107d68335c913324416118c8cc559f0e6c8e88344e7cd14d"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/result.json",
+      "size_bytes": 1416,
+      "sha256": "715121390e5a1c88c55c657aceed19876147a9eed45be1c910b909f133b0a018"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/stdout.log",
+      "size_bytes": 492,
+      "sha256": "45ea858a71be1b6e8c20756ccf17502057b55dbeb01751c11f5ae2117d87dad4"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/rulonnyy-gazon-text-only-quality-expansion-r104/workspace/page.json",
+      "size_bytes": 12579,
+      "sha256": "eefee7617ebd175b7923db41b1fce9b473ab1fbe05ae2c6bd3e51bda52bfed6f"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/site-page-router-ukhod-za-gazonom-candidate.php",
+      "size_bytes": 4360153,
+      "sha256": "ee3df1dc374d70ea9025587dcbf95c7c09d403fc168163a464b40bab75d12c19"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-deployment-report.json",
+      "size_bytes": 5405,
+      "sha256": "17020361246789d635125207533e057a87c15b8cb6a5cafaae84fff09027978e"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-desktop-qa.png",
+      "size_bytes": 2241522,
+      "sha256": "915a053c4dd021d0239cb098e8b3d4002a14e191712bd3ae9a30816bf73ad40f"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-mobile-qa.png",
+      "size_bytes": 1185019,
+      "sha256": "36357a092ac7d25a0e023a55d692305932cb119b0bba384ba2e398a9fbc59d6c"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/result.json",
+      "size_bytes": 1444,
+      "sha256": "9dc14a5111e7e5beb06be543be3ebac6e79a5708583c622f1a20ea0f8aad6644"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/stdout.log",
+      "size_bytes": 483,
+      "sha256": "29e7a5d84d4ea8337d35e60d3da7cd084140238fd64cab6b7347ddf2434e60c7"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/workspace/page.json",
+      "size_bytes": 12215,
+      "sha256": "5444e2ed69a254004845fc0f9827fe1b2a9cbe72fe0a94908705ee4225ccd1d3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47434118594"
+}

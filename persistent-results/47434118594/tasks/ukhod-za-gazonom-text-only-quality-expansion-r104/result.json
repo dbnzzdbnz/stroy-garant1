@@ -1,0 +1,27 @@
+{
+  "id": "ukhod-za-gazonom-text-only-quality-expansion-r104",
+  "name": "Expand existing service page ukhod-za-gazonom with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 31.915,
+  "started_at_utc": "2026-12-04T22:03:42.560660+00:00",
+  "finished_at_utc": "2026-12-04T22:04:14.476096+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukhod-za-gazonom-text-only-quality-expansion-r104\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/workspace",
+  "stdout": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/stdout.log",
+  "stderr": "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/stderr.log",
+  "artifacts": [
+    "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/site-page-router-ukhod-za-gazonom-candidate.php",
+    "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-deployment-report.json",
+    "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-desktop-qa.png",
+    "tasks/ukhod-za-gazonom-text-only-quality-expansion-r104/artifacts/ukhod-za-gazonom-mobile-qa.png"
+  ],
+  "error": null
+}
