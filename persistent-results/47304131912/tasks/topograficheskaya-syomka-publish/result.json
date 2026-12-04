@@ -1,0 +1,32 @@
+{
+  "id": "topograficheskaya-syomka-publish",
+  "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 84.203,
+  "started_at_utc": "2026-12-04T09:15:01.488462+00:00",
+  "finished_at_utc": "2026-12-04T09:16:25.692738+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\topograficheskaya-syomka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/topograficheskaya-syomka-publish/workspace",
+  "stdout": "tasks/topograficheskaya-syomka-publish/stdout.log",
+  "stderr": "tasks/topograficheskaya-syomka-publish/stderr.log",
+  "artifacts": [
+    "tasks/topograficheskaya-syomka-publish/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-contact-sheet.png",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-deployment-report.json",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-desktop.png",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-field.webp",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-mobile.png",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-overview.webp",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-plan.webp",
+    "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-result.webp"
+  ],
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "proektirovanie-malykh-arkhitekturnykh-form-publish",
+  "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 85.161,
+  "started_at_utc": "2026-12-04T09:19:35.896144+00:00",
+  "finished_at_utc": "2026-12-04T09:21:01.058963+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-malykh-arkhitekturnykh-form-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/workspace",
+  "stdout": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stdout.log",
+  "stderr": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stderr.log",
+  "artifacts": [
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-contact-sheet.png",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop.png",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-materials.webp",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile.png",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-overview.webp",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-result.webp",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-sketch.webp",
+    "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php"
+  ],
+  "error": null
+}

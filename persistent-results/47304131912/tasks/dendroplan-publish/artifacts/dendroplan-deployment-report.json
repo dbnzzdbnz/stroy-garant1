@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "85368e403544c1ba9ac9a2e61ea7807c6cd0ed8a44f5f56e38c3b2cd26a20aed"
+  },
+  "images": [
+    {
+      "filename": "dendroplan-overview.webp",
+      "path": "assets/dendroplan-overview.webp",
+      "alt": "Существующие древесные насаждения на участке перед разработкой дендроплана",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 124592,
+      "sha256": "3d30cd75757ff55ea67910ca4b450bb98fc7e6b901e5aa1d99c08840aa34199f"
+    },
+    {
+      "filename": "dendroplan-inventory.webp",
+      "path": "assets/dendroplan-inventory.webp",
+      "alt": "Специалист обследует деревья и отмечает насаждения для дендрологической инвентаризации",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 92442,
+      "sha256": "786e7209d5bb19c23cceff8754a0109b86d57c6f41fc33f45f2745a504f5dfc7"
+    },
+    {
+      "filename": "dendroplan-scheme.webp",
+      "path": "assets/dendroplan-scheme.webp",
+      "alt": "Дендроплан с условными обозначениями существующих и проектируемых растений",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 62298,
+      "sha256": "46a13ed8d34d6dab4e325c2f7bf6736f08dec4e590d80568e51d44f46aee718e"
+    },
+    {
+      "filename": "dendroplan-result.webp",
+      "path": "assets/dendroplan-result.webp",
+      "alt": "Ландшафтная композиция из деревьев и кустарников с продуманными расстояниями",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 127838,
+      "sha256": "7174de4774da5d6509a53d39dc2e278a544ad4e1d9ce194d65fd06bffbd926f3"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_121921.4eb3718d.php.bak",
+  "router_before_sha256": "948493515b7f6788a04e2fded113b620f82b0ccac75fc7d2a53616ca73977976",
+  "router_after_sha256": "10c0c0ea44d15df7f7246cba92088b8958872ec6aee8c6ab106a53bace747d7e",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Дендроплан участка — схема размещения деревьев и кустарников | Строй Гарант",
+      "description": "Дендроплан участка: инвентаризация насаждений, оценка расположения деревьев, подбор ассортимента, схема посадок и увязка озеленения с благоустройством.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+      "h1": [
+        "Дендроплан участка"
+      ],
+      "h2": [
+        "Назначение дендроплана",
+        "Исходная инвентаризация насаждений",
+        "Учет границ, построек и коммуникаций",
+        "Сохранение существующих деревьев",
+        "Подбор пород и сортимента",
+        "Размещение и расстояния между растениями",
+        "Ярусы и композиция озеленения",
+        "Сезонность, освещение и уход",
+        "Посадочная ведомость и материалы",
+        "Увязка с благоустройством и реализацией",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 770,
+      "gallery": [
+        {
+          "src": "/assets/dendroplan-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Существующие древесные насаждения на участке перед разработкой дендроплана"
+        },
+        {
+          "src": "/assets/dendroplan-inventory.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Специалист обследует деревья и отмечает насаждения для дендрологической инвентаризации"
+        },
+        {
+          "src": "/assets/dendroplan-scheme.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дендроплан с условными обозначениями существующих и проектируемых растений"
+        },
+        {
+          "src": "/assets/dendroplan-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ландшафтная композиция из деревьев и кустарников с продуманными расстояниями"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/dendroplan-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/dendroplan-inventory.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/dendroplan-scheme.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/dendroplan-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Дендроплан",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+      "label": "Ландшафтный архитектор"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+      "label": "Проектирование малых архитектурных форм"
+    },
+    {
+      "url": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+      "label": "Посадка деревьев"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dendroplan-publish\\artifacts\\site-page-router-dendroplan-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/dendroplan-overview.webp",
+      "state": "missing",
+      "sha256": "3d30cd75757ff55ea67910ca4b450bb98fc7e6b901e5aa1d99c08840aa34199f",
+      "write_result": {
+        "written": true,
+        "bytes": 124592,
+        "sha256": "3d30cd75757ff55ea67910ca4b450bb98fc7e6b901e5aa1d99c08840aa34199f",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/dendroplan-inventory.webp",
+      "state": "missing",
+      "sha256": "786e7209d5bb19c23cceff8754a0109b86d57c6f41fc33f45f2745a504f5dfc7",
+      "write_result": {
+        "written": true,
+        "bytes": 92442,
+        "sha256": "786e7209d5bb19c23cceff8754a0109b86d57c6f41fc33f45f2745a504f5dfc7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/dendroplan-scheme.webp",
+      "state": "missing",
+      "sha256": "46a13ed8d34d6dab4e325c2f7bf6736f08dec4e590d80568e51d44f46aee718e",
+      "write_result": {
+        "written": true,
+        "bytes": 62298,
+        "sha256": "46a13ed8d34d6dab4e325c2f7bf6736f08dec4e590d80568e51d44f46aee718e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/dendroplan-result.webp",
+      "state": "missing",
+      "sha256": "7174de4774da5d6509a53d39dc2e278a544ad4e1d9ce194d65fd06bffbd926f3",
+      "write_result": {
+        "written": true,
+        "bytes": 127838,
+        "sha256": "7174de4774da5d6509a53d39dc2e278a544ad4e1d9ce194d65fd06bffbd926f3",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2572046,
+    "sha256": "10c0c0ea44d15df7f7246cba92088b8958872ec6aee8c6ab106a53bace747d7e",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/dendroplan-overview.webp",
+    "assets/dendroplan-inventory.webp",
+    "assets/dendroplan-scheme.webp",
+    "assets/dendroplan-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

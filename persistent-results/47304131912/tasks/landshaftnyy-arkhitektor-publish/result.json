@@ -1,0 +1,32 @@
+{
+  "id": "landshaftnyy-arkhitektor-publish",
+  "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 85.781,
+  "started_at_utc": "2026-12-04T09:16:25.696784+00:00",
+  "finished_at_utc": "2026-12-04T09:17:51.477314+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-arkhitektor-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnyy-arkhitektor-publish/workspace",
+  "stdout": "tasks/landshaftnyy-arkhitektor-publish/stdout.log",
+  "stderr": "tasks/landshaftnyy-arkhitektor-publish/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-concept.webp",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-contact-sheet.png",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-desktop.png",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-materials.webp",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-mobile.png",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-overview.webp",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-result.webp",
+    "tasks/landshaftnyy-arkhitektor-publish/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php"
+  ],
+  "error": null
+}

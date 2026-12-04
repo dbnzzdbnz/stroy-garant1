@@ -1,0 +1,32 @@
+{
+  "id": "generalnyy-plan-publish",
+  "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 107.271,
+  "started_at_utc": "2026-12-04T09:11:47.969984+00:00",
+  "finished_at_utc": "2026-12-04T09:13:35.241519+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\generalnyy-plan-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/generalnyy-plan-publish/workspace",
+  "stdout": "tasks/generalnyy-plan-publish/stdout.log",
+  "stderr": "tasks/generalnyy-plan-publish/stderr.log",
+  "artifacts": [
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-contact-sheet.png",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-deployment-report.json",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-desktop.png",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-layout.webp",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-mobile.png",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-overview.webp",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-result.webp",
+    "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-zoning.webp",
+    "tasks/generalnyy-plan-publish/artifacts/site-page-router-generalnyy-plan-candidate.php"
+  ],
+  "error": null
+}

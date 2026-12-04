@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T09:11:47.959876+00:00",
+  "finished_at_utc": "2026-12-04T09:21:01.058963+00:00",
+  "total_duration_seconds": 553.102,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "generalnyy-plan-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 107.271,
+      "started_at_utc": "2026-12-04T09:11:47.969984+00:00",
+      "finished_at_utc": "2026-12-04T09:13:35.241519+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\generalnyy-plan-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/generalnyy-plan-publish/workspace",
+      "stdout": "tasks/generalnyy-plan-publish/stdout.log",
+      "stderr": "tasks/generalnyy-plan-publish/stderr.log",
+      "artifacts": [
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-contact-sheet.png",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-deployment-report.json",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-desktop.png",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-layout.webp",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-mobile.png",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-overview.webp",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-result.webp",
+        "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-zoning.webp",
+        "tasks/generalnyy-plan-publish/artifacts/site-page-router-generalnyy-plan-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "plan-pokrytiy-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 86.238,
+      "started_at_utc": "2026-12-04T09:13:35.245323+00:00",
+      "finished_at_utc": "2026-12-04T09:15:01.484460+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plan-pokrytiy-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/plan-pokrytiy-publish/workspace",
+      "stdout": "tasks/plan-pokrytiy-publish/stdout.log",
+      "stderr": "tasks/plan-pokrytiy-publish/stderr.log",
+      "artifacts": [
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-contact-sheet.png",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-deployment-report.json",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-desktop.png",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-materials.webp",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-mobile.png",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-overview.webp",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-result.webp",
+        "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-scheme.webp",
+        "tasks/plan-pokrytiy-publish/artifacts/site-page-router-plan-pokrytiy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "topograficheskaya-syomka-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 84.203,
+      "started_at_utc": "2026-12-04T09:15:01.488462+00:00",
+      "finished_at_utc": "2026-12-04T09:16:25.692738+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\topograficheskaya-syomka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/topograficheskaya-syomka-publish/workspace",
+      "stdout": "tasks/topograficheskaya-syomka-publish/stdout.log",
+      "stderr": "tasks/topograficheskaya-syomka-publish/stderr.log",
+      "artifacts": [
+        "tasks/topograficheskaya-syomka-publish/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-contact-sheet.png",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-deployment-report.json",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-desktop.png",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-field.webp",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-mobile.png",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-overview.webp",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-plan.webp",
+        "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-result.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landshaftnyy-arkhitektor-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 85.781,
+      "started_at_utc": "2026-12-04T09:16:25.696784+00:00",
+      "finished_at_utc": "2026-12-04T09:17:51.477314+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-arkhitektor-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnyy-arkhitektor-publish/workspace",
+      "stdout": "tasks/landshaftnyy-arkhitektor-publish/stdout.log",
+      "stderr": "tasks/landshaftnyy-arkhitektor-publish/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-concept.webp",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-contact-sheet.png",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-desktop.png",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-materials.webp",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-mobile.png",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-overview.webp",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-result.webp",
+        "tasks/landshaftnyy-arkhitektor-publish/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dendroplan-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 104.413,
+      "started_at_utc": "2026-12-04T09:17:51.479341+00:00",
+      "finished_at_utc": "2026-12-04T09:19:35.894124+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dendroplan-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dendroplan-publish/workspace",
+      "stdout": "tasks/dendroplan-publish/stdout.log",
+      "stderr": "tasks/dendroplan-publish/stderr.log",
+      "artifacts": [
+        "tasks/dendroplan-publish/artifacts/dendroplan-contact-sheet.png",
+        "tasks/dendroplan-publish/artifacts/dendroplan-deployment-report.json",
+        "tasks/dendroplan-publish/artifacts/dendroplan-desktop.png",
+        "tasks/dendroplan-publish/artifacts/dendroplan-inventory.webp",
+        "tasks/dendroplan-publish/artifacts/dendroplan-mobile.png",
+        "tasks/dendroplan-publish/artifacts/dendroplan-overview.webp",
+        "tasks/dendroplan-publish/artifacts/dendroplan-result.webp",
+        "tasks/dendroplan-publish/artifacts/dendroplan-scheme.webp",
+        "tasks/dendroplan-publish/artifacts/site-page-router-dendroplan-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "proektirovanie-malykh-arkhitekturnykh-form-publish",
+      "name": "Publish unique landscape design service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 85.161,
+      "started_at_utc": "2026-12-04T09:19:35.896144+00:00",
+      "finished_at_utc": "2026-12-04T09:21:01.058963+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-malykh-arkhitekturnykh-form-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/workspace",
+      "stdout": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stdout.log",
+      "stderr": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-contact-sheet.png",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop.png",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-materials.webp",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile.png",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-overview.webp",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-result.webp",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-sketch.webp",
+        "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

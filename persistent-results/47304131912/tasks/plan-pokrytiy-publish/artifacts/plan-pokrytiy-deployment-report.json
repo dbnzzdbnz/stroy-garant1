@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "fdcff29a99334749f53386d8bff1febb401c9e0acc2a90b3c2ac3b1c60293aa1"
+  },
+  "images": [
+    {
+      "filename": "plan-pokrytiy-overview.webp",
+      "path": "assets/plan-pokrytiy-overview.webp",
+      "alt": "Участок с домом, дорожками и площадками перед разработкой плана покрытий",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82972,
+      "sha256": "48e5fa012a5f8f3cb99a5d84b0f0ad044fd1ce787e2465baa7a4c75fb2bff023"
+    },
+    {
+      "filename": "plan-pokrytiy-scheme.webp",
+      "path": "assets/plan-pokrytiy-scheme.webp",
+      "alt": "Проектная схема расположения дорожек и мощёных площадок на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 56958,
+      "sha256": "ed33828cc3d584377f310bb642ea8e5b0c498d25159bf3c26033777ffdabf078"
+    },
+    {
+      "filename": "plan-pokrytiy-materials.webp",
+      "path": "assets/plan-pokrytiy-materials.webp",
+      "alt": "Образцы тротуарной плитки и материалов для проектирования покрытий",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 87892,
+      "sha256": "78decacc2477aef39f292d23b6ad34b4d3c282023c65f1f4b3905e74bba8b4b0"
+    },
+    {
+      "filename": "plan-pokrytiy-result.webp",
+      "path": "assets/plan-pokrytiy-result.webp",
+      "alt": "Благоустроенный участок с согласованными дорожками террасой и въездом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 73498,
+      "sha256": "677c1c23eb8a96b80cf64ed4f7ca08ffc6757947a8e884b89cdc63e7a908f1e4"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_121448.8a9ac2b8.php.bak",
+  "router_before_sha256": "b19f3ff034419514d5fb849904c01fc5d50c1988e0e288659f15194ee63871b0",
+  "router_after_sha256": "e904cfc06b538aeadb306da77c188bf9b521f6c10f042c80ac0dac6bbe5aa207",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "План покрытий участка — дорожки, площадки и мощение | Строй Гарант",
+      "description": "План покрытий участка: схема дорожек, въездов и площадок, типы материалов, площади, отметки, примыкания и организация поверхностного водоотвода.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "h1": [
+        "План покрытий участка"
+      ],
+      "h2": [
+        "Для чего нужен план покрытий",
+        "Обмер территории и исходная геометрия",
+        "Формирование маршрутов и ширины дорожек",
+        "Въезд, парковка и площадки",
+        "Подбор материалов и типов покрытия",
+        "Рисунок мощения и раскладка элементов",
+        "Сопряжения с газоном и строениями",
+        "Отметки и поверхностный водоотвод",
+        "Площади, ведомости и объёмы материалов",
+        "Передача плана в производство работ",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 763,
+      "gallery": [
+        {
+          "src": "/assets/plan-pokrytiy-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок с домом, дорожками и площадками перед разработкой плана покрытий"
+        },
+        {
+          "src": "/assets/plan-pokrytiy-scheme.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Проектная схема расположения дорожек и мощёных площадок на участке"
+        },
+        {
+          "src": "/assets/plan-pokrytiy-materials.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Образцы тротуарной плитки и материалов для проектирования покрытий"
+        },
+        {
+          "src": "/assets/plan-pokrytiy-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Благоустроенный участок с согласованными дорожками террасой и въездом"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/plan-pokrytiy-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/plan-pokrytiy-scheme.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/plan-pokrytiy-materials.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/plan-pokrytiy-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "План покрытий",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+      "label": "Топографическая съёмка"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+      "label": "Мощение тротуарной плитки"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "label": "Технический проект благоустройства участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plan-pokrytiy-publish\\artifacts\\site-page-router-plan-pokrytiy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/plan-pokrytiy-overview.webp",
+      "state": "missing",
+      "sha256": "48e5fa012a5f8f3cb99a5d84b0f0ad044fd1ce787e2465baa7a4c75fb2bff023",
+      "write_result": {
+        "written": true,
+        "bytes": 82972,
+        "sha256": "48e5fa012a5f8f3cb99a5d84b0f0ad044fd1ce787e2465baa7a4c75fb2bff023",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/plan-pokrytiy-scheme.webp",
+      "state": "missing",
+      "sha256": "ed33828cc3d584377f310bb642ea8e5b0c498d25159bf3c26033777ffdabf078",
+      "write_result": {
+        "written": true,
+        "bytes": 56958,
+        "sha256": "ed33828cc3d584377f310bb642ea8e5b0c498d25159bf3c26033777ffdabf078",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/plan-pokrytiy-materials.webp",
+      "state": "missing",
+      "sha256": "78decacc2477aef39f292d23b6ad34b4d3c282023c65f1f4b3905e74bba8b4b0",
+      "write_result": {
+        "written": true,
+        "bytes": 87892,
+        "sha256": "78decacc2477aef39f292d23b6ad34b4d3c282023c65f1f4b3905e74bba8b4b0",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/plan-pokrytiy-result.webp",
+      "state": "missing",
+      "sha256": "677c1c23eb8a96b80cf64ed4f7ca08ffc6757947a8e884b89cdc63e7a908f1e4",
+      "write_result": {
+        "written": true,
+        "bytes": 73498,
+        "sha256": "677c1c23eb8a96b80cf64ed4f7ca08ffc6757947a8e884b89cdc63e7a908f1e4",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2569051,
+    "sha256": "e904cfc06b538aeadb306da77c188bf9b521f6c10f042c80ac0dac6bbe5aa207",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/plan-pokrytiy-overview.webp",
+    "assets/plan-pokrytiy-scheme.webp",
+    "assets/plan-pokrytiy-materials.webp",
+    "assets/plan-pokrytiy-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

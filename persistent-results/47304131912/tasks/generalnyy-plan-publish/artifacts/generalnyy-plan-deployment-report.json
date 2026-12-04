@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "e59c3f5181215a2a0414ecb15d6e6abf24669a5f2829ba75bddbce7be3d63e1b"
+  },
+  "images": [
+    {
+      "filename": "generalnyy-plan-overview.webp",
+      "path": "assets/generalnyy-plan-overview.webp",
+      "alt": "Загородный участок с домом и существующими зонами перед разработкой генерального плана",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 106210,
+      "sha256": "50dd2709a22d971e74352a4f31b6acbf75d841b82a3a819912d4683772984793"
+    },
+    {
+      "filename": "generalnyy-plan-zoning.webp",
+      "path": "assets/generalnyy-plan-zoning.webp",
+      "alt": "Схема функционального зонирования частного участка с дорожками и площадками",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 60500,
+      "sha256": "6414640de601008147a5b4c348afe0224ac2ecfb343c433181769243747950d8"
+    },
+    {
+      "filename": "generalnyy-plan-layout.webp",
+      "path": "assets/generalnyy-plan-layout.webp",
+      "alt": "Проектная схема расположения дома, дорожек, террасы и озеленения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 63342,
+      "sha256": "94cd334467a1a4ae0adcfe7563befc6d1caf7890c1b6695d6d945a0fdfa5adde"
+    },
+    {
+      "filename": "generalnyy-plan-result.webp",
+      "path": "assets/generalnyy-plan-result.webp",
+      "alt": "Благоустроенный частный участок с согласованным расположением функциональных зон",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 105484,
+      "sha256": "64a78b0e3b2e6b57b6246a7c7606eec9cf2ad21e1c9c8629110e70cafb07139c"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_121317.6a169593.php.bak",
+  "router_before_sha256": "b08f2e7fd10a387717b786e27987a8c5472a483e5a07c335a920906d4b396ec5",
+  "router_after_sha256": "b19f3ff034419514d5fb849904c01fc5d50c1988e0e288659f15194ee63871b0",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Генеральный план участка — проект благоустройства | Строй Гарант",
+      "description": "Генеральный план участка: функциональные зоны, здания, дорожки, площадки, озеленение, инженерные системы и взаимосвязи будущего благоустройства.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "h1": [
+        "Генеральный план участка"
+      ],
+      "h2": [
+        "Задачи генерального плана",
+        "Сбор исходных данных",
+        "Функциональное зонирование",
+        "Связи и маршруты движения",
+        "Размещение площадок и сооружений",
+        "Рельеф и вертикальная планировка",
+        "Озеленение и сохранение насаждений",
+        "Инженерные системы и водоотвод",
+        "Состав и детализация проектных материалов",
+        "Согласование и подготовка к реализации",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 761,
+      "gallery": [
+        {
+          "src": "/assets/generalnyy-plan-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Загородный участок с домом и существующими зонами перед разработкой генерального плана"
+        },
+        {
+          "src": "/assets/generalnyy-plan-zoning.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Схема функционального зонирования частного участка с дорожками и площадками"
+        },
+        {
+          "src": "/assets/generalnyy-plan-layout.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Проектная схема расположения дома, дорожек, террасы и озеленения"
+        },
+        {
+          "src": "/assets/generalnyy-plan-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Благоустроенный частный участок с согласованным расположением функциональных зон"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/generalnyy-plan-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/generalnyy-plan-zoning.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/generalnyy-plan-layout.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/generalnyy-plan-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Генеральный план",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "label": "План покрытий"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+      "label": "Топографическая съёмка"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+      "label": "Дендроплан"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "label": "Технический проект благоустройства участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\generalnyy-plan-publish\\artifacts\\site-page-router-generalnyy-plan-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/generalnyy-plan-overview.webp",
+      "state": "missing",
+      "sha256": "50dd2709a22d971e74352a4f31b6acbf75d841b82a3a819912d4683772984793",
+      "write_result": {
+        "written": true,
+        "bytes": 106210,
+        "sha256": "50dd2709a22d971e74352a4f31b6acbf75d841b82a3a819912d4683772984793",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/generalnyy-plan-zoning.webp",
+      "state": "missing",
+      "sha256": "6414640de601008147a5b4c348afe0224ac2ecfb343c433181769243747950d8",
+      "write_result": {
+        "written": true,
+        "bytes": 60500,
+        "sha256": "6414640de601008147a5b4c348afe0224ac2ecfb343c433181769243747950d8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/generalnyy-plan-layout.webp",
+      "state": "missing",
+      "sha256": "94cd334467a1a4ae0adcfe7563befc6d1caf7890c1b6695d6d945a0fdfa5adde",
+      "write_result": {
+        "written": true,
+        "bytes": 63342,
+        "sha256": "94cd334467a1a4ae0adcfe7563befc6d1caf7890c1b6695d6d945a0fdfa5adde",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/generalnyy-plan-result.webp",
+      "state": "missing",
+      "sha256": "64a78b0e3b2e6b57b6246a7c7606eec9cf2ad21e1c9c8629110e70cafb07139c",
+      "write_result": {
+        "written": true,
+        "bytes": 105484,
+        "sha256": "64a78b0e3b2e6b57b6246a7c7606eec9cf2ad21e1c9c8629110e70cafb07139c",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2568405,
+    "sha256": "b19f3ff034419514d5fb849904c01fc5d50c1988e0e288659f15194ee63871b0",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/generalnyy-plan-overview.webp",
+    "assets/generalnyy-plan-zoning.webp",
+    "assets/generalnyy-plan-layout.webp",
+    "assets/generalnyy-plan-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

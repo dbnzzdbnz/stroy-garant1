@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "3a3716e18747501c45efd16a01e6502dcb389bb601b9a188d262ef2961fa04db"
+  },
+  "images": [
+    {
+      "filename": "topograficheskaya-syomka-overview.webp",
+      "path": "assets/topograficheskaya-syomka-overview.webp",
+      "alt": "Частный участок с домом и перепадами рельефа перед топографической съёмкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 108168,
+      "sha256": "751345f31a1cbc47cf2ea45ac88ba669093f883e4bd429dc19c7093e56f5cc1a"
+    },
+    {
+      "filename": "topograficheskaya-syomka-field.webp",
+      "path": "assets/topograficheskaya-syomka-field.webp",
+      "alt": "Геодезист выполняет полевые измерения участка с электронным тахеометром",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 66406,
+      "sha256": "49be29c4917238a1e3f0916a6135c369a0e0dab7e1fde3d88b0925c8543ddbc7"
+    },
+    {
+      "filename": "topograficheskaya-syomka-plan.webp",
+      "path": "assets/topograficheskaya-syomka-plan.webp",
+      "alt": "Цифровой топографический план с рельефом зданиями и элементами территории",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 45460,
+      "sha256": "26d336958a3b0aca357de358d58f626561288e6d27b9cdc5b99cf2be96e7876a"
+    },
+    {
+      "filename": "topograficheskaya-syomka-result.webp",
+      "path": "assets/topograficheskaya-syomka-result.webp",
+      "alt": "Топографическая основа участка подготовленная для ландшафтного проектирования",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 58030,
+      "sha256": "dfe3091668f1a72a370190b4d9b467be6e2939a636c7964a54da17dbed8e3714"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_121612.96ffd64c.php.bak",
+  "router_before_sha256": "e904cfc06b538aeadb306da77c188bf9b521f6c10f042c80ac0dac6bbe5aa207",
+  "router_after_sha256": "cdb1f962d9e9ab85077ec48a702839a43a165f1629a4524e55f1ae6602909d46",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Топографическая съёмка участка — план рельефа и объектов | Строй Гарант",
+      "description": "Топографическая съёмка участка: измерение рельефа, зданий, покрытий и видимых коммуникаций, подготовка топографического плана для проектирования.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+      "h1": [
+        "Топографическая съёмка участка"
+      ],
+      "h2": [
+        "Зачем нужна топографическая съёмка",
+        "Определение границ и задания",
+        "Полевое обследование территории",
+        "Измерение рельефа и высотных отметок",
+        "Съёмка зданий и элементов благоустройства",
+        "Подземные коммуникации и ограничения метода",
+        "Камеральная обработка измерений",
+        "Состав и формат топографического плана",
+        "Использование данных в проекте благоустройства",
+        "Контроль результата и актуальность",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 752,
+      "gallery": [
+        {
+          "src": "/assets/topograficheskaya-syomka-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Частный участок с домом и перепадами рельефа перед топографической съёмкой"
+        },
+        {
+          "src": "/assets/topograficheskaya-syomka-field.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Геодезист выполняет полевые измерения участка с электронным тахеометром"
+        },
+        {
+          "src": "/assets/topograficheskaya-syomka-plan.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Цифровой топографический план с рельефом зданиями и элементами территории"
+        },
+        {
+          "src": "/assets/topograficheskaya-syomka-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Топографическая основа участка подготовленная для ландшафтного проектирования"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/topograficheskaya-syomka-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/topograficheskaya-syomka-field.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/topograficheskaya-syomka-plan.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/topograficheskaya-syomka-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Топографическая съёмка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "label": "Проектирование ландшафта"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "label": "Генеральный план"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "label": "План покрытий"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "label": "Технический проект благоустройства участка"
+    },
+    {
+      "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+      "label": "Проектирование ливневой канализации"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\topograficheskaya-syomka-publish\\artifacts\\site-page-router-topograficheskaya-syomka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/topograficheskaya-syomka-overview.webp",
+      "state": "missing",
+      "sha256": "751345f31a1cbc47cf2ea45ac88ba669093f883e4bd429dc19c7093e56f5cc1a",
+      "write_result": {
+        "written": true,
+        "bytes": 108168,
+        "sha256": "751345f31a1cbc47cf2ea45ac88ba669093f883e4bd429dc19c7093e56f5cc1a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/topograficheskaya-syomka-field.webp",
+      "state": "missing",
+      "sha256": "49be29c4917238a1e3f0916a6135c369a0e0dab7e1fde3d88b0925c8543ddbc7",
+      "write_result": {
+        "written": true,
+        "bytes": 66406,
+        "sha256": "49be29c4917238a1e3f0916a6135c369a0e0dab7e1fde3d88b0925c8543ddbc7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/topograficheskaya-syomka-plan.webp",
+      "state": "missing",
+      "sha256": "26d336958a3b0aca357de358d58f626561288e6d27b9cdc5b99cf2be96e7876a",
+      "write_result": {
+        "written": true,
+        "bytes": 45460,
+        "sha256": "26d336958a3b0aca357de358d58f626561288e6d27b9cdc5b99cf2be96e7876a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/topograficheskaya-syomka-result.webp",
+      "state": "missing",
+      "sha256": "dfe3091668f1a72a370190b4d9b467be6e2939a636c7964a54da17dbed8e3714",
+      "write_result": {
+        "written": true,
+        "bytes": 58030,
+        "sha256": "dfe3091668f1a72a370190b4d9b467be6e2939a636c7964a54da17dbed8e3714",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2569915,
+    "sha256": "cdb1f962d9e9ab85077ec48a702839a43a165f1629a4524e55f1ae6602909d46",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/topograficheskaya-syomka-overview.webp",
+    "assets/topograficheskaya-syomka-field.webp",
+    "assets/topograficheskaya-syomka-plan.webp",
+    "assets/topograficheskaya-syomka-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

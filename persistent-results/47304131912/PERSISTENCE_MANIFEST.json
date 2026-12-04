@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47304131912",
+  "run_attempt": 1,
+  "source_commit": "0e2c22e7bc6ff361d48ece8eae634906256bade4",
+  "results_branch": "sandbox-results/run-47304131912-attempt-1",
+  "published_at_utc": "2026-12-04T09:21:03.286132+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 64930725,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 501,
+      "sha256": "ede4afd9ac2ec3ce7a5124d467a9b96fec64619914c14508f1e871994ae88b2b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 11704,
+      "sha256": "7fd7f0547ef71c6c863dc35b951126106217452575a4fc7febdb687e5b0fdc90"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7066,
+      "sha256": "e8eac9c87e31c04fa250fe0040eddb46997ad3322a0268c1e558fb4bf55f1f42"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-contact-sheet.png",
+      "size_bytes": 2282730,
+      "sha256": "85368e403544c1ba9ac9a2e61ea7807c6cd0ed8a44f5f56e38c3b2cd26a20aed"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-deployment-report.json",
+      "size_bytes": 11562,
+      "sha256": "dd7b5810a1912b51b57e1f867b020c701b807349266cab500af84bb546dd1a6a"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-desktop.png",
+      "size_bytes": 4046626,
+      "sha256": "21b360da7925b379571d33cfa38872c5c7758a46d41e937b3d511bebd50b07ca"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-inventory.webp",
+      "size_bytes": 92442,
+      "sha256": "786e7209d5bb19c23cceff8754a0109b86d57c6f41fc33f45f2745a504f5dfc7"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-mobile.png",
+      "size_bytes": 1883453,
+      "sha256": "7dafa6cfbd912632f01451bfbb937e3347f5bb333ba6d63b0cd288267f5cc32c"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-overview.webp",
+      "size_bytes": 124592,
+      "sha256": "3d30cd75757ff55ea67910ca4b450bb98fc7e6b901e5aa1d99c08840aa34199f"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-result.webp",
+      "size_bytes": 127838,
+      "sha256": "7174de4774da5d6509a53d39dc2e278a544ad4e1d9ce194d65fd06bffbd926f3"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/dendroplan-scheme.webp",
+      "size_bytes": 62298,
+      "sha256": "46a13ed8d34d6dab4e325c2f7bf6736f08dec4e590d80568e51d44f46aee718e"
+    },
+    {
+      "path": "tasks/dendroplan-publish/artifacts/site-page-router-dendroplan-candidate.php",
+      "size_bytes": 2572046,
+      "sha256": "10c0c0ea44d15df7f7246cba92088b8958872ec6aee8c6ab106a53bace747d7e"
+    },
+    {
+      "path": "tasks/dendroplan-publish/result.json",
+      "size_bytes": 1450,
+      "sha256": "ddf9c2c75929d63fe6484a42ae483613fdea924900b5d4784f3ca38185e6bec8"
+    },
+    {
+      "path": "tasks/dendroplan-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dendroplan-publish/stdout.log",
+      "size_bytes": 483,
+      "sha256": "4b19a4027f0099e200e34015e04ca99141116b4288ab74db4d048b8d5b9e8d45"
+    },
+    {
+      "path": "tasks/dendroplan-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/dendroplan-publish/workspace/page.json",
+      "size_bytes": 13596,
+      "sha256": "c97ee5e7125442dc0633c8e0951b5bcb3880a86a35729af763d7670dc4750b25"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-contact-sheet.png",
+      "size_bytes": 2080009,
+      "sha256": "e59c3f5181215a2a0414ecb15d6e6abf24669a5f2829ba75bddbce7be3d63e1b"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-deployment-report.json",
+      "size_bytes": 11649,
+      "sha256": "f1531467236928bec285a068387abc9eec97aa8c07b8bf510e133faae83a55e6"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-desktop.png",
+      "size_bytes": 3805537,
+      "sha256": "90d962f54aedb47d8ca83b307f3d270d3bf20ea392f9ea0c67d6811babab01c4"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-layout.webp",
+      "size_bytes": 63342,
+      "sha256": "94cd334467a1a4ae0adcfe7563befc6d1caf7890c1b6695d6d945a0fdfa5adde"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-mobile.png",
+      "size_bytes": 1722695,
+      "sha256": "34d52842377874ecd874ccbf50621cd2fa906197402a75c334e5efa8ee47ff52"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-overview.webp",
+      "size_bytes": 106210,
+      "sha256": "50dd2709a22d971e74352a4f31b6acbf75d841b82a3a819912d4683772984793"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-result.webp",
+      "size_bytes": 105484,
+      "sha256": "64a78b0e3b2e6b57b6246a7c7606eec9cf2ad21e1c9c8629110e70cafb07139c"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/generalnyy-plan-zoning.webp",
+      "size_bytes": 60500,
+      "sha256": "6414640de601008147a5b4c348afe0224ac2ecfb343c433181769243747950d8"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/artifacts/site-page-router-generalnyy-plan-candidate.php",
+      "size_bytes": 2568405,
+      "sha256": "b19f3ff034419514d5fb849904c01fc5d50c1988e0e288659f15194ee63871b0"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/result.json",
+      "size_bytes": 1562,
+      "sha256": "3a13a16a3bf5337de548134473e7eefad65fd1cde42ac5625d14987c47b3525f"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/stdout.log",
+      "size_bytes": 488,
+      "sha256": "8dada8620e13ead3886f247eae66e4532de19d7d599253da79d39c4dd7748dd2"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/generalnyy-plan-publish/workspace/page.json",
+      "size_bytes": 13924,
+      "sha256": "4a382cfe67ceaffe8c8af3c22f8d915b596ad1ede1825a4412c3ff1792b3eb10"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-concept.webp",
+      "size_bytes": 54234,
+      "sha256": "6d592745e8bb0edb686056d42a7453e540324a3ca62d7898383f04d1e6d624f5"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-contact-sheet.png",
+      "size_bytes": 2092486,
+      "sha256": "9bff2dbadf149a60a30316ded49b00accdfa14d5679a38efdc7ae53233a8a199"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+      "size_bytes": 11894,
+      "sha256": "e214095ef870d0714df2694203121db685e7816354314987a2d544a3cf4e890e"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-desktop.png",
+      "size_bytes": 3879762,
+      "sha256": "b789124debcbd47fe16bb9549dd79ebac2c6d14c7e65077951ead3b41bb3c091"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-materials.webp",
+      "size_bytes": 83648,
+      "sha256": "42cfb75b5d02912f1e06801d218c25fd6369fdaca97099a585f5c5c4b5efa2a4"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-mobile.png",
+      "size_bytes": 2157125,
+      "sha256": "d3df7f0993e0f168069236b1380579c64a2aae7f511b03b597d9180a14db0ba2"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-overview.webp",
+      "size_bytes": 104486,
+      "sha256": "75f6341f9d86de88682319eae09554d644ff7530b1ca80b7ef0b51f75c7b3ea5"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/landshaftnyy-arkhitektor-result.webp",
+      "size_bytes": 95608,
+      "sha256": "84b6494061f4be3ca70a527353b8e55b503da6fa72bf4f1c918a2e5c6b42a87d"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php",
+      "size_bytes": 2571792,
+      "sha256": "948493515b7f6788a04e2fded113b620f82b0ccac75fc7d2a53616ca73977976"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/result.json",
+      "size_bytes": 1772,
+      "sha256": "864ef5e99bab1064f60135c0ad97cea5e9cd5d18b5cb0832837a43b50a67c54e"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/stdout.log",
+      "size_bytes": 497,
+      "sha256": "b311c3a369a84ae6f9dd1d5ce4d22846dcd5fd408251a62001df7c0d88b2e456"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-publish/workspace/page.json",
+      "size_bytes": 13850,
+      "sha256": "42b57c19194d800ac347ade99ecb0fa8c67e2c1e177617ee0ddabb9ee569721b"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-contact-sheet.png",
+      "size_bytes": 2043811,
+      "sha256": "fdcff29a99334749f53386d8bff1febb401c9e0acc2a90b3c2ac3b1c60293aa1"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-deployment-report.json",
+      "size_bytes": 11596,
+      "sha256": "5b42a8043ba70cb67f35452621e11e9cbb631a328ba1537dd95bb974255267a0"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-desktop.png",
+      "size_bytes": 3555027,
+      "sha256": "638923a64b49c837fb7e10819fe097b8a5a23e0b396c71155a2fc8275605424a"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-materials.webp",
+      "size_bytes": 87892,
+      "sha256": "78decacc2477aef39f292d23b6ad34b4d3c282023c65f1f4b3905e74bba8b4b0"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-mobile.png",
+      "size_bytes": 1756200,
+      "sha256": "233211d3bdfbaa3d2e24c1c20dc74367113d0a592714eb69f3e2df6c18e761dd"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-overview.webp",
+      "size_bytes": 82972,
+      "sha256": "48e5fa012a5f8f3cb99a5d84b0f0ad044fd1ce787e2465baa7a4c75fb2bff023"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-result.webp",
+      "size_bytes": 73498,
+      "sha256": "677c1c23eb8a96b80cf64ed4f7ca08ffc6757947a8e884b89cdc63e7a908f1e4"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/plan-pokrytiy-scheme.webp",
+      "size_bytes": 56958,
+      "sha256": "ed33828cc3d584377f310bb642ea8e5b0c498d25159bf3c26033777ffdabf078"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/artifacts/site-page-router-plan-pokrytiy-candidate.php",
+      "size_bytes": 2569051,
+      "sha256": "e904cfc06b538aeadb306da77c188bf9b521f6c10f042c80ac0dac6bbe5aa207"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/result.json",
+      "size_bytes": 1518,
+      "sha256": "a2b059659ccd9973772d794be92e6f1a1f1ee500e5f94a77dfd7764980b8cbbe"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/stdout.log",
+      "size_bytes": 486,
+      "sha256": "23ac8560cccd4bd24b0c7f2f55657eca553b31eb53ffb510ee310555ffd3ffa5"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-publish/workspace/page.json",
+      "size_bytes": 13477,
+      "sha256": "dc499495e796e00fba555051c462287865a5aa9238d9732d652bf62e30ccbac2"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-contact-sheet.png",
+      "size_bytes": 2173088,
+      "sha256": "27f2aa8b7ddd9e064a9bd4b5fefd568cb4feacf4e0097e403889309580b3068e"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+      "size_bytes": 12285,
+      "sha256": "99983f203a2f22b08135fa249a942d04c885b8555904fc1051a843ac2e2b738e"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop.png",
+      "size_bytes": 4025896,
+      "sha256": "e5ad4e7d071d565bc03105dc9e98bfb71669aaf06effeb461e6cdc1da852e047"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-materials.webp",
+      "size_bytes": 73972,
+      "sha256": "5cf817ac0dab7d66f9c52687fa5c85b8b45c1f4b149d4089b45d0477bd9a38dd"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile.png",
+      "size_bytes": 2176715,
+      "sha256": "8b9f07eb0367f72303c8f7a81a04a06e3d2dade8940059fe04faaafd72d51f44"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-overview.webp",
+      "size_bytes": 111416,
+      "sha256": "b9da620d8ecff14bc7b0afcbb58b41be5c7d5269d36d279ce751b45a8804cb73"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-result.webp",
+      "size_bytes": 104152,
+      "sha256": "a06bf0ca306f0be026f61779001b0c891b065bc127767bf9093417f1e3eccc94"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/proektirovanie-malykh-arkhitekturnykh-form-sketch.webp",
+      "size_bytes": 58302,
+      "sha256": "f3fbd51d4e0aba48b46d9c6284701f0e2032ea507f7483d98df54bb722dd5a98"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php",
+      "size_bytes": 2571829,
+      "sha256": "5b70911bc9f883665fc1ea3060603a3756eb40fa8b722187e86fe83c00b9ad72"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/result.json",
+      "size_bytes": 2185,
+      "sha256": "3281e6727febbc71ab7a5a76ccae093757bca268d7a69a7e0dc42eb91c91fada"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/stdout.log",
+      "size_bytes": 515,
+      "sha256": "aab14e325af3edf33493b1a7efa12b438d4ecff5fd41a539f30a0064bb52cadf"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/proektirovanie-malykh-arkhitekturnykh-form-publish/workspace/page.json",
+      "size_bytes": 13676,
+      "sha256": "c9ec3d236526a865066f00e0f975e03ff44ba85dce7ffb051585304a64b24c45"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+      "size_bytes": 2569915,
+      "sha256": "cdb1f962d9e9ab85077ec48a702839a43a165f1629a4524e55f1ae6602909d46"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-contact-sheet.png",
+      "size_bytes": 1868471,
+      "sha256": "3a3716e18747501c45efd16a01e6502dcb389bb601b9a188d262ef2961fa04db"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-deployment-report.json",
+      "size_bytes": 12089,
+      "sha256": "21b8e5f412442ccf0a3d6bf38b530f1abea8af964bbe91d29f9f3efd262da6a2"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-desktop.png",
+      "size_bytes": 3638176,
+      "sha256": "d1ab4a5b0cc2f8e7cc9155558ad9a62652a1ddd4e0418b58631deeda7117ce86"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-field.webp",
+      "size_bytes": 66406,
+      "sha256": "49be29c4917238a1e3f0916a6135c369a0e0dab7e1fde3d88b0925c8543ddbc7"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-mobile.png",
+      "size_bytes": 1992381,
+      "sha256": "8b07b82c261dcec1a633a09380e9bd5182aa9b5e021e482826b2f2e691a3dc6f"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-overview.webp",
+      "size_bytes": 108168,
+      "sha256": "751345f31a1cbc47cf2ea45ac88ba669093f883e4bd429dc19c7093e56f5cc1a"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-plan.webp",
+      "size_bytes": 45460,
+      "sha256": "26d336958a3b0aca357de358d58f626561288e6d27b9cdc5b99cf2be96e7876a"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/artifacts/topograficheskaya-syomka-result.webp",
+      "size_bytes": 58030,
+      "sha256": "dfe3091668f1a72a370190b4d9b467be6e2939a636c7964a54da17dbed8e3714"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/result.json",
+      "size_bytes": 1765,
+      "sha256": "1edd3fe956a256085000ee63b86f2374245ec9e273546f3f02e1bf7ad5a8750a"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/stdout.log",
+      "size_bytes": 497,
+      "sha256": "bc7ea52532feb792af5e9db5e0b299b119ba98e4e0390b1d2df527bbad5510ab"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/topograficheskaya-syomka-publish/workspace/page.json",
+      "size_bytes": 13920,
+      "sha256": "0da857c0e84c4d360826a4aae29cd0965ecfc77c417c24d4da08c1804924d5d5"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47304131912"
+}
