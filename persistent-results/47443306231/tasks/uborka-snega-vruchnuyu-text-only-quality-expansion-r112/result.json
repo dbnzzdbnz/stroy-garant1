@@ -1,0 +1,27 @@
+{
+  "id": "uborka-snega-vruchnuyu-text-only-quality-expansion-r112",
+  "name": "Expand existing service page uborka-snega-vruchnuyu with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 28.133,
+  "started_at_utc": "2026-12-04T23:04:14.372411+00:00",
+  "finished_at_utc": "2026-12-04T23:04:42.507471+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-vruchnuyu-text-only-quality-expansion-r112\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/workspace",
+  "stdout": "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/stdout.log",
+  "stderr": "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/stderr.log",
+  "artifacts": [
+    "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/artifacts/site-page-router-uborka-snega-vruchnuyu-candidate.php",
+    "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/artifacts/uborka-snega-vruchnuyu-deployment-report.json",
+    "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/artifacts/uborka-snega-vruchnuyu-desktop-qa.png",
+    "tasks/uborka-snega-vruchnuyu-text-only-quality-expansion-r112/artifacts/uborka-snega-vruchnuyu-mobile-qa.png"
+  ],
+  "error": null
+}
