@@ -1,0 +1,24 @@
+{
+  "id": "read-only-hub-router-diagnostic",
+  "name": "Read PHP router and service registry without modifying any site files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 10.603,
+  "started_at_utc": "2026-12-04T19:05:05.848448+00:00",
+  "finished_at_utc": "2026-12-04T19:05:16.452389+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\read-only-hub-router-diagnostic\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/read-only-hub-router-diagnostic/workspace",
+  "stdout": "tasks/read-only-hub-router-diagnostic/stdout.log",
+  "stderr": "tasks/read-only-hub-router-diagnostic/stderr.log",
+  "artifacts": [
+    "tasks/read-only-hub-router-diagnostic/artifacts/hub-router-diagnostic.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,783 @@
+{
+  "status": "success",
+  "read_only": true,
+  "ping": true,
+  "handler_version": "2.5.0",
+  "router_sha256": "dc65054471b1a76de8b6d392bd1cb405c9d1e8b847810b49b7cc99c06890a74f",
+  "router_bytes": 3134492,
+  "registry_sha256": "74fdbffd6da223e0e1b744dcff8f4349e91d88625a16cd179d5818af7c5345dd",
+  "registry_top_keys": [
+    "schema",
+    "categories",
+    "counts"
+  ],
+  "registry_category_count": 8,
+  "registry_categories": [
+    {
+      "slug": "landshaftnyy-dizayn",
+      "title": "Ландшафтный дизайн",
+      "url": "/uslugi/landshaftnyy-dizayn/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "proektirovanie-landshafta",
+          "title": "Проектирование ландшафта",
+          "url": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 17
+        },
+        {
+          "slug": "drugie-uslugi",
+          "title": "Другие услуги",
+          "url": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 2
+        }
+      ]
+    },
+    {
+      "slug": "landshaftnye-raboty",
+      "title": "Ландшафтные работы",
+      "url": "/uslugi/landshaftnye-raboty/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "vspashka-zemli-na-dachnom-uchastke",
+          "title": "Вспашка земли на дачном участке",
+          "url": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 7
+        },
+        {
+          "slug": "obustroystvo-gazona",
+          "title": "Обустройство газона",
+          "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 4
+        },
+        {
+          "slug": "zemlyanye-raboty-i-planirovka",
+          "title": "Земляные работы и планировка",
+          "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 10
+        }
+      ]
+    },
+    {
+      "slug": "inzhenernye-kommunikatsii",
+      "title": "Инженерные коммуникации",
+      "url": "/uslugi/inzhenernye-kommunikatsii/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "drenazhnye-sistemy",
+          "title": "Дренажные системы",
+          "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 5
+        },
+        {
+          "slug": "avtomaticheskiy-poliv",
+          "title": "Автоматический полив",
+          "url": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 2
+        },
+        {
+          "slug": "livnevaya-kanalizatsiya-i-vodootvedenie",
+          "title": "Ливневая канализация и водоотведение",
+          "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 4
+        },
+        {
+          "slug": "dopolnitelnye-raboty",
+          "title": "Дополнительные работы",
+          "url": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 1
+        }
+      ]
+    },
+    {
+      "slug": "ozelenenie",
+      "title": "Озеленение",
+      "url": "/uslugi/ozelenenie/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "posadka-rasteniy",
+          "title": "Посадка растений",
+          "url": "/uslugi/ozelenenie/posadka-rasteniy/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 3
+        }
+      ]
+    },
+    {
+      "slug": "blagoustroystvo",
+      "title": "Благоустройство",
+      "url": "/uslugi/blagoustroystvo/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "moshchenie-i-plitka",
+          "title": "Мощение и плитка",
+          "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 9
+        },
+        {
+          "slug": "otmostka-vokrug-doma",
+          "title": "Отмостка вокруг дома",
+          "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 9
+        },
+        {
+          "slug": "parkovki-i-zaezdy",
+          "title": "Парковки и заезды",
+          "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 7
+        },
+        {
+          "slug": "dorozhki-i-pokrytiya",
+          "title": "Дорожки и покрытия",
+          "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 7
+        },
+        {
+          "slug": "drugie-raboty",
+          "title": "Другие работы",
+          "url": "/uslugi/blagoustroystvo/drugie-raboty/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 15
+        }
+      ]
+    },
+    {
+      "slug": "uborka-i-raschistka",
+      "title": "Уборка и расчистка",
+      "url": "/uslugi/uborka-i-raschistka/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "obrezka-derevev-i-kustarnikov",
+          "title": "Обрезка деревьев и кустарников",
+          "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 6
+        },
+        {
+          "slug": "korchyovka-i-udalenie-pney",
+          "title": "Корчёвка и удаление пней",
+          "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 5
+        },
+        {
+          "slug": "udalenie-derevev",
+          "title": "Удаление деревьев",
+          "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 4
+        },
+        {
+          "slug": "raschistka-territorii",
+          "title": "Расчистка территории",
+          "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 8
+        },
+        {
+          "slug": "uborka-snega",
+          "title": "Уборка снега",
+          "url": "/uslugi/uborka-i-raschistka/uborka-snega/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 5
+        }
+      ]
+    },
+    {
+      "slug": "snos-i-demontazh",
+      "title": "Снос и демонтаж",
+      "url": "/uslugi/snos-i-demontazh/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "demontazh-domov-i-sooruzheniy",
+          "title": "Демонтаж домов и сооружений",
+          "url": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 7
+        },
+        {
+          "slug": "demontazh-fundamenta",
+          "title": "Демонтаж фундамента",
+          "url": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 4
+        },
+        {
+          "slug": "demontazh-zaborov",
+          "title": "Демонтаж заборов",
+          "url": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 6
+        },
+        {
+          "slug": "drugie-demontazhnye-raboty",
+          "title": "Другие демонтажные работы",
+          "url": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 11
+        }
+      ]
+    },
+    {
+      "slug": "inzhenernyy-zamer",
+      "title": "Инженерный замер",
+      "url": "/uslugi/inzhenernyy-zamer/",
+      "keys": [
+        "title",
+        "slug",
+        "groups",
+        "url"
+      ],
+      "groups": [
+        {
+          "slug": "geodeziya-i-izmereniya",
+          "title": "Геодезия и измерения",
+          "url": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+          "keys": [
+            "title",
+            "slug",
+            "services",
+            "url"
+          ],
+          "service_count": 1
+        }
+      ]
+    }
+  ],
+  "route_pattern_counts": {
+    "service_slug": 156,
+    "category_slug": 0,
+    "group_slug": 0,
+    "page_slug": 0,
+    "categories_loop": 0,
+    "groups_loop": 0
+  },
+  "route_examples": {
+    "service_slug": [
+      "older_section('Описание подраздела');\n\n\n    } else {\n\n\n\n\n\n        $pageTitle=$service['title'] . ' — ' . $category['title'] . ' | Строй Гарант'; $pageHeroTitle=$service['title'];\n\n\n        $pageCanonicalUrl='https://' . $host . $service['url'];\n\n\n\n\n\n        if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie') {\n\n\n            $pageTitle = 'Вертикальное проектирование участка — Строй Гарант';\n\n\n            $pageHeroTitle = 'Вертикальное проектирование участка';\n\n\n            $pageRobots = 'index,follow,max-image-preview:large';\n\n\n            $pageCanonicalUrl = 'https://' . $host . $service['url'];\n\n\n            $pageDescription = 'Проект вертикальной планировки участка: высотные отметки, уклоны и расчёт объёмов грунта. Стоимость — от 62 ₽/м²; минимальный заказ — 62 000 ₽.';\n\n\n            $pageSchemaData = [\n\n\n                '@context' => 'https://schema.org',\n\n\n                '@type' => 'Service',\n\n\n                '@id' => $",
+      "rtikalnoe-proektirovanie/\">вертикальное проектирование</a> и <a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/\">проектирование автополива</a>.</p></section>\n</div>\nSG_FOREST_PAGE;\n\n\n\n        }\n\n\n\n\n\n    }\n\n\n\n\n\n\n    if (($service['slug'] ?? '') === 'generalnyy-plan') {\n        $pageTitle = 'Генеральный план участка — проект благоустройства | Строй Гарант';\n        $pageDescription = 'Генеральный план участка: функциональные зоны, здания, дорожки, площадки, озеленение, инженерные системы и взаимосвязи будущего благоустройства.';\n        $pageHeroTitle = 'Генеральный план участка';\n        $pageHeroEyebrow = 'ЛАНДШАФТНОЕ ПРОЕКТИРОВАНИЕ · ГЕНЕРАЛЬНЫЙ ПЛАН';\n        $pageHeroIntro = 'Генеральный план объединяет все основные элементы участка в единую схему: дом и хозяйственные постройки, въезды, дорожки, площадки, зоны отдыха, озеленение и инженерные решения. Он помогает заранее согласовать расположение ",
+      ". Укажите состав семьи, сценарии использования пространства, необходимые площадки, сохраняемые деревья и ограничения по бюджету или этапам реализации.</p>\n<p><a href=\"/kontakty/\">Связаться и обсудить объект</a></p>\n</main>\nSGFOUNDATIONPAGE;\n    }\n\n\n\n    if (($service['slug'] ?? '') === 'proektirovanie-podpornykh-stenok') {\n        $pageTitle = 'Проектирование подпорных стенок на участке — Строй Гарант';\n        $pageDescription = 'Проект подпорной стенки с учётом рельефа, грунта, водоотведения и нагрузки. Подбор конструктивной схемы и увязка с благоустройством участка.';\n        $pageHeroTitle = 'Проектирование подпорных стенок';\n        $pageHeroEyebrow = 'ЛАНДШАФТНЫЙ ДИЗАЙН · ПОДПОРНЫЕ СТЕНКИ';\n        $pageHeroIntro = 'Подпорная стенка помогает организовать участок с перепадами высот, удержать грунт и сформировать удобные террасы. Надёжность конструкции начинается с обследования рельефа и понимания того, как на стенку будут воздейств",
+      "ада высот, примерную длину и высоту будущей стенки. Полезно указать расположение строений, дорожек, въезда и места, где после дождя скапливается вода.</p>\n<p><a href=\"/kontakty/\">Связаться и обсудить объект</a></p>\n</main>\nSGFOUNDATIONPAGE;\n    }\n\n\n\n    if (($service['slug'] ?? '') === 'landshaftnoe-osveshchenie') {\n        $pageTitle = 'Проектирование ландшафтного освещения участка — Строй Гарант';\n        $pageDescription = 'Проект освещения сада, дорожек, входной зоны и архитектурных элементов: световые сценарии, размещение светильников и управление системой.';\n        $pageHeroTitle = 'Ландшафтное освещение';\n        $pageHeroEyebrow = 'ЛАНДШАФТНЫЙ ДИЗАЙН · ОСВЕЩЕНИЕ УЧАСТКА';\n        $pageHeroIntro = 'Грамотное освещение делает участок удобным после наступления темноты и помогает безопасно пользоваться дорожками, лестницами и входными зонами. Проект учитывает не только количество светильников, но и направление света, яркость, цвето",
+      "div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">ЕСТЬ ВОПРОСЫ?</span><strong>Обсудить задачу с командой Строй Гарант</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n\n    if (($service['slug'] ?? '') === 'plan-pokrytiy') {\n        $pageTitle = 'План покрытий участка — дорожки, площадки и мощение | Строй Гарант';\n        $pageDescription = 'План покрытий участка: схема дорожек, въездов и площадок, типы материалов, площади, отметки, примыкания и организация поверхностного водоотвода.';\n        $pageHeroTitle = 'План покрытий участка';\n        $pageHeroEyebrow = 'ЛАНДШАФТНОЕ ПРОЕКТИРОВАНИЕ · ПЛАН ПОКРЫТИЙ';\n        $pageHeroIntro = 'План покрытий определяет расположение и конфигурацию всех твёрдых поверхностей на участке: въезда, парковки, дорожек, террас, площадок и хозяйственных проходов. Он помогает согласовать геометрию, ширину маршрутов, материалы, площ"
+    ],
+    "category_slug": [],
+    "group_slug": [],
+    "page_slug": [],
+    "categories_loop": [],
+    "groups_loop": []
+  },
+  "anchor_lines": {
+    "$category['slug']": [
+      {
+        "line": 115,
+        "text": "$catOpen = $category['slug'] === $currentCategory ? ' open' : '';"
+      },
+      {
+        "line": 124,
+        "text": "$active = ($category['slug'] === $currentCategory && $group['slug'] === $currentGroup);"
+      },
+      {
+        "line": 388,
+        "text": "$out .= '<section class=\"sg-service-catalog__category\"><a class=\"sg-service-catalog__parent\" href=\"' . sgp_escape($category['url']) . '\"><span class=\"sg-service-catalog__parent-icon\">' . sgp_category_icon($category['slug']) . '</span><strong>' . sgp_escape($category['title']) . '</strong><span class=\"sg-service-catalog__parent-arrow\">' . sgp_icon('arrow-right', 'sg-catalog-arrow') . '</span></a><div class=\"sg-service-catalog__children\">';"
+      },
+      {
+        "line": 604,
+        "text": "$cslug = $category['slug'] ?? null; $gslug = $group['slug'] ?? null; $sslug = $service['slug'] ?? null;"
+      }
+    ],
+    "$group['slug']": [
+      {
+        "line": 124,
+        "text": "$active = ($category['slug'] === $currentCategory && $group['slug'] === $currentGroup);"
+      },
+      {
+        "line": 604,
+        "text": "$cslug = $category['slug'] ?? null; $gslug = $group['slug'] ?? null; $sslug = $service['slug'] ?? null;"
+      }
+    ],
+    "$service['slug']": [
+      {
+        "line": 145,
+        "text": "$serviceCurrent = ($service['slug'] === $currentService) ? ' aria-current=\"page\"' : '';"
+      },
+      {
+        "line": 604,
+        "text": "$cslug = $category['slug'] ?? null; $gslug = $group['slug'] ?? null; $sslug = $service['slug'] ?? null;"
+      },
+      {
+        "line": 736,
+        "text": "if (($service['slug'] ?? '') === 'vertikalnoe-proektirovanie') {"
+      },
+      {
+        "line": 1270,
+        "text": "} elseif (($service['slug'] ?? '') === 'proektirovanie-avtopoliva') {"
+      },
+      {
+        "line": 1780,
+        "text": "} elseif (($service['slug'] ?? '') === 'eskiznyy-proekt') {"
+      },
+      {
+        "line": 2135,
+        "text": "} elseif (($service['slug'] ?? '') === 'proektirovanie-lesnykh-uchastkov') {"
+      },
+      {
+        "line": 2177,
+        "text": "if (($service['slug'] ?? '') === 'generalnyy-plan') {"
+      },
+      {
+        "line": 2240,
+        "text": "if (($service['slug'] ?? '') === 'proektirovanie-podpornykh-stenok') {"
+      },
+      {
+        "line": 2303,
+        "text": "if (($service['slug'] ?? '') === 'landshaftnoe-osveshchenie') {"
+      },
+      {
+        "line": 2372,
+        "text": "if (($service['slug'] ?? '') === 'plan-pokrytiy') {"
+      },
+      {
+        "line": 2435,
+        "text": "if (($service['slug'] ?? '') === 'topograficheskaya-syomka') {"
+      },
+      {
+        "line": 2498,
+        "text": "if (($service['slug'] ?? '') === 'landshaftnyy-arkhitektor') {"
+      },
+      {
+        "line": 2561,
+        "text": "if (($service['slug'] ?? '') === 'dendroplan') {"
+      },
+      {
+        "line": 2624,
+        "text": "if (($service['slug'] ?? '') === 'proektirovanie-livnevoy-kanalizatsii') {"
+      },
+      {
+        "line": 2687,
+        "text": "if (($service['slug'] ?? '') === 'proektirovanie-malykh-arkhitekturnykh-form') {"
+      },
+      {
+        "line": 2750,
+        "text": "if (($service['slug'] ?? '') === 'geoplastika') {"
+      },
+      {
+        "line": 2813,
+        "text": "if (($service['slug'] ?? '') === 'proektirovanie-drenazhnykh-sistem') {"
+      },
+      {
+        "line": 2876,
+        "text": "if (($service['slug'] ?? '') === '3d-vizualizatsiya') {"
+      },
+      {
+        "line": 2939,
+        "text": "if (($service['slug'] ?? '') === 'tekhnicheskiy-proekt-blagoustroystva-uchastka') {"
+      },
+      {
+        "line": 3002,
+        "text": "if (($service['slug'] ?? '') === 'tseny-na-landshaftnyy-dizayn') {"
+      },
+      {
+        "line": 3065,
+        "text": "if (($service['slug'] ?? '') === 'ustroystvo-posevnogo-gazona') {"
+      },
+      {
+        "line": 3157,
+        "text": "if (($service['slug'] ?? '') === 'landshaftnoe-osveshchenie-uchastka') {"
+      },
+      {
+        "line": 3220,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-zemli-traktorom') {"
+      },
+      {
+        "line": 3288,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-zemli-mini-traktorom') {"
+      },
+      {
+        "line": 3380,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-uchastka-pod-gazon') {"
+      },
+      {
+        "line": 3471,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-pod-ogorod') {"
+      },
+      {
+        "line": 3562,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-s-vyravnivaniem-zemli') {"
+      },
+      {
+        "line": 3625,
+        "text": "if (($service['slug'] ?? '') === 'kultivatsiya-zemli') {"
+      },
+      {
+        "line": 3688,
+        "text": "if (($service['slug'] ?? '') === 'vspashka-zemli-motoblokom') {"
+      },
+      {
+        "line": 3751,
+        "text": "if (($service['slug'] ?? '') === 'ukladka-rulonnogo-gazona') {"
+      },
+      {
+        "line": 3842,
+        "text": "if (($service['slug'] ?? '') === 'ukhod-za-gazonom') {"
+      },
+      {
+        "line": 3904,
+        "text": "if (($service['slug'] ?? '') === 'gazon-pod-klyuch') {"
+      },
+      {
+        "line": 3966,
+        "text": "if (($service['slug'] ?? '') === 'podnyatie-zemelnogo-uchastka') {"
+      },
+      {
+        "line": 4028,
+        "text": "if (($service['slug'] ?? '') === 'otsypka-uchastka-gruntom') {"
+      },
+      {
+        "line": 4090,
+        "text": "if (($service['slug'] ?? '') === 'rulonnyy-gazon') {"
+      }
+    ],
+    "$pageCanonicalUrl": [
+      {
+        "line": 631,
+        "text": "$pageCanonicalUrl='https://' . $host . '/uslugi/'; $pageBreadcrumbs[]=['label'=>'Услуги'];"
+      },
+      {
+        "line": 661,
+        "text": "$pageCanonicalUrl='https://' . $host . $category['url'];"
+      },
+      {
+        "line": 703,
+        "text": "$pageCanonicalUrl='https://' . $host . $group['url'];"
+      },
+      {
+        "line": 730,
+        "text": "$pageCanonicalUrl='https://' . $host . $service['url'];"
+      },
+      {
+        "line": 748,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 763,
+        "text": "'@id' => $pageCanonicalUrl . '#service',"
+      },
+      {
+        "line": 775,
+        "text": "'url' => $pageCanonicalUrl,"
+      },
+      {
+        "line": 1282,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 1297,
+        "text": "'@id' => $pageCanonicalUrl . '#service',"
+      },
+      {
+        "line": 1309,
+        "text": "'url' => $pageCanonicalUrl,"
+      },
+      {
+        "line": 1792,
+        "text": "$pageCanonicalUrl = \"https://\" . $host . $service[\"url\"];"
+      },
+      {
+        "line": 1807,
+        "text": "\"@id\" => $pageCanonicalUrl . \"#service\","
+      },
+      {
+        "line": 1819,
+        "text": "\"url\" => $pageCanonicalUrl,"
+      },
+      {
+        "line": 2139,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2141,
+        "text": "$pageSchemaData = ['@context'=>'https://schema.org','@type'=>'Service','@id'=>$pageCanonicalUrl.'#service','name'=>'Проектирование лесных участков','serviceType'=>'Ландшафтное проектирование участков с существующими деревьями','description'=>$pageDescription,'url'=>$pageCanonicalUrl,'provider'=>['@type'=>'Organization','name'=>'Строй Гарант','url'=>'https://stroy-garant1.ru/']];"
+      },
+      {
+        "line": 2186,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2187,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Генеральный план участка', 'serviceType' => 'Генеральный план участка', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2249,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2250,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Проектирование подпорных стенок', 'serviceType' => 'Проектирование подпорных стенок', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2312,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2313,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Ландшафтное освещение', 'serviceType' => 'Ландшафтное освещение', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2381,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2382,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'План покрытий участка', 'serviceType' => 'План покрытий участка', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2444,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2445,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Топографическая съёмка участка', 'serviceType' => 'Топографическая съёмка участка', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2507,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2508,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Услуги ландшафтного архитектора', 'serviceType' => 'Услуги ландшафтного архитектора', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2570,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2571,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Дендроплан участка', 'serviceType' => 'Дендроплан участка', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2633,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2634,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Проектирование ливневой канализации', 'serviceType' => 'Проектирование ливневой канализации', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2696,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2697,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Проектирование малых архитектурных форм', 'serviceType' => 'Проектирование малых архитектурных форм', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      },
+      {
+        "line": 2759,
+        "text": "$pageCanonicalUrl = 'https://' . $host . $service['url'];"
+      },
+      {
+        "line": 2760,
+        "text": "$pageSchemaData = ['@context' => 'https://schema.org', '@type' => 'Service', '@id' => $pageCanonicalUrl . '#service', 'name' => 'Геопластика участка', 'serviceType' => 'Геопластика участка', 'description' => $pageDescription, 'url' => $pageCanonicalUrl];"
+      }
+    ],
+    "service-pages.json": [
+      {
+        "line": 418,
+        "text": "$registryRaw = is_file(__DIR__ . '/service-pages.json') ? file_get_contents(__DIR__ . '/service-pages.json') : false;"
+      }
+    ],
+    "$category =": [
+      {
+        "line": 526,
+        "text": "$category = null; $group = null; $service = null;"
+      },
+      {
+        "line": 610,
+        "text": "$sidebar = $category === null ? '' : sgp_service_sidebar($registry,$cslug,$gslug,$sslug);"
+      },
+      {
+        "line": 13807,
+        "text": "$pageBodyHtml = $category === null"
+      }
+    ],
+    "$group =": [
+      {
+        "line": 526,
+        "text": "$category = null; $group = null; $service = null;"
+      }
+    ]
+  }
+}
