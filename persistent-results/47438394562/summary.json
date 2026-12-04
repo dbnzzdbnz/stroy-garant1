@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T22:28:56.549954+00:00",
+  "finished_at_utc": "2026-12-04T22:31:25.107715+00:00",
+  "total_duration_seconds": 148.556,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "landshaftnyy-arkhitektor-text-only-quality-expansion-r109",
+      "name": "Expand existing service page landshaftnyy-arkhitektor with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 45.513,
+      "started_at_utc": "2026-12-04T22:28:56.561041+00:00",
+      "finished_at_utc": "2026-12-04T22:29:42.077147+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-arkhitektor-text-only-quality-expansion-r109\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/workspace",
+      "stdout": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/stdout.log",
+      "stderr": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/stderr.log",
+      "artifacts": [
+        "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+        "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-desktop-qa.png",
+        "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-mobile-qa.png",
+        "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "generalnyy-plan-text-only-quality-expansion-r109",
+      "name": "Expand existing service page generalnyy-plan with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.703,
+      "started_at_utc": "2026-12-04T22:29:42.078914+00:00",
+      "finished_at_utc": "2026-12-04T22:30:15.783674+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\generalnyy-plan-text-only-quality-expansion-r109\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/generalnyy-plan-text-only-quality-expansion-r109/workspace",
+      "stdout": "tasks/generalnyy-plan-text-only-quality-expansion-r109/stdout.log",
+      "stderr": "tasks/generalnyy-plan-text-only-quality-expansion-r109/stderr.log",
+      "artifacts": [
+        "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-deployment-report.json",
+        "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-desktop-qa.png",
+        "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-mobile-qa.png",
+        "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/site-page-router-generalnyy-plan-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "plan-pokrytiy-text-only-quality-expansion-r109",
+      "name": "Expand existing service page plan-pokrytiy with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 34.281,
+      "started_at_utc": "2026-12-04T22:30:15.785695+00:00",
+      "finished_at_utc": "2026-12-04T22:30:50.067545+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plan-pokrytiy-text-only-quality-expansion-r109\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/workspace",
+      "stdout": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/stdout.log",
+      "stderr": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/stderr.log",
+      "artifacts": [
+        "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-deployment-report.json",
+        "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-desktop-qa.png",
+        "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-mobile-qa.png",
+        "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/site-page-router-plan-pokrytiy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109",
+      "name": "Expand existing service page izmelchenie-vetok-v-shchepu with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.035,
+      "started_at_utc": "2026-12-04T22:30:50.071586+00:00",
+      "finished_at_utc": "2026-12-04T22:31:25.107715+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/workspace",
+      "stdout": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/stdout.log",
+      "stderr": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/stderr.log",
+      "artifacts": [
+        "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+        "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-desktop-qa.png",
+        "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-mobile-qa.png",
+        "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

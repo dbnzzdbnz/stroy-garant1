@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47438394562",
+  "run_attempt": 1,
+  "source_commit": "410f704edf2fac1bb334a995c8c15fa8e868fb46",
+  "results_branch": "sandbox-results/run-47438394562-attempt-1",
+  "published_at_utc": "2026-12-04T22:31:26.787730+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 32886206,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 543,
+      "sha256": "95f8dcaed803cb9e39babec2d16ef41ae8935745843dbc57bc3e30c318c0438c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6992,
+      "sha256": "11ecd8376675db84467abae05305cc975f4a29f1ea4277d53f7b7c6e3ea1f922"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4043,
+      "sha256": "f0dbe5cf49de20f29d06ccc469c0da767fb86c74ffa856f4111ff5cbe8960bdb"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-deployment-report.json",
+      "size_bytes": 5993,
+      "sha256": "db780080dcd3acc8c6784800c3ef0fa377908955bf9a4dbd70aa558fc11b2b0a"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-desktop-qa.png",
+      "size_bytes": 2383396,
+      "sha256": "bac9f6123724a76ad9bc7e20c2502cfb038e773a707f67a75c7d9270c729a013"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/generalnyy-plan-mobile-qa.png",
+      "size_bytes": 1236682,
+      "sha256": "6e6c6c04b62a3afb869bbc50dda51c5005c98eb324eb1b5ca4dffa0ff518a854"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/artifacts/site-page-router-generalnyy-plan-candidate.php",
+      "size_bytes": 4533025,
+      "sha256": "ba2079704b4bafb93d9782f5fdef4fccc0837b7ed9ada20e2fd5fe8a3d03e5a3"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/result.json",
+      "size_bytes": 1430,
+      "sha256": "24a65b6ad3af7509dc9a168876b4879f7770e76123accfc504b7ab13121da474"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/stdout.log",
+      "size_bytes": 489,
+      "sha256": "13597c0fb4bb6f17fea160a42cbb83d7398137542e46d8efc1fb6df13ede48cd"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/generalnyy-plan-text-only-quality-expansion-r109/workspace/page.json",
+      "size_bytes": 12190,
+      "sha256": "033ac493958e31d570f76eac96103060e5d3b0795097d885610fbdef53d43ede"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+      "size_bytes": 5926,
+      "sha256": "c66f6ec93041e916fab01ef0d50b70c7bdd1b854dba774b0cb8f8f31f1d6388c"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-desktop-qa.png",
+      "size_bytes": 2449370,
+      "sha256": "d80104a7ed9a9b5aa051536442744d8bf7ec6107e2ead0d6b93182f7918d56c4"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/izmelchenie-vetok-v-shchepu-mobile-qa.png",
+      "size_bytes": 1230463,
+      "sha256": "03b86d827aad781a6eaaa31a82d2f7765d631dee457221adcee7bdf733e27706"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php",
+      "size_bytes": 4556828,
+      "sha256": "0ec5780ebb6b68a5928472a22ddd866464788dcffe2f29ad74c3fad676d67c6b"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/result.json",
+      "size_bytes": 1598,
+      "sha256": "75434cdd0c5ab9989d007d9f0d1ab49a73f3e924452247635da8e6f6cab4b1b2"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/stdout.log",
+      "size_bytes": 497,
+      "sha256": "6cce485f740777c889498ec393c5ede1bcf4e76b933fcedf2559ad7e9f3e8ae3"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-text-only-quality-expansion-r109/workspace/page.json",
+      "size_bytes": 12417,
+      "sha256": "518f18b5085eb15e081a394963f0460799533b36323514bcf17f34f58403d30d"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+      "size_bytes": 6101,
+      "sha256": "d0123d8a6c2e0d86b49aa6fdb5b3731041c635bd574c3f2d59f6553410327ada"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-desktop-qa.png",
+      "size_bytes": 2460391,
+      "sha256": "0a85d2445e66bddd83dbc700cc0b06bc2ecce8581157259cb323c5ceda6ca9b6"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/landshaftnyy-arkhitektor-mobile-qa.png",
+      "size_bytes": 1269188,
+      "sha256": "3f8860060956f7052b5860ddb345fc7a009483b7dc0e1b7df7e80b27255bacde"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php",
+      "size_bytes": 4521291,
+      "sha256": "1cbbc4a4441b0f5f50620febaf519444fc58004256d102060ad28ac78ebf8502"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/result.json",
+      "size_bytes": 1556,
+      "sha256": "be2f3712eb0c85747b6fcb4234f564b6d1aa1ed10603f82fcec2b92a48f57545"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/stdout.log",
+      "size_bytes": 498,
+      "sha256": "1a60a11fab0effbbd53e15a592b328e7217232ddaa1dbab45c3001ce90d4ab42"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/landshaftnyy-arkhitektor-text-only-quality-expansion-r109/workspace/page.json",
+      "size_bytes": 13074,
+      "sha256": "70e24d2a5e1e163583101686cb5b1076520ab3efcb9ea90baec20f2fb34bfba0"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-deployment-report.json",
+      "size_bytes": 5870,
+      "sha256": "6c5b572d95206d1bc8f2464ab4df9471d4f0e2e157df4f186f2e354c400e65d3"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-desktop-qa.png",
+      "size_bytes": 2252767,
+      "sha256": "9701acaea3372dfd8dc88f3798abdbe8031cea223d6defac4accd0176b8f8fc3"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/plan-pokrytiy-mobile-qa.png",
+      "size_bytes": 1215569,
+      "sha256": "bcb821bfe3c5fc6c4f6c716d2c08b7d7047e48f58ad02f6990d730ed7d701684"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/artifacts/site-page-router-plan-pokrytiy-candidate.php",
+      "size_bytes": 4544915,
+      "sha256": "989336f9bf3605457843724159f2bd0e57378843a37c2ecbaf153a0f1b2cea6f"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/result.json",
+      "size_bytes": 1402,
+      "sha256": "80ddffb5bd7932f88455ccc8bc8842b1af77fcbae49ef36fb67c38d9eb0bc547"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/stdout.log",
+      "size_bytes": 487,
+      "sha256": "990ec3eb8170e576d23885aaf472ab61b19f2c0a072cdcecc85f60f65c8f42a4"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/plan-pokrytiy-text-only-quality-expansion-r109/workspace/page.json",
+      "size_bytes": 11923,
+      "sha256": "09af53dcb66ab9320fbd815fb42adcecd09dd1afd7d9f1499fae6f905518ea93"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47438394562"
+}
