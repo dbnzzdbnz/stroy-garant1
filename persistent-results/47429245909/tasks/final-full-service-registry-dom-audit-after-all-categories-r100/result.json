@@ -1,0 +1,26 @@
+{
+  "id": "final-full-service-registry-dom-audit-after-all-categories-r100",
+  "name": "Read only audit every category, group and child service URL for placeholders, HTTP failures and page structure",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 95.173,
+  "started_at_utc": "2026-12-04T21:31:17.616671+00:00",
+  "finished_at_utc": "2026-12-04T21:32:52.789804+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\final-full-service-registry-dom-audit-after-all-categories-r100\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/workspace",
+  "stdout": "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/stdout.log",
+  "stderr": "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/stderr.log",
+  "artifacts": [
+    "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/artifacts/full-service-registry-dom-audit-summary.json",
+    "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/artifacts/full-service-registry-dom-audit-summary.md",
+    "tasks/final-full-service-registry-dom-audit-after-all-categories-r100/artifacts/full-service-registry-dom-audit.json"
+  ],
+  "error": null
+}
