@@ -1,0 +1,27 @@
+{
+  "id": "parkovki-i-zaezdy-text-only-hub-publish-r94",
+  "name": "Publish text-only hub page parkovki-i-zaezdy and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 72.099,
+  "started_at_utc": "2026-12-04T20:58:04.568814+00:00",
+  "finished_at_utc": "2026-12-04T20:59:16.669722+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovki-i-zaezdy-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/workspace",
+  "stdout": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stdout.log",
+  "stderr": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stderr.log",
+  "artifacts": [
+    "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-deployment-report.json",
+    "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-desktop-qa.png",
+    "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-mobile-qa.png",
+    "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/site-page-router-parkovki-i-zaezdy-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "otmostka-vokrug-doma-text-only-hub-publish-r94",
+  "name": "Publish text-only hub page otmostka-vokrug-doma and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 70.376,
+  "started_at_utc": "2026-12-04T20:56:54.186635+00:00",
+  "finished_at_utc": "2026-12-04T20:58:04.564769+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-doma-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/workspace",
+  "stdout": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stdout.log",
+  "stderr": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stderr.log",
+  "artifacts": [
+    "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-deployment-report.json",
+    "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-desktop-qa.png",
+    "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-mobile-qa.png",
+    "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/site-page-router-otmostka-vokrug-doma-candidate.php"
+  ],
+  "error": null
+}

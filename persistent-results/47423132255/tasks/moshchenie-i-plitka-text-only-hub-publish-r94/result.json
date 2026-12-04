@@ -1,0 +1,27 @@
+{
+  "id": "moshchenie-i-plitka-text-only-hub-publish-r94",
+  "name": "Publish text-only hub page moshchenie-i-plitka and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 87.885,
+  "started_at_utc": "2026-12-04T20:55:26.295068+00:00",
+  "finished_at_utc": "2026-12-04T20:56:54.180815+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-i-plitka-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/workspace",
+  "stdout": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stdout.log",
+  "stderr": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stderr.log",
+  "artifacts": [
+    "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-deployment-report.json",
+    "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-desktop-qa.png",
+    "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-mobile-qa.png",
+    "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/site-page-router-moshchenie-i-plitka-candidate.php"
+  ],
+  "error": null
+}

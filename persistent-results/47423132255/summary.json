@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T20:54:14.004142+00:00",
+  "finished_at_utc": "2026-12-04T20:59:16.669722+00:00",
+  "total_duration_seconds": 302.667,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "posadka-rasteniy-text-only-hub-publish-r94",
+      "name": "Publish text-only hub page posadka-rasteniy and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 72.276,
+      "started_at_utc": "2026-12-04T20:54:14.013975+00:00",
+      "finished_at_utc": "2026-12-04T20:55:26.291579+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-rasteniy-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-rasteniy-text-only-hub-publish-r94/workspace",
+      "stdout": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stdout.log",
+      "stderr": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stderr.log",
+      "artifacts": [
+        "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-deployment-report.json",
+        "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-desktop-qa.png",
+        "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-mobile-qa.png",
+        "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/site-page-router-posadka-rasteniy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "moshchenie-i-plitka-text-only-hub-publish-r94",
+      "name": "Publish text-only hub page moshchenie-i-plitka and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 87.885,
+      "started_at_utc": "2026-12-04T20:55:26.295068+00:00",
+      "finished_at_utc": "2026-12-04T20:56:54.180815+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\moshchenie-i-plitka-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/workspace",
+      "stdout": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stdout.log",
+      "stderr": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stderr.log",
+      "artifacts": [
+        "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-deployment-report.json",
+        "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-desktop-qa.png",
+        "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-mobile-qa.png",
+        "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/site-page-router-moshchenie-i-plitka-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "otmostka-vokrug-doma-text-only-hub-publish-r94",
+      "name": "Publish text-only hub page otmostka-vokrug-doma and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 70.376,
+      "started_at_utc": "2026-12-04T20:56:54.186635+00:00",
+      "finished_at_utc": "2026-12-04T20:58:04.564769+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otmostka-vokrug-doma-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/workspace",
+      "stdout": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stdout.log",
+      "stderr": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stderr.log",
+      "artifacts": [
+        "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-deployment-report.json",
+        "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-desktop-qa.png",
+        "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-mobile-qa.png",
+        "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/site-page-router-otmostka-vokrug-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "parkovki-i-zaezdy-text-only-hub-publish-r94",
+      "name": "Publish text-only hub page parkovki-i-zaezdy and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 72.099,
+      "started_at_utc": "2026-12-04T20:58:04.568814+00:00",
+      "finished_at_utc": "2026-12-04T20:59:16.669722+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovki-i-zaezdy-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/workspace",
+      "stdout": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stdout.log",
+      "stderr": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stderr.log",
+      "artifacts": [
+        "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-deployment-report.json",
+        "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-desktop-qa.png",
+        "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-mobile-qa.png",
+        "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/site-page-router-parkovki-i-zaezdy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

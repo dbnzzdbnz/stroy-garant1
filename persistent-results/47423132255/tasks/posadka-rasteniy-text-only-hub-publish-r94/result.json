@@ -1,0 +1,27 @@
+{
+  "id": "posadka-rasteniy-text-only-hub-publish-r94",
+  "name": "Publish text-only hub page posadka-rasteniy and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 72.276,
+  "started_at_utc": "2026-12-04T20:54:14.013975+00:00",
+  "finished_at_utc": "2026-12-04T20:55:26.291579+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-rasteniy-text-only-hub-publish-r94\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-rasteniy-text-only-hub-publish-r94/workspace",
+  "stdout": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stdout.log",
+  "stderr": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stderr.log",
+  "artifacts": [
+    "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-deployment-report.json",
+    "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-desktop-qa.png",
+    "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-mobile-qa.png",
+    "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/site-page-router-posadka-rasteniy-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47423132255",
+  "run_attempt": 1,
+  "source_commit": "83c48ebdf8cb6b331401194e9657b11b83a40602",
+  "results_branch": "sandbox-results/run-47423132255-attempt-1",
+  "published_at_utc": "2026-12-04T20:59:18.547851+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 29198824,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 514,
+      "sha256": "af34f806651dc48438aa1d8dac7dd729faf474482985cd2088b27cb4c4134dd6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6506,
+      "sha256": "8f9b20a8a2f5e1e45c99b7bc1f9b94988241c04f4743155d212f75b12d8e0e1b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3592,
+      "sha256": "9cc70010cf3be29954b3952b47eef28d7d01e360541f7cecda4a8df1b97b284d"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-deployment-report.json",
+      "size_bytes": 6136,
+      "sha256": "7ef80068d18705cd69eee3de3c73016028101fb2004579c9a5ae8d00b3816d2d"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-desktop-qa.png",
+      "size_bytes": 2402503,
+      "sha256": "2c5ddb4ab86d993822d168bc09e9600cdb7d255a9538cd14f0480a54f20c797a"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/moshchenie-i-plitka-mobile-qa.png",
+      "size_bytes": 1292125,
+      "sha256": "cd6519e1666f2cb024b3d36512604f38966248ff79b9e1cdb91e792cbaf8db62"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/artifacts/site-page-router-moshchenie-i-plitka-candidate.php",
+      "size_bytes": 3596849,
+      "sha256": "f31a13791637b1ec97007540dac4aed0d292ce7fcfdf07668c7ee27fab8427d6"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/result.json",
+      "size_bytes": 1389,
+      "sha256": "2e7502c978e58a8312169984a2349efb465f2988f2a9792bc63e11b6003fbb0f"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/stdout.log",
+      "size_bytes": 464,
+      "sha256": "4e9fbff7aaa7bf6e503a8034c04fdebf39e8afeabc731523b1418e13a5bc6aec"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/moshchenie-i-plitka-text-only-hub-publish-r94/workspace/page.json",
+      "size_bytes": 14810,
+      "sha256": "1240435ddc02a62aa42bc511c17fa037ff8a873d511e3988bb09372ce5e71d07"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-deployment-report.json",
+      "size_bytes": 5959,
+      "sha256": "1e886519079157fba4f94ca62656f80d025b37ae9287d15b36bc7ed9356eced7"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-desktop-qa.png",
+      "size_bytes": 2367648,
+      "sha256": "ade2b35aff1f02a4f2ecc36bc5e54f7bf328593aa3fa6f9ec013d13624a5c2ad"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/otmostka-vokrug-doma-mobile-qa.png",
+      "size_bytes": 1288250,
+      "sha256": "c190e73b003262d58883739e19624f03828f6d800c1aaf2df0077211c0f427fe"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/artifacts/site-page-router-otmostka-vokrug-doma-candidate.php",
+      "size_bytes": 3626421,
+      "sha256": "1896d352bc74e4809fe4af2b1d5157b1e078a561d89868bc3e3780771d3bd38a"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/result.json",
+      "size_bytes": 1403,
+      "sha256": "9e82693df092f69ee2e85d37d03b56c759d5bcec4c774be58fd36b639c674409"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/stdout.log",
+      "size_bytes": 464,
+      "sha256": "00f5fde8d0cf81c3e52a22bde95df4ebbe7f4489fdcddf4b9ee05f98d9775793"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/otmostka-vokrug-doma-text-only-hub-publish-r94/workspace/page.json",
+      "size_bytes": 13779,
+      "sha256": "b8a5a2d4b29e6fc6508d1719483bf69a2ebb04a4fad66a05bc76860c51e6cf23"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-deployment-report.json",
+      "size_bytes": 5890,
+      "sha256": "17bfb2d9f7815f3ac2332446a748cca231c2ac0cf1b773a1c504a62b5bb63c84"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-desktop-qa.png",
+      "size_bytes": 2351961,
+      "sha256": "b9ed0faff3e83239a8654fb5e23f373260e8a2ab9b80538f8bddd1277579e156"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/parkovki-i-zaezdy-mobile-qa.png",
+      "size_bytes": 1250443,
+      "sha256": "47dd5a24dcf458d9191732d18ff7064d6265289dba29f21d30d07c787020face"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/artifacts/site-page-router-parkovki-i-zaezdy-candidate.php",
+      "size_bytes": 3655436,
+      "sha256": "c6357de4bcaebd7cfc26e8725253a11ebd3f0112e76544170a325b3ebfdcbdbf"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/result.json",
+      "size_bytes": 1361,
+      "sha256": "85e7ab78d98f2248fda53277e59724c6c53c9a527a15614ff7f2af082006c518"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/stdout.log",
+      "size_bytes": 461,
+      "sha256": "9feecbfdebfa5702689605e0e486079dfc9a1d83220ea41b504c880f81a6837a"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/parkovki-i-zaezdy-text-only-hub-publish-r94/workspace/page.json",
+      "size_bytes": 13257,
+      "sha256": "cd6f7a09549006d9c476bc4d3232cac629d6d23f076e036baaa6bb7e22bfc542"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-deployment-report.json",
+      "size_bytes": 5144,
+      "sha256": "2c80ba35354876eb2090adb7136c465ae57f9f1a8c37b2e80c48d612b239dd7f"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-desktop-qa.png",
+      "size_bytes": 2320376,
+      "sha256": "8aaaa75f364d140719e0a82d0e73a28145dfc44fdd1a330d6e35967755ecdf88"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/posadka-rasteniy-mobile-qa.png",
+      "size_bytes": 1215153,
+      "sha256": "1ae707f18812b9a1bf3df0ecf2b087bdc43b5d6cb8fe5925a5309d9b1d04e421"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/artifacts/site-page-router-posadka-rasteniy-candidate.php",
+      "size_bytes": 3566268,
+      "sha256": "e52e405d074c300657650f16d7517524f20fdb0ec9d6806d3be7079961c5d746"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/result.json",
+      "size_bytes": 1347,
+      "sha256": "1191c7ca9b4c9007099831872da3a3dc275aedb785313392fca8aa397400f547"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/stdout.log",
+      "size_bytes": 454,
+      "sha256": "f519b57e90c18436afd0483531c9b751353cfbb55d063e0c93ebbb84f314f29d"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/posadka-rasteniy-text-only-hub-publish-r94/workspace/page.json",
+      "size_bytes": 12597,
+      "sha256": "e760232cc4cd478e20dac57127dc361d3e3f398dc6407af4635f39fa51147241"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47423132255"
+}
