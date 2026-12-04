@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fcd8ab3ba6e8160b13700c595e81ffb6154cc133",
+  "run_id": "47331183398",
+  "manifests": [
+    {
+      "path": "inbox/stump-removal-and-tree-felling-six-pages-publish-20261204-63.json",
+      "name": "Publish stump removal and tree felling service pages",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

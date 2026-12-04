@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\udalenie-korney-pney-publish-r63\workspace\_cloud_task.py", line 10, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\udalenie-korney-pney-publish-r63\workspace\_cloud_task.py", line 12, in <module>
+    subprocess.run([sys.executable,"-m","pip","install","--disable-pip-version-check","Pillow"],check=True,timeout=240,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe', '-m', 'pip', 'install', '--disable-pip-version-check', 'Pillow']' returned non-zero exit status 1.

@@ -1,0 +1,160 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T12:07:13.558175+00:00",
+  "finished_at_utc": "2026-12-04T12:07:13.603887+00:00",
+  "total_duration_seconds": 0.046,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 6,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "korchyovka-pney-ekskavatorom-publish-r63",
+      "name": "Publish Корчёвка пней экскаватором page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T12:07:13.570073+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.573127+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-pney-ekskavatorom-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/korchyovka-pney-ekskavatorom-publish-r63/workspace",
+      "stdout": "tasks/korchyovka-pney-ekskavatorom-publish-r63/stdout.log",
+      "stderr": "tasks/korchyovka-pney-ekskavatorom-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 58-65: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "udalenie-korney-pney-publish-r63",
+      "name": "Publish Удаление корней пней page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T12:07:13.576667+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.579714+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-korney-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/udalenie-korney-pney-publish-r63/workspace",
+      "stdout": "tasks/udalenie-korney-pney-publish-r63/stdout.log",
+      "stderr": "tasks/udalenie-korney-pney-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 50-57: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "udalenie-pney-drobleniem-publish-r63",
+      "name": "Publish Удаление пней дроблением page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T12:07:13.581738+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.585784+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-pney-drobleniem-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/udalenie-pney-drobleniem-publish-r63/workspace",
+      "stdout": "tasks/udalenie-pney-drobleniem-publish-r63/stdout.log",
+      "stderr": "tasks/udalenie-pney-drobleniem-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 54-61: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "khimicheskoe-udalenie-pney-publish-r63",
+      "name": "Publish Химическое удаление пней page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-04T12:07:13.589339+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.591856+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\khimicheskoe-udalenie-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/khimicheskoe-udalenie-pney-publish-r63/workspace",
+      "stdout": "tasks/khimicheskoe-udalenie-pney-publish-r63/stdout.log",
+      "stderr": "tasks/khimicheskoe-udalenie-pney-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 56-65: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "frezerovanie-pney-publish-r63",
+      "name": "Publish Фрезерование пней page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T12:07:13.595162+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.597804+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\frezerovanie-pney-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/frezerovanie-pney-publish-r63/workspace",
+      "stdout": "tasks/frezerovanie-pney-publish-r63/stdout.log",
+      "stderr": "tasks/frezerovanie-pney-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 47-58: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "spil-derevev-publish-r63",
+      "name": "Publish Спил деревьев page with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T12:07:13.599829+00:00",
+      "finished_at_utc": "2026-12-04T12:07:13.603887+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-publish-r63\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/spil-derevev-publish-r63/workspace",
+      "stdout": "tasks/spil-derevev-publish-r63/stdout.log",
+      "stderr": "tasks/spil-derevev-publish-r63/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 42-45: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
