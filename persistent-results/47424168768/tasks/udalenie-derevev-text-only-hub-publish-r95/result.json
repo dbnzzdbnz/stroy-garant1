@@ -1,0 +1,27 @@
+{
+  "id": "udalenie-derevev-text-only-hub-publish-r95",
+  "name": "Publish text-only hub page udalenie-derevev and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 45.804,
+  "started_at_utc": "2026-12-04T21:00:39.973141+00:00",
+  "finished_at_utc": "2026-12-04T21:01:25.776833+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-derevev-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/udalenie-derevev-text-only-hub-publish-r95/workspace",
+  "stdout": "tasks/udalenie-derevev-text-only-hub-publish-r95/stdout.log",
+  "stderr": "tasks/udalenie-derevev-text-only-hub-publish-r95/stderr.log",
+  "artifacts": [
+    "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/site-page-router-udalenie-derevev-candidate.php",
+    "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-deployment-report.json",
+    "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-desktop-qa.png",
+    "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-mobile-qa.png"
+  ],
+  "error": null
+}

@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:00:39.963262+00:00",
+  "finished_at_utc": "2026-12-04T21:05:52.654846+00:00",
+  "total_duration_seconds": 312.695,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "udalenie-derevev-text-only-hub-publish-r95",
+      "name": "Publish text-only hub page udalenie-derevev and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 45.804,
+      "started_at_utc": "2026-12-04T21:00:39.973141+00:00",
+      "finished_at_utc": "2026-12-04T21:01:25.776833+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\udalenie-derevev-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/udalenie-derevev-text-only-hub-publish-r95/workspace",
+      "stdout": "tasks/udalenie-derevev-text-only-hub-publish-r95/stdout.log",
+      "stderr": "tasks/udalenie-derevev-text-only-hub-publish-r95/stderr.log",
+      "artifacts": [
+        "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/site-page-router-udalenie-derevev-candidate.php",
+        "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-deployment-report.json",
+        "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-desktop-qa.png",
+        "tasks/udalenie-derevev-text-only-hub-publish-r95/artifacts/udalenie-derevev-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "raschistka-territorii-text-only-hub-publish-r95",
+      "name": "Publish text-only hub page raschistka-territorii and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 70.429,
+      "started_at_utc": "2026-12-04T21:01:25.781695+00:00",
+      "finished_at_utc": "2026-12-04T21:02:36.209963+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\raschistka-territorii-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/raschistka-territorii-text-only-hub-publish-r95/workspace",
+      "stdout": "tasks/raschistka-territorii-text-only-hub-publish-r95/stdout.log",
+      "stderr": "tasks/raschistka-territorii-text-only-hub-publish-r95/stderr.log",
+      "artifacts": [
+        "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-deployment-report.json",
+        "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-desktop-qa.png",
+        "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-mobile-qa.png",
+        "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/site-page-router-raschistka-territorii-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-text-only-hub-publish-r95",
+      "name": "Publish text-only hub page uborka-snega and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 128.216,
+      "started_at_utc": "2026-12-04T21:02:36.214007+00:00",
+      "finished_at_utc": "2026-12-04T21:04:44.430134+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-text-only-hub-publish-r95/workspace",
+      "stdout": "tasks/uborka-snega-text-only-hub-publish-r95/stdout.log",
+      "stderr": "tasks/uborka-snega-text-only-hub-publish-r95/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-text-only-hub-publish-r95/artifacts/site-page-router-uborka-snega-candidate.php",
+        "tasks/uborka-snega-text-only-hub-publish-r95/artifacts/uborka-snega-deployment-report.json",
+        "tasks/uborka-snega-text-only-hub-publish-r95/artifacts/uborka-snega-desktop-qa.png",
+        "tasks/uborka-snega-text-only-hub-publish-r95/artifacts/uborka-snega-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95",
+      "name": "Publish text-only hub page demontazh-domov-i-sooruzheniy and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 68.218,
+      "started_at_utc": "2026-12-04T21:04:44.434183+00:00",
+      "finished_at_utc": "2026-12-04T21:05:52.652822+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/workspace",
+      "stdout": "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/stdout.log",
+      "stderr": "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/stderr.log",
+      "artifacts": [
+        "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/artifacts/demontazh-domov-i-sooruzheniy-deployment-report.json",
+        "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/artifacts/demontazh-domov-i-sooruzheniy-desktop-qa.png",
+        "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/artifacts/demontazh-domov-i-sooruzheniy-mobile-qa.png",
+        "tasks/demontazh-domov-i-sooruzheniy-text-only-hub-publish-r95/artifacts/site-page-router-demontazh-domov-i-sooruzheniy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

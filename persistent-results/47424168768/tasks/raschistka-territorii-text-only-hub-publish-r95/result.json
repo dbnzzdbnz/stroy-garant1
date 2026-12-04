@@ -1,0 +1,27 @@
+{
+  "id": "raschistka-territorii-text-only-hub-publish-r95",
+  "name": "Publish text-only hub page raschistka-territorii and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 70.429,
+  "started_at_utc": "2026-12-04T21:01:25.781695+00:00",
+  "finished_at_utc": "2026-12-04T21:02:36.209963+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\raschistka-territorii-text-only-hub-publish-r95\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/raschistka-territorii-text-only-hub-publish-r95/workspace",
+  "stdout": "tasks/raschistka-territorii-text-only-hub-publish-r95/stdout.log",
+  "stderr": "tasks/raschistka-territorii-text-only-hub-publish-r95/stderr.log",
+  "artifacts": [
+    "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-deployment-report.json",
+    "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-desktop-qa.png",
+    "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/raschistka-territorii-mobile-qa.png",
+    "tasks/raschistka-territorii-text-only-hub-publish-r95/artifacts/site-page-router-raschistka-territorii-candidate.php"
+  ],
+  "error": null
+}
