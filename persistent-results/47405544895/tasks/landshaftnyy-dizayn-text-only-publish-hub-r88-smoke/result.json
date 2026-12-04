@@ -1,0 +1,24 @@
+{
+  "id": "landshaftnyy-dizayn-text-only-publish-hub-r88-smoke",
+  "name": "Publish text-only category page landshaftnyy-dizayn using the exact category URL route and verify layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 7.471,
+  "started_at_utc": "2026-12-04T19:11:33.532499+00:00",
+  "finished_at_utc": "2026-12-04T19:11:41.004144+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnyy-dizayn-text-only-publish-hub-r88-smoke\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/workspace",
+  "stdout": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/stdout.log",
+  "stderr": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/artifacts/landshaftnyy-dizayn-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

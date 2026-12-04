@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47405544895",
+  "run_attempt": 1,
+  "source_commit": "38a93e1bad4b615f41479ec5faa27ab7c36cf734",
+  "results_branch": "sandbox-results/run-47405544895-attempt-1",
+  "published_at_utc": "2026-12-04T19:11:42.687464+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 60641,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 522,
+      "sha256": "a22aa7e12bf170c7c86240313de67b2371435b8379e428bfa6dc4f6736013bd0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1646,
+      "sha256": "dff6f191e0af2c2b419b0580e70381152adc896ff214bf02c0ec37d1aa14dc32"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 995,
+      "sha256": "4b2a918e2e3d0d0eed6de41bffaf9a32ea6c6629269bac9408bdd81b2033a2dd"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/artifacts/landshaftnyy-dizayn-deployment-report.json",
+      "size_bytes": 976,
+      "sha256": "9849fe16880dcf11addcf54de7abca4937dc09747c93e62ae8f58470bacb85dd"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/result.json",
+      "size_bytes": 1144,
+      "sha256": "108ba84c5632289e3f527a8bab696f20c3ba0c1c3e133af2a1524f3d82027fe5"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/stderr.log",
+      "size_bytes": 620,
+      "sha256": "e208c0baf6abd16588a61768f1a89ae4a93be8673907f827b47407cd0a189bcc"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/stdout.log",
+      "size_bytes": 1017,
+      "sha256": "ba4d547cc89ffb3010681c02939d40b83e2d324cc83f5f441b01254963a44aa7"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/workspace/_cloud_task.py",
+      "size_bytes": 40129,
+      "sha256": "57a5c20084748117d4f1c96167c95274d1021d26dab4e4310d8a94b5db8dc492"
+    },
+    {
+      "path": "tasks/landshaftnyy-dizayn-text-only-publish-hub-r88-smoke/workspace/page.json",
+      "size_bytes": 13592,
+      "sha256": "b0498c5ffcff94d1cded6385a31b293e037b714e005609f52a7d0bfc76045585"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47405544895"
+}
