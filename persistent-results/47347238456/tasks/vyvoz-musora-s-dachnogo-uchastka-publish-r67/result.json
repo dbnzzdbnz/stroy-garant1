@@ -1,0 +1,24 @@
+{
+  "id": "vyvoz-musora-s-dachnogo-uchastka-publish-r67",
+  "name": "Publish dacha waste hauling service page with Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 96.542,
+  "started_at_utc": "2026-12-04T13:51:49.837433+00:00",
+  "finished_at_utc": "2026-12-04T13:53:26.380947+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-musora-s-dachnogo-uchastka-publish-r67\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/workspace",
+  "stdout": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stdout.log",
+  "stderr": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stderr.log",
+  "artifacts": [
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

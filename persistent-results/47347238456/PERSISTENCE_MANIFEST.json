@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47347238456",
+  "run_attempt": 1,
+  "source_commit": "cab0af095774c36cb643c35e26e992bc6dfef68c",
+  "results_branch": "sandbox-results/run-47347238456-attempt-1",
+  "published_at_utc": "2026-12-04T13:58:18.330335+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 271922,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 566,
+      "sha256": "afff73a1dbc73edd4d9042bbc7e661ff1aa3baac05f896ab149994a6c6d27a35"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7394,
+      "sha256": "7d0c2ed57887cfce241b3554e58c83d22c3131adef7688a898183ff68a81ae5d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3313,
+      "sha256": "50b4487cc515461dbd653302b5588b7088772ae9b6f3a69e25b9729fbc6119fa"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+      "size_bytes": 1275,
+      "sha256": "a0d250738b3852bbea8a37792677fa17de6dffafeda2c0387da26fd2c2633267"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/result.json",
+      "size_bytes": 1028,
+      "sha256": "7e2057dc26b8f5eafe90da1fa6ad281355135bbbd26c0e600d047d12b2265a74"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stderr.log",
+      "size_bytes": 1484,
+      "sha256": "19f501acd7c29c6f99130192d60f73d0e82776fd2fc26a9bd0e52370d957ae5f"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stdout.log",
+      "size_bytes": 1309,
+      "sha256": "1b69a7481a776499cf3cbf4227272568a563bf4a0adfdbc4d9e280c17f58bf08"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/workspace/page.json",
+      "size_bytes": 14506,
+      "sha256": "2f5412342abe98d7e39b7257e4b88317cf28d7ef3cc508d10f3e8ea8b4259635"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/artifacts/pokos-travy-trimmerom-deployment-report.json",
+      "size_bytes": 1434,
+      "sha256": "18a0fa0227368737b50c86d2cad42280969ff353a245ae3e6f05ae216aefb46f"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/result.json",
+      "size_bytes": 986,
+      "sha256": "b79b3827a1bf7fe07546bddd1f9beb0906f63dd57d075b7f4cc987f984cf4837"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/stderr.log",
+      "size_bytes": 2156,
+      "sha256": "e55b23933c65371943cc895eb9e1f98f28707cb028937bc6e2733f8c4560562b"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/stdout.log",
+      "size_bytes": 1468,
+      "sha256": "99f9902e06317f7f5dcd85fe66e9eabaeb024fa74c92fbc2367b1c6886153479"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r67/workspace/page.json",
+      "size_bytes": 14862,
+      "sha256": "42dc0c1b2dd24eb541b1e86f2230a77ed3720c10ca71811984f9c0349d8a7444"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/artifacts/tseny-na-raschistku-uchastka-deployment-report.json",
+      "size_bytes": 1276,
+      "sha256": "e6eaada9240ff653ed64399118b2b0bda03826d2bc07bfe81740c02b6e7fbc32"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/result.json",
+      "size_bytes": 1046,
+      "sha256": "df5b37e40b8139aff0944ef401911c573c533fc81580c65ee5c1b682228a8170"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/stderr.log",
+      "size_bytes": 1487,
+      "sha256": "025acb299326dc24aad8ac87b343fd6d4ae74dcd57d117d4d5382707b1c8ed6e"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/stdout.log",
+      "size_bytes": 1310,
+      "sha256": "a524317653c3aee14bbbf19d6dc6c71cecf63ec9c6cff20921d786716c3b0a2f"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r67/workspace/page.json",
+      "size_bytes": 14587,
+      "sha256": "1b20f1dd4311306a7058cb09ae43f1bcbed8cd7c26811e40f4c14dae957be5c2"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+      "size_bytes": 1263,
+      "sha256": "45a615c5fab1d332b60cd9651035a25785ee1739e7a704a8b083d29a4406bbe9"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/result.json",
+      "size_bytes": 1010,
+      "sha256": "f1ed3bd03c6362337f0cd7c4f9388ab9bf6150dda26764bbbb0c9321b1f4e603"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/stderr.log",
+      "size_bytes": 1475,
+      "sha256": "71379af0a1af8464847f875cee3b106837b02ca456e8919b01a0759e00ff747b"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/stdout.log",
+      "size_bytes": 1297,
+      "sha256": "7df3a7079f3713bf0bebc6da1a6e9b68737184851728074c62429aa6712e4c2a"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r67/workspace/page.json",
+      "size_bytes": 14036,
+      "sha256": "8d5301d6e2fcb5e0ca3ffb26aa42ccb34df7f412eda5a2729b30e2e4448678c3"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/artifacts/uborka-snega-vruchnuyu-deployment-report.json",
+      "size_bytes": 1261,
+      "sha256": "513d737a680cb3e1df706affc46f06e7f8c1330c110cc27b8fca6692601e7fd6"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/result.json",
+      "size_bytes": 998,
+      "sha256": "00a98dc5509b5d0d98daf7d6906a6a8b15633b7eeaa08d85c86c9725d7483729"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/stderr.log",
+      "size_bytes": 1469,
+      "sha256": "5da756f8eb71c185300f63b2d5cda33d7a864aef464d49c89cda25a412d6120d"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/stdout.log",
+      "size_bytes": 1295,
+      "sha256": "8cf5c7d199869b3f4a4298c0115f691056bb30fb835c6561f4cc04df7a4c3e32"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r67/workspace/page.json",
+      "size_bytes": 14296,
+      "sha256": "6da6750c3694d70d0f420ab49ce48623b69d8e52cf3817ef579cbaa0fc14cf1f"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json",
+      "size_bytes": 1280,
+      "sha256": "7ff85330edbeca9cb9297f1bc9db021e8708eb36537c511dab566f612406dab8"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/result.json",
+      "size_bytes": 1067,
+      "sha256": "ad1f0a35b6492c551b89d704e6d22da048e831af9fdf295716927a3e35475ed4"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stderr.log",
+      "size_bytes": 1499,
+      "sha256": "f01004b8763cb026d5cb3205b6e89c80ecaa1def047e1984fb8e711070907355"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stdout.log",
+      "size_bytes": 1314,
+      "sha256": "0da1845f212f3fadd88b80613125996a6b4cb51f14c1a9e5f097a4c5499fe3c4"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/workspace/page.json",
+      "size_bytes": 14579,
+      "sha256": "86e4f50f5fb05b976505a3a1d10f16dea6affc72342f7790c0b2a7ef7f5644b9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47347238456"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tseny-na-raschistku-uchastka-publish-r67",
+  "name": "Publish site clearing cost guide with no invented price values",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 96.771,
+  "started_at_utc": "2026-12-04T13:53:26.382974+00:00",
+  "finished_at_utc": "2026-12-04T13:55:03.155974+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-raschistku-uchastka-publish-r67\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tseny-na-raschistku-uchastka-publish-r67/workspace",
+  "stdout": "tasks/tseny-na-raschistku-uchastka-publish-r67/stdout.log",
+  "stderr": "tasks/tseny-na-raschistku-uchastka-publish-r67/stderr.log",
+  "artifacts": [
+    "tasks/tseny-na-raschistku-uchastka-publish-r67/artifacts/tseny-na-raschistku-uchastka-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

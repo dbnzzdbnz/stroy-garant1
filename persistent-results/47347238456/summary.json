@@ -1,0 +1,172 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T13:48:19.582725+00:00",
+  "finished_at_utc": "2026-12-04T13:58:16.319385+00:00",
+  "total_duration_seconds": 596.737,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 6,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "pokos-travy-trimmerom-publish-r67",
+      "name": "Publish grass trimming service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 113.719,
+      "started_at_utc": "2026-12-04T13:48:19.593103+00:00",
+      "finished_at_utc": "2026-12-04T13:50:13.311315+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-trimmerom-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/pokos-travy-trimmerom-publish-r67/workspace",
+      "stdout": "tasks/pokos-travy-trimmerom-publish-r67/stdout.log",
+      "stderr": "tasks/pokos-travy-trimmerom-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/pokos-travy-trimmerom-publish-r67/artifacts/pokos-travy-trimmerom-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "izmelchenie-vetok-v-shchepu-publish-r67",
+      "name": "Publish branch chipping service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.516,
+      "started_at_utc": "2026-12-04T13:50:13.317398+00:00",
+      "finished_at_utc": "2026-12-04T13:51:49.833382+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\izmelchenie-vetok-v-shchepu-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/workspace",
+      "stdout": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stdout.log",
+      "stderr": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/izmelchenie-vetok-v-shchepu-publish-r67/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vyvoz-musora-s-dachnogo-uchastka-publish-r67",
+      "name": "Publish dacha waste hauling service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.542,
+      "started_at_utc": "2026-12-04T13:51:49.837433+00:00",
+      "finished_at_utc": "2026-12-04T13:53:26.380947+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-musora-s-dachnogo-uchastka-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/workspace",
+      "stdout": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stdout.log",
+      "stderr": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r67/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-raschistku-uchastka-publish-r67",
+      "name": "Publish site clearing cost guide with no invented price values",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.771,
+      "started_at_utc": "2026-12-04T13:53:26.382974+00:00",
+      "finished_at_utc": "2026-12-04T13:55:03.155974+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-raschistku-uchastka-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-raschistku-uchastka-publish-r67/workspace",
+      "stdout": "tasks/tseny-na-raschistku-uchastka-publish-r67/stdout.log",
+      "stderr": "tasks/tseny-na-raschistku-uchastka-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-raschistku-uchastka-publish-r67/artifacts/tseny-na-raschistku-uchastka-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-na-uchastke-publish-r67",
+      "name": "Publish site snow clearing service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.553,
+      "started_at_utc": "2026-12-04T13:55:03.159765+00:00",
+      "finished_at_utc": "2026-12-04T13:56:39.711988+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-na-uchastke-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-na-uchastke-publish-r67/workspace",
+      "stdout": "tasks/uborka-snega-na-uchastke-publish-r67/stdout.log",
+      "stderr": "tasks/uborka-snega-na-uchastke-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-na-uchastke-publish-r67/artifacts/uborka-snega-na-uchastke-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-vruchnuyu-publish-r67",
+      "name": "Publish manual snow clearing service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 96.601,
+      "started_at_utc": "2026-12-04T13:56:39.716046+00:00",
+      "finished_at_utc": "2026-12-04T13:58:16.317370+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-vruchnuyu-publish-r67\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-vruchnuyu-publish-r67/workspace",
+      "stdout": "tasks/uborka-snega-vruchnuyu-publish-r67/stdout.log",
+      "stderr": "tasks/uborka-snega-vruchnuyu-publish-r67/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-vruchnuyu-publish-r67/artifacts/uborka-snega-vruchnuyu-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

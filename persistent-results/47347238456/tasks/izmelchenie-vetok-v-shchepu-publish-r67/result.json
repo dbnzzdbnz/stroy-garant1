@@ -1,0 +1,24 @@
+{
+  "id": "izmelchenie-vetok-v-shchepu-publish-r67",
+  "name": "Publish branch chipping service page with Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 96.516,
+  "started_at_utc": "2026-12-04T13:50:13.317398+00:00",
+  "finished_at_utc": "2026-12-04T13:51:49.833382+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\izmelchenie-vetok-v-shchepu-publish-r67\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/workspace",
+  "stdout": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stdout.log",
+  "stderr": "tasks/izmelchenie-vetok-v-shchepu-publish-r67/stderr.log",
+  "artifacts": [
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r67/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}
