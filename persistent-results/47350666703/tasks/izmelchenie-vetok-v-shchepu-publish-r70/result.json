@@ -1,0 +1,32 @@
+{
+  "id": "izmelchenie-vetok-v-shchepu-publish-r70",
+  "name": "Retry branch chipping publication after Site Handler recovery",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 261.594,
+  "started_at_utc": "2026-12-04T14:11:12.304482+00:00",
+  "finished_at_utc": "2026-12-04T14:15:33.900067+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\izmelchenie-vetok-v-shchepu-publish-r70\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/workspace",
+  "stdout": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/stdout.log",
+  "stderr": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/stderr.log",
+  "artifacts": [
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-contact-sheet.png",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-desktop.png",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-mobile.png",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-overview-20261204-r67.webp",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-process-20261204-r67.webp",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-result-20261204-r67.webp",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-survey-20261204-r67.webp",
+    "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php"
+  ],
+  "error": null
+}

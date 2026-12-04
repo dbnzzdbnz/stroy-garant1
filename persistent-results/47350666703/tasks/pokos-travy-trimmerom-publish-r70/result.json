@@ -1,0 +1,32 @@
+{
+  "id": "pokos-travy-trimmerom-publish-r70",
+  "name": "Retry grass trimming publication after Site Handler recovery",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 154.752,
+  "started_at_utc": "2026-12-04T14:08:37.546523+00:00",
+  "finished_at_utc": "2026-12-04T14:11:12.300430+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-trimmerom-publish-r70\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pokos-travy-trimmerom-publish-r70/workspace",
+  "stdout": "tasks/pokos-travy-trimmerom-publish-r70/stdout.log",
+  "stderr": "tasks/pokos-travy-trimmerom-publish-r70/stderr.log",
+  "artifacts": [
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-contact-sheet.png",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-deployment-report.json",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-desktop.png",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-mobile.png",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-overview-20261204-r67.webp",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-process-20261204-r67.webp",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-result-20261204-r67.webp",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-survey-20261204-r67.webp",
+    "tasks/pokos-travy-trimmerom-publish-r70/artifacts/site-page-router-pokos-travy-trimmerom-candidate.php"
+  ],
+  "error": null
+}

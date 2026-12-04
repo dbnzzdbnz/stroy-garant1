@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47350666703",
+  "run_attempt": 1,
+  "source_commit": "d890c4b771b71cfa41802ebf3a830e799f7ed502",
+  "results_branch": "sandbox-results/run-47350666703-attempt-1",
+  "published_at_utc": "2026-12-04T14:27:12.904214+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 68629444,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 560,
+      "sha256": "f0a361196c87bf54f908972721884cda16cbfc02dc01df548e490d33b35c5546"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 12807,
+      "sha256": "0a2ffeb8783b934f73acc2da453030c156136663e416a47e6c28b13c9cef750b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 8119,
+      "sha256": "241526ff1b12b13d9de550b1d2fe7c826a96e85e4204f5baabb628a2e9b8fdef"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-contact-sheet.png",
+      "size_bytes": 2385215,
+      "sha256": "0dbc6234794077ff714660c9784fcb985b665ecae9d1b52d3d795008a1f18633"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+      "size_bytes": 13164,
+      "sha256": "e88549d07a53c9ea3212e70276ee632e52b81921a66ada1cc0120ef67c879c2e"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-desktop.png",
+      "size_bytes": 4303770,
+      "sha256": "c972addee0cd7c0c6625d0ac3f1251b4a244383c8527da1ad3c971b046248952"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-mobile.png",
+      "size_bytes": 2173732,
+      "sha256": "1514269f7d6733cb0f2c1f24af35ef4243acd5c30756a8e0a189d51ffdccc4f3"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-overview-20261204-r67.webp",
+      "size_bytes": 113466,
+      "sha256": "d8149eaa2589adb234382426add6abab248efd5dc93aa36d6c575eecbe5928c0"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-process-20261204-r67.webp",
+      "size_bytes": 107070,
+      "sha256": "a623e02b75cf3a03a6e5347c25f0f01c15b630b3cc8bb1c179b3fd7594d44c87"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-result-20261204-r67.webp",
+      "size_bytes": 122674,
+      "sha256": "3506277dc600105c050887f20a7f02d4d0d478a9d66f00786b3742d040c66eba"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/izmelchenie-vetok-v-shchepu-survey-20261204-r67.webp",
+      "size_bytes": 105622,
+      "sha256": "08339fcb7f5c2947d641f523a69b9cd5eed6027700f5c5e08a894218e0f4d985"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php",
+      "size_bytes": 2788640,
+      "sha256": "903e69389825be8ca6a1d7310aa4d46f562724ea0c961841bf42609b2b2543da"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/result.json",
+      "size_bytes": 1921,
+      "sha256": "914c560b83e932db76e40850f61b5aff7e8f340962552fe029d485b970366e94"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/stdout.log",
+      "size_bytes": 496,
+      "sha256": "008748c3a38c6cbd56a57d051d7a1d3a81fee6440905af1e9214cf313f5c19d3"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/izmelchenie-vetok-v-shchepu-publish-r70/workspace/page.json",
+      "size_bytes": 14506,
+      "sha256": "2f5412342abe98d7e39b7257e4b88317cf28d7ef3cc508d10f3e8ea8b4259635"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-contact-sheet.png",
+      "size_bytes": 2277025,
+      "sha256": "06c19b32c6899755feeefd8173d81abc706f1c83e7cbdddd7b8d419f22af7efa"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-deployment-report.json",
+      "size_bytes": 13027,
+      "sha256": "8d178a8ce2c5a45a12f7e0bf2d64985a72afe95f5f996b9c4edac50de79cb174"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-desktop.png",
+      "size_bytes": 4146311,
+      "sha256": "2e069881c9500547f7d8452312a54d62a234c42c805797b727b6e77bf4301b8c"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-mobile.png",
+      "size_bytes": 2121968,
+      "sha256": "9e692c972603b00cfb5a8be7f4a7a880624b896198fc79ed2283a3eb5c8e4e87"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-overview-20261204-r67.webp",
+      "size_bytes": 113080,
+      "sha256": "0b52b59bc34bbd21e246717823682efb92e0c1b362eaf3cb7b47f36d94885393"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-process-20261204-r67.webp",
+      "size_bytes": 102450,
+      "sha256": "a8d2e4d198e85e31d7a123f3724db14e328376901648f8101b22311221c93212"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-result-20261204-r67.webp",
+      "size_bytes": 98608,
+      "sha256": "274c23c7988aab1eaf88dc94c40aef1c02367e251bdaafc8b6f87b05b5046637"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/pokos-travy-trimmerom-survey-20261204-r67.webp",
+      "size_bytes": 98206,
+      "sha256": "513e37c613362105aa8d0add8a6372c8a2534249bdf5495ec6e9992736227ff4"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/artifacts/site-page-router-pokos-travy-trimmerom-candidate.php",
+      "size_bytes": 2782850,
+      "sha256": "34bf6fdd6e6af79eddb875464af08558e321f41d6c869de98db3feef2e6b72c5"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/result.json",
+      "size_bytes": 1782,
+      "sha256": "904845eeccb72e55faf2525d4321c776cb92fca4529f5ce6eeaa75cda885db4a"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/stdout.log",
+      "size_bytes": 490,
+      "sha256": "18735db4ab57864ed18989f5c27dc61bea8fa1ed8c45b9896005883f82fd600a"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/pokos-travy-trimmerom-publish-r70/workspace/page.json",
+      "size_bytes": 14862,
+      "sha256": "42dc0c1b2dd24eb541b1e86f2230a77ed3720c10ca71811984f9c0349d8a7444"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/site-page-router-tseny-na-raschistku-uchastka-candidate.php",
+      "size_bytes": 2800607,
+      "sha256": "c5b1f30a6e002c4586e0c783e66f9b0a7bbeecebb2a23111a18d6236bf710052"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-contact-sheet.png",
+      "size_bytes": 2229065,
+      "sha256": "6d90c227773256a8c47fcfe9ac24039126bdd57881298dec14a5fdcf537b147b"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-deployment-report.json",
+      "size_bytes": 13378,
+      "sha256": "5282d79a8c60ad0bc7c36b456a229c9848d4c75f63927bb37c6aa4f7a3e2c995"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-desktop.png",
+      "size_bytes": 4083754,
+      "sha256": "d345b181d7261652c651517d16820beb686bf184dc4ecd6764cb1d4a80b768fe"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-mobile.png",
+      "size_bytes": 2131729,
+      "sha256": "00fe56669eb910c5dadee309b59b2a3e4912e943cf284e827c2e4d3a1b744929"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+      "size_bytes": 121888,
+      "sha256": "b6d6ab983c9b861bed2e3044950379083ba3e01f7da25e77725eb371c781cf89"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+      "size_bytes": 118132,
+      "sha256": "03a988551f722ff6e46885e805556aa46ddbfd8b87716636576985969b074aec"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+      "size_bytes": 82376,
+      "sha256": "3725fc36c7572fcb7b82a6e2c191d500776b833e6ee5a598dcf238dcd50aee5c"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/artifacts/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+      "size_bytes": 65692,
+      "sha256": "f378370582b2e9083593ba9e6a74070abbcce0f011f59c2c8f0029fac5f9f76c"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/result.json",
+      "size_bytes": 1941,
+      "sha256": "21a22e9d3448b84a2cf74f0ac2cca58bd841d3aee4710a6d15156ae7f2e940b6"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/stdout.log",
+      "size_bytes": 497,
+      "sha256": "4c42a31c97ae4a283517a0ecb9a98f8c834e5249f04e71323073e5b25c4a30db"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/tseny-na-raschistku-uchastka-publish-r70/workspace/page.json",
+      "size_bytes": 14587,
+      "sha256": "1b20f1dd4311306a7058cb09ae43f1bcbed8cd7c26811e40f4c14dae957be5c2"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/site-page-router-uborka-snega-na-uchastke-candidate.php",
+      "size_bytes": 2806609,
+      "sha256": "d302e641400f19271dbb7e5496219f8d6381b7a9bc1fa5683e27ab17aafb9b49"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-contact-sheet.png",
+      "size_bytes": 1879959,
+      "sha256": "8a7f3fd38085ec7bc76061cad9318974d995a8c78f02489b24735fd675dd297f"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+      "size_bytes": 12861,
+      "sha256": "0e37cf7e72835d96663900200aee38955b4e8b9299cc6f7d981751066978dd5a"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-desktop.png",
+      "size_bytes": 3211060,
+      "sha256": "cdf932e777def52a008a954ec0d3c9354ddb8ef40ab71bd3c5e5f2e2ef54ccff"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-mobile.png",
+      "size_bytes": 1763083,
+      "sha256": "0161c11400c359eddb17f6f75a017863977e677d059cae6a66385a0042f36ac6"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-overview-20261204-r67.webp",
+      "size_bytes": 41546,
+      "sha256": "475d238bb99e61a3abbc99aa226d0b0edf11130b61b9dd75038b05ce3ee8a29c"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-process-20261204-r67.webp",
+      "size_bytes": 70698,
+      "sha256": "dbc50d5f485a4584a43e9a2435992afada344041bf180f48bb67694f77f4a771"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-result-20261204-r67.webp",
+      "size_bytes": 85452,
+      "sha256": "fea16195f22e802265f747ffa34b0770fb9bb76bc67b808275dadf55e7cc58bd"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/artifacts/uborka-snega-na-uchastke-survey-20261204-r67.webp",
+      "size_bytes": 65826,
+      "sha256": "b98fb0035eb10966b5d3dfee659f95f1e832140736b080067e8a229aee01816f"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/result.json",
+      "size_bytes": 1859,
+      "sha256": "20abb504fe8aed3744fa44d60280d39bcaa6732918a0726b45ef4357ca520f14"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/stdout.log",
+      "size_bytes": 484,
+      "sha256": "8ce71e23ef30eeddc97dbd4ae0dcd8531776df4eb19a1376f164375f50b22815"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-na-uchastke-publish-r70/workspace/page.json",
+      "size_bytes": 14036,
+      "sha256": "8d5301d6e2fcb5e0ca3ffb26aa42ccb34df7f412eda5a2729b30e2e4448678c3"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/site-page-router-uborka-snega-vruchnuyu-candidate.php",
+      "size_bytes": 2813261,
+      "sha256": "6d49ee7867c537ce4508933205da2cb83aff5ea396653da38507d86eedb367e0"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-contact-sheet.png",
+      "size_bytes": 2089672,
+      "sha256": "29b4df8677b50330489d93856c241a45f67060a14d8e4a8d3d4c66778e7dfd53"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-deployment-report.json",
+      "size_bytes": 12798,
+      "sha256": "3754ab818395e278fafb466348ecf9d9852d53a2349b0820c3f93441d0c341e3"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-desktop.png",
+      "size_bytes": 3682151,
+      "sha256": "5229bbc1a4a806bab4bca85a7fca6fdad896af3df4063a0aa958d54f1b0659df"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-mobile.png",
+      "size_bytes": 1947867,
+      "sha256": "903670c86942d95b32344b2fc5263cdbac59f4613ddd1b32f02b4ad4bc24ce7a"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-overview-20261204-r67.webp",
+      "size_bytes": 80388,
+      "sha256": "3a036baf8bb76e63383df51704475983d1b2810c6b0468b6731b0dcf94f34df4"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-process-20261204-r67.webp",
+      "size_bytes": 73970,
+      "sha256": "aaefcb2575d2e40d3085d1e7e2a0b7ac3528a6995ae35722fee30b95b575651b"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-result-20261204-r67.webp",
+      "size_bytes": 80628,
+      "sha256": "223c0992ef8d91518b57b7cc284617ee9959eb2d1b4014229b39754d8d5da408"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/artifacts/uborka-snega-vruchnuyu-survey-20261204-r67.webp",
+      "size_bytes": 84996,
+      "sha256": "72b977ff5a83ce6224139ca86eb4956a1d156593f90907d4f9bf626316ee3027"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/result.json",
+      "size_bytes": 1811,
+      "sha256": "6c949f629635a89941e1b497b840ecccfa9e37d9fe9cd3646f4e7e938bc8b848"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/stdout.log",
+      "size_bytes": 482,
+      "sha256": "6d1fe17d03463bc497cd36ae82a8f96cbda53266a860a0093bb9b57de48ae4f4"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-vruchnuyu-publish-r70/workspace/page.json",
+      "size_bytes": 14296,
+      "sha256": "6da6750c3694d70d0f420ab49ce48623b69d8e52cf3817ef579cbaa0fc14cf1f"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/site-page-router-vyvoz-musora-s-dachnogo-uchastka-candidate.php",
+      "size_bytes": 2794558,
+      "sha256": "955aacb839db4710c04b24578be5e5956c5a0ee7c2921b0a43536c978248ce07"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-contact-sheet.png",
+      "size_bytes": 2364470,
+      "sha256": "b425203b0ccb24635c476a2b8a9bf740124633349ee544e0eefb105cc63b7de5"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json",
+      "size_bytes": 13264,
+      "sha256": "be99c4387d104022aaff1167c8d69cf465d524cbafdf4d4c5bd00d815dec77ab"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-desktop.png",
+      "size_bytes": 4256645,
+      "sha256": "77799c33b355cd1a7deb201714b499c256247c6617b974162a8c855733b180e3"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-mobile.png",
+      "size_bytes": 2182583,
+      "sha256": "69034f1f9f0271aa8a50ccdb10ef95c6acde908c5ade4ecba6f3d5aa76aca792"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-overview-20261204-r67.webp",
+      "size_bytes": 126258,
+      "sha256": "5b19988e98d581a2ed294ee312c54ca6dbad7ead3ac105d73f37ffceb6398577"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-process-20261204-r67.webp",
+      "size_bytes": 85612,
+      "sha256": "1027224dcad2cd1d329a49146f44595367bb58e035d4f3f6dbe34c966001a194"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-result-20261204-r67.webp",
+      "size_bytes": 116462,
+      "sha256": "95434e08b6c332451a5285a81a05c16980e7fd9d70668e951519e369bb4a3293"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-survey-20261204-r67.webp",
+      "size_bytes": 108316,
+      "sha256": "b687381a4b0cefb2662c3d958fa82a993657e71d3d301eb02cd35f42955cdc22"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/result.json",
+      "size_bytes": 2040,
+      "sha256": "d3364c12588f430fa2a94e27c24cda2882b3d41e46225dfd2d49660233b3e8a6"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/stdout.log",
+      "size_bytes": 501,
+      "sha256": "221b3670bcfc1e06d0f090fd141ba600ef05d29cdbd5decf7040ec068cc1ef02"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/workspace/page.json",
+      "size_bytes": 14579,
+      "sha256": "86e4f50f5fb05b976505a3a1d10f16dea6affc72342f7790c0b2a7ef7f5644b9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47350666703"
+}

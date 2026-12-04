@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d890c4b771b71cfa41802ebf3a830e799f7ed502",
+  "run_id": "47350666703",
+  "manifests": [
+    {
+      "path": "inbox/winter-and-site-cleaning-retry-after-handler-recovery-20261204-75.json",
+      "name": "Retry six winter and site cleaning pages after confirmed Site Handler recovery",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 86866,
+  "worker_exit_code": 0,
+  "finished": true
+}

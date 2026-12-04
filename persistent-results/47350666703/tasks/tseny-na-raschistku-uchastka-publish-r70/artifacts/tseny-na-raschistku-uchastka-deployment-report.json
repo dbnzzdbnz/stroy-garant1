@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "6d90c227773256a8c47fcfe9ac24039126bdd57881298dec14a5fdcf537b147b"
+  },
+  "images": [
+    {
+      "filename": "tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+      "path": "assets/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+      "alt": "Участок с разной плотностью растительности перед оценкой",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 121888,
+      "sha256": "b6d6ab983c9b861bed2e3044950379083ba3e01f7da25e77725eb371c781cf89"
+    },
+    {
+      "filename": "tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+      "path": "assets/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+      "alt": "Осмотр площади, рельефа и доступа техники",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 65692,
+      "sha256": "f378370582b2e9083593ba9e6a74070abbcce0f011f59c2c8f0029fac5f9f76c"
+    },
+    {
+      "filename": "tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+      "path": "assets/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+      "alt": "Оценка отдельных зон: кустарник, пни и древесные остатки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 118132,
+      "sha256": "03a988551f722ff6e46885e805556aa46ddbfd8b87716636576985969b074aec"
+    },
+    {
+      "filename": "tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+      "path": "assets/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+      "alt": "Расчищенная площадка после согласованного объёма работ",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 82376,
+      "sha256": "3725fc36c7572fcb7b82a6e2c191d500776b833e6ee5a598dcf238dcd50aee5c"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_172159.86555807.php.bak",
+  "router_before_sha256": "955aacb839db4710c04b24578be5e5956c5a0ee7c2921b0a43536c978248ce07",
+  "router_after_sha256": "c5b1f30a6e002c4586e0c783e66f9b0a7bbeecebb2a23111a18d6236bf710052",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Цены на расчистку участка — из чего складывается стоимость | Строй Гарант",
+      "description": "Как рассчитывается стоимость расчистки участка: площадь, растительность, пни, доступ техники, сбор остатков, погрузка и вывоз материалов.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/",
+      "h1": [
+        "Цены на расчистку участка"
+      ],
+      "h2": [
+        "Почему нельзя определить цену только по площади",
+        "Какие работы могут входить в расчистку",
+        "Площадь и конфигурация участка",
+        "Высота и плотность растительности",
+        "Пни, корни и подземные препятствия",
+        "Подъезд и применение техники",
+        "Сбор, измельчение и вывоз остатков",
+        "Восстановление грунта после работ",
+        "Как подготовить данные для предварительной сметы",
+        "Что должно быть указано в согласованной стоимости",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 793,
+      "gallery": [
+        {
+          "src": "/assets/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок с разной плотностью растительности перед оценкой"
+        },
+        {
+          "src": "/assets/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Осмотр площади, рельефа и доступа техники"
+        },
+        {
+          "src": "/assets/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Оценка отдельных зон: кустарник, пни и древесные остатки"
+        },
+        {
+          "src": "/assets/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная площадка после согласованного объёма работ"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Цены на расчистку участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "label": "Покос травы"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+      "label": "Вырубка кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+      "label": "Раскорчёвка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "label": "Корчёвка пней экскаватором"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+      "label": "Измельчение веток в щепу"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "label": "Уборка и расчистка участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-raschistku-uchastka-publish-r70\\artifacts\\site-page-router-tseny-na-raschistku-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+      "state": "missing",
+      "sha256": "b6d6ab983c9b861bed2e3044950379083ba3e01f7da25e77725eb371c781cf89",
+      "write_result": {
+        "written": true,
+        "bytes": 121888,
+        "sha256": "b6d6ab983c9b861bed2e3044950379083ba3e01f7da25e77725eb371c781cf89",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+      "state": "missing",
+      "sha256": "f378370582b2e9083593ba9e6a74070abbcce0f011f59c2c8f0029fac5f9f76c",
+      "write_result": {
+        "written": true,
+        "bytes": 65692,
+        "sha256": "f378370582b2e9083593ba9e6a74070abbcce0f011f59c2c8f0029fac5f9f76c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+      "state": "missing",
+      "sha256": "03a988551f722ff6e46885e805556aa46ddbfd8b87716636576985969b074aec",
+      "write_result": {
+        "written": true,
+        "bytes": 118132,
+        "sha256": "03a988551f722ff6e46885e805556aa46ddbfd8b87716636576985969b074aec",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+      "state": "missing",
+      "sha256": "3725fc36c7572fcb7b82a6e2c191d500776b833e6ee5a598dcf238dcd50aee5c",
+      "write_result": {
+        "written": true,
+        "bytes": 82376,
+        "sha256": "3725fc36c7572fcb7b82a6e2c191d500776b833e6ee5a598dcf238dcd50aee5c",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2800607,
+    "sha256": "c5b1f30a6e002c4586e0c783e66f9b0a7bbeecebb2a23111a18d6236bf710052",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/tseny-na-raschistku-uchastka-overview-20261204-r67.webp",
+    "assets/tseny-na-raschistku-uchastka-survey-20261204-r67.webp",
+    "assets/tseny-na-raschistku-uchastka-process-20261204-r67.webp",
+    "assets/tseny-na-raschistku-uchastka-result-20261204-r67.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

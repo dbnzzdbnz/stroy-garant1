@@ -1,0 +1,32 @@
+{
+  "id": "vyvoz-musora-s-dachnogo-uchastka-publish-r70",
+  "name": "Retry dacha waste hauling publication after Site Handler recovery",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 218.585,
+  "started_at_utc": "2026-12-04T14:15:33.904116+00:00",
+  "finished_at_utc": "2026-12-04T14:19:12.488646+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-musora-s-dachnogo-uchastka-publish-r70\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/workspace",
+  "stdout": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/stdout.log",
+  "stderr": "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/stderr.log",
+  "artifacts": [
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/site-page-router-vyvoz-musora-s-dachnogo-uchastka-candidate.php",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-contact-sheet.png",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-desktop.png",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-mobile.png",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-overview-20261204-r67.webp",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-process-20261204-r67.webp",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-result-20261204-r67.webp",
+    "tasks/vyvoz-musora-s-dachnogo-uchastka-publish-r70/artifacts/vyvoz-musora-s-dachnogo-uchastka-survey-20261204-r67.webp"
+  ],
+  "error": null
+}
