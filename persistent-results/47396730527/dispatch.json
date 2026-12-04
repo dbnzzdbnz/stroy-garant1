@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "471608e1fe69b4e67a7566206338c18fad42dd9b",
+  "run_id": "47396730527",
+  "manifests": [
+    {
+      "path": "inbox/text-only-five-garden-path-pages-20261204-r84.json",
+      "name": "Publish five remaining garden pathway service pages as responsive text-only content",
+      "task_count": 5
+    }
+  ],
+  "task_count": 5,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 65361,
+  "worker_exit_code": 1,
+  "finished": true
+}

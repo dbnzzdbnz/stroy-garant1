@@ -1,0 +1,22 @@
+{
+  "id": "sadovye-dorozhki-iz-bruschatki-text-only-publish-r84",
+  "name": "Replace the placeholder route for Садовые дорожки из брусчатки with a full responsive text-only service page; verify desktop and mobile rendering",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.002,
+  "started_at_utc": "2026-12-04T18:21:42.241008+00:00",
+  "finished_at_utc": "2026-12-04T18:21:42.243546+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sadovye-dorozhki-iz-bruschatki-text-only-publish-r84\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/workspace",
+  "stdout": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stdout.log",
+  "stderr": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 96-102: character maps to <undefined>"
+}

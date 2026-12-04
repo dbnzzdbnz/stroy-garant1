@@ -1,0 +1,22 @@
+{
+  "id": "dorozhki-iz-spilov-dereva-text-only-publish-r84",
+  "name": "Replace the placeholder route for Дорожки из спилов дерева with a full responsive text-only service page; verify desktop and mobile rendering",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.003,
+  "started_at_utc": "2026-12-04T18:21:42.219730+00:00",
+  "finished_at_utc": "2026-12-04T18:21:42.222272+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-spilov-dereva-text-only-publish-r84\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/workspace",
+  "stdout": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stdout.log",
+  "stderr": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 91-97: character maps to <undefined>"
+}

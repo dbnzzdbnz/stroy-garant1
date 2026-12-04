@@ -1,0 +1,136 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T18:21:42.205793+00:00",
+  "finished_at_utc": "2026-12-04T18:21:42.251646+00:00",
+  "total_duration_seconds": 0.046,
+  "task_count": 5,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 5,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "dorozhki-iz-spilov-dereva-text-only-publish-r84",
+      "name": "Replace the placeholder route for Дорожки из спилов дерева with a full responsive text-only service page; verify desktop and mobile rendering",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T18:21:42.219730+00:00",
+      "finished_at_utc": "2026-12-04T18:21:42.222272+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-spilov-dereva-text-only-publish-r84\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/workspace",
+      "stdout": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stdout.log",
+      "stderr": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 91-97: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-betona-text-only-publish-r84",
+      "name": "Replace the placeholder route for Дорожки из бетона with a full responsive text-only service page; verify desktop and mobile rendering",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T18:21:42.227338+00:00",
+      "finished_at_utc": "2026-12-04T18:21:42.229613+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-betona-text-only-publish-r84\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-betona-text-only-publish-r84/workspace",
+      "stdout": "tasks/dorozhki-iz-betona-text-only-publish-r84/stdout.log",
+      "stderr": "tasks/dorozhki-iz-betona-text-only-publish-r84/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 84-90: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-dosok-text-only-publish-r84",
+      "name": "Replace the placeholder route for Дорожки из досок with a full responsive text-only service page; verify desktop and mobile rendering",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-04T18:21:42.234167+00:00",
+      "finished_at_utc": "2026-12-04T18:21:42.236956+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-dosok-text-only-publish-r84\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-dosok-text-only-publish-r84/workspace",
+      "stdout": "tasks/dorozhki-iz-dosok-text-only-publish-r84/stdout.log",
+      "stderr": "tasks/dorozhki-iz-dosok-text-only-publish-r84/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 83-89: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "sadovye-dorozhki-iz-bruschatki-text-only-publish-r84",
+      "name": "Replace the placeholder route for Садовые дорожки из брусчатки with a full responsive text-only service page; verify desktop and mobile rendering",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-04T18:21:42.241008+00:00",
+      "finished_at_utc": "2026-12-04T18:21:42.243546+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sadovye-dorozhki-iz-bruschatki-text-only-publish-r84\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/workspace",
+      "stdout": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stdout.log",
+      "stderr": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 96-102: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-dorozhek-iz-plitki-text-only-publish-r84",
+      "name": "Replace the placeholder route for Укладка дорожек из плитки with a full responsive text-only service page; verify desktop and mobile rendering",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-04T18:21:42.247595+00:00",
+      "finished_at_utc": "2026-12-04T18:21:42.251646+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-iz-plitki-text-only-publish-r84\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/workspace",
+      "stdout": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/stdout.log",
+      "stderr": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 92-98: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47396730527",
+  "run_attempt": 1,
+  "source_commit": "471608e1fe69b4e67a7566206338c18fad42dd9b",
+  "results_branch": "sandbox-results/run-47396730527-attempt-1",
+  "published_at_utc": "2026-12-04T18:21:46.081576+00:00",
+  "persisted_file_count": 28,
+  "persisted_bytes": 255646,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 544,
+      "sha256": "b4363e0e618b7a07edd7f042af12d5003e1ef97971e611752418f4df4bb148a6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6699,
+      "sha256": "a31dc3ca7f3819c0d845929b1e0dffbe94d5ec2a80843e99635208359cebf456"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3294,
+      "sha256": "5151c9e4368968383a3c6f770d578a4fd4697b28726b8ae782fad7a1f225c413"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84/result.json",
+      "size_bytes": 1091,
+      "sha256": "5cdd2eea3245eca2565e96600036a4b32732ea30aa0b62cd6461feaeebf6e242"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-betona-text-only-publish-r84/workspace/page.json",
+      "size_bytes": 13433,
+      "sha256": "c01c829891d32bdf9636e1b53879cce2faf4d5644268a6085437643005ac42a0"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84/result.json",
+      "size_bytes": 1084,
+      "sha256": "406bc409839e26dc3b32813f1650f9df3e2bb301988cb2987190b2d505aa5fed"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-dosok-text-only-publish-r84/workspace/page.json",
+      "size_bytes": 12907,
+      "sha256": "2204469b8f87bee68a899bdb108701ddec362db00561cf0c369638efca0fb6b9"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/result.json",
+      "size_bytes": 1139,
+      "sha256": "29e169230c809b536631a5d2f6104bccffe2c4d72cb6f9ab98d9fba059c4fc73"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dorozhki-iz-spilov-dereva-text-only-publish-r84/workspace/page.json",
+      "size_bytes": 13913,
+      "sha256": "7c887850b1538bf4021116681c9e1ba95222b14a4e86dbef650511164ff4b345"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/result.json",
+      "size_bytes": 1173,
+      "sha256": "751d9228064439ee256bda381ee2507371dd1171ba7d149a47f1307106329219"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/sadovye-dorozhki-iz-bruschatki-text-only-publish-r84/workspace/page.json",
+      "size_bytes": 12478,
+      "sha256": "a3b1a1aad2cbbbe800ed3521966cc0f71d1cf1798ca9b3fafca7f75b3936264f"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/result.json",
+      "size_bytes": 1146,
+      "sha256": "0e3d38af603cb298905e974bd326efb33923d3ba6c4d9c0de84e8901f82c0b12"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-iz-plitki-text-only-publish-r84/workspace/page.json",
+      "size_bytes": 12630,
+      "sha256": "53236e8824aa547463219b72224eec624fddf64b10adcc7257cce1e53166469b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47396730527"
+}
