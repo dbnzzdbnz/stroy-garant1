@@ -1,0 +1,27 @@
+{
+  "id": "uborka-i-raschistka-uchastka-text-only-quality-expansion-r118",
+  "name": "Expand existing service page uborka-i-raschistka-uchastka with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 34.131,
+  "started_at_utc": "2026-12-04T23:50:57.282293+00:00",
+  "finished_at_utc": "2026-12-04T23:51:31.413662+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-uchastka-text-only-quality-expansion-r118\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/workspace",
+  "stdout": "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/stdout.log",
+  "stderr": "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/stderr.log",
+  "artifacts": [
+    "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/artifacts/site-page-router-uborka-i-raschistka-uchastka-candidate.php",
+    "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/artifacts/uborka-i-raschistka-uchastka-deployment-report.json",
+    "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/artifacts/uborka-i-raschistka-uchastka-desktop-qa.png",
+    "tasks/uborka-i-raschistka-uchastka-text-only-quality-expansion-r118/artifacts/uborka-i-raschistka-uchastka-mobile-qa.png"
+  ],
+  "error": null
+}

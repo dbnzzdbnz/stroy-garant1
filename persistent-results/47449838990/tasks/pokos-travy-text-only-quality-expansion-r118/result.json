@@ -1,0 +1,27 @@
+{
+  "id": "pokos-travy-text-only-quality-expansion-r118",
+  "name": "Expand existing service page pokos-travy with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 26.521,
+  "started_at_utc": "2026-12-04T23:51:31.417713+00:00",
+  "finished_at_utc": "2026-12-04T23:51:57.940889+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-text-only-quality-expansion-r118\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pokos-travy-text-only-quality-expansion-r118/workspace",
+  "stdout": "tasks/pokos-travy-text-only-quality-expansion-r118/stdout.log",
+  "stderr": "tasks/pokos-travy-text-only-quality-expansion-r118/stderr.log",
+  "artifacts": [
+    "tasks/pokos-travy-text-only-quality-expansion-r118/artifacts/pokos-travy-deployment-report.json",
+    "tasks/pokos-travy-text-only-quality-expansion-r118/artifacts/pokos-travy-desktop-qa.png",
+    "tasks/pokos-travy-text-only-quality-expansion-r118/artifacts/pokos-travy-mobile-qa.png",
+    "tasks/pokos-travy-text-only-quality-expansion-r118/artifacts/site-page-router-pokos-travy-candidate.php"
+  ],
+  "error": null
+}
