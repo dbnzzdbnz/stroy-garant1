@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "Read-only diagnostic of site DNS TLS and Site Handler availability",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-read-only-network-diagnostic",
+      "name": "Read-only DNS TLS and authenticated Site Handler ping diagnostic",
+      "timeout_seconds": 150,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\nimport json, socket, ssl, time, urllib.request, urllib.error\nfrom urllib.parse import urlencode\n\nHOST=\"stroy-garant1.ru\"\nBASE=f\"https://{HOST}\"\nHANDLER=f\"{BASE}/cloud-agent/handler.php\"\nresult={\"host\":HOST,\"checks\":[]}\n\ntry:\n    records=socket.getaddrinfo(HOST,443,type=socket.SOCK_STREAM)\n    ips=sorted({x[4][0] for x in records})\n    result[\"dns\"]={\"ok\":True,\"addresses\":ips}\nexcept Exception as exc:\n    result[\"dns\"]={\"ok\":False,\"error_type\":type(exc).__name__,\"error\":str(exc)[:300]}\n\ndef request_check(name,url,method=\"GET\",data=None,headers=None):\n    item={\"name\":name,\"method\":method,\"url\":url}\n    try:\n        req=urllib.request.Request(url,data=data,headers=headers or {\"User-Agent\":\"CloudSandbox-ReadOnly-Diagnostic/1.0\"},method=method)\n        with urllib.request.urlopen(req,timeout=20) as response:\n            body=response.read(512)\n            item.update({\"ok\":True,\"status\":response.status,\"content_type\":response.headers.get(\"Content-Type\",\"\"),\"body_bytes_sampled\":len(body)})\n    except urllib.error.HTTPError as exc:\n        try: sample=exc.read(512).decode(\"utf-8\",\"replace\")\n        except Exception: sample=\"\"\n        item.update({\"ok\":True,\"http_error\":exc.code,\"reachable\":True,\"content_type\":exc.headers.get(\"Content-Type\",\"\"),\"body_sample\":sample[:240]})\n    except Exception as exc:\n        item.update({\"ok\":False,\"reachable\":False,\"error_type\":type(exc).__name__,\"error\":str(exc)[:400]})\n    result[\"checks\"].append(item)\n\nrequest_check(\"site_root\",BASE+\"/\")\nrequest_check(\"handler_get\",HANDLER)\npayload=urlencode({\"dch_action\":\"site_files_v1\",\"payload\":json.dumps({\"op\":\"ping\"},separators=(\",\",\":\"))}).encode(\"ascii\")\nrequest_check(\"handler_post_without_key\",HANDLER,\"POST\",payload,{\"Content-Type\":\"application/x-www-form-urlencoded\",\"User-Agent\":\"CloudSandbox-ReadOnly-Diagnostic/1.0\"})\n\n# The authenticated Site Handler ping uses the repository secret in-memory only.\ntry:\n    import os\n    from site_handler import SiteFilesApiClient\n    api=SiteFilesApiClient.from_environment()\n    ping=api.ping()\n    result[\"authenticated_site_handler_ping\"]={\"ok\":True,\"features\":sorted(ping.get(\"features\",{}).keys()) if isinstance(ping,dict) and isinstance(ping.get(\"features\"),dict) else []}\nexcept Exception as exc:\n    item={\"ok\":False,\"error_type\":type(exc).__name__,\"error\":str(exc)[:300]}\n    for attr in (\"http_status\",\"error_code\"):\n        val=getattr(exc,attr,None)\n        if val is not None:item[attr]=val\n    result[\"authenticated_site_handler_ping\"]=item\n\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nif not result.get(\"dns\",{}).get(\"ok\") or not result.get(\"authenticated_site_handler_ping\",{}).get(\"ok\"):\n    raise SystemExit(2)\n",
+      "files": {}
+    }
+  ]
+}
