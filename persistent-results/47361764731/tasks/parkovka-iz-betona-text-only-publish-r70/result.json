@@ -1,0 +1,24 @@
+{
+  "id": "parkovka-iz-betona-text-only-publish-r70",
+  "name": "Publish parkovka-iz-betona as responsive text-and-SVG page with browser QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 108.087,
+  "started_at_utc": "2026-12-04T15:10:41.878367+00:00",
+  "finished_at_utc": "2026-12-04T15:12:29.964603+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-betona-text-only-publish-r70\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/parkovka-iz-betona-text-only-publish-r70/workspace",
+  "stdout": "tasks/parkovka-iz-betona-text-only-publish-r70/stdout.log",
+  "stderr": "tasks/parkovka-iz-betona-text-only-publish-r70/stderr.log",
+  "artifacts": [
+    "tasks/parkovka-iz-betona-text-only-publish-r70/artifacts/parkovka-iz-betona-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\ustroystvo-zaezda-na-uchastok-text-only-publish-r70\workspace\_cloud_task.py", line 52, in retry
+    return fn()
+           ^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 430, in ping
+    return self.call("ping")
+           ^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 218, in post_json
+    raise SiteHandlerError(
+site_handler.SiteHandlerError: Could not reach PHP handler (URLError).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\ustroystvo-zaezda-na-uchastok-text-only-publish-r70\workspace\_cloud_task.py", line 225, in <module>
+    ping = retry("Site Handler ping", api.ping)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\ustroystvo-zaezda-na-uchastok-text-only-publish-r70\workspace\_cloud_task.py", line 62, in retry
+    raise RuntimeError(label + " failed after bounded retries: " + type(last).__name__) from last
+RuntimeError: Site Handler ping failed after bounded retries: SiteHandlerError

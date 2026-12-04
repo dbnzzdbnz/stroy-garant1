@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47361764731",
+  "run_attempt": 1,
+  "source_commit": "6cdeb44a28349412d83d2f2596aff0dfb6c07b6a",
+  "results_branch": "sandbox-results/run-47361764731-attempt-1",
+  "published_at_utc": "2026-12-04T15:20:35.437045+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 334465,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 549,
+      "sha256": "6828d746e59c58eb9740f353600d3baf250227959a35afd6bf9e8e2a3a7d40e4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 8060,
+      "sha256": "25b1414e99745a51357a8fac864d23a537a386863b9cf2777b914e5c31441ccd"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3901,
+      "sha256": "b05186d2f73862b951b76bfe4cf475f1ecb68026e4ff0da8892005ccff5e51ad"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+      "size_bytes": 1216,
+      "sha256": "5a8bf507afb0f0661ccbd2a61dc7e60f1f2b60e1e9b29642cceb7df382bd6732"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/result.json",
+      "size_bytes": 1072,
+      "sha256": "2b4ac1d5e8eceee9d204f549cfb5e8f8d51de251a3b30e65a3f76cdc9d752cad"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/stderr.log",
+      "size_bytes": 1499,
+      "sha256": "61b5541ca8d768ac8ca22c6d7b5f4ce47910224585c7093cf477c8d830703551"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/stdout.log",
+      "size_bytes": 1257,
+      "sha256": "40e01bcc78e474265843b7fa2b01519ef86403226f3a180ace0b8067b0c93296"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/dorozhki-iz-shchebnya-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 13488,
+      "sha256": "d11eb0d5fb7f9f61ef43a2740b0eac499cba7ec5768a6d9574a9747e5d55af36"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+      "size_bytes": 1237,
+      "sha256": "23e1f9753c292e5d8f3d9cf41e62774d6ceb458fd8de01843e063718762b5041"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/result.json",
+      "size_bytes": 1168,
+      "sha256": "7173a7fae6ff87e8a7ba7699366f59cf15b27ff797fb80ea9463c78755d02e18"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/stderr.log",
+      "size_bytes": 1535,
+      "sha256": "857e7e9194538e88c2c0b1b3d463a3e3dbcd7073d216af51b065f9d05cde5889"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/stdout.log",
+      "size_bytes": 1278,
+      "sha256": "d9bfba73651f312344fd10b29a1593916e56c2372dcf87b1b0b3036b443e81b2"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 14035,
+      "sha256": "133f15f9208c334049e6bb2549a3b4026fb1c70aa25092877b285c597d25010e"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/artifacts/parkovka-iz-betona-deployment-report.json",
+      "size_bytes": 1372,
+      "sha256": "eea61d869a2190ff317a79747938e3efea16f98bc615975d53d4e8a2e16d6af8"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/result.json",
+      "size_bytes": 1049,
+      "sha256": "28a8284aab134f914ca3c673fba70c01388d51b2e3696aed21632b6f18f6b0bc"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/stderr.log",
+      "size_bytes": 2198,
+      "sha256": "c760c50caccd6b8013fc657ed62321575dc34bac07f25358bf4ab583af0d13bb"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/stdout.log",
+      "size_bytes": 1413,
+      "sha256": "be5788f2e6169538ddb87c0931f759fd6ae1c2978c5bd1c793d887ddf8e6057a"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/parkovka-iz-betona-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 14512,
+      "sha256": "3ef305038467d76957b9ef9e3d3ffd0c7013d452ad3844aad7cf8b332266f216"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 1263,
+      "sha256": "79dd8faf74446a7a2d5dcc13e43ac18d78e15744fe95394868266d2d90dc3482"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/result.json",
+      "size_bytes": 1272,
+      "sha256": "3bb7015552a63af5cef956f04eda0933b1c75a237fa1a15fe287b06781797cdd"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/stderr.log",
+      "size_bytes": 1574,
+      "sha256": "c1d36032d1fb6939b8f2d0edc180adae8bafd0ecc5743c46642954c8eb3409d4"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/stdout.log",
+      "size_bytes": 1304,
+      "sha256": "fb0d5f600c876d0b62f19b012cabedf429cebdff05425ac76f7702f6a438d89d"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 14210,
+      "sha256": "d9ede1846b3ba993b4a9522c89ed5ce3298c423eb77777005076e992f80c2ff0"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+      "size_bytes": 1224,
+      "sha256": "bb407f8cfc1f12fffb121ee058e6dbc6f92caa97af20526d11de3ae8805eadd7"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/result.json",
+      "size_bytes": 1104,
+      "sha256": "14f6416a8653c8b4c10777b123354d4f36fcf540e7f931fd79fa17c9f2a43b2d"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/stderr.log",
+      "size_bytes": 1511,
+      "sha256": "7bba9c713d3b235ddc8b9f339121c6fe9c9e3677222c6faa85e62015f1d18860"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/stdout.log",
+      "size_bytes": 1265,
+      "sha256": "6f7b34f9e4a0e5a058e9f2f98a8cddc2dc3f3c93fdabf7dfe19301b9b0979051"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 13586,
+      "sha256": "6f670b6ad419d18aa15d7f7d4ce2ebcbcff0e1a80432d52dc1b6be6321f89178"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+      "size_bytes": 1229,
+      "sha256": "3887571daa001b195c84910e8e3a2333e1cb5fe589c54a669251747c9bfc4601"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/result.json",
+      "size_bytes": 1136,
+      "sha256": "ba208d097a5f42c0bcce891a853e50c31a8fc9b032dad4b8650e6c2adb22d6c6"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/stderr.log",
+      "size_bytes": 1523,
+      "sha256": "66ead4742795eebd8ae85cd5e8d14a4f3f10a9137749f5665e61dc7613b7ea87"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/stdout.log",
+      "size_bytes": 1270,
+      "sha256": "31d614316b57cdd64c6c74ebd1ba7e78deccb17bbce31e3f0d0fe6b054cdd543"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/workspace/_cloud_task.py",
+      "size_bytes": 34341,
+      "sha256": "99f5c86067f8a0fe405657c15f72de4e00e6e8585c6f97bb178c8460c38fc5ee"
+    },
+    {
+      "path": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r70/workspace/page.json",
+      "size_bytes": 14109,
+      "sha256": "41aabde39ba2e13b017b55bf0beeb4547c8b8e5e74e69789855ad48ad8436c8f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47361764731"
+}

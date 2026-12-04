@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+  "slug": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [],
+  "router_before_sha256": null,
+  "router_after_sha256": null,
+  "router_backup": null,
+  "browser_qa": {},
+  "rollback": null,
+  "retries": [
+    {
+      "operation": "Site Handler ping",
+      "attempt": 1,
+      "error_type": "SiteHandlerError"
+    },
+    {
+      "operation": "Site Handler ping",
+      "attempt": 2,
+      "error_type": "SiteHandlerError"
+    },
+    {
+      "operation": "Site Handler ping",
+      "attempt": 3,
+      "error_type": "SiteHandlerError"
+    },
+    {
+      "operation": "Site Handler ping",
+      "attempt": 4,
+      "error_type": "SiteHandlerError"
+    }
+  ],
+  "error": "RuntimeError: Site Handler ping failed after bounded retries: SiteHandlerError"
+}

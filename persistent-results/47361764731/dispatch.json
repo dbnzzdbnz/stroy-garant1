@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "6cdeb44a28349412d83d2f2596aff0dfb6c07b6a",
+  "run_id": "47361764731",
+  "manifests": [
+    {
+      "path": "inbox/text-only-service-pages-20261204-r70.json",
+      "name": "Publish six service pages using text blocks and inline SVG only; do not generate or upload photos",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 83940,
+  "worker_exit_code": 1,
+  "finished": true
+}
