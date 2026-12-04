@@ -1,0 +1,129 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T23:26:22.869261+00:00",
+  "finished_at_utc": "2026-12-04T23:28:11.096135+00:00",
+  "total_duration_seconds": 108.224,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "vyvoz-spilennykh-derevev-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyvoz-spilennykh-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 11.411,
+      "started_at_utc": "2026-12-04T23:26:22.878834+00:00",
+      "finished_at_utc": "2026-12-04T23:26:34.289871+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-spilennykh-derevev-text-only-quality-expansion-r113\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113/workspace",
+      "stdout": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113/stdout.log",
+      "stderr": "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113/stderr.log",
+      "artifacts": [
+        "tasks/vyvoz-spilennykh-derevev-text-only-quality-expansion-r113/artifacts/vyvoz-spilennykh-derevev-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyvoz-musora-s-dachnogo-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.144,
+      "started_at_utc": "2026-12-04T23:26:34.293917+00:00",
+      "finished_at_utc": "2026-12-04T23:27:11.440632+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/workspace",
+      "stdout": "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/stdout.log",
+      "stderr": "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/stderr.log",
+      "artifacts": [
+        "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/artifacts/site-page-router-vyvoz-musora-s-dachnogo-uchastka-candidate.php",
+        "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/artifacts/vyvoz-musora-s-dachnogo-uchastka-deployment-report.json",
+        "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/artifacts/vyvoz-musora-s-dachnogo-uchastka-desktop-qa.png",
+        "tasks/vyvoz-musora-s-dachnogo-uchastka-text-only-quality-expansion-r113/artifacts/vyvoz-musora-s-dachnogo-uchastka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-raschistku-uchastka-text-only-quality-expansion-r113",
+      "name": "Expand existing service page tseny-na-raschistku-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 29.126,
+      "started_at_utc": "2026-12-04T23:27:11.444412+00:00",
+      "finished_at_utc": "2026-12-04T23:27:40.570612+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-raschistku-uchastka-text-only-quality-expansion-r113\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/workspace",
+      "stdout": "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/stdout.log",
+      "stderr": "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/artifacts/site-page-router-tseny-na-raschistku-uchastka-candidate.php",
+        "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/artifacts/tseny-na-raschistku-uchastka-deployment-report.json",
+        "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/artifacts/tseny-na-raschistku-uchastka-desktop-qa.png",
+        "tasks/tseny-na-raschistku-uchastka-text-only-quality-expansion-r113/artifacts/tseny-na-raschistku-uchastka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vyrubka-kustarnikov-text-only-quality-expansion-r113",
+      "name": "Expand existing service page vyrubka-kustarnikov with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 30.519,
+      "started_at_utc": "2026-12-04T23:27:40.574648+00:00",
+      "finished_at_utc": "2026-12-04T23:28:11.094124+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyrubka-kustarnikov-text-only-quality-expansion-r113\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/workspace",
+      "stdout": "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/stdout.log",
+      "stderr": "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/stderr.log",
+      "artifacts": [
+        "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/artifacts/site-page-router-vyrubka-kustarnikov-candidate.php",
+        "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/artifacts/vyrubka-kustarnikov-deployment-report.json",
+        "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/artifacts/vyrubka-kustarnikov-desktop-qa.png",
+        "tasks/vyrubka-kustarnikov-text-only-quality-expansion-r113/artifacts/vyrubka-kustarnikov-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
