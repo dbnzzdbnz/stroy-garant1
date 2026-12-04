@@ -1,0 +1,32 @@
+{
+  "id": "otsypka-uchastka-gruntom-publish",
+  "name": "Replace unfinished earthworks service content with unique copy, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 94.028,
+  "started_at_utc": "2026-12-04T07:52:13.278849+00:00",
+  "finished_at_utc": "2026-12-04T07:53:47.308843+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\otsypka-uchastka-gruntom-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/otsypka-uchastka-gruntom-publish/workspace",
+  "stdout": "tasks/otsypka-uchastka-gruntom-publish/stdout.log",
+  "stderr": "tasks/otsypka-uchastka-gruntom-publish/stderr.log",
+  "artifacts": [
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-contact-sheet.png",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-delivery.webp",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-deployment-report.json",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-desktop.png",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-mobile.png",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-overview.webp",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-result.webp",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-spreading.webp",
+    "tasks/otsypka-uchastka-gruntom-publish/artifacts/site-page-router-otsypka-uchastka-gruntom-candidate.php"
+  ],
+  "error": null
+}

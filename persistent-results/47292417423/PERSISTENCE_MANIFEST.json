@@ -1,0 +1,455 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47292417423",
+  "run_attempt": 1,
+  "source_commit": "27811e12d0a560b0b8059762bdce1bfdef2560ca",
+  "results_branch": "sandbox-results/run-47292417423-attempt-1",
+  "published_at_utc": "2026-12-04T07:59:20.168471+00:00",
+  "persisted_file_count": 87,
+  "persisted_bytes": 68089275,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 509,
+      "sha256": "88d7a31de4c711aa10ed419aa298826be7c0498622c6512c3a4ecafafb8a70d3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 12232,
+      "sha256": "a1b97fb6ac4628ee9fb3770cb748afc3d6e288d4b5b07b7661a10c6f4dd8a9e7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 7575,
+      "sha256": "989ce15ddbcb8cd0dc30fecf921191e5b3bf65982b5779e9f7aed05977af8cd1"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-contact-sheet.png",
+      "size_bytes": 2267060,
+      "sha256": "27d1afe3a2978ec7801472510c900514ba9899fc3ef836ec1ed8f40f729e3437"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-deployment-report.json",
+      "size_bytes": 11140,
+      "sha256": "366f4a8ea672cf8cfbfeb78c51cb5817d98dba77d2dad4b0dbedd9546eef8e9f"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-desktop.png",
+      "size_bytes": 4015832,
+      "sha256": "ae84e4d53705da5a23bb928484b7bb76ef964b168e021b8c213f8e1a97f6ca99"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-equipment.webp",
+      "size_bytes": 94156,
+      "sha256": "7a3ab771dbf5c85b8d63b41386be65e196987f6eec61b9d21940e4e647815c46"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-excavation.webp",
+      "size_bytes": 109306,
+      "sha256": "b1da296d8e48dd3dddfc275c7ce78834066f314f482e41e7fbe3baba2910c932"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-mobile.png",
+      "size_bytes": 2148577,
+      "sha256": "ed9178106bca82ca4b9511f5ac526e43ba8699e412021082e2729598ff4f4434"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-overview.webp",
+      "size_bytes": 94674,
+      "sha256": "f10137fa01f472ff0576c6c5451c2d65d040d99f98b9246494c8d8e2aee91705"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/kopka-transhei-result.webp",
+      "size_bytes": 105306,
+      "sha256": "021e3860dab8697d901e1ddd18750e184868aa5411c6ab08fa2746f6ba6cb5ac"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/artifacts/site-page-router-kopka-transhei-candidate.php",
+      "size_bytes": 2494734,
+      "sha256": "21287e2a73cb71c89bc15b33b61c001679b1b56efe08c6694996b869463207f8"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/result.json",
+      "size_bytes": 1559,
+      "sha256": "331996c2b58bfba2e80a60ac1febb97763c90d88b0532c0672f3c35af1e7fc3d"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/stdout.log",
+      "size_bytes": 491,
+      "sha256": "07cf50c394adf43cf59178296f9c5d2068811b1e6f9770d3732e30cf3d9883a4"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/kopka-transhei-publish/workspace/page.json",
+      "size_bytes": 15289,
+      "sha256": "72f7ea0fa652b9fbdcbc1af0f8cef798a385f2da4e6df9becc89b3a38f832e83"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-contact-sheet.png",
+      "size_bytes": 2215041,
+      "sha256": "6c8b6068be913f0112b555cc8f01b926496b3afd825f90faa239ff96493e68cb"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-delivery.webp",
+      "size_bytes": 78666,
+      "sha256": "bb6297ec6aacde173f185fd76f601d7fce17ba50e340f49569874d81c845e044"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-deployment-report.json",
+      "size_bytes": 11779,
+      "sha256": "d58195ac41f9939fbc13f89ead3d077b2c364aa595a9cfdf02de40d9a5ab7deb"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-desktop.png",
+      "size_bytes": 3966164,
+      "sha256": "f4abfc4c2a7ad0b65bd2b033d90233ef04781769faef958083d6c016df9668ac"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-mobile.png",
+      "size_bytes": 2074460,
+      "sha256": "cdd3606edde2ec2c2808fa7a0fd456183664b6731793afc074fa38de50ad55ad"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-overview.webp",
+      "size_bytes": 102728,
+      "sha256": "41156d256420a3cdb4a7fabc3f7a3031e9f66909eb4027ec7d3f515f4452e1df"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-result.webp",
+      "size_bytes": 90390,
+      "sha256": "359f8e3547561130c1167b984f3f84f041af597c5b2cf246f6522caaa1486e09"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/otsypka-uchastka-gruntom-spreading.webp",
+      "size_bytes": 100526,
+      "sha256": "d376b6f48fb6493fac51009ef9dcf90f9eb8bc6a88ddb17db98775e49e507c9e"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/artifacts/site-page-router-otsypka-uchastka-gruntom-candidate.php",
+      "size_bytes": 2470397,
+      "sha256": "470928297bc2de95f534faff856c362873d5f50c2ad07e8bc6db80b4732fa64a"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/result.json",
+      "size_bytes": 1787,
+      "sha256": "c7f9f1045d6b8dc7f19ae685cd6f1a11785e95fec8b59df62aebf5423c022445"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/stdout.log",
+      "size_bytes": 501,
+      "sha256": "62c93899a010482c3e36356ee1c9f4a989d9ff2048c53b8556d52360ef140c05"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/otsypka-uchastka-gruntom-publish/workspace/page.json",
+      "size_bytes": 15353,
+      "sha256": "36e510d5fd9ea7a00fd484e7f993e0cec2aef0cd80fb3d85c99bc7792b4801ce"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-contact-sheet.png",
+      "size_bytes": 2247269,
+      "sha256": "6f12f2524debdce082927ffb913ce8a5ff52019161be5d35bfa5bf7b83546cd9"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-deployment-report.json",
+      "size_bytes": 11930,
+      "sha256": "d9fac38c1654d0369416fc7ec0308bbb7c1571ebfacd1e6287ecddc54ed02e0e"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-desktop.png",
+      "size_bytes": 4086055,
+      "sha256": "91e55d5326abe19485a3823633180506724888aa789d2188f2a767478e133fd6"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-fill.webp",
+      "size_bytes": 95048,
+      "sha256": "a284881b29d8bff2df1f1aaefcda855b484e1e19410ab85d849440902ef45ff7"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-layering.webp",
+      "size_bytes": 96548,
+      "sha256": "efdbecb38fdacc7439b44b03ce595c7c8ffb984f686f6f3961fac615493b0c37"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-mobile.png",
+      "size_bytes": 2127541,
+      "sha256": "b1ae307bfe8336f956c53f34b10e918b3614767a1c86f2de544bc8e2487816ee"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-overview.webp",
+      "size_bytes": 99428,
+      "sha256": "52697075a4ed4d5905ccab3b255415aff186e51222dd89a2e7113d754890498b"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/podnyatie-zemelnogo-uchastka-result.webp",
+      "size_bytes": 93668,
+      "sha256": "aaf37a1f806630d6f246a27326d4c7385d50f1b0186959d91dd1d47a22b1ccd6"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/artifacts/site-page-router-podnyatie-zemelnogo-uchastka-candidate.php",
+      "size_bytes": 2463852,
+      "sha256": "0207a7c6fcae75a38a10b669cafecd992d4a957a7e63a124ed844093bbb5037a"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/result.json",
+      "size_bytes": 1875,
+      "sha256": "78d46502cc7c2d53cd563bef99b087bd1d968f0aede478664f90aa451ba6536b"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/stdout.log",
+      "size_bytes": 505,
+      "sha256": "d5e10e0d18a838f9e8d814e36a81c0202e40497debd3275d267fa5752de86a10"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/podnyatie-zemelnogo-uchastka-publish/workspace/page.json",
+      "size_bytes": 16361,
+      "sha256": "f7f1beece61f509548afd0a269065530956b7cf7cbf37cefcdc70e2b7c1abcdc"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/site-page-router-vyravnivanie-uchastka-candidate.php",
+      "size_bytes": 2477183,
+      "sha256": "40cf40542035548389d3aac27ab64485eba7b9215b25ef30fdc7ce42c2f26920"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-contact-sheet.png",
+      "size_bytes": 2250625,
+      "sha256": "e00a9a4f6a1bf9a17b9846848380474c06821b84f11f682320452dad5036ee09"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-deployment-report.json",
+      "size_bytes": 11918,
+      "sha256": "dd927af9482a65c9b4eccebaf3f1f1e27ea1b53ebcdf80edcf0592cb278aee6f"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-desktop.png",
+      "size_bytes": 3981464,
+      "sha256": "b839e34798be858a65e51a04cbad99aa5e4b9471a9cbae07f3b802021220ce5b"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-grading.webp",
+      "size_bytes": 105194,
+      "sha256": "61a1b54526163e54910abf8515904a2ede4bdd0ab17c925063b4a03ba13878f7"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-mobile.png",
+      "size_bytes": 2152251,
+      "sha256": "82dcc58877be550ec625dccb333e8d2aa8368f9827d4c202ce4e92d1894cc6b7"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-overview.webp",
+      "size_bytes": 114460,
+      "sha256": "4e27b307fb7662d24505bf2548806cc3cbc6648c3d011b2f0735d859d1beefb3"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-result.webp",
+      "size_bytes": 90540,
+      "sha256": "8ca718be4f0091615ef69df4cc3e6ff0eca608767c25ee59c58690968d3c045f"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-survey.webp",
+      "size_bytes": 69094,
+      "sha256": "a2106d1b29446dba667c1802562617035d8905417073952c6d24ea6a044937a4"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/result.json",
+      "size_bytes": 1714,
+      "sha256": "d40b6131dd1121505d64cd5e35d4af9a133500c8b45c04cb0433de85bb6ab98d"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/stdout.log",
+      "size_bytes": 498,
+      "sha256": "0701577870671df46494e85241c356c05361b42f2df6694825ab41a00ef0b4b0"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-publish/workspace/page.json",
+      "size_bytes": 15709,
+      "sha256": "7f1d74c9e4dabb66c1f2f8ec138c787a111d50a59cb0dad7f9b7bbe26951f78d"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/site-page-router-vyravnivanie-uchastka-traktorom-candidate.php",
+      "size_bytes": 2488840,
+      "sha256": "7773cbd71e0f2d86b0d28d9ed1d075f25dfa88c64427bd7c09904bc3363af8bf"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-contact-sheet.png",
+      "size_bytes": 2278171,
+      "sha256": "590e1f6b2e82fa0687a3b19b6766697d488c275f5a6abe17702ad7c3d461ae1d"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-deployment-report.json",
+      "size_bytes": 11959,
+      "sha256": "520c5644f0bd93176230143f63d7adc0109d173fe702d5f3e81e360412e9a157"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-desktop.png",
+      "size_bytes": 4056393,
+      "sha256": "9fb2ed8ea59d083712b6c598aa6017776128046ce39e4eb87f2bc93a0d9ed519"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-grading.webp",
+      "size_bytes": 105534,
+      "sha256": "d9a92d2aaf4c484eb63205f59c1ca1757b4e1ceebfe6f36e2ad5bdea0f6dd6cd"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-machine.webp",
+      "size_bytes": 95486,
+      "sha256": "00cbb4360c4c698c4c12a84c517ff5af5ab3f763a767da500519cac33ee5f3ee"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-mobile.png",
+      "size_bytes": 1861581,
+      "sha256": "3b4b3a16c2d65a20329a718b3824ff4cd3bd4a60e5ef6777500ae93a80ba3095"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-overview.webp",
+      "size_bytes": 108480,
+      "sha256": "1c56c841e0a1cf7c12860f78461badbdd73fc023f86151e5bf5e7744bce574d3"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/artifacts/vyravnivanie-uchastka-traktorom-result.webp",
+      "size_bytes": 86672,
+      "sha256": "bd13becefbc2b627859becb0be935544f7457dd5f0b7e280f1d0b3d1025cccab"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/result.json",
+      "size_bytes": 1945,
+      "sha256": "a02c96eae026d29ab90e98a472bb2e5eab4b4afcd499f4994811d23614017a3e"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/stdout.log",
+      "size_bytes": 508,
+      "sha256": "25f22b1b94aed7a76160260c5d27e9275518670c38d68e912ca6d35677a54dc7"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-publish/workspace/page.json",
+      "size_bytes": 15068,
+      "sha256": "3f59cb70018e8718e60aa5d2a1090e580746a7ac2297dfa1ff5ffe8e0e91f9a0"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/site-page-router-vyravnivanie-zemli-motoblokom-candidate.php",
+      "size_bytes": 2482925,
+      "sha256": "d82988ac674c0529b297bd2034f6cf5b6346a0eef9b7c3c11a8d69fcabeb98ec"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-contact-sheet.png",
+      "size_bytes": 2323625,
+      "sha256": "11cf080a34464c553732e820e43a4aa707b620aca0686d4708929a18e4217f9b"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-deployment-report.json",
+      "size_bytes": 12182,
+      "sha256": "a35252794390ee6eb160e698b465fe42b6db7f2c3ceaa827b52336c876f9baa8"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-desktop.png",
+      "size_bytes": 4278439,
+      "sha256": "1fab5de3ddce0807130c03d1ff8705edcbd432e1a5faf4e23c981af02b8a3b44"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-equipment.webp",
+      "size_bytes": 100774,
+      "sha256": "575460bfe0538783a31c8d437f69241bfd1186c742120147fe9616267803c122"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-mobile.png",
+      "size_bytes": 2189484,
+      "sha256": "a18bf087bf0c48d9fe4568701ee4303e5a55650d4ffe0294e5226e91d76f0529"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-overview.webp",
+      "size_bytes": 118452,
+      "sha256": "0fabd98c2f9bca2830368a98ada98a217888b3f9badc9b319f87b86f7c98f6db"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-process.webp",
+      "size_bytes": 102214,
+      "sha256": "35c3cf690e6556f9cb66696fad6e74b12514f69c2d091871238fb2525a59cc62"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-result.webp",
+      "size_bytes": 102486,
+      "sha256": "249ef34869c44b233fc181c4e1f2722cfb9d9f51b08f2a0ec78a6ec82be185ff"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/result.json",
+      "size_bytes": 1901,
+      "sha256": "526890a7afeb90c606d52c96cb11e59f9250b19d62808577ad078efb08f3bad6"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/stdout.log",
+      "size_bytes": 506,
+      "sha256": "a5bda62e240e040870854232aa4b03d5670f33139d4291110d3b87cb3b0abfa4"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/workspace/_cloud_task.py",
+      "size_bytes": 22264,
+      "sha256": "e70ec83bd1e7da90c68a8ce2b1edda87b5f4dc5974b645b122e281148aa9bd5a"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-publish/workspace/page.json",
+      "size_bytes": 15104,
+      "sha256": "37235dad0a827563da6424501b9d383dd239e9e7fd7f9cfb2a2ef75c4387c192"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47292417423"
+}

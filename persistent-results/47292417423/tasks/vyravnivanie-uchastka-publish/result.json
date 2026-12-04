@@ -1,0 +1,32 @@
+{
+  "id": "vyravnivanie-uchastka-publish",
+  "name": "Replace unfinished earthworks service content with unique copy, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 77.991,
+  "started_at_utc": "2026-12-04T07:53:47.310859+00:00",
+  "finished_at_utc": "2026-12-04T07:55:05.305930+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyravnivanie-uchastka-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyravnivanie-uchastka-publish/workspace",
+  "stdout": "tasks/vyravnivanie-uchastka-publish/stdout.log",
+  "stderr": "tasks/vyravnivanie-uchastka-publish/stderr.log",
+  "artifacts": [
+    "tasks/vyravnivanie-uchastka-publish/artifacts/site-page-router-vyravnivanie-uchastka-candidate.php",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-contact-sheet.png",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-deployment-report.json",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-desktop.png",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-grading.webp",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-mobile.png",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-overview.webp",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-result.webp",
+    "tasks/vyravnivanie-uchastka-publish/artifacts/vyravnivanie-uchastka-survey.webp"
+  ],
+  "error": null
+}

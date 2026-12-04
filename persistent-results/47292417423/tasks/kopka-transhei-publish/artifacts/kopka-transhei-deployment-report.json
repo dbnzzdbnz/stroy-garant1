@@ -1,0 +1,289 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "27d1afe3a2978ec7801472510c900514ba9899fc3ef836ec1ed8f40f729e3437"
+  },
+  "images": [
+    {
+      "filename": "kopka-transhei-overview.webp",
+      "path": "assets/kopka-transhei-overview.webp",
+      "alt": "Размеченная линия траншеи на участке перед разработкой грунта",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94674,
+      "sha256": "f10137fa01f472ff0576c6c5451c2d65d040d99f98b9246494c8d8e2aee91705"
+    },
+    {
+      "filename": "kopka-transhei-equipment.webp",
+      "path": "assets/kopka-transhei-equipment.webp",
+      "alt": "Компактный экскаватор выполняет копку траншеи на участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94156,
+      "sha256": "7a3ab771dbf5c85b8d63b41386be65e196987f6eec61b9d21940e4e647815c46"
+    },
+    {
+      "filename": "kopka-transhei-excavation.webp",
+      "path": "assets/kopka-transhei-excavation.webp",
+      "alt": "Разработка грунта по линии траншеи с аккуратными границами",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 109306,
+      "sha256": "b1da296d8e48dd3dddfc275c7ce78834066f314f482e41e7fbe3baba2910c932"
+    },
+    {
+      "filename": "kopka-transhei-result.webp",
+      "path": "assets/kopka-transhei-result.webp",
+      "alt": "Готовая траншея после разработки и очистки дна от рыхлого грунта",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 105306,
+      "sha256": "021e3860dab8697d901e1ddd18750e184868aa5411c6ab08fa2746f6ba6cb5ac"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_105908.4e59d4f2.php.bak",
+  "router_before_sha256": "7773cbd71e0f2d86b0d28d9ed1d075f25dfa88c64427bd7c09904bc3363af8bf",
+  "router_after_sha256": "21287e2a73cb71c89bc15b33b61c001679b1b56efe08c6694996b869463207f8",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Копка траншеи на участке — земляные работы | Строй Гарант",
+      "description": "Копка траншеи на участке: разметка трассы, проверка коммуникаций, подбор техники, разработка грунта, контроль глубины и подготовка к дальнейшим работам.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+      "h1": [
+        "Копка траншеи"
+      ],
+      "h2": [
+        "Для чего нужна траншея",
+        "Обследование участка и трассы",
+        "Проверка существующих коммуникаций",
+        "Определение ширины и глубины",
+        "Выбор техники и способа разработки",
+        "Организация грунта и складирования",
+        "Разработка траншеи и контроль геометрии",
+        "Безопасность открытой выемки",
+        "Подготовка дна и дальнейший монтаж",
+        "Обратная засыпка и восстановление участка",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 888,
+      "gallery": [
+        {
+          "src": "/assets/kopka-transhei-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Размеченная линия траншеи на участке перед разработкой грунта"
+        },
+        {
+          "src": "/assets/kopka-transhei-equipment.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Компактный экскаватор выполняет копку траншеи на участке"
+        },
+        {
+          "src": "/assets/kopka-transhei-excavation.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Разработка грунта по линии траншеи с аккуратными границами"
+        },
+        {
+          "src": "/assets/kopka-transhei-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Готовая траншея после разработки и очистки дна от рыхлого грунта"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/kopka-transhei-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kopka-transhei-equipment.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kopka-transhei-excavation.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/kopka-transhei-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Копка траншеи",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+      "label": "Устройство дренажа"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "label": "Монтаж ливневой канализации"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "label": "Поднятие земельного участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kopka-transhei-publish\\artifacts\\site-page-router-kopka-transhei-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/kopka-transhei-overview.webp",
+      "state": "missing",
+      "sha256": "f10137fa01f472ff0576c6c5451c2d65d040d99f98b9246494c8d8e2aee91705",
+      "write_result": {
+        "written": true,
+        "bytes": 94674,
+        "sha256": "f10137fa01f472ff0576c6c5451c2d65d040d99f98b9246494c8d8e2aee91705",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kopka-transhei-equipment.webp",
+      "state": "missing",
+      "sha256": "7a3ab771dbf5c85b8d63b41386be65e196987f6eec61b9d21940e4e647815c46",
+      "write_result": {
+        "written": true,
+        "bytes": 94156,
+        "sha256": "7a3ab771dbf5c85b8d63b41386be65e196987f6eec61b9d21940e4e647815c46",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kopka-transhei-excavation.webp",
+      "state": "missing",
+      "sha256": "b1da296d8e48dd3dddfc275c7ce78834066f314f482e41e7fbe3baba2910c932",
+      "write_result": {
+        "written": true,
+        "bytes": 109306,
+        "sha256": "b1da296d8e48dd3dddfc275c7ce78834066f314f482e41e7fbe3baba2910c932",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/kopka-transhei-result.webp",
+      "state": "missing",
+      "sha256": "021e3860dab8697d901e1ddd18750e184868aa5411c6ab08fa2746f6ba6cb5ac",
+      "write_result": {
+        "written": true,
+        "bytes": 105306,
+        "sha256": "021e3860dab8697d901e1ddd18750e184868aa5411c6ab08fa2746f6ba6cb5ac",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2494734,
+    "sha256": "21287e2a73cb71c89bc15b33b61c001679b1b56efe08c6694996b869463207f8",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/kopka-transhei-overview.webp",
+    "assets/kopka-transhei-equipment.webp",
+    "assets/kopka-transhei-excavation.webp",
+    "assets/kopka-transhei-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

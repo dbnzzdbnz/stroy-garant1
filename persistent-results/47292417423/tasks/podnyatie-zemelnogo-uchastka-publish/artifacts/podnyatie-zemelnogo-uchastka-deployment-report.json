@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "6f12f2524debdce082927ffb913ce8a5ff52019161be5d35bfa5bf7b83546cd9"
+  },
+  "images": [
+    {
+      "filename": "podnyatie-zemelnogo-uchastka-overview.webp",
+      "path": "assets/podnyatie-zemelnogo-uchastka-overview.webp",
+      "alt": "Неровный участок с пониженной отметкой перед земляными работами",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 99428,
+      "sha256": "52697075a4ed4d5905ccab3b255415aff186e51222dd89a2e7113d754890498b"
+    },
+    {
+      "filename": "podnyatie-zemelnogo-uchastka-fill.webp",
+      "path": "assets/podnyatie-zemelnogo-uchastka-fill.webp",
+      "alt": "Подвоз и распределение грунта для поднятия уровня участка",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 95048,
+      "sha256": "a284881b29d8bff2df1f1aaefcda855b484e1e19410ab85d849440902ef45ff7"
+    },
+    {
+      "filename": "podnyatie-zemelnogo-uchastka-layering.webp",
+      "path": "assets/podnyatie-zemelnogo-uchastka-layering.webp",
+      "alt": "Послойное распределение грунта перед уплотнением",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 96548,
+      "sha256": "efdbecb38fdacc7439b44b03ce595c7c8ffb984f686f6f3961fac615493b0c37"
+    },
+    {
+      "filename": "podnyatie-zemelnogo-uchastka-result.webp",
+      "path": "assets/podnyatie-zemelnogo-uchastka-result.webp",
+      "alt": "Поднятая и выровненная площадка после отсыпки грунтом",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93668,
+      "sha256": "aaf37a1f806630d6f246a27326d4c7385d50f1b0186959d91dd1d47a22b1ccd6"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_105156.37ab2031.php.bak",
+  "router_before_sha256": "0b0c97bb4a0b2830d51758ec195733580d8206d8ac877b4f75d9f201587e225c",
+  "router_after_sha256": "0207a7c6fcae75a38a10b669cafecd992d4a957a7e63a124ed844093bbb5037a",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Поднятие земельного участка — планировка и отсыпка | Строй Гарант",
+      "description": "Поднятие земельного участка: оценка отметок и грунта, подбор материала для отсыпки, послойное распределение, уплотнение и организация водоотвода.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "h1": [
+        "Поднятие земельного участка"
+      ],
+      "h2": [
+        "Когда требуется поднятие участка",
+        "Обследование рельефа и исходных отметок",
+        "Подбор материала для отсыпки",
+        "Расчёт объёма и организация доставки",
+        "Подготовка территории перед отсыпкой",
+        "Послойное распределение грунта",
+        "Уплотнение и контроль осадки",
+        "Уклоны и защита от скопления воды",
+        "Работы возле строений и коммуникаций",
+        "Финишная планировка и дальнейшее благоустройство",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 920,
+      "gallery": [
+        {
+          "src": "/assets/podnyatie-zemelnogo-uchastka-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Неровный участок с пониженной отметкой перед земляными работами"
+        },
+        {
+          "src": "/assets/podnyatie-zemelnogo-uchastka-fill.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подвоз и распределение грунта для поднятия уровня участка"
+        },
+        {
+          "src": "/assets/podnyatie-zemelnogo-uchastka-layering.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Послойное распределение грунта перед уплотнением"
+        },
+        {
+          "src": "/assets/podnyatie-zemelnogo-uchastka-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Поднятая и выровненная площадка после отсыпки грунтом"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/podnyatie-zemelnogo-uchastka-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/podnyatie-zemelnogo-uchastka-fill.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/podnyatie-zemelnogo-uchastka-layering.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/podnyatie-zemelnogo-uchastka-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Поднятие земельного участка",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+      "label": "Отсыпка участка грунтом"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+      "label": "Выравнивание участка"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+      "label": "Выравнивание участка трактором"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+      "label": "Подготовка почвы под газон"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\podnyatie-zemelnogo-uchastka-publish\\artifacts\\site-page-router-podnyatie-zemelnogo-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/podnyatie-zemelnogo-uchastka-overview.webp",
+      "state": "missing",
+      "sha256": "52697075a4ed4d5905ccab3b255415aff186e51222dd89a2e7113d754890498b",
+      "write_result": {
+        "written": true,
+        "bytes": 99428,
+        "sha256": "52697075a4ed4d5905ccab3b255415aff186e51222dd89a2e7113d754890498b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/podnyatie-zemelnogo-uchastka-fill.webp",
+      "state": "missing",
+      "sha256": "a284881b29d8bff2df1f1aaefcda855b484e1e19410ab85d849440902ef45ff7",
+      "write_result": {
+        "written": true,
+        "bytes": 95048,
+        "sha256": "a284881b29d8bff2df1f1aaefcda855b484e1e19410ab85d849440902ef45ff7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/podnyatie-zemelnogo-uchastka-layering.webp",
+      "state": "missing",
+      "sha256": "efdbecb38fdacc7439b44b03ce595c7c8ffb984f686f6f3961fac615493b0c37",
+      "write_result": {
+        "written": true,
+        "bytes": 96548,
+        "sha256": "efdbecb38fdacc7439b44b03ce595c7c8ffb984f686f6f3961fac615493b0c37",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/podnyatie-zemelnogo-uchastka-result.webp",
+      "state": "missing",
+      "sha256": "aaf37a1f806630d6f246a27326d4c7385d50f1b0186959d91dd1d47a22b1ccd6",
+      "write_result": {
+        "written": true,
+        "bytes": 93668,
+        "sha256": "aaf37a1f806630d6f246a27326d4c7385d50f1b0186959d91dd1d47a22b1ccd6",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2463852,
+    "sha256": "0207a7c6fcae75a38a10b669cafecd992d4a957a7e63a124ed844093bbb5037a",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/podnyatie-zemelnogo-uchastka-overview.webp",
+    "assets/podnyatie-zemelnogo-uchastka-fill.webp",
+    "assets/podnyatie-zemelnogo-uchastka-layering.webp",
+    "assets/podnyatie-zemelnogo-uchastka-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

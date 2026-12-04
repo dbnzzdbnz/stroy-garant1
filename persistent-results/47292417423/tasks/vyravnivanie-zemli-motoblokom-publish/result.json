@@ -1,0 +1,32 @@
+{
+  "id": "vyravnivanie-zemli-motoblokom-publish",
+  "name": "Replace unfinished earthworks service content with unique copy, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 94.361,
+  "started_at_utc": "2026-12-04T07:55:05.307699+00:00",
+  "finished_at_utc": "2026-12-04T07:56:39.670488+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyravnivanie-zemli-motoblokom-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vyravnivanie-zemli-motoblokom-publish/workspace",
+  "stdout": "tasks/vyravnivanie-zemli-motoblokom-publish/stdout.log",
+  "stderr": "tasks/vyravnivanie-zemli-motoblokom-publish/stderr.log",
+  "artifacts": [
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/site-page-router-vyravnivanie-zemli-motoblokom-candidate.php",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-contact-sheet.png",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-deployment-report.json",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-desktop.png",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-equipment.webp",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-mobile.png",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-overview.webp",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-process.webp",
+    "tasks/vyravnivanie-zemli-motoblokom-publish/artifacts/vyravnivanie-zemli-motoblokom-result.webp"
+  ],
+  "error": null
+}

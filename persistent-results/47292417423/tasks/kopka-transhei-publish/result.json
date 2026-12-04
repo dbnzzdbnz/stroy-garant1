@@ -1,0 +1,32 @@
+{
+  "id": "kopka-transhei-publish",
+  "name": "Replace unfinished earthworks service content with unique copy, four Crazyrouter images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 73.738,
+  "started_at_utc": "2026-12-04T07:58:05.019279+00:00",
+  "finished_at_utc": "2026-12-04T07:59:18.759659+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\kopka-transhei-publish\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/kopka-transhei-publish/workspace",
+  "stdout": "tasks/kopka-transhei-publish/stdout.log",
+  "stderr": "tasks/kopka-transhei-publish/stderr.log",
+  "artifacts": [
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-contact-sheet.png",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-deployment-report.json",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-desktop.png",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-equipment.webp",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-excavation.webp",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-mobile.png",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-overview.webp",
+    "tasks/kopka-transhei-publish/artifacts/kopka-transhei-result.webp",
+    "tasks/kopka-transhei-publish/artifacts/site-page-router-kopka-transhei-candidate.php"
+  ],
+  "error": null
+}
