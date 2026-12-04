@@ -1,0 +1,314 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "3778673c8eb3958c0032ee281c80a7df9d4e9934d195407c691e2fda5fc03408"
+  },
+  "images": [
+    {
+      "filename": "ukreplenie-otkosov-overview-20261204-r68.webp",
+      "path": "assets/ukreplenie-otkosov-overview-20261204-r68.webp",
+      "alt": "Откос с признаками размывания до укрепления",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 113692,
+      "sha256": "fec906621be4605ad8a13956073ab17448d3ecd13d77353cac117f6b24e9e679"
+    },
+    {
+      "filename": "ukreplenie-otkosov-survey-20261204-r68.webp",
+      "path": "assets/ukreplenie-otkosov-survey-20261204-r68.webp",
+      "alt": "Оценка уклона и направления поверхностного стока",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107670,
+      "sha256": "46cf0a120353e729fd9ea012eb409a6e7f1d87d4b7d0428e7e1277c1e2b3fdb1"
+    },
+    {
+      "filename": "ukreplenie-otkosov-process-20261204-r68.webp",
+      "path": "assets/ukreplenie-otkosov-process-20261204-r68.webp",
+      "alt": "Монтаж системы укрепления грунта на откосе",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 93762,
+      "sha256": "1068a79bbaadba29da2736de1e41f626c98f168e8ba6ba9a1192af43ee050923"
+    },
+    {
+      "filename": "ukreplenie-otkosov-result-20261204-r68.webp",
+      "path": "assets/ukreplenie-otkosov-result-20261204-r68.webp",
+      "alt": "Укреплённый откос после устройства защиты и водоотведения",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 98360,
+      "sha256": "11dc16e7533a5a153594c0efe2466eba554de4eafae454345f5f9076d7c40fb8"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_174615.fb74ddc1.php.bak",
+  "router_before_sha256": "f6b9a65c51e07c25583b6dca02dba33c39bf0842dee7cc77454cf5150f3ea5e0",
+  "router_after_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Укрепление откосов на участке — защита грунта от размывания | Строй Гарант",
+      "description": "Укрепление откосов на участке: оценка грунта и водоотведения, подбор георешётки, геотекстиля, растительного или конструктивного укрепления.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+      "h1": [
+        "Укрепление откосов"
+      ],
+      "h2": [
+        "Почему откосы теряют устойчивость",
+        "Осмотр геометрии и грунта",
+        "Водоотведение как часть защиты",
+        "Растительное укрепление поверхности",
+        "Георешётка и геотекстиль",
+        "Каменная наброска и другие покрытия",
+        "Подпорные конструкции",
+        "Подготовка основания и монтаж",
+        "Контроль после дождей и сезонный уход",
+        "Что влияет на стоимость укрепления",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 774,
+      "gallery": [
+        {
+          "src": "/assets/ukreplenie-otkosov-overview-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Откос с признаками размывания до укрепления"
+        },
+        {
+          "src": "/assets/ukreplenie-otkosov-survey-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Оценка уклона и направления поверхностного стока"
+        },
+        {
+          "src": "/assets/ukreplenie-otkosov-process-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Монтаж системы укрепления грунта на откосе"
+        },
+        {
+          "src": "/assets/ukreplenie-otkosov-result-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Укреплённый откос после устройства защиты и водоотведения"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/ukreplenie-otkosov-overview-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukreplenie-otkosov-survey-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukreplenie-otkosov-process-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/ukreplenie-otkosov-result-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Укрепление откосов",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+      "label": "Укладка георешётки"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+      "label": "Устройство подпорных стенок"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+      "label": "Устройство заезда на участок"
+    },
+    {
+      "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+      "label": "Дорожки из щебня"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukreplenie-otkosov-publish-r68\\artifacts\\site-page-router-ukreplenie-otkosov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/ukreplenie-otkosov-overview-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "fec906621be4605ad8a13956073ab17448d3ecd13d77353cac117f6b24e9e679",
+      "write_result": {
+        "written": true,
+        "bytes": 113692,
+        "sha256": "fec906621be4605ad8a13956073ab17448d3ecd13d77353cac117f6b24e9e679",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukreplenie-otkosov-survey-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "46cf0a120353e729fd9ea012eb409a6e7f1d87d4b7d0428e7e1277c1e2b3fdb1",
+      "write_result": {
+        "written": true,
+        "bytes": 107670,
+        "sha256": "46cf0a120353e729fd9ea012eb409a6e7f1d87d4b7d0428e7e1277c1e2b3fdb1",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukreplenie-otkosov-process-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "1068a79bbaadba29da2736de1e41f626c98f168e8ba6ba9a1192af43ee050923",
+      "write_result": {
+        "written": true,
+        "bytes": 93762,
+        "sha256": "1068a79bbaadba29da2736de1e41f626c98f168e8ba6ba9a1192af43ee050923",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/ukreplenie-otkosov-result-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "11dc16e7533a5a153594c0efe2466eba554de4eafae454345f5f9076d7c40fb8",
+      "write_result": {
+        "written": true,
+        "bytes": 98360,
+        "sha256": "11dc16e7533a5a153594c0efe2466eba554de4eafae454345f5f9076d7c40fb8",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2834002,
+    "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/ukreplenie-otkosov-overview-20261204-r68.webp",
+    "assets/ukreplenie-otkosov-survey-20261204-r68.webp",
+    "assets/ukreplenie-otkosov-process-20261204-r68.webp",
+    "assets/ukreplenie-otkosov-result-20261204-r68.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

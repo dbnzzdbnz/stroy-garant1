@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ed53b4c7bd178df3baf0541bd39d9988de4a4da4",
+  "run_id": "47354903676",
+  "manifests": [
+    {
+      "path": "inbox/winter-and-slope-six-pages-publish-20261204-73.json",
+      "name": "Stage six service pages for snow clearing, seasonal lighting and slope stabilization",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 87459,
+  "worker_exit_code": 1,
+  "finished": true
+}

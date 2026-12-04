@@ -1,0 +1,212 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T14:32:45.077669+00:00",
+  "finished_at_utc": "2026-12-04T14:46:25.733591+00:00",
+  "total_duration_seconds": 820.657,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 5,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "uborka-snega-v-snt-publish-r68",
+      "name": "Publish SNT snow clearing service page with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 139.833,
+      "started_at_utc": "2026-12-04T14:32:45.108808+00:00",
+      "finished_at_utc": "2026-12-04T14:35:04.942603+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-v-snt-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-v-snt-publish-r68/workspace",
+      "stdout": "tasks/uborka-snega-v-snt-publish-r68/stdout.log",
+      "stderr": "tasks/uborka-snega-v-snt-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/site-page-router-uborka-snega-v-snt-candidate.php",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-contact-sheet.png",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-deployment-report.json",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-desktop.png",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-mobile.png",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-overview-20261204-r68.webp",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-process-20261204-r68.webp",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-result-20261204-r68.webp",
+        "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-survey-20261204-r68.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-traktorom-publish-r68",
+      "name": "Publish tractor snow clearing service page with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 174.734,
+      "started_at_utc": "2026-12-04T14:35:04.946111+00:00",
+      "finished_at_utc": "2026-12-04T14:37:59.678895+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-traktorom-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-traktorom-publish-r68/workspace",
+      "stdout": "tasks/uborka-snega-traktorom-publish-r68/stdout.log",
+      "stderr": "tasks/uborka-snega-traktorom-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-contact-sheet.png",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-deployment-report.json",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-desktop.png",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-mobile.png",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-overview-20261204-r68.webp",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-process-20261204-r68.webp",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-result-20261204-r68.webp",
+        "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-survey-20261204-r68.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-snega-motoblokom-publish-r68",
+      "name": "Publish motoblock snow clearing service page with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 156.517,
+      "started_at_utc": "2026-12-04T14:37:59.682939+00:00",
+      "finished_at_utc": "2026-12-04T14:40:36.201873+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-motoblokom-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-snega-motoblokom-publish-r68/workspace",
+      "stdout": "tasks/uborka-snega-motoblokom-publish-r68/stdout.log",
+      "stderr": "tasks/uborka-snega-motoblokom-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/site-page-router-uborka-snega-motoblokom-candidate.php",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-contact-sheet.png",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-deployment-report.json",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-desktop.png",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-mobile.png",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-overview-20261204-r68.webp",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-process-20261204-r68.webp",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-result-20261204-r68.webp",
+        "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-survey-20261204-r68.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "novogodnee-osveshchenie-zagorodnogo-doma-publish-r68",
+      "name": "Publish seasonal outdoor lighting service page with Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 6.61,
+      "started_at_utc": "2026-12-04T14:40:36.205670+00:00",
+      "finished_at_utc": "2026-12-04T14:40:42.816602+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\novogodnee-osveshchenie-zagorodnogo-doma-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/workspace",
+      "stdout": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/stdout.log",
+      "stderr": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-georeshyotki-publish-r68",
+      "name": "Publish geocell installation service page with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 174.916,
+      "started_at_utc": "2026-12-04T14:40:42.820645+00:00",
+      "finished_at_utc": "2026-12-04T14:43:37.737102+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-georeshyotki-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-georeshyotki-publish-r68/workspace",
+      "stdout": "tasks/ukladka-georeshyotki-publish-r68/stdout.log",
+      "stderr": "tasks/ukladka-georeshyotki-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-contact-sheet.png",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-deployment-report.json",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-desktop.png",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-mobile.png",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-overview-20261204-r68.webp",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-process-20261204-r68.webp",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-result-20261204-r68.webp",
+        "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-survey-20261204-r68.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukreplenie-otkosov-publish-r68",
+      "name": "Publish slope stabilization service page with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 167.992,
+      "started_at_utc": "2026-12-04T14:43:37.740143+00:00",
+      "finished_at_utc": "2026-12-04T14:46:25.733591+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukreplenie-otkosov-publish-r68\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukreplenie-otkosov-publish-r68/workspace",
+      "stdout": "tasks/ukreplenie-otkosov-publish-r68/stdout.log",
+      "stderr": "tasks/ukreplenie-otkosov-publish-r68/stderr.log",
+      "artifacts": [
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/site-page-router-ukreplenie-otkosov-candidate.php",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-contact-sheet.png",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-deployment-report.json",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-desktop.png",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-mobile.png",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-overview-20261204-r68.webp",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-process-20261204-r68.webp",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-result-20261204-r68.webp",
+        "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-survey-20261204-r68.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

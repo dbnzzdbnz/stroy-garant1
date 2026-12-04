@@ -1,0 +1,32 @@
+{
+  "id": "uborka-snega-traktorom-publish-r68",
+  "name": "Publish tractor snow clearing service page with Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 174.734,
+  "started_at_utc": "2026-12-04T14:35:04.946111+00:00",
+  "finished_at_utc": "2026-12-04T14:37:59.678895+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-traktorom-publish-r68\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-snega-traktorom-publish-r68/workspace",
+  "stdout": "tasks/uborka-snega-traktorom-publish-r68/stdout.log",
+  "stderr": "tasks/uborka-snega-traktorom-publish-r68/stderr.log",
+  "artifacts": [
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-contact-sheet.png",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-deployment-report.json",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-desktop.png",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-mobile.png",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-overview-20261204-r68.webp",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-process-20261204-r68.webp",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-result-20261204-r68.webp",
+    "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-survey-20261204-r68.webp"
+  ],
+  "error": null
+}

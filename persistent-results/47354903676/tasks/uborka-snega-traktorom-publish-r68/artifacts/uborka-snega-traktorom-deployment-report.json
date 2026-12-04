@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "0b9fddc45682d092cb0896e3283bfadbc5c0d5f608a94f8dfb74ec675b3518b1"
+  },
+  "images": [
+    {
+      "filename": "uborka-snega-traktorom-overview-20261204-r68.webp",
+      "path": "assets/uborka-snega-traktorom-overview-20261204-r68.webp",
+      "alt": "Широкий въезд и парковка до уборки трактором",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 50062,
+      "sha256": "3b516dca2686d7a68f7c0311eaa80deb08a6e2aad3b5669bd7e05e0477f24fd7"
+    },
+    {
+      "filename": "uborka-snega-traktorom-survey-20261204-r68.webp",
+      "path": "assets/uborka-snega-traktorom-survey-20261204-r68.webp",
+      "alt": "Проверка ворот и пространства для разворота техники",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 74590,
+      "sha256": "93037e29149dcbe12aab05b66000c5bfafa9f4fc80c12b42301778ae84583f39"
+    },
+    {
+      "filename": "uborka-snega-traktorom-process-20261204-r68.webp",
+      "path": "assets/uborka-snega-traktorom-process-20261204-r68.webp",
+      "alt": "Трактор перемещает снежную массу с проезда",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 66928,
+      "sha256": "fa791750db50bf0ff1148481d61f030acdfae2e726a766c340483d27de549a90"
+    },
+    {
+      "filename": "uborka-snega-traktorom-result-20261204-r68.webp",
+      "path": "assets/uborka-snega-traktorom-result-20261204-r68.webp",
+      "alt": "Расчищенная парковка и подъезд после механизированной уборки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 86132,
+      "sha256": "b631dcd8569b7eec3c290845de40f2cc2f72b18952cd4dc5073ca9b8a077fbfe"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_173749.e8ab1f9e.php.bak",
+  "router_before_sha256": "64fa5ddf04301c66f80cbc2a4d865d691078953cf1839e35dd933685a737562a",
+  "router_after_sha256": "87df9819222b681b214c530cdd1a16a1540767d9be43bb2c3e6dd275f389232d",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уборка снега трактором — расчистка дорог и площадок | Строй Гарант",
+      "description": "Уборка снега трактором на участке и подъездных дорогах: оценка ширины проезда, состояния покрытия, снежных валов, складирования и вывоза.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+      "h1": [
+        "Уборка снега трактором"
+      ],
+      "h2": [
+        "Когда тракторная уборка оправдана",
+        "Проверка доступа и габаритов",
+        "Оценка покрытия и несущей способности",
+        "Выбор навесного оборудования",
+        "Порядок расчистки площадки",
+        "Снежные валы и обочины",
+        "Скрытые препятствия и коммуникации",
+        "Складирование или вывоз снежной массы",
+        "Комбинирование с ручной уборкой",
+        "Что влияет на стоимость и срок",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 757,
+      "gallery": [
+        {
+          "src": "/assets/uborka-snega-traktorom-overview-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Широкий въезд и парковка до уборки трактором"
+        },
+        {
+          "src": "/assets/uborka-snega-traktorom-survey-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Проверка ворот и пространства для разворота техники"
+        },
+        {
+          "src": "/assets/uborka-snega-traktorom-process-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Трактор перемещает снежную массу с проезда"
+        },
+        {
+          "src": "/assets/uborka-snega-traktorom-result-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Расчищенная парковка и подъезд после механизированной уборки"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-traktorom-overview-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-traktorom-survey-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-traktorom-process-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-traktorom-result-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Уборка снега трактором",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+      "label": "Уборка снега на участке"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+      "label": "Уборка снега в СНТ"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+      "label": "Уборка снега вручную"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+      "label": "Уборка снега мотоблоком"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "label": "Уборка и расчистка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "label": "Покос травы"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-traktorom-publish-r68\\artifacts\\site-page-router-uborka-snega-traktorom-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/uborka-snega-traktorom-overview-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "3b516dca2686d7a68f7c0311eaa80deb08a6e2aad3b5669bd7e05e0477f24fd7",
+      "write_result": {
+        "written": true,
+        "bytes": 50062,
+        "sha256": "3b516dca2686d7a68f7c0311eaa80deb08a6e2aad3b5669bd7e05e0477f24fd7",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-traktorom-survey-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "93037e29149dcbe12aab05b66000c5bfafa9f4fc80c12b42301778ae84583f39",
+      "write_result": {
+        "written": true,
+        "bytes": 74590,
+        "sha256": "93037e29149dcbe12aab05b66000c5bfafa9f4fc80c12b42301778ae84583f39",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-traktorom-process-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "fa791750db50bf0ff1148481d61f030acdfae2e726a766c340483d27de549a90",
+      "write_result": {
+        "written": true,
+        "bytes": 66928,
+        "sha256": "fa791750db50bf0ff1148481d61f030acdfae2e726a766c340483d27de549a90",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-traktorom-result-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "b631dcd8569b7eec3c290845de40f2cc2f72b18952cd4dc5073ca9b8a077fbfe",
+      "write_result": {
+        "written": true,
+        "bytes": 86132,
+        "sha256": "b631dcd8569b7eec3c290845de40f2cc2f72b18952cd4dc5073ca9b8a077fbfe",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2826562,
+    "sha256": "87df9819222b681b214c530cdd1a16a1540767d9be43bb2c3e6dd275f389232d",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/uborka-snega-traktorom-overview-20261204-r68.webp",
+    "assets/uborka-snega-traktorom-survey-20261204-r68.webp",
+    "assets/uborka-snega-traktorom-process-20261204-r68.webp",
+    "assets/uborka-snega-traktorom-result-20261204-r68.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

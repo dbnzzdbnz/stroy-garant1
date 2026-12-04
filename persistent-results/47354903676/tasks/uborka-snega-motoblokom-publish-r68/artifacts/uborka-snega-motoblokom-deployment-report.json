@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "cdb01595b1ee8e879e68fcafc3a8d5e7b9e074b24683c0be59e230f20a9b200d"
+  },
+  "images": [
+    {
+      "filename": "uborka-snega-motoblokom-overview-20261204-r68.webp",
+      "path": "assets/uborka-snega-motoblokom-overview-20261204-r68.webp",
+      "alt": "Дорожка и небольшой проезд до уборки мотоблоком",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 84416,
+      "sha256": "df370395d1fd6868f4e1beac388978cd3ac2abfd878ffa1c008dca7d1a312a76"
+    },
+    {
+      "filename": "uborka-snega-motoblokom-survey-20261204-r68.webp",
+      "path": "assets/uborka-snega-motoblokom-survey-20261204-r68.webp",
+      "alt": "Проверка ширины прохода и скрытых препятствий",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 84488,
+      "sha256": "cf0a983ce200cd3c9a0fe1e2cbbc5998c2536ec7e72152845161f7ae32e2a4c6"
+    },
+    {
+      "filename": "uborka-snega-motoblokom-process-20261204-r68.webp",
+      "path": "assets/uborka-snega-motoblokom-process-20261204-r68.webp",
+      "alt": "Мотоблок со снегоуборочным оборудованием очищает дорожку",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 81788,
+      "sha256": "c7c0f14c2cda3a3a0ddcde55513de7a95aaeffecbcffbc50faee81c15f34b82c"
+    },
+    {
+      "filename": "uborka-snega-motoblokom-result-20261204-r68.webp",
+      "path": "assets/uborka-snega-motoblokom-result-20261204-r68.webp",
+      "alt": "Чистый проход и площадка после уборки",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 85302,
+      "sha256": "8eb6bad84dcf71ecb36cf16097cbbc1572aed73db2d3d0e85ec51159176661fb"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_174023.009b280e.php.bak",
+  "router_before_sha256": "87df9819222b681b214c530cdd1a16a1540767d9be43bb2c3e6dd275f389232d",
+  "router_after_sha256": "df63d53ca668a11e886a41dedb06130afcdf786326a348064ea07db5920183ec",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уборка снега мотоблоком — расчистка дорожек и проездов | Строй Гарант",
+      "description": "Уборка снега мотоблоком на частном участке: оценка ширины проходов, плотности снега, навесного оборудования и мест безопасного выброса или складирования.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+      "h1": [
+        "Уборка снега мотоблоком"
+      ],
+      "h2": [
+        "Где применяют мотоблок со снегоуборочным оборудованием",
+        "Подготовка территории и проверка проходов",
+        "Состояние и высота снега",
+        "Выбор навесного оборудования",
+        "Направление выброса и складирование",
+        "Работа на плитке и других покрытиях",
+        "Ограничения возле клумб и построек",
+        "Ручная доработка после механизированного прохода",
+        "Регулярное обслуживание в зимний сезон",
+        "Что влияет на стоимость уборки мотоблоком",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 736,
+      "gallery": [
+        {
+          "src": "/assets/uborka-snega-motoblokom-overview-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дорожка и небольшой проезд до уборки мотоблоком"
+        },
+        {
+          "src": "/assets/uborka-snega-motoblokom-survey-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Проверка ширины прохода и скрытых препятствий"
+        },
+        {
+          "src": "/assets/uborka-snega-motoblokom-process-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Мотоблок со снегоуборочным оборудованием очищает дорожку"
+        },
+        {
+          "src": "/assets/uborka-snega-motoblokom-result-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Чистый проход и площадка после уборки"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-motoblokom-overview-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-motoblokom-survey-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-motoblokom-process-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-motoblokom-result-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Уборка снега мотоблоком",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+      "label": "Уборка снега на участке"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+      "label": "Уборка снега вручную"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+      "label": "Уборка снега в СНТ"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+      "label": "Уборка снега трактором"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "label": "Уборка и расчистка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "label": "Покос травы"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-motoblokom-publish-r68\\artifacts\\site-page-router-uborka-snega-motoblokom-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/uborka-snega-motoblokom-overview-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "df370395d1fd6868f4e1beac388978cd3ac2abfd878ffa1c008dca7d1a312a76",
+      "write_result": {
+        "written": true,
+        "bytes": 84416,
+        "sha256": "df370395d1fd6868f4e1beac388978cd3ac2abfd878ffa1c008dca7d1a312a76",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-motoblokom-survey-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "cf0a983ce200cd3c9a0fe1e2cbbc5998c2536ec7e72152845161f7ae32e2a4c6",
+      "write_result": {
+        "written": true,
+        "bytes": 84488,
+        "sha256": "cf0a983ce200cd3c9a0fe1e2cbbc5998c2536ec7e72152845161f7ae32e2a4c6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-motoblokom-process-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "c7c0f14c2cda3a3a0ddcde55513de7a95aaeffecbcffbc50faee81c15f34b82c",
+      "write_result": {
+        "written": true,
+        "bytes": 81788,
+        "sha256": "c7c0f14c2cda3a3a0ddcde55513de7a95aaeffecbcffbc50faee81c15f34b82c",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-motoblokom-result-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "8eb6bad84dcf71ecb36cf16097cbbc1572aed73db2d3d0e85ec51159176661fb",
+      "write_result": {
+        "written": true,
+        "bytes": 85302,
+        "sha256": "8eb6bad84dcf71ecb36cf16097cbbc1572aed73db2d3d0e85ec51159176661fb",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2833144,
+    "sha256": "df63d53ca668a11e886a41dedb06130afcdf786326a348064ea07db5920183ec",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/uborka-snega-motoblokom-overview-20261204-r68.webp",
+    "assets/uborka-snega-motoblokom-survey-20261204-r68.webp",
+    "assets/uborka-snega-motoblokom-process-20261204-r68.webp",
+    "assets/uborka-snega-motoblokom-result-20261204-r68.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

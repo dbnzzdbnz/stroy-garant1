@@ -1,0 +1,415 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47354903676",
+  "run_attempt": 1,
+  "source_commit": "ed53b4c7bd178df3baf0541bd39d9988de4a4da4",
+  "results_branch": "sandbox-results/run-47354903676-attempt-1",
+  "published_at_utc": "2026-12-04T14:46:28.255410+00:00",
+  "persisted_file_count": 79,
+  "persisted_bytes": 55918855,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 546,
+      "sha256": "c59237fb785b984c8b07884f5974ceb57feb0d2a8834c63dfd5906faab66d0cc"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 11344,
+      "sha256": "a78b56c4947236710ee552854208cf4ef0e8a03e7fbc2d9d6c243d193e1d27a7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 6771,
+      "sha256": "b096b7f8eea0b797e4d3042ec7d859c26353c00199c876f9e2bf11bcbbe134c8"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+      "size_bytes": 1129,
+      "sha256": "5115bc09704053d1ba2725f8f33039966221b415f8ff4a4478397179eb7e465b"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/result.json",
+      "size_bytes": 1127,
+      "sha256": "ad6686ef376efcea848dba106030956c7be53220248218a501d278be728a07dc"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/stderr.log",
+      "size_bytes": 476,
+      "sha256": "74d1ffdf09048e245e21209075fdd3ddbf3deaf6b788a5bc7b5dc1821a11ab0e"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/stdout.log",
+      "size_bytes": 1163,
+      "sha256": "e256e9b380e3f9d5b99d79da18a4eac313f015309377278783b1f7dde4e6b229"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/novogodnee-osveshchenie-zagorodnogo-doma-publish-r68/workspace/page.json",
+      "size_bytes": 14914,
+      "sha256": "0986cc3519cc120f41c474000e939794baea7c822329b3db7f907f462facf796"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/site-page-router-uborka-snega-motoblokom-candidate.php",
+      "size_bytes": 2833144,
+      "sha256": "df63d53ca668a11e886a41dedb06130afcdf786326a348064ea07db5920183ec"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-contact-sheet.png",
+      "size_bytes": 2131647,
+      "sha256": "cdb01595b1ee8e879e68fcafc3a8d5e7b9e074b24683c0be59e230f20a9b200d"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-deployment-report.json",
+      "size_bytes": 13004,
+      "sha256": "9fa19e1b10ae82c5731dd9b410fb4b3e182afa36db79918b266fc983ff281ab4"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-desktop.png",
+      "size_bytes": 3828050,
+      "sha256": "cda30d0b45543dbeb3fad8a9c032f5e2057599b40f98572e038a5c92aa7a481b"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-mobile.png",
+      "size_bytes": 2027337,
+      "sha256": "f31894846ccdf17c7cef903a58defae84f66445044868777bfb878423e3c2016"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-overview-20261204-r68.webp",
+      "size_bytes": 84416,
+      "sha256": "df370395d1fd6868f4e1beac388978cd3ac2abfd878ffa1c008dca7d1a312a76"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-process-20261204-r68.webp",
+      "size_bytes": 81788,
+      "sha256": "c7c0f14c2cda3a3a0ddcde55513de7a95aaeffecbcffbc50faee81c15f34b82c"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-result-20261204-r68.webp",
+      "size_bytes": 85302,
+      "sha256": "8eb6bad84dcf71ecb36cf16097cbbc1572aed73db2d3d0e85ec51159176661fb"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-survey-20261204-r68.webp",
+      "size_bytes": 84488,
+      "sha256": "cf0a983ce200cd3c9a0fe1e2cbbc5998c2536ec7e72152845161f7ae32e2a4c6"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/result.json",
+      "size_bytes": 1827,
+      "sha256": "251d272ac6eed5defe674f3f191b48002ba288a63a9a85677f825bcc56096967"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/stdout.log",
+      "size_bytes": 483,
+      "sha256": "f430029beffe13a0af155fdec52589377ca1f72a023ab7ea72f6fdb54fe9e9a9"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-motoblokom-publish-r68/workspace/page.json",
+      "size_bytes": 14205,
+      "sha256": "1e3b20b433ff4c9cadf1774d00a7a79640436b2d626d301f42e3c73a49dc1787"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+      "size_bytes": 2826562,
+      "sha256": "87df9819222b681b214c530cdd1a16a1540767d9be43bb2c3e6dd275f389232d"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-contact-sheet.png",
+      "size_bytes": 1934702,
+      "sha256": "0b9fddc45682d092cb0896e3283bfadbc5c0d5f608a94f8dfb74ec675b3518b1"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-deployment-report.json",
+      "size_bytes": 12846,
+      "sha256": "9175c12cec7d733ca10c2dce01f84a31b1fab1527fe9fd5f70e1d28a321cfdf2"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-desktop.png",
+      "size_bytes": 3388647,
+      "sha256": "7fb58165c72fe7c873f4389de69545fea7325de4a49a63634bcd2e3af88be006"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-mobile.png",
+      "size_bytes": 1832573,
+      "sha256": "95cb1d2196893d5fd676f3c7e5eae29e28face3ee6dd347baea0963547f3d287"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-overview-20261204-r68.webp",
+      "size_bytes": 50062,
+      "sha256": "3b516dca2686d7a68f7c0311eaa80deb08a6e2aad3b5669bd7e05e0477f24fd7"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-process-20261204-r68.webp",
+      "size_bytes": 66928,
+      "sha256": "fa791750db50bf0ff1148481d61f030acdfae2e726a766c340483d27de549a90"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-result-20261204-r68.webp",
+      "size_bytes": 86132,
+      "sha256": "b631dcd8569b7eec3c290845de40f2cc2f72b18952cd4dc5073ca9b8a077fbfe"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/artifacts/uborka-snega-traktorom-survey-20261204-r68.webp",
+      "size_bytes": 74590,
+      "sha256": "93037e29149dcbe12aab05b66000c5bfafa9f4fc80c12b42301778ae84583f39"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/result.json",
+      "size_bytes": 1802,
+      "sha256": "5bfc55d6c2b0d62a57b11dcc58e9602325a1f0008857a0ab5394a71657d1b763"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/stdout.log",
+      "size_bytes": 482,
+      "sha256": "668f7971206fbc066193d0870186c9b31058d6dfc6a9c647a0d809da20f12d36"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-traktorom-publish-r68/workspace/page.json",
+      "size_bytes": 14235,
+      "sha256": "a89e9e9141755596b61056b0e905055f92ae1472079db3dfd5beb86e8d638e94"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/site-page-router-uborka-snega-v-snt-candidate.php",
+      "size_bytes": 2820396,
+      "sha256": "64fa5ddf04301c66f80cbc2a4d865d691078953cf1839e35dd933685a737562a"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-contact-sheet.png",
+      "size_bytes": 1886648,
+      "sha256": "1110b8234628d515291a791e55e3b9231edb34aee11d9806d1df5896939118b0"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-deployment-report.json",
+      "size_bytes": 12771,
+      "sha256": "6dc6f818248c9b25ef4ee8f8ae76698229e3c5baab45c3254123abed1f2eeba7"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-desktop.png",
+      "size_bytes": 3399999,
+      "sha256": "23bcddd13e07d02b808a5394528b63ce1893bee9c8e109ba47e97c25156f5f7c"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-mobile.png",
+      "size_bytes": 1873779,
+      "sha256": "37653008d1b4ff395c06951f459e3b9ffa09a2fbdd0d5db5f092a2ae8e06d0b4"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-overview-20261204-r68.webp",
+      "size_bytes": 66504,
+      "sha256": "892d13e5bf734dff51aaacfd0ebaf19bc994efcfc716e73e5a4041187598ff98"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-process-20261204-r68.webp",
+      "size_bytes": 75230,
+      "sha256": "51001b0d84f9bb1ce0f9c59a74efd8e1085f87568ea7ae84a0a3627d7ddbcfd4"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-result-20261204-r68.webp",
+      "size_bytes": 79808,
+      "sha256": "ca172dd92649fd07649e6b6bb163499d24450918bec46f279fc554774630ca0d"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/artifacts/uborka-snega-v-snt-survey-20261204-r68.webp",
+      "size_bytes": 41122,
+      "sha256": "51c8f6ff395e9530868048c98d93f9bc08116496f9605fd14e77efcb48934b25"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/result.json",
+      "size_bytes": 1706,
+      "sha256": "42260069c46b982e339d25dc472ee4d3181c34f9151cfdbb1c9ed442d4c6909c"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/stdout.log",
+      "size_bytes": 478,
+      "sha256": "a5e3a026bc586c1c2cbeffdab7edd5390a3531ff0a58fc7bff8a6bcfd671905d"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/uborka-snega-v-snt-publish-r68/workspace/page.json",
+      "size_bytes": 15022,
+      "sha256": "cbb0a62ff699699dbcb22003acaf4f8cf38ed087c6e98b9c240051fa04b74143"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+      "size_bytes": 2833921,
+      "sha256": "f6b9a65c51e07c25583b6dca02dba33c39bf0842dee7cc77454cf5150f3ea5e0"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-contact-sheet.png",
+      "size_bytes": 2456740,
+      "sha256": "086e5587384e60bc7c69b26c87b1653c6c5d3f4f400c4679c02be568bfe1ba95"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-deployment-report.json",
+      "size_bytes": 12370,
+      "sha256": "1af0b38549b90158ca30aadaf3b9540623539254ca3c6a788755f76c24e072b5"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-desktop.png",
+      "size_bytes": 4145033,
+      "sha256": "a41a158f72f0e66d649b2d833d067dfc6a49e2ca776ae93bf8cb4c21cbf9060a"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-mobile.png",
+      "size_bytes": 2261130,
+      "sha256": "34fe8e8677069bf21a29669b733b398fec243772ef06b3247d9280faf9f82346"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-overview-20261204-r68.webp",
+      "size_bytes": 128018,
+      "sha256": "020e17a44d2c20c19b5aac444c8f9a0c843f7edbb656aa14345db68c4f13bf2b"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-process-20261204-r68.webp",
+      "size_bytes": 104746,
+      "sha256": "dbc9051909f0f18e33eb3db64f2d35fcc0c9764919ccc2ca3b70c06123907f2b"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-result-20261204-r68.webp",
+      "size_bytes": 122116,
+      "sha256": "65580bfbe035e16aa10d36ae29e17bef4bdf530615268c9fb82ea01843f5777c"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/artifacts/ukladka-georeshyotki-survey-20261204-r68.webp",
+      "size_bytes": 102808,
+      "sha256": "c27a62d3658402facf87fe2ecc0a2f12f39986e99620c1f3c6233897d0c9e44e"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/result.json",
+      "size_bytes": 1755,
+      "sha256": "7dc1c394a9a449c9175829f15e8be14224d9b624e470bc27983a2056655ccbf8"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/stdout.log",
+      "size_bytes": 477,
+      "sha256": "5d39c0090b0ebdb761d01413f4aaad9715531388a3f420207ef78426edf06f38"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/ukladka-georeshyotki-publish-r68/workspace/page.json",
+      "size_bytes": 14485,
+      "sha256": "b8dab6b83d5c64bff86ed40596b2aaba2ff776743d720d6c13d76b05d4d0b3f9"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/site-page-router-ukreplenie-otkosov-candidate.php",
+      "size_bytes": 2834002,
+      "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-contact-sheet.png",
+      "size_bytes": 2324097,
+      "sha256": "3778673c8eb3958c0032ee281c80a7df9d4e9934d195407c691e2fda5fc03408"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-deployment-report.json",
+      "size_bytes": 11889,
+      "sha256": "f05c35bfdbc941632286250082f89eb7bd031c13b3ae0afa525c3dbb1f2c3a2c"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-desktop.png",
+      "size_bytes": 4000557,
+      "sha256": "e4683f25f62908fa754ac409dbac2a1fc6b411434cd19c3fae64c59136b55b34"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-mobile.png",
+      "size_bytes": 2205965,
+      "sha256": "74729bd2409705cf53dc4b6a37f640f9040b03eea8e1ece1a4330ea36bd8d9cc"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-overview-20261204-r68.webp",
+      "size_bytes": 113692,
+      "sha256": "fec906621be4605ad8a13956073ab17448d3ecd13d77353cac117f6b24e9e679"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-process-20261204-r68.webp",
+      "size_bytes": 93762,
+      "sha256": "1068a79bbaadba29da2736de1e41f626c98f168e8ba6ba9a1192af43ee050923"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-result-20261204-r68.webp",
+      "size_bytes": 98360,
+      "sha256": "11dc16e7533a5a153594c0efe2466eba554de4eafae454345f5f9076d7c40fb8"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/artifacts/ukreplenie-otkosov-survey-20261204-r68.webp",
+      "size_bytes": 107670,
+      "sha256": "46cf0a120353e729fd9ea012eb409a6e7f1d87d4b7d0428e7e1277c1e2b3fdb1"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/result.json",
+      "size_bytes": 1708,
+      "sha256": "975f6dd0f20a60d66b26fcd631fab0986b54bdcebf05079624bf48746ea59cf7"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/stdout.log",
+      "size_bytes": 475,
+      "sha256": "5c6067d639a710d83bf9abdf978a13dcfae5991357cedfb73655f65a338e1307"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/workspace/_cloud_task.py",
+      "size_bytes": 23716,
+      "sha256": "d2432d8925d63d8d2425ba1262e5bf515ac995ade4fc13f88fe05fa89e80fa6a"
+    },
+    {
+      "path": "tasks/ukreplenie-otkosov-publish-r68/workspace/page.json",
+      "size_bytes": 14598,
+      "sha256": "12b0f2f082ef09776c8f92496be85984d55cc402cf10d65b7068c5f669872860"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47354903676"
+}

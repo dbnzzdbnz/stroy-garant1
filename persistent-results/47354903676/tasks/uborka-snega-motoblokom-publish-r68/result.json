@@ -1,0 +1,32 @@
+{
+  "id": "uborka-snega-motoblokom-publish-r68",
+  "name": "Publish motoblock snow clearing service page with Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 156.517,
+  "started_at_utc": "2026-12-04T14:37:59.682939+00:00",
+  "finished_at_utc": "2026-12-04T14:40:36.201873+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-motoblokom-publish-r68\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-snega-motoblokom-publish-r68/workspace",
+  "stdout": "tasks/uborka-snega-motoblokom-publish-r68/stdout.log",
+  "stderr": "tasks/uborka-snega-motoblokom-publish-r68/stderr.log",
+  "artifacts": [
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/site-page-router-uborka-snega-motoblokom-candidate.php",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-contact-sheet.png",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-deployment-report.json",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-desktop.png",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-mobile.png",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-overview-20261204-r68.webp",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-process-20261204-r68.webp",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-result-20261204-r68.webp",
+    "tasks/uborka-snega-motoblokom-publish-r68/artifacts/uborka-snega-motoblokom-survey-20261204-r68.webp"
+  ],
+  "error": null
+}

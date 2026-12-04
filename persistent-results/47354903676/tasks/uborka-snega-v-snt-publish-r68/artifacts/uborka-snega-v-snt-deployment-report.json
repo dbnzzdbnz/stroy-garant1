@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "1110b8234628d515291a791e55e3b9231edb34aee11d9806d1df5896939118b0"
+  },
+  "images": [
+    {
+      "filename": "uborka-snega-v-snt-overview-20261204-r68.webp",
+      "path": "assets/uborka-snega-v-snt-overview-20261204-r68.webp",
+      "alt": "Общий проезд в СНТ до расчистки снега",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 66504,
+      "sha256": "892d13e5bf734dff51aaacfd0ebaf19bc994efcfc716e73e5a4041187598ff98"
+    },
+    {
+      "filename": "uborka-snega-v-snt-survey-20261204-r68.webp",
+      "path": "assets/uborka-snega-v-snt-survey-20261204-r68.webp",
+      "alt": "Определение очередности и узких мест на территории",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 41122,
+      "sha256": "51c8f6ff395e9530868048c98d93f9bc08116496f9605fd14e77efcb48934b25"
+    },
+    {
+      "filename": "uborka-snega-v-snt-process-20261204-r68.webp",
+      "path": "assets/uborka-snega-v-snt-process-20261204-r68.webp",
+      "alt": "Механизированная расчистка внутренней дороги",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 75230,
+      "sha256": "51001b0d84f9bb1ce0f9c59a74efd8e1085f87568ea7ae84a0a3627d7ddbcfd4"
+    },
+    {
+      "filename": "uborka-snega-v-snt-result-20261204-r68.webp",
+      "path": "assets/uborka-snega-v-snt-result-20261204-r68.webp",
+      "alt": "Проезд и въезд в СНТ после уборки снега",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 79808,
+      "sha256": "ca172dd92649fd07649e6b6bb163499d24450918bec46f279fc554774630ca0d"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_173421.09ee6ce8.php.bak",
+  "router_before_sha256": "6d49ee7867c537ce4508933205da2cb83aff5ea396653da38507d86eedb367e0",
+  "router_after_sha256": "64fa5ddf04301c66f80cbc2a4d865d691078953cf1839e35dd933685a737562a",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Уборка снега в СНТ — расчистка дорог и общих проездов | Строй Гарант",
+      "description": "Уборка снега в садоводстве и СНТ: расчистка общих дорог, проездов, въездов и подходов, согласование очередности, складирование и вывоз снежной массы.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+      "h1": [
+        "Уборка снега в СНТ"
+      ],
+      "h2": [
+        "Какие зоны общего пользования можно очистить",
+        "Обследование дорожной сети и приоритетов",
+        "Согласование объёма с правлением или представителем СНТ",
+        "Выбор техники и ручной доработки",
+        "Снег, наледь и состояние покрытия",
+        "Организация движения во время работ",
+        "Где складировать снег",
+        "Разовая и регулярная уборка",
+        "Что включить в смету и акт выполненных работ",
+        "Что влияет на стоимость обслуживания СНТ",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 804,
+      "gallery": [
+        {
+          "src": "/assets/uborka-snega-v-snt-overview-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Общий проезд в СНТ до расчистки снега"
+        },
+        {
+          "src": "/assets/uborka-snega-v-snt-survey-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Определение очередности и узких мест на территории"
+        },
+        {
+          "src": "/assets/uborka-snega-v-snt-process-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Механизированная расчистка внутренней дороги"
+        },
+        {
+          "src": "/assets/uborka-snega-v-snt-result-20261204-r68.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Проезд и въезд в СНТ после уборки снега"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-v-snt-overview-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-v-snt-survey-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-v-snt-process-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/uborka-snega-v-snt-result-20261204-r68.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Уборка снега в СНТ",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+      "label": "Уборка снега на участке"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+      "label": "Уборка снега вручную"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+      "label": "Уборка снега трактором"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+      "label": "Уборка снега мотоблоком"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "label": "Уборка и расчистка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "label": "Покос травы"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-snega-v-snt-publish-r68\\artifacts\\site-page-router-uborka-snega-v-snt-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/uborka-snega-v-snt-overview-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "892d13e5bf734dff51aaacfd0ebaf19bc994efcfc716e73e5a4041187598ff98",
+      "write_result": {
+        "written": true,
+        "bytes": 66504,
+        "sha256": "892d13e5bf734dff51aaacfd0ebaf19bc994efcfc716e73e5a4041187598ff98",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-v-snt-survey-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "51c8f6ff395e9530868048c98d93f9bc08116496f9605fd14e77efcb48934b25",
+      "write_result": {
+        "written": true,
+        "bytes": 41122,
+        "sha256": "51c8f6ff395e9530868048c98d93f9bc08116496f9605fd14e77efcb48934b25",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-v-snt-process-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "51001b0d84f9bb1ce0f9c59a74efd8e1085f87568ea7ae84a0a3627d7ddbcfd4",
+      "write_result": {
+        "written": true,
+        "bytes": 75230,
+        "sha256": "51001b0d84f9bb1ce0f9c59a74efd8e1085f87568ea7ae84a0a3627d7ddbcfd4",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/uborka-snega-v-snt-result-20261204-r68.webp",
+      "state": "missing",
+      "sha256": "ca172dd92649fd07649e6b6bb163499d24450918bec46f279fc554774630ca0d",
+      "write_result": {
+        "written": true,
+        "bytes": 79808,
+        "sha256": "ca172dd92649fd07649e6b6bb163499d24450918bec46f279fc554774630ca0d",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2820396,
+    "sha256": "64fa5ddf04301c66f80cbc2a4d865d691078953cf1839e35dd933685a737562a",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/uborka-snega-v-snt-overview-20261204-r68.webp",
+    "assets/uborka-snega-v-snt-survey-20261204-r68.webp",
+    "assets/uborka-snega-v-snt-process-20261204-r68.webp",
+    "assets/uborka-snega-v-snt-result-20261204-r68.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}
