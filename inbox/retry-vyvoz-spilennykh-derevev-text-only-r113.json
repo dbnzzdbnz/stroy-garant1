@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "Retry one failed page expansion with corrected related service references",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "vyvoz-spilennykh-derevev-text-only-quality-expansion-r113-retry1",
+      "name": "Retry expansion of felled tree removal page with corrected internal registry links",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r113-retry/vyvoz-spilennykh-derevev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
