@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103",
+  "name": "Expand existing service page ukladka-bordyurnogo-kamnya with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 78.429,
+  "started_at_utc": "2026-12-04T21:55:19.938920+00:00",
+  "finished_at_utc": "2026-12-04T21:56:38.368642+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/workspace",
+  "stdout": "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/stdout.log",
+  "stderr": "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/artifacts/site-page-router-ukladka-bordyurnogo-kamnya-candidate.php",
+    "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/artifacts/ukladka-bordyurnogo-kamnya-deployment-report.json",
+    "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/artifacts/ukladka-bordyurnogo-kamnya-desktop-qa.png",
+    "tasks/ukladka-bordyurnogo-kamnya-text-only-quality-expansion-r103/artifacts/ukladka-bordyurnogo-kamnya-mobile-qa.png"
+  ],
+  "error": null
+}

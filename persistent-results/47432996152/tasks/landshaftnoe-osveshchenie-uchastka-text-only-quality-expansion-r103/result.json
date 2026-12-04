@@ -1,0 +1,27 @@
+{
+  "id": "landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103",
+  "name": "Expand existing service page landshaftnoe-osveshchenie-uchastka with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 85.893,
+  "started_at_utc": "2026-12-04T21:57:39.755058+00:00",
+  "finished_at_utc": "2026-12-04T21:59:05.649505+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/workspace",
+  "stdout": "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/stdout.log",
+  "stderr": "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/stderr.log",
+  "artifacts": [
+    "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/artifacts/landshaftnoe-osveshchenie-uchastka-deployment-report.json",
+    "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/artifacts/landshaftnoe-osveshchenie-uchastka-desktop-qa.png",
+    "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/artifacts/landshaftnoe-osveshchenie-uchastka-mobile-qa.png",
+    "tasks/landshaftnoe-osveshchenie-uchastka-text-only-quality-expansion-r103/artifacts/site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php"
+  ],
+  "error": null
+}
