@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\ustroystvo-zaezda-na-uchastok-text-only-publish-r78\workspace\_cloud_task.py", line 448, in <module>
+    raise RuntimeError("The text-only page failed browser QA: " + json.dumps(checks, ensure_ascii=False))
+RuntimeError: The text-only page failed browser QA: {"http_200": true, "one_h1": true, "enough_h2": true, "enough_faq": true, "enough_words": true, "no_raster_media": true, "inline_svg_icons": true, "no_external_svg_images": true, "no_css_photo_backgrounds": true, "not_placeholder": true, "has_cta": true, "canonical_matches": true, "robots_noindex_follow": true, "style_block_present": false}

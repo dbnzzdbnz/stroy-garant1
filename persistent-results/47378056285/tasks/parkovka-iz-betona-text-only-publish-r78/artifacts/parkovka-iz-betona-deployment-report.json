@@ -1,0 +1,120 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+  "slug": "parkovka-iz-betona",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+  "router_after_sha256": "c45541cbcd3be921baabdf128a555029cbcd9319cb2d2d03c96d37d64ebee527",
+  "router_backup": "private-backups/site-page-router.20261204_194027.6462aa1f.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Бетонная парковка на участке — устройство основания и покрытия | Строй Гарант",
+      "description": "Устройство бетонной парковки на частном участке: оценка нагрузки, подготовка грунта, основание, армирование, бетонирование, уклоны и водоотведение.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+      "h1": [
+        "Парковка из бетона"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Когда выбирают бетонную парковку",
+        "Размеры и планировка парковочного места",
+        "Оценка грунта и существующего основания",
+        "Подготовка выемки и основания",
+        "Опалубка, бордюры и разделение зон",
+        "Армирование и конструкция плиты",
+        "Бетонирование и выравнивание поверхности",
+        "Швы и уход за бетоном",
+        "Водоотведение и примыкания",
+        "Что влияет на стоимость устройства",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 16,
+      "main_words": 904,
+      "main_image_count": 0,
+      "svg_count": 12,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/"
+      ],
+      "style_count": 0,
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_194027.6462aa1f.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+      "previous_version_backup": "private-backups/site-page-router.20261204_194043.e0d57693.php.bak"
+    },
+    "restored_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Парковка из бетона",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-betona-text-only-publish-r78\\artifacts\\site-page-router-parkovka-iz-betona-candidate.php",
+    "stderr": ""
+  },
+  "upload_id": "9502d812dae8b4203eaade9066669ac8",
+  "router_upload": {
+    "committed": true,
+    "bytes": 2845091,
+    "sha256": "c45541cbcd3be921baabdf128a555029cbcd9319cb2d2d03c96d37d64ebee527",
+    "backup_created": true
+  },
+  "error": "RuntimeError: The text-only page failed browser QA: {\"http_200\": true, \"one_h1\": true, \"enough_h2\": true, \"enough_faq\": true, \"enough_words\": true, \"no_raster_media\": true, \"inline_svg_icons\": true, \"no_external_svg_images\": true, \"no_css_photo_backgrounds\": true, \"not_placeholder\": true, \"has_cta\": true, \"canonical_matches\": true, \"robots_noindex_follow\": true, \"style_block_present\": false}"
+}

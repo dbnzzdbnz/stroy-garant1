@@ -1,0 +1,26 @@
+{
+  "id": "dorozhki-iz-shchebnya-text-only-publish-r78",
+  "name": "Retry dorozhki-iz-shchebnya text-and-inline-SVG publication after successful Site Handler preflight",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 128.892,
+  "started_at_utc": "2026-12-04T16:51:58.082887+00:00",
+  "finished_at_utc": "2026-12-04T16:54:06.974283+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-shchebnya-text-only-publish-r78\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/workspace",
+  "stdout": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/stdout.log",
+  "stderr": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/stderr.log",
+  "artifacts": [
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+    "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}

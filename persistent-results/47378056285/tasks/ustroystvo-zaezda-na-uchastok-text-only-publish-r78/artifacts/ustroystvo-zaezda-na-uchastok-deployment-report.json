@@ -1,0 +1,120 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+  "slug": "ustroystvo-zaezda-na-uchastok",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+  "router_after_sha256": "55a829ae3b9a653e29fdfe7d52a3d89f70b88788cde9cbef053bbca1abdb8483",
+  "router_backup": "private-backups/site-page-router.20261204_194858.806ba70f.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Устройство заезда на участок — въезд, основание и водоотведение | Строй Гарант",
+      "description": "Устройство автомобильного заезда на участок: оценка грунта и отметок дороги, подготовка основания, укрепление, примыкание к канаве и организация стока.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+      "h1": [
+        "Устройство заезда на участок"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Когда требуется новый или восстановленный заезд",
+        "Обследование дороги и границы участка",
+        "Ширина, радиус и тип транспорта",
+        "Подготовка грунта и основания",
+        "Примыкание к канаве и водопропуск",
+        "Укрепление откосов и краёв",
+        "Выбор финишного покрытия",
+        "Сопряжение с воротами и внутренней парковкой",
+        "Коммуникации и согласование примыкания",
+        "Что влияет на стоимость устройства заезда",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 16,
+      "main_words": 910,
+      "main_image_count": 0,
+      "svg_count": 12,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/"
+      ],
+      "style_count": 0,
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_194858.806ba70f.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+      "previous_version_backup": "private-backups/site-page-router.20261204_194906.2a78821b.php.bak"
+    },
+    "restored_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Устройство заезда на участок",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-zaezda-na-uchastok-text-only-publish-r78\\artifacts\\site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+    "stderr": ""
+  },
+  "upload_id": "d3eb66fcd393eac6043fccc41f3fcd5a",
+  "router_upload": {
+    "committed": true,
+    "bytes": 2844971,
+    "sha256": "55a829ae3b9a653e29fdfe7d52a3d89f70b88788cde9cbef053bbca1abdb8483",
+    "backup_created": true
+  },
+  "error": "RuntimeError: The text-only page failed browser QA: {\"http_200\": true, \"one_h1\": true, \"enough_h2\": true, \"enough_faq\": true, \"enough_words\": true, \"no_raster_media\": true, \"inline_svg_icons\": true, \"no_external_svg_images\": true, \"no_css_photo_backgrounds\": true, \"not_placeholder\": true, \"has_cta\": true, \"canonical_matches\": true, \"robots_noindex_follow\": true, \"style_block_present\": false}"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fce7bbb55a47243e756de5805336d56f030ddb09",
+  "run_id": "47378056285",
+  "manifests": [
+    {
+      "path": "inbox/text-only-service-pages-retry-20261204-r78.json",
+      "name": "Retry six text-only service page publications after Site Handler file preflight passed",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 83940,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78",
+  "name": "Retry ekoparkovka-iz-gazonnoy-reshyotki text-and-inline-SVG publication after successful Site Handler preflight",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 202.507,
+  "started_at_utc": "2026-12-04T16:43:34.078741+00:00",
+  "finished_at_utc": "2026-12-04T16:46:56.584906+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/workspace",
+  "stdout": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/stdout.log",
+  "stderr": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/stderr.log",
+  "artifacts": [
+    "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+    "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+    "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php"
+  ],
+  "error": "Task process exited with code 1."
+}

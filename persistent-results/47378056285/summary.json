@@ -1,0 +1,184 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-04T16:38:21.808779+00:00",
+  "finished_at_utc": "2026-12-04T16:54:06.979355+00:00",
+  "total_duration_seconds": 945.178,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 6,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "parkovka-iz-betona-text-only-publish-r78",
+      "name": "Retry parkovka-iz-betona text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 143.002,
+      "started_at_utc": "2026-12-04T16:38:21.856077+00:00",
+      "finished_at_utc": "2026-12-04T16:40:44.856613+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parkovka-iz-betona-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parkovka-iz-betona-text-only-publish-r78/workspace",
+      "stdout": "tasks/parkovka-iz-betona-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/parkovka-iz-betona-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/parkovka-iz-betona-text-only-publish-r78/artifacts/parkovka-iz-betona-deployment-report.json",
+        "tasks/parkovka-iz-betona-text-only-publish-r78/artifacts/parkovka-iz-betona-desktop-qa.png",
+        "tasks/parkovka-iz-betona-text-only-publish-r78/artifacts/site-page-router-parkovka-iz-betona-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78",
+      "name": "Retry ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 169.216,
+      "started_at_utc": "2026-12-04T16:40:44.860670+00:00",
+      "finished_at_utc": "2026-12-04T16:43:34.074684+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/workspace",
+      "stdout": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-desktop-qa.png",
+        "tasks/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-text-only-publish-r78/artifacts/site-page-router-ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78",
+      "name": "Retry ekoparkovka-iz-gazonnoy-reshyotki text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 202.507,
+      "started_at_utc": "2026-12-04T16:43:34.078741+00:00",
+      "finished_at_utc": "2026-12-04T16:46:56.584906+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/workspace",
+      "stdout": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+        "tasks/ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ustroystvo-zaezda-na-uchastok-text-only-publish-r78",
+      "name": "Retry ustroystvo-zaezda-na-uchastok text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 131.318,
+      "started_at_utc": "2026-12-04T16:46:56.586931+00:00",
+      "finished_at_utc": "2026-12-04T16:49:07.905142+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-zaezda-na-uchastok-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/workspace",
+      "stdout": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+        "tasks/ustroystvo-zaezda-na-uchastok-text-only-publish-r78/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "ukladka-dorozhek-na-dache-text-only-publish-r78",
+      "name": "Retry ukladka-dorozhek-na-dache text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 170.172,
+      "started_at_utc": "2026-12-04T16:49:07.907166+00:00",
+      "finished_at_utc": "2026-12-04T16:51:58.079084+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhek-na-dache-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/workspace",
+      "stdout": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+        "tasks/ukladka-dorozhek-na-dache-text-only-publish-r78/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dorozhki-iz-shchebnya-text-only-publish-r78",
+      "name": "Retry dorozhki-iz-shchebnya text-and-inline-SVG publication after successful Site Handler preflight",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 128.892,
+      "started_at_utc": "2026-12-04T16:51:58.082887+00:00",
+      "finished_at_utc": "2026-12-04T16:54:06.974283+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dorozhki-iz-shchebnya-text-only-publish-r78\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/workspace",
+      "stdout": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/stdout.log",
+      "stderr": "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/stderr.log",
+      "artifacts": [
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+        "tasks/dorozhki-iz-shchebnya-text-only-publish-r78/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

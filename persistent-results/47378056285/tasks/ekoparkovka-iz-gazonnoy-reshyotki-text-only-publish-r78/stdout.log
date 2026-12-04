@@ -1,0 +1,128 @@
+TEXT_ONLY_SERVICE_PAGE_PUBLISH=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+  "slug": "ekoparkovka-iz-gazonnoy-reshyotki",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+  "router_after_sha256": "5442babef7ebb92e346c7e640f359f812f34ce08e9f32e7226f8f4d26d0515ec",
+  "router_backup": "private-backups/site-page-router.20261204_194610.95831b43.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Экопарковка из газонной решётки — устройство зелёной стоянки | Строй Гарант",
+      "description": "Устройство экопарковки из газонной решётки: подготовка основания, подбор модулей, фиксация, заполнение ячеек грунтом или щебнем и уход.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+      "h1": [
+        "Экопарковка из газонной решётки"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Где применяют газонную решётку",
+        "Оценка нагрузки и режима использования",
+        "Подготовка грунта и проектных отметок",
+        "Несущий слой и разделение грунтов",
+        "Выбор решётки и формат модулей",
+        "Укладка и фиксация модулей",
+        "Заполнение грунтом и создание газона",
+        "Щебёночное заполнение как альтернатива",
+        "Водоотведение и эксплуатация",
+        "Что влияет на стоимость экопарковки",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 16,
+      "main_words": 878,
+      "main_image_count": 0,
+      "svg_count": 12,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/"
+      ],
+      "style_count": 0,
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": false
+    }
+  },
+  "rollback": {
+    "attempted": true,
+    "handler_result": {
+      "backup_id": "private-backups/site-page-router.20261204_194610.95831b43.php.bak",
+      "destination": "site-page-router.php",
+      "restored": true,
+      "sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+      "previous_version_backup": "private-backups/site-page-router.20261204_194655.d6eefe6b.php.bak"
+    },
+    "restored_sha256": "b783d7adc53228e17245e08050c13acf2d03e0413f9de817bf6ab72c3e501379",
+    "success": true
+  },
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Экопарковка из газонной решётки",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ekoparkovka-iz-gazonnoy-reshyotki-text-only-publish-r78\\artifacts\\site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php",
+    "stderr": ""
+  },
+  "upload_id": "2304a72e28fc950a06941febfd8478ea",
+  "resume_attempts": [
+    {
+      "attempt": 1,
+      "received_bytes": 2097152,
+      "error_type": "SiteUploadInterruptedError"
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2845282,
+    "sha256": "5442babef7ebb92e346c7e640f359f812f34ce08e9f32e7226f8f4d26d0515ec",
+    "backup_created": true
+  },
+  "error": "RuntimeError: The text-only page failed browser QA: {\"http_200\": true, \"one_h1\": true, \"enough_h2\": true, \"enough_faq\": true, \"enough_words\": true, \"no_raster_media\": true, \"inline_svg_icons\": true, \"no_external_svg_images\": true, \"no_css_photo_backgrounds\": true, \"not_placeholder\": true, \"has_cta\": true, \"canonical_matches\": true, \"robots_noindex_follow\": true, \"style_block_present\": false}"
+}
