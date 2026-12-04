@@ -1,0 +1,26 @@
+{
+  "id": "fresh-service-registry-dom-audit-20261204-r83",
+  "name": "Audit all current category, group and child service URLs for remaining placeholder pages; no writes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 94.468,
+  "started_at_utc": "2026-12-04T17:22:51.245500+00:00",
+  "finished_at_utc": "2026-12-04T17:24:25.713846+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fresh-service-registry-dom-audit-20261204-r83\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/fresh-service-registry-dom-audit-20261204-r83/workspace",
+  "stdout": "tasks/fresh-service-registry-dom-audit-20261204-r83/stdout.log",
+  "stderr": "tasks/fresh-service-registry-dom-audit-20261204-r83/stderr.log",
+  "artifacts": [
+    "tasks/fresh-service-registry-dom-audit-20261204-r83/artifacts/full-service-registry-dom-audit-summary.json",
+    "tasks/fresh-service-registry-dom-audit-20261204-r83/artifacts/full-service-registry-dom-audit-summary.md",
+    "tasks/fresh-service-registry-dom-audit-20261204-r83/artifacts/full-service-registry-dom-audit.json"
+  ],
+  "error": null
+}
