@@ -1,0 +1,332 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "8fcf3a43b3e7a93d511355e0148dcd4f6040534a8dcc3dfb4b235faaa96c116d"
+  },
+  "images": [
+    {
+      "filename": "pokos-travy-overview-20261204-r65.webp",
+      "path": "assets/pokos-travy-overview-20261204-r65.webp",
+      "alt": "Заросшая травой площадка до начала покоса",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 115440,
+      "sha256": "ac3d3f9d932062e9bb3f6f9e562f38b524791389ca67dcc43d4ce7221e435c37"
+    },
+    {
+      "filename": "pokos-travy-survey-20261204-r65.webp",
+      "path": "assets/pokos-travy-survey-20261204-r65.webp",
+      "alt": "Оценка высоты травостоя, рельефа и препятствий",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 116230,
+      "sha256": "80650d791ba616da06d31d7ca5f04a18a7b482d96f3bb8159618cdb4f5d4cf5b"
+    },
+    {
+      "filename": "pokos-travy-process-20261204-r65.webp",
+      "path": "assets/pokos-travy-process-20261204-r65.webp",
+      "alt": "Покос высокой травы подходящим садовым оборудованием",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 117168,
+      "sha256": "d85c763aa8abaa437d9515ca12dec32fb03d23cc63f128a5afd859107e863468"
+    },
+    {
+      "filename": "pokos-travy-result-20261204-r65.webp",
+      "path": "assets/pokos-travy-result-20261204-r65.webp",
+      "alt": "Участок после покоса и сбора растительных остатков",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 110076,
+      "sha256": "18ab82f85166c6acfa0f4cecf1a76164526a0d023391aa035d3aa512f94e9e2f"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_160259.b98a92dc.php.bak",
+  "router_before_sha256": "805b4cefc50d0a8f565c855a35ba4b4a4d35476b97e845cf7e3eb2f5197f2437",
+  "router_after_sha256": "63999886c10c09a81027a046562820ff17cc625531619f4d59d98fdf4cf99e73",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Покос травы на участке — уборка зарослей и покос территории | Строй Гарант",
+      "description": "Покос травы на дачном и частном участке: оценка площади и растительности, подбор инструмента, обработка кромок, сбор и вывоз скошенной массы.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "h1": [
+        "Покос травы на участке"
+      ],
+      "h2": [
+        "Когда нужен покос травы",
+        "Осмотр площади и рельефа",
+        "Высота и плотность травостоя",
+        "Выбор газонокосилки или триммера",
+        "Подготовка площадки и препятствия",
+        "Кромки, деревья и труднодоступные места",
+        "Сбор скошенной травы и мульчирование",
+        "Высокие сорняки и заросшие участки",
+        "Сезонность и повторный уход",
+        "Что влияет на стоимость покоса",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 24,
+      "main_words": 811,
+      "gallery": [
+        {
+          "src": "/assets/pokos-travy-overview-20261204-r65.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Заросшая травой площадка до начала покоса"
+        },
+        {
+          "src": "/assets/pokos-travy-survey-20261204-r65.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Оценка высоты травостоя, рельефа и препятствий"
+        },
+        {
+          "src": "/assets/pokos-travy-process-20261204-r65.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Покос высокой травы подходящим садовым оборудованием"
+        },
+        {
+          "src": "/assets/pokos-travy-result-20261204-r65.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Участок после покоса и сбора растительных остатков"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "gallery_retry_count": 1,
+    "qa_checks": {
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "four_gallery_images": true,
+      "valid_gallery_images": true,
+      "not_placeholder": true,
+      "no_old_brand": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/pokos-travy-overview-20261204-r65.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/pokos-travy-survey-20261204-r65.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/pokos-travy-process-20261204-r65.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/pokos-travy-result-20261204-r65.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Покос травы",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+      "label": "Раскорчёвка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+      "label": "Вырубка кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "label": "Уборка и расчистка участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+      "label": "Измельчение веток в щепу"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "label": "Вывоз мусора с дачного участка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "label": "Валка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "label": "Корчёвка пней экскаватором"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-publish-r65\\artifacts\\site-page-router-pokos-travy-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/pokos-travy-overview-20261204-r65.webp",
+      "state": "missing",
+      "sha256": "ac3d3f9d932062e9bb3f6f9e562f38b524791389ca67dcc43d4ce7221e435c37",
+      "write_result": {
+        "written": true,
+        "bytes": 115440,
+        "sha256": "ac3d3f9d932062e9bb3f6f9e562f38b524791389ca67dcc43d4ce7221e435c37",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/pokos-travy-survey-20261204-r65.webp",
+      "state": "missing",
+      "sha256": "80650d791ba616da06d31d7ca5f04a18a7b482d96f3bb8159618cdb4f5d4cf5b",
+      "write_result": {
+        "written": true,
+        "bytes": 116230,
+        "sha256": "80650d791ba616da06d31d7ca5f04a18a7b482d96f3bb8159618cdb4f5d4cf5b",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/pokos-travy-process-20261204-r65.webp",
+      "state": "missing",
+      "sha256": "d85c763aa8abaa437d9515ca12dec32fb03d23cc63f128a5afd859107e863468",
+      "write_result": {
+        "written": true,
+        "bytes": 117168,
+        "sha256": "d85c763aa8abaa437d9515ca12dec32fb03d23cc63f128a5afd859107e863468",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/pokos-travy-result-20261204-r65.webp",
+      "state": "missing",
+      "sha256": "18ab82f85166c6acfa0f4cecf1a76164526a0d023391aa035d3aa512f94e9e2f",
+      "write_result": {
+        "written": true,
+        "bytes": 110076,
+        "sha256": "18ab82f85166c6acfa0f4cecf1a76164526a0d023391aa035d3aa512f94e9e2f",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2726150,
+    "sha256": "63999886c10c09a81027a046562820ff17cc625531619f4d59d98fdf4cf99e73",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/pokos-travy-overview-20261204-r65.webp",
+    "assets/pokos-travy-survey-20261204-r65.webp",
+    "assets/pokos-travy-process-20261204-r65.webp",
+    "assets/pokos-travy-result-20261204-r65.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

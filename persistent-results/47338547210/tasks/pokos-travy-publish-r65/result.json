@@ -1,0 +1,32 @@
+{
+  "id": "pokos-travy-publish-r65",
+  "name": "Publish grass mowing service with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 132.796,
+  "started_at_utc": "2026-12-04T13:01:23.335932+00:00",
+  "finished_at_utc": "2026-12-04T13:03:36.133511+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-publish-r65\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pokos-travy-publish-r65/workspace",
+  "stdout": "tasks/pokos-travy-publish-r65/stdout.log",
+  "stderr": "tasks/pokos-travy-publish-r65/stderr.log",
+  "artifacts": [
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-contact-sheet.png",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-deployment-report.json",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-desktop.png",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-mobile.png",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-overview-20261204-r65.webp",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-process-20261204-r65.webp",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-result-20261204-r65.webp",
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-survey-20261204-r65.webp",
+    "tasks/pokos-travy-publish-r65/artifacts/site-page-router-pokos-travy-candidate.php"
+  ],
+  "error": null
+}

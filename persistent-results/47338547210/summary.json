@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T12:55:18.003307+00:00",
+  "finished_at_utc": "2026-12-04T13:07:16.734097+00:00",
+  "total_duration_seconds": 718.723,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "korchyovka-pney-ekskavatorom-publish-r65",
+      "name": "Retry excavator stump extraction by replacing legacy page handler",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 147.167,
+      "started_at_utc": "2026-12-04T12:55:18.033302+00:00",
+      "finished_at_utc": "2026-12-04T12:57:45.203271+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-pney-ekskavatorom-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/korchyovka-pney-ekskavatorom-publish-r65/workspace",
+      "stdout": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stdout.log",
+      "stderr": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-contact-sheet.png",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-desktop.png",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-mobile.png",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-overview-20261204-r65.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-process-20261204-r65.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-result-20261204-r65.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-survey-20261204-r65.webp",
+        "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "spil-derevev-publish-r65",
+      "name": "Correct three legacy tree pages and publish three adjacent site clearance pages with indentation-safe route replacement: spil-derevev-publish-r65",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 112.11,
+      "started_at_utc": "2026-12-04T12:57:45.207324+00:00",
+      "finished_at_utc": "2026-12-04T12:59:37.319793+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/spil-derevev-publish-r65/workspace",
+      "stdout": "tasks/spil-derevev-publish-r65/stdout.log",
+      "stderr": "tasks/spil-derevev-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/spil-derevev-publish-r65/artifacts/site-page-router-spil-derevev-candidate.php",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-contact-sheet.png",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-deployment-report.json",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-desktop.png",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-mobile.png",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-overview-20261204-r65.webp",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-process-20261204-r65.webp",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-result-20261204-r65.webp",
+        "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-survey-20261204-r65.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "uborka-i-raschistka-uchastka-publish-r65",
+      "name": "Retry property clearing page by replacing legacy page handler",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 106.004,
+      "started_at_utc": "2026-12-04T12:59:37.321820+00:00",
+      "finished_at_utc": "2026-12-04T13:01:23.330100+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-uchastka-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-i-raschistka-uchastka-publish-r65/workspace",
+      "stdout": "tasks/uborka-i-raschistka-uchastka-publish-r65/stdout.log",
+      "stderr": "tasks/uborka-i-raschistka-uchastka-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/site-page-router-uborka-i-raschistka-uchastka-candidate.php",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-contact-sheet.png",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-deployment-report.json",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-desktop.png",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-mobile.png",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-overview-20261204-r65.webp",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-process-20261204-r65.webp",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-result-20261204-r65.webp",
+        "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-survey-20261204-r65.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "pokos-travy-publish-r65",
+      "name": "Publish grass mowing service with four unique images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 132.796,
+      "started_at_utc": "2026-12-04T13:01:23.335932+00:00",
+      "finished_at_utc": "2026-12-04T13:03:36.133511+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/pokos-travy-publish-r65/workspace",
+      "stdout": "tasks/pokos-travy-publish-r65/stdout.log",
+      "stderr": "tasks/pokos-travy-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-contact-sheet.png",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-deployment-report.json",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-desktop.png",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-mobile.png",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-overview-20261204-r65.webp",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-process-20261204-r65.webp",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-result-20261204-r65.webp",
+        "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-survey-20261204-r65.webp",
+        "tasks/pokos-travy-publish-r65/artifacts/site-page-router-pokos-travy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "raskorchyovka-uchastka-publish-r65",
+      "name": "Publish plot stump and root clearance service with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 105.843,
+      "started_at_utc": "2026-12-04T13:03:36.136859+00:00",
+      "finished_at_utc": "2026-12-04T13:05:21.983332+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\raskorchyovka-uchastka-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/raskorchyovka-uchastka-publish-r65/workspace",
+      "stdout": "tasks/raskorchyovka-uchastka-publish-r65/stdout.log",
+      "stderr": "tasks/raskorchyovka-uchastka-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-contact-sheet.png",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-deployment-report.json",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-desktop.png",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-mobile.png",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-overview-20261204-r65.webp",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-process-20261204-r65.webp",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-result-20261204-r65.webp",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-survey-20261204-r65.webp",
+        "tasks/raskorchyovka-uchastka-publish-r65/artifacts/site-page-router-raskorchyovka-uchastka-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "vyrubka-kustarnikov-publish-r65",
+      "name": "Publish selective shrub removal service with Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 114.741,
+      "started_at_utc": "2026-12-04T13:05:21.987383+00:00",
+      "finished_at_utc": "2026-12-04T13:07:16.732080+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vyrubka-kustarnikov-publish-r65\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vyrubka-kustarnikov-publish-r65/workspace",
+      "stdout": "tasks/vyrubka-kustarnikov-publish-r65/stdout.log",
+      "stderr": "tasks/vyrubka-kustarnikov-publish-r65/stderr.log",
+      "artifacts": [
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/site-page-router-vyrubka-kustarnikov-candidate.php",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-contact-sheet.png",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-deployment-report.json",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-desktop.png",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-mobile.png",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-overview-20261204-r65.webp",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-process-20261204-r65.webp",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-result-20261204-r65.webp",
+        "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-survey-20261204-r65.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
