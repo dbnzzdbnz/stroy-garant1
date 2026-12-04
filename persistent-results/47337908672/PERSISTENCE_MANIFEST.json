@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47337908672",
+  "run_attempt": 1,
+  "source_commit": "924c1183c5346c8d12013a3ff36a53234c873d0b",
+  "results_branch": "sandbox-results/run-47337908672-attempt-1",
+  "published_at_utc": "2026-12-04T12:51:41.836408+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 283574,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 590,
+      "sha256": "8b3640772ba5c819f580081843f5c50243fda422e55a7f7b86cdf8439de85d6e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7271,
+      "sha256": "d5ac56ebdc8b8964fa70bb4a9406f9e988f185d60c2236efe7c2281d09cdabd2"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3224,
+      "sha256": "fa2b827d89aeed74b941d869b337cd85e9d7f26b03b555b4c906c0bfaa9cf210"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+      "size_bytes": 2186,
+      "sha256": "b4cac35c1040c403f08258eb00c46a114b2b7dd5c34da1e10ce785454fb47eab"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/result.json",
+      "size_bytes": 1049,
+      "sha256": "a68d154914ea7e75634140b09fed0b675fd9c80cc5f7c239dce3821be38537c0"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stderr.log",
+      "size_bytes": 448,
+      "sha256": "3511036df812800ce9aa60db0ae70fa9d592527a134b817545c2e78aa247b942"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stdout.log",
+      "size_bytes": 2220,
+      "sha256": "b15033e0a234f335f817ac6eaa980a5432abe78ccb424b280e87c9797d8404c7"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/korchyovka-pney-ekskavatorom-publish-r65/workspace/page.json",
+      "size_bytes": 17259,
+      "sha256": "9ba9fcd6e05c14b44157ebc65277b756c444a35650cd9bb94aeb919bb3b16dae"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-deployment-report.json",
+      "size_bytes": 2298,
+      "sha256": "fd00d1f175ed6ee173371bdabcb815d1af9f2aed8739cddc54fab6ca62b31c52"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/result.json",
+      "size_bytes": 930,
+      "sha256": "6810febb46af39eac405dcbdc8b45c6a172a8bde7d952bd8d02471beae14b3df"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/stderr.log",
+      "size_bytes": 431,
+      "sha256": "2026c099702ad7d3e8b4b1a172c3a905097fd2851d4194f84cf6599d15b9ffaa"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/stdout.log",
+      "size_bytes": 2332,
+      "sha256": "7213a4af50411d277fa5896e2466e284bcf6f1d72a74c3e56f658d6ce2cd602d"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/pokos-travy-publish-r65/workspace/page.json",
+      "size_bytes": 15320,
+      "sha256": "324e59bec9138b373eafe4415ba404ece79d28e57c3493f0ab906c4679b42e09"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/artifacts/raskorchyovka-uchastka-deployment-report.json",
+      "size_bytes": 2309,
+      "sha256": "27b0b58f5cbd180a8c4ff14b5f509b488d99552fdffa5660541783844d25d1eb"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/result.json",
+      "size_bytes": 1000,
+      "sha256": "99b38d9c391728853cf6ef60dddf1f00d085b0404fbf6524bb8a1a9e4ea93049"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/stderr.log",
+      "size_bytes": 442,
+      "sha256": "bb79e90c37967acdd943acbcb73ed5d02ee3d7337e93350491d4756ea2154200"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/stdout.log",
+      "size_bytes": 2343,
+      "sha256": "4fab369a98a43a0ce23f9f7e9f6f99b36ca2c1a703a187c300647c9f4671f9e7"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/raskorchyovka-uchastka-publish-r65/workspace/page.json",
+      "size_bytes": 15390,
+      "sha256": "b50465663fa2daa4284748006a706ff8e22fe346313d4a85dac2fe7cdb469b7f"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/artifacts/spil-derevev-deployment-report.json",
+      "size_bytes": 2303,
+      "sha256": "51928494e9e8072abb307bbb9b8f3bd0b04f24ce86c394b43a5cc00c55e66980"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/result.json",
+      "size_bytes": 1016,
+      "sha256": "1a82d4c89f9c5b5f8c6d87b2e3f917c50a6654ad1d59fce1ef05a4d0c16d0b9f"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/stderr.log",
+      "size_bytes": 432,
+      "sha256": "a76b2a8be8281ff9a509f0a3d17215fcea635fce3100de9e016906eb9f793056"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/stdout.log",
+      "size_bytes": 2337,
+      "sha256": "a2763a35089e81570628fe7115b2fcdba43712aa31ed07554873994c4072adf0"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/spil-derevev-publish-r65/workspace/page.json",
+      "size_bytes": 16310,
+      "sha256": "8202bd2443dc6f1849253fec3efeee81dfd5b32f890f556e0794cba431d5cba5"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-deployment-report.json",
+      "size_bytes": 2256,
+      "sha256": "2d0a06c3682b291bacede7f854eb830972c7bb7437808f3ad9a1f909461d4ad9"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/result.json",
+      "size_bytes": 1044,
+      "sha256": "a32a9b20067fe762898526bdb09484a261a129ab4f75d9a7c920a1f3c8f9f64d"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/stderr.log",
+      "size_bytes": 448,
+      "sha256": "8b93ee1026dc954ab6199ee148be23b57723dccea00eb19032f50fa9aea4185c"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/stdout.log",
+      "size_bytes": 2290,
+      "sha256": "ea992a46a6bae979a8e2b892ac4d0cbedb31a5c60c42bfc78c0dab69032d62b2"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-uchastka-publish-r65/workspace/page.json",
+      "size_bytes": 15646,
+      "sha256": "66a96399f2f6cb6e83c6d7e12bb8d3886b3d4ba3bce17b198779bd1d8bb72347"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/artifacts/vyrubka-kustarnikov-deployment-report.json",
+      "size_bytes": 2298,
+      "sha256": "2e752d57921254540be1954a305acb169b8e41e70570ab38c2020395f8acedd0"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/result.json",
+      "size_bytes": 974,
+      "sha256": "517ac8491342d2ce7888c7b06bd1a1d649e5dfee0967508d719ac6572c7578bd"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/stderr.log",
+      "size_bytes": 439,
+      "sha256": "885900f543ab08bd2430df4585fa5ff30dad7fa6369ba6c1acb5040a3be011c8"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/stdout.log",
+      "size_bytes": 2332,
+      "sha256": "80c122048114ff872e424521057678784f9b055a46bab19e1279da16be499d43"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/workspace/_cloud_task.py",
+      "size_bytes": 23597,
+      "sha256": "84756df2fe81fcfa04d434ba2cbaac8d6541638a0b307b3eb6a2b393198fe36e"
+    },
+    {
+      "path": "tasks/vyrubka-kustarnikov-publish-r65/workspace/page.json",
+      "size_bytes": 14825,
+      "sha256": "c989e27ce98b2e0d2e1891c8fe3b9a52bfcac4ec0778d5915a69df9a74502eb5"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47337908672"
+}

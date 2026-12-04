@@ -1,0 +1,65 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {},
+  "images": [],
+  "router_backup": null,
+  "router_before_sha256": "3cb08422decc3cb2008ea0505aac26a6844f93f0c03465c825c06fde2a80b2af",
+  "router_after_sha256": null,
+  "browser_qa": {},
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "route_match_count_before": 1,
+  "service_registry_title": "Спил деревьев",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+      "label": "Корчёвка и удаление пней"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+      "label": "Удаление деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+      "label": "Расчистка территории"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/",
+      "label": "Уборка и расчистка"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+      "label": "Обрезка деревьев и кустарников"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "label": "Валка деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+      "label": "Вывоз спиленных деревьев"
+    },
+    {
+      "url": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "label": "Корчёвка пней экскаватором"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "error": "NameError: name 'route_marker' is not defined",
+  "site_files_modified": []
+}

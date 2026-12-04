@@ -1,0 +1,24 @@
+{
+  "id": "korchyovka-pney-ekskavatorom-publish-r65",
+  "name": "Retry excavator stump extraction by replacing legacy page handler",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 11.639,
+  "started_at_utc": "2026-12-04T12:50:45.058813+00:00",
+  "finished_at_utc": "2026-12-04T12:50:56.699194+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\korchyovka-pney-ekskavatorom-publish-r65\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/korchyovka-pney-ekskavatorom-publish-r65/workspace",
+  "stdout": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stdout.log",
+  "stderr": "tasks/korchyovka-pney-ekskavatorom-publish-r65/stderr.log",
+  "artifacts": [
+    "tasks/korchyovka-pney-ekskavatorom-publish-r65/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pokos-travy-publish-r65",
+  "name": "Publish grass mowing service with four unique images and Chrome QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 8.456,
+  "started_at_utc": "2026-12-04T12:51:14.091910+00:00",
+  "finished_at_utc": "2026-12-04T12:51:22.547808+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pokos-travy-publish-r65\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pokos-travy-publish-r65/workspace",
+  "stdout": "tasks/pokos-travy-publish-r65/stdout.log",
+  "stderr": "tasks/pokos-travy-publish-r65/stderr.log",
+  "artifacts": [
+    "tasks/pokos-travy-publish-r65/artifacts/pokos-travy-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

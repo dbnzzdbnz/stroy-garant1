@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\korchyovka-pney-ekskavatorom-publish-r65\workspace\_cloud_task.py", line 134, in <module>
+    if candidate_text.count(route_marker)!=1 or candidate_text.count("$pageCanonicalUrl")<1 or "Землечист" in php_branch:
+                            ^^^^^^^^^^^^
+NameError: name 'route_marker' is not defined. Did you mean: 'route_pattern'?

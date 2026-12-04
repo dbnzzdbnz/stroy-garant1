@@ -1,0 +1,24 @@
+{
+  "id": "uborka-i-raschistka-uchastka-publish-r65",
+  "name": "Retry property clearing page by replacing legacy page handler",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1050,
+  "duration_seconds": 8.767,
+  "started_at_utc": "2026-12-04T12:51:05.322432+00:00",
+  "finished_at_utc": "2026-12-04T12:51:14.089887+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-uchastka-publish-r65\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-i-raschistka-uchastka-publish-r65/workspace",
+  "stdout": "tasks/uborka-i-raschistka-uchastka-publish-r65/stdout.log",
+  "stderr": "tasks/uborka-i-raschistka-uchastka-publish-r65/stderr.log",
+  "artifacts": [
+    "tasks/uborka-i-raschistka-uchastka-publish-r65/artifacts/uborka-i-raschistka-uchastka-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}
