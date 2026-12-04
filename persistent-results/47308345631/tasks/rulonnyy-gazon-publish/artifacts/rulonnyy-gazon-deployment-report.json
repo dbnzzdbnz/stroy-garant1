@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "185e6fa896ca3887c2e2450c81239d458594422a72648a8d16388d9faf610cf7"
+  },
+  "images": [
+    {
+      "filename": "rulonnyy-gazon-overview.webp",
+      "path": "assets/rulonnyy-gazon-overview.webp",
+      "alt": "Подготовленная площадка частного участка перед устройством рулонного газона",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 103060,
+      "sha256": "38ba470cddbb9552196c055c2d2d3442879ec9743ebe3eb41ab28e9542d9258a"
+    },
+    {
+      "filename": "rulonnyy-gazon-soil.webp",
+      "path": "assets/rulonnyy-gazon-soil.webp",
+      "alt": "Ровный плодородный слой почвы перед раскладкой рулонной дернины",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 94866,
+      "sha256": "598605b10984fdfa709fd115897380574f2301a4fed969e2db89561d96c65639"
+    },
+    {
+      "filename": "rulonnyy-gazon-install.webp",
+      "path": "assets/rulonnyy-gazon-install.webp",
+      "alt": "Свежие рулоны газона раскладывают встык на подготовленной поверхности",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 97840,
+      "sha256": "ee72b8890ee2f520fdbec2431d492fa8ac75abc59850055895fb7b863b5cddf6"
+    },
+    {
+      "filename": "rulonnyy-gazon-result.webp",
+      "path": "assets/rulonnyy-gazon-result.webp",
+      "alt": "Ровный зелёный рулонный газон после укладки на благоустроенном участке",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 107944,
+      "sha256": "0f003762e81d176da28dff3fc2bdcb93a8a6a594a294ad44e50fb70767fca557"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_124050.1d3be784.php.bak",
+  "router_before_sha256": "30fc0c8564bdc11c8ac7ed99318920f36bf1b3c192f308a3dc52b3b16468f8bb",
+  "router_after_sha256": "35426c404fbf0abbc74da8f83cdc80f2139cd27f4092e85d927915cd90343644",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Рулонный газон для участка — подбор и устройство | Строй Гарант",
+      "description": "Рулонный газон: оценка участка, подбор дернины, подготовка грунта, доставка, укладка полотен, стыковка, полив и рекомендации по укоренению.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+      "h1": [
+        "Рулонный газон"
+      ],
+      "h2": [
+        "Когда выбирают рулонный газон",
+        "Оценка участка и условий эксплуатации",
+        "Выбор дернины и качество рулонов",
+        "Подготовка основания и плодородной почвы",
+        "Планировка и отметки примыканий",
+        "Доставка и организация работ",
+        "Раскладка полотен и стыковка",
+        "Прикатка и первичный полив",
+        "Укоренение и ограничение нагрузки",
+        "Дальнейший уход и восстановление",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 775,
+      "gallery": [
+        {
+          "src": "/assets/rulonnyy-gazon-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Подготовленная площадка частного участка перед устройством рулонного газона"
+        },
+        {
+          "src": "/assets/rulonnyy-gazon-soil.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ровный плодородный слой почвы перед раскладкой рулонной дернины"
+        },
+        {
+          "src": "/assets/rulonnyy-gazon-install.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Свежие рулоны газона раскладывают встык на подготовленной поверхности"
+        },
+        {
+          "src": "/assets/rulonnyy-gazon-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Ровный зелёный рулонный газон после укладки на благоустроенном участке"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/rulonnyy-gazon-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/rulonnyy-gazon-soil.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/rulonnyy-gazon-install.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/rulonnyy-gazon-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Рулонный газон",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+      "label": "Земляные работы и планировка"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "label": "Укладка рулонного газона"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "label": "Газон под ключ"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "label": "Уход за газоном"
+    },
+    {
+      "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+      "label": "Подготовка почвы под газон"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish\\artifacts\\site-page-router-rulonnyy-gazon-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/rulonnyy-gazon-overview.webp",
+      "state": "missing",
+      "sha256": "38ba470cddbb9552196c055c2d2d3442879ec9743ebe3eb41ab28e9542d9258a",
+      "write_result": {
+        "written": true,
+        "bytes": 103060,
+        "sha256": "38ba470cddbb9552196c055c2d2d3442879ec9743ebe3eb41ab28e9542d9258a",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/rulonnyy-gazon-soil.webp",
+      "state": "missing",
+      "sha256": "598605b10984fdfa709fd115897380574f2301a4fed969e2db89561d96c65639",
+      "write_result": {
+        "written": true,
+        "bytes": 94866,
+        "sha256": "598605b10984fdfa709fd115897380574f2301a4fed969e2db89561d96c65639",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/rulonnyy-gazon-install.webp",
+      "state": "missing",
+      "sha256": "ee72b8890ee2f520fdbec2431d492fa8ac75abc59850055895fb7b863b5cddf6",
+      "write_result": {
+        "written": true,
+        "bytes": 97840,
+        "sha256": "ee72b8890ee2f520fdbec2431d492fa8ac75abc59850055895fb7b863b5cddf6",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/rulonnyy-gazon-result.webp",
+      "state": "missing",
+      "sha256": "0f003762e81d176da28dff3fc2bdcb93a8a6a594a294ad44e50fb70767fca557",
+      "write_result": {
+        "written": true,
+        "bytes": 107944,
+        "sha256": "0f003762e81d176da28dff3fc2bdcb93a8a6a594a294ad44e50fb70767fca557",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2589056,
+    "sha256": "35426c404fbf0abbc74da8f83cdc80f2139cd27f4092e85d927915cd90343644",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/rulonnyy-gazon-overview.webp",
+    "assets/rulonnyy-gazon-soil.webp",
+    "assets/rulonnyy-gazon-install.webp",
+    "assets/rulonnyy-gazon-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

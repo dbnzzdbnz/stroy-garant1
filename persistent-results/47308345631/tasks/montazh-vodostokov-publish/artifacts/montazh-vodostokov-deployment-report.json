@@ -1,0 +1,298 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "mode": "targeted_page_publish",
+  "page_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+  "database_modified": false,
+  "credentials_emitted": false,
+  "robots_policy": "preserved_noindex_follow",
+  "sitemap_modified": false,
+  "image_provider": "Crazyrouter",
+  "image_model": "gpt-image-2.5-flare",
+  "image_generation": {
+    "status": "success",
+    "provider": "Crazyrouter",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_format": "PNG",
+    "returned_format": "PNG",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "api_key_value_logged": false,
+    "sheet_sha256": "dc236905f7916cf4d63421839cb0e95296b6f7763c6eb07d9e579151a92612ff"
+  },
+  "images": [
+    {
+      "filename": "montazh-vodostokov-overview.webp",
+      "path": "assets/montazh-vodostokov-overview.webp",
+      "alt": "Дом с кровлей и карнизом перед монтажом водосточной системы",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 44514,
+      "sha256": "a0d0951eb1b9fc9706269b30c087eca950794089e8a605c4502be8c98e0434dc"
+    },
+    {
+      "filename": "montazh-vodostokov-gutter.webp",
+      "path": "assets/montazh-vodostokov-gutter.webp",
+      "alt": "Желоб водосточной системы на кронштейнах вдоль карниза крыши",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 34600,
+      "sha256": "3466539c0dea28662643e3be5e1a327f12fe30e33a36118dd245c081483e675e"
+    },
+    {
+      "filename": "montazh-vodostokov-pipe.webp",
+      "path": "assets/montazh-vodostokov-pipe.webp",
+      "alt": "Вертикальная водосточная труба и соединительные элементы на фасаде дома",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 39096,
+      "sha256": "82e5940dc24ad1d524777c7e74047443ae68df1c147064e50c4f9f0d7d51ead8"
+    },
+    {
+      "filename": "montazh-vodostokov-result.webp",
+      "path": "assets/montazh-vodostokov-result.webp",
+      "alt": "Завершённая водосточная система на частном доме с направленным выпуском воды",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 67136,
+      "sha256": "bd36dc971f1728d7f71ec3a9d2127a80c3470896f62fc943a2f47594e35cb6fa"
+    }
+  ],
+  "router_backup": "private-backups/site-page-router.20261204_124617.26a545ee.php.bak",
+  "router_before_sha256": "5843e6d1a2d72d721c8970cf9446419515da44331259963def691c469c769d91",
+  "router_after_sha256": "45602ae8d5fb58799699bd5050b3efaab2777367fda85b672dbc94b56e36888d",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Монтаж водостоков на доме — установка желобов и труб | Строй Гарант",
+      "description": "Монтаж водостоков: подбор системы по кровле, установка желобов, кронштейнов и труб, приём дождевой воды и подключение к водоотведению участка.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "h1": [
+        "Монтаж водостоков"
+      ],
+      "h2": [
+        "Для чего нужна водосточная система",
+        "Обследование кровли и фасадов",
+        "Подбор материала и элементов системы",
+        "Размещение желобов и воронок",
+        "Кронштейны и фиксация желобов",
+        "Монтаж водосточных труб",
+        "Подключение к ливневой канализации",
+        "Защита от листьев и засорения",
+        "Проверка после монтажа",
+        "Эксплуатация и сезонное обслуживание",
+        "Связанные услуги",
+        "Частые вопросы",
+        "Запросить расчёт"
+      ],
+      "faq_count": 16,
+      "main_words": 744,
+      "gallery": [
+        {
+          "src": "/assets/montazh-vodostokov-overview.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Дом с кровлей и карнизом перед монтажом водосточной системы"
+        },
+        {
+          "src": "/assets/montazh-vodostokov-gutter.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Желоб водосточной системы на кронштейнах вдоль карниза крыши"
+        },
+        {
+          "src": "/assets/montazh-vodostokov-pipe.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Вертикальная водосточная труба и соединительные элементы на фасаде дома"
+        },
+        {
+          "src": "/assets/montazh-vodostokov-result.webp",
+          "width": 512,
+          "height": 512,
+          "linked": false,
+          "alt": "Завершённая водосточная система на частном доме с направленным выпуском воды"
+        }
+      ],
+      "placeholder": false,
+      "has_cta": true,
+      "has_old_brand": false,
+      "related_links": [
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/"
+      ],
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "asset_http": [
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-vodostokov-overview.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-vodostokov-gutter.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-vodostokov-pipe.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/montazh-vodostokov-result.webp",
+        "status": 200,
+        "content_type": "image/webp"
+      }
+    ],
+    "related_link_checks": [
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "gallery_count": 4
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "service_registry_title": "Монтаж водостоков",
+  "related_pages_from_registry": [
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+      "label": "Ливневая канализация и водоотведение"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "label": "Монтаж ливневой канализации"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+      "label": "Монтаж водоотводных лотков"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "label": "Дренаж вокруг дома"
+    },
+    {
+      "url": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+      "label": "Обустройство канавы"
+    }
+  ],
+  "route_update_mode": "replace_existing",
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodostokov-publish\\artifacts\\site-page-router-montazh-vodostokov-candidate.php",
+    "stderr": ""
+  },
+  "asset_preflight": [
+    {
+      "path": "assets/montazh-vodostokov-overview.webp",
+      "state": "missing",
+      "sha256": "a0d0951eb1b9fc9706269b30c087eca950794089e8a605c4502be8c98e0434dc",
+      "write_result": {
+        "written": true,
+        "bytes": 44514,
+        "sha256": "a0d0951eb1b9fc9706269b30c087eca950794089e8a605c4502be8c98e0434dc",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-vodostokov-gutter.webp",
+      "state": "missing",
+      "sha256": "3466539c0dea28662643e3be5e1a327f12fe30e33a36118dd245c081483e675e",
+      "write_result": {
+        "written": true,
+        "bytes": 34600,
+        "sha256": "3466539c0dea28662643e3be5e1a327f12fe30e33a36118dd245c081483e675e",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-vodostokov-pipe.webp",
+      "state": "missing",
+      "sha256": "82e5940dc24ad1d524777c7e74047443ae68df1c147064e50c4f9f0d7d51ead8",
+      "write_result": {
+        "written": true,
+        "bytes": 39096,
+        "sha256": "82e5940dc24ad1d524777c7e74047443ae68df1c147064e50c4f9f0d7d51ead8",
+        "response_lost": false
+      },
+      "verified": true
+    },
+    {
+      "path": "assets/montazh-vodostokov-result.webp",
+      "state": "missing",
+      "sha256": "bd36dc971f1728d7f71ec3a9d2127a80c3470896f62fc943a2f47594e35cb6fa",
+      "write_result": {
+        "written": true,
+        "bytes": 67136,
+        "sha256": "bd36dc971f1728d7f71ec3a9d2127a80c3470896f62fc943a2f47594e35cb6fa",
+        "response_lost": false
+      },
+      "verified": true
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 2605381,
+    "sha256": "45602ae8d5fb58799699bd5050b3efaab2777367fda85b672dbc94b56e36888d",
+    "backup_created": true
+  },
+  "site_files_modified": [
+    "assets/montazh-vodostokov-overview.webp",
+    "assets/montazh-vodostokov-gutter.webp",
+    "assets/montazh-vodostokov-pipe.webp",
+    "assets/montazh-vodostokov-result.webp",
+    "site-page-router.php"
+  ],
+  "robots_preserved": "noindex,follow"
+}

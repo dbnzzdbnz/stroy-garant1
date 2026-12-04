@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c88ab4ba6833f6d3b2c779e38dd90cbb6d2b06e8",
+  "run_id": "47308345631",
+  "manifests": [
+    {
+      "path": "inbox/earthworks-and-rainwater-six-pages-publish-20261204-56.json",
+      "name": "Publish six earthworks and rainwater drainage pages",
+      "task_count": 6
+    }
+  ],
+  "task_count": 6,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

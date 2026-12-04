@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T09:39:17.436092+00:00",
+  "finished_at_utc": "2026-12-04T09:47:45.651783+00:00",
+  "total_duration_seconds": 508.209,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "rulonnyy-gazon-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 109.425,
+      "started_at_utc": "2026-12-04T09:39:17.446195+00:00",
+      "finished_at_utc": "2026-12-04T09:41:06.873422+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rulonnyy-gazon-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/rulonnyy-gazon-publish/workspace",
+      "stdout": "tasks/rulonnyy-gazon-publish/stdout.log",
+      "stderr": "tasks/rulonnyy-gazon-publish/stderr.log",
+      "artifacts": [
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-contact-sheet.png",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-deployment-report.json",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-desktop.png",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-install.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-mobile.png",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-overview.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-result.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/rulonnyy-gazon-soil.webp",
+        "tasks/rulonnyy-gazon-publish/artifacts/site-page-router-rulonnyy-gazon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tseny-na-vyravnivanie-uchastka-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 92.871,
+      "started_at_utc": "2026-12-04T09:41:06.875449+00:00",
+      "finished_at_utc": "2026-12-04T09:42:39.750417+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tseny-na-vyravnivanie-uchastka-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tseny-na-vyravnivanie-uchastka-publish/workspace",
+      "stdout": "tasks/tseny-na-vyravnivanie-uchastka-publish/stdout.log",
+      "stderr": "tasks/tseny-na-vyravnivanie-uchastka-publish/stderr.log",
+      "artifacts": [
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/site-page-router-tseny-na-vyravnivanie-uchastka-candidate.php",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-contact-sheet.png",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-deployment-report.json",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-desktop.png",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-earthworks.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-mobile.png",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-overview.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-result.webp",
+        "tasks/tseny-na-vyravnivanie-uchastka-publish/artifacts/tseny-na-vyravnivanie-uchastka-survey.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "zemlyanye-raboty-vruchnuyu-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 74.719,
+      "started_at_utc": "2026-12-04T09:42:39.754214+00:00",
+      "finished_at_utc": "2026-12-04T09:43:54.476801+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\zemlyanye-raboty-vruchnuyu-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/zemlyanye-raboty-vruchnuyu-publish/workspace",
+      "stdout": "tasks/zemlyanye-raboty-vruchnuyu-publish/stdout.log",
+      "stderr": "tasks/zemlyanye-raboty-vruchnuyu-publish/stderr.log",
+      "artifacts": [
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/site-page-router-zemlyanye-raboty-vruchnuyu-candidate.php",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-contact-sheet.png",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-deployment-report.json",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-desktop.png",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-excavation.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-mobile.png",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-overview.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-result.webp",
+        "tasks/zemlyanye-raboty-vruchnuyu-publish/artifacts/zemlyanye-raboty-vruchnuyu-trench.webp"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "podgotovka-pochvy-pod-gazon-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 79.843,
+      "started_at_utc": "2026-12-04T09:43:54.480851+00:00",
+      "finished_at_utc": "2026-12-04T09:45:14.325156+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\podgotovka-pochvy-pod-gazon-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/podgotovka-pochvy-pod-gazon-publish/workspace",
+      "stdout": "tasks/podgotovka-pochvy-pod-gazon-publish/stdout.log",
+      "stderr": "tasks/podgotovka-pochvy-pod-gazon-publish/stderr.log",
+      "artifacts": [
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-cleanup.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-contact-sheet.png",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-desktop.png",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-mobile.png",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-overview.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-result.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/podgotovka-pochvy-pod-gazon-topsoil.webp",
+        "tasks/podgotovka-pochvy-pod-gazon-publish/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-vodostokov-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 76.084,
+      "started_at_utc": "2026-12-04T09:45:14.329396+00:00",
+      "finished_at_utc": "2026-12-04T09:46:30.416316+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodostokov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodostokov-publish/workspace",
+      "stdout": "tasks/montazh-vodostokov-publish/stdout.log",
+      "stderr": "tasks/montazh-vodostokov-publish/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-contact-sheet.png",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-deployment-report.json",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-desktop.png",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-gutter.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-mobile.png",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-overview.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-pipe.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/montazh-vodostokov-result.webp",
+        "tasks/montazh-vodostokov-publish/artifacts/site-page-router-montazh-vodostokov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "montazh-vodootvodnykh-lotkov-publish",
+      "name": "Publish unique earthworks and rainwater drainage service page with four Crazyrouter images and Chrome QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1050,
+      "duration_seconds": 75.228,
+      "started_at_utc": "2026-12-04T09:46:30.420360+00:00",
+      "finished_at_utc": "2026-12-04T09:47:45.650532+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\montazh-vodootvodnykh-lotkov-publish\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/montazh-vodootvodnykh-lotkov-publish/workspace",
+      "stdout": "tasks/montazh-vodootvodnykh-lotkov-publish/stdout.log",
+      "stderr": "tasks/montazh-vodootvodnykh-lotkov-publish/stderr.log",
+      "artifacts": [
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-base.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-contact-sheet.png",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-deployment-report.json",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-desktop.png",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-install.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-mobile.png",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-overview.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/montazh-vodootvodnykh-lotkov-result.webp",
+        "tasks/montazh-vodootvodnykh-lotkov-publish/artifacts/site-page-router-montazh-vodootvodnykh-lotkov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
