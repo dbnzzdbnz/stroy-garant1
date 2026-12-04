@@ -1,0 +1,170 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47427310682",
+  "run_attempt": 1,
+  "source_commit": "1a3a71686adc326d3f654e442ce6e399646d173e",
+  "results_branch": "sandbox-results/run-47427310682-attempt-1",
+  "published_at_utc": "2026-12-04T21:21:07.909259+00:00",
+  "persisted_file_count": 30,
+  "persisted_bytes": 23103193,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 533,
+      "sha256": "1db63639ca4cb15c4675889bef68c903ae03b2edff36de0c15257fecb4952140"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4954,
+      "sha256": "e4d0880cc0d7fa2d1431800bee79916b5bc01038f3d0fa77b8e691509dad951e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2783,
+      "sha256": "d95b8c414a7188a6864a7b2d979bd238f2b0d8fe04371c7732da6d1229047e92"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-deployment-report.json",
+      "size_bytes": 4901,
+      "sha256": "053c3cdaf45d9419ed72242c17fcc7b2da7de6c56b7157e3e53f8f6a83f00862"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-desktop-qa.png",
+      "size_bytes": 2296641,
+      "sha256": "e9f17e3218507da8ae5edc74f65d0f8122005dfa2e9a0165f9cae2bd8874e975"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-mobile-qa.png",
+      "size_bytes": 1194389,
+      "sha256": "5953e28a73f6a3e1dc4e1607e771bd7f54662ce906495b33bdc7b778ba57cd25"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/site-page-router-inzhenernyy-zamer-candidate.php",
+      "size_bytes": 4088039,
+      "sha256": "a912f4cb3f5e72f7a3dbf8e6f3505c8e0eafc910658fdd069f59bc4f4c5a1582"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/result.json",
+      "size_bytes": 1366,
+      "sha256": "e017799b5a20d5e513c39210d2ab8dd7850df84a53ee6bdef43ebf84117fef38"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/stdout.log",
+      "size_bytes": 444,
+      "sha256": "a4a68d4c7100f5632fc43874f5e847933e0bd3cf6ee5408b8365b24451d2be52"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/workspace/page.json",
+      "size_bytes": 11675,
+      "sha256": "c62473a6895c6b30f154181ab99ea122f95d7331661fff81d43c1fbc1591fff6"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/site-page-router-snos-i-demontazh-candidate.php",
+      "size_bytes": 4061869,
+      "sha256": "f924748092f71e552f53855f1f4a266401a2c9afcd49acab7d88f343c6a2e7bc"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-deployment-report.json",
+      "size_bytes": 5304,
+      "sha256": "cf17b0001c1882b0cd08e8156c1f60bfa02abcc78d209acaa9c80621aae58ca5"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-desktop-qa.png",
+      "size_bytes": 2364632,
+      "sha256": "f3dd239c19be0bd2193c8e3411a10d5d043a55a24f52350f316c219bc726d8d8"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-mobile-qa.png",
+      "size_bytes": 1243165,
+      "sha256": "be703b7aa257cf91a130a6dbee64a7908bcb37218ff1b60adaab6c9ad68da905"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/result.json",
+      "size_bytes": 1352,
+      "sha256": "b0e74c7f770b54bf7b142146ffb46f5e26e1c79d2617d5bf268491a910f1ef8e"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stdout.log",
+      "size_bytes": 445,
+      "sha256": "b541c13e8f982baaa0a9597ab046550c67d268d00795daf9e15838524169a084"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/snos-i-demontazh-text-only-hub-publish-r98/workspace/page.json",
+      "size_bytes": 14094,
+      "sha256": "7d96ec1bb1a726ba4b135925f52e04337d402268b64a8fe95527a374c6930f85"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/site-page-router-uborka-i-raschistka-candidate.php",
+      "size_bytes": 4032625,
+      "sha256": "6681ba54460788a6c4ee78baf59f9e17f0c95a1fb7c9a003e9c1d94d92857c5a"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-deployment-report.json",
+      "size_bytes": 5525,
+      "sha256": "7b5577bb74702ec0340573b85ddf43af6c5f67a34342e4147679fc8066214404"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-desktop-qa.png",
+      "size_bytes": 2366701,
+      "sha256": "5bb2779998822a288ab1f9e46bad9c69101df7c38dacac81010f34d157b56af7"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-mobile-qa.png",
+      "size_bytes": 1258272,
+      "sha256": "b03028a24165bb512c6e58ead2428a86b4e19714c18da4e4ed81fff736bbe7b2"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/result.json",
+      "size_bytes": 1394,
+      "sha256": "d292a8639fd736f7446618cdfc1247476c102afa601307e56b7c20f4095cb082"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stdout.log",
+      "size_bytes": 448,
+      "sha256": "9b7ce301d644c18811e53802740658092e20898105da1c1ef269ffa6f26c7509"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/workspace/_cloud_task.py",
+      "size_bytes": 42466,
+      "sha256": "aa6b1f3e44ab2ef7a80327d8367a28c15c888fcc422a5fce662129c309e89a8a"
+    },
+    {
+      "path": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/workspace/page.json",
+      "size_bytes": 14244,
+      "sha256": "e406bb1e4b38f50bde3cb681f435a1ae1b2c3778790794dadc8fd95a23530041"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47427310682"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "snos-i-demontazh-text-only-hub-publish-r98",
+  "name": "Publish text-only category page snos-i-demontazh and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 30.205,
+  "started_at_utc": "2026-12-04T21:20:06.226747+00:00",
+  "finished_at_utc": "2026-12-04T21:20:36.433624+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-i-demontazh-text-only-hub-publish-r98\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snos-i-demontazh-text-only-hub-publish-r98/workspace",
+  "stdout": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stdout.log",
+  "stderr": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stderr.log",
+  "artifacts": [
+    "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/site-page-router-snos-i-demontazh-candidate.php",
+    "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-deployment-report.json",
+    "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-desktop-qa.png",
+    "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-mobile-qa.png"
+  ],
+  "error": null
+}

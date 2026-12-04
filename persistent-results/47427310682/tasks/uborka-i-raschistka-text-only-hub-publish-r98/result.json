@@ -1,0 +1,27 @@
+{
+  "id": "uborka-i-raschistka-text-only-hub-publish-r98",
+  "name": "Publish text-only category page uborka-i-raschistka and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 39.051,
+  "started_at_utc": "2026-12-04T21:19:27.171638+00:00",
+  "finished_at_utc": "2026-12-04T21:20:06.224718+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-text-only-hub-publish-r98\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/workspace",
+  "stdout": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stdout.log",
+  "stderr": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stderr.log",
+  "artifacts": [
+    "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/site-page-router-uborka-i-raschistka-candidate.php",
+    "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-deployment-report.json",
+    "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-desktop-qa.png",
+    "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-mobile-qa.png"
+  ],
+  "error": null
+}

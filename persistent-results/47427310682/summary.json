@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T21:19:27.162346+00:00",
+  "finished_at_utc": "2026-12-04T21:21:05.896811+00:00",
+  "total_duration_seconds": 98.734,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "uborka-i-raschistka-text-only-hub-publish-r98",
+      "name": "Publish text-only category page uborka-i-raschistka and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 39.051,
+      "started_at_utc": "2026-12-04T21:19:27.171638+00:00",
+      "finished_at_utc": "2026-12-04T21:20:06.224718+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\uborka-i-raschistka-text-only-hub-publish-r98\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/workspace",
+      "stdout": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stdout.log",
+      "stderr": "tasks/uborka-i-raschistka-text-only-hub-publish-r98/stderr.log",
+      "artifacts": [
+        "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/site-page-router-uborka-i-raschistka-candidate.php",
+        "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-deployment-report.json",
+        "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-desktop-qa.png",
+        "tasks/uborka-i-raschistka-text-only-hub-publish-r98/artifacts/uborka-i-raschistka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "snos-i-demontazh-text-only-hub-publish-r98",
+      "name": "Publish text-only category page snos-i-demontazh and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 30.205,
+      "started_at_utc": "2026-12-04T21:20:06.226747+00:00",
+      "finished_at_utc": "2026-12-04T21:20:36.433624+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snos-i-demontazh-text-only-hub-publish-r98\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/snos-i-demontazh-text-only-hub-publish-r98/workspace",
+      "stdout": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stdout.log",
+      "stderr": "tasks/snos-i-demontazh-text-only-hub-publish-r98/stderr.log",
+      "artifacts": [
+        "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/site-page-router-snos-i-demontazh-candidate.php",
+        "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-deployment-report.json",
+        "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-desktop-qa.png",
+        "tasks/snos-i-demontazh-text-only-hub-publish-r98/artifacts/snos-i-demontazh-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "inzhenernyy-zamer-text-only-hub-publish-r98",
+      "name": "Publish text-only category page inzhenernyy-zamer and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 29.456,
+      "started_at_utc": "2026-12-04T21:20:36.437674+00:00",
+      "finished_at_utc": "2026-12-04T21:21:05.895447+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inzhenernyy-zamer-text-only-hub-publish-r98\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/workspace",
+      "stdout": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/stdout.log",
+      "stderr": "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/stderr.log",
+      "artifacts": [
+        "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-deployment-report.json",
+        "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-desktop-qa.png",
+        "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/inzhenernyy-zamer-mobile-qa.png",
+        "tasks/inzhenernyy-zamer-text-only-hub-publish-r98/artifacts/site-page-router-inzhenernyy-zamer-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "1a3a71686adc326d3f654e442ce6e399646d173e",
+  "run_id": "47427310682",
+  "manifests": [
+    {
+      "path": "inbox/text-only-final-category-pages-publish-r98.json",
+      "name": "Publish final three service category text-only overview pages sequentially",
+      "task_count": 3
+    }
+  ],
+  "task_count": 3,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 40013,
+  "worker_exit_code": 0,
+  "finished": true
+}
