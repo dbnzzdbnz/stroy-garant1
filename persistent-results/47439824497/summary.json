@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T22:38:37.864157+00:00",
+  "finished_at_utc": "2026-12-04T22:40:36.232895+00:00",
+  "total_duration_seconds": 118.37,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110",
+      "name": "Expand existing service page tekhnicheskiy-proekt-blagoustroystva-uchastka with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.984,
+      "started_at_utc": "2026-12-04T22:38:37.883942+00:00",
+      "finished_at_utc": "2026-12-04T22:39:13.868632+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/workspace",
+      "stdout": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/stdout.log",
+      "stderr": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/stderr.log",
+      "artifacts": [
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop-qa.png",
+        "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "geoplastika-text-only-quality-expansion-r110",
+      "name": "Expand existing service page geoplastika with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 26.767,
+      "started_at_utc": "2026-12-04T22:39:13.871930+00:00",
+      "finished_at_utc": "2026-12-04T22:39:40.640951+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geoplastika-text-only-quality-expansion-r110\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geoplastika-text-only-quality-expansion-r110/workspace",
+      "stdout": "tasks/geoplastika-text-only-quality-expansion-r110/stdout.log",
+      "stderr": "tasks/geoplastika-text-only-quality-expansion-r110/stderr.log",
+      "artifacts": [
+        "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-deployment-report.json",
+        "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-desktop-qa.png",
+        "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-mobile-qa.png",
+        "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/site-page-router-geoplastika-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dendroplan-text-only-quality-expansion-r110",
+      "name": "Expand existing service page dendroplan with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 27.408,
+      "started_at_utc": "2026-12-04T22:39:40.644495+00:00",
+      "finished_at_utc": "2026-12-04T22:40:08.053091+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dendroplan-text-only-quality-expansion-r110\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dendroplan-text-only-quality-expansion-r110/workspace",
+      "stdout": "tasks/dendroplan-text-only-quality-expansion-r110/stdout.log",
+      "stderr": "tasks/dendroplan-text-only-quality-expansion-r110/stderr.log",
+      "artifacts": [
+        "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-deployment-report.json",
+        "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-desktop-qa.png",
+        "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-mobile-qa.png",
+        "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/site-page-router-dendroplan-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obustroystvo-kanavy-text-only-quality-expansion-r110",
+      "name": "Expand existing service page obustroystvo-kanavy with detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 28.175,
+      "started_at_utc": "2026-12-04T22:40:08.057402+00:00",
+      "finished_at_utc": "2026-12-04T22:40:36.230865+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obustroystvo-kanavy-text-only-quality-expansion-r110\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/workspace",
+      "stdout": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/stdout.log",
+      "stderr": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/stderr.log",
+      "artifacts": [
+        "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-deployment-report.json",
+        "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-desktop-qa.png",
+        "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-mobile-qa.png",
+        "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/site-page-router-obustroystvo-kanavy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

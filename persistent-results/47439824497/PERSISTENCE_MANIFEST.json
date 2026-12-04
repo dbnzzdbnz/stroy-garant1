@@ -1,0 +1,215 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47439824497",
+  "run_attempt": 1,
+  "source_commit": "9bf48959fa8628c07697e9ae30fadb691f93de7a",
+  "results_branch": "sandbox-results/run-47439824497-attempt-1",
+  "published_at_utc": "2026-12-04T22:40:37.871425+00:00",
+  "persisted_file_count": 39,
+  "persisted_bytes": 33206174,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 545,
+      "sha256": "6b4f41372c21fe4a35229e5ac2b33d006a3eebc267071767209b9d5f49c6daeb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7075,
+      "sha256": "06ed1634da864cd61af3dfc17613c22dd778653f5d0584086f1fb4895506a065"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4120,
+      "sha256": "9a41666cb3b709bdc72e25cb4471c866ae57aac0a53c6161399bfe4331922a0a"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-deployment-report.json",
+      "size_bytes": 5906,
+      "sha256": "a05272866bf23b48945c863dc74ae445842d1b4bf6197be3654ce606d5c11bb1"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-desktop-qa.png",
+      "size_bytes": 2313924,
+      "sha256": "bdd97e27c47be7cc51c01bb3c7308274adba88b2256232b6fb3c4defa2e62d30"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/dendroplan-mobile-qa.png",
+      "size_bytes": 1248292,
+      "sha256": "0a807006f7f8b4229ed1b17b48c3185646d389d28a7242db539b2e7f7569a49f"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/artifacts/site-page-router-dendroplan-candidate.php",
+      "size_bytes": 4593997,
+      "sha256": "cc2850e03b477cae6c7192e140c29ea8432495323b852c01bd7e5ab53ec731f8"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/result.json",
+      "size_bytes": 1360,
+      "sha256": "4d90be19514131dab5d29e57748e569def41f386a6e74b610482f0491d57caaa"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/stdout.log",
+      "size_bytes": 484,
+      "sha256": "a618a3d09543abfcfd5acc3a0d1aeb51296f5bf6b97391a33fb1d118370501d7"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/dendroplan-text-only-quality-expansion-r110/workspace/page.json",
+      "size_bytes": 12265,
+      "sha256": "f6eab5d15fb2d09e0452451e751affc43fda29cf8724bd8c5ea4aa6834712f86"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-deployment-report.json",
+      "size_bytes": 5921,
+      "sha256": "f02a24283654dbbe7647e7dbdd22db1e230bf10479568a2bf9da83ee305f481a"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-desktop-qa.png",
+      "size_bytes": 2321433,
+      "sha256": "30bbfaea57b72997b20024b947190343f03ab3b8f17d8b1fb2b646f0746e0465"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/geoplastika-mobile-qa.png",
+      "size_bytes": 1237557,
+      "sha256": "aa4887c1561c8f1516e92102ceedd070f9cf7afa4da1c9930a386eba8cf22666"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/artifacts/site-page-router-geoplastika-candidate.php",
+      "size_bytes": 4581835,
+      "sha256": "0ff1ce0a337c1d49a335ba92b728985bd7e9c1d60b655178c623639bb11da1c2"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/result.json",
+      "size_bytes": 1374,
+      "sha256": "353b13cf07b4a80faa875dd31ea9a6e73edc2446a2aa3daad035e52dd4dec98e"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/stdout.log",
+      "size_bytes": 485,
+      "sha256": "1fd7548f0227f3a1941c9ee21e37411cd7310df6361215f81f4d0cc3b75a96b6"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/geoplastika-text-only-quality-expansion-r110/workspace/page.json",
+      "size_bytes": 12818,
+      "sha256": "e84f243fa95bc7b6b56a7fa19a21402cf2b55636b207c2ed55a6a521c9931f60"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-deployment-report.json",
+      "size_bytes": 6129,
+      "sha256": "4812521666a9cbf4b61e0f3a8caecb1035163618471596aad926e604ecf352d0"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-desktop-qa.png",
+      "size_bytes": 2375089,
+      "sha256": "453696f7297c384a3c62d3d8cb5f8e166a839dddb041df3535634549eff2d2f0"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/obustroystvo-kanavy-mobile-qa.png",
+      "size_bytes": 1234644,
+      "sha256": "e743d97f1d306f2502e205cc672b1d5310b3269b0d76282658c5d540930afdfa"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/artifacts/site-page-router-obustroystvo-kanavy-candidate.php",
+      "size_bytes": 4605877,
+      "sha256": "46404ef832e0758e8712ab6f97f85ae6f7fa18ba3fb5bcceb58ec2644a33cc72"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/result.json",
+      "size_bytes": 1486,
+      "sha256": "913e830c3a8575e8d01a9320a54d38944530307a2963445faea83f76db25a806"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/stdout.log",
+      "size_bytes": 513,
+      "sha256": "7e539c2de0a4445d45321eab3b919aeb8c470b7a64844b71b78f9358e92857c9"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/obustroystvo-kanavy-text-only-quality-expansion-r110/workspace/page.json",
+      "size_bytes": 12228,
+      "sha256": "fbe78ce63ee4e0d934cb6391765428edeee467f235ea683f41787211b03d065c"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+      "size_bytes": 4569106,
+      "sha256": "e17522cdbd7d6b5ee85dc9c8cb6dd54fc2f543cc5f069331125af2ad28fd12c1"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+      "size_bytes": 6340,
+      "sha256": "9c10d4bcc13fca9264040bb3ec13999be08344f7e5dfecfb39b0cfbe3621498b"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop-qa.png",
+      "size_bytes": 2613408,
+      "sha256": "be7de4c914654983a1b0ed7f024bdaec28d0bce0b6e7e624aa49364eca2f959f"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile-qa.png",
+      "size_bytes": 1277029,
+      "sha256": "10e8cf4eaf16844928bf187fcf5028582c7b8d208f8bda6bf3320aa38ab827c3"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/result.json",
+      "size_bytes": 1850,
+      "sha256": "d5237df1f3b0378b96a612d18a323ff5b7f7d39d0bbfd4829fe1980475db6462"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/stdout.log",
+      "size_bytes": 519,
+      "sha256": "5831ab54f8c12d44bdf1e09f6fb675914f493755a60dc0f87bdee05bc2434074"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/workspace/_cloud_task.py",
+      "size_bytes": 34823,
+      "sha256": "49bb6326be9a7570dbe67399dd7ef1f1a7c7a86d7d09cc63ca8913675d48c581"
+    },
+    {
+      "path": "tasks/tekhnicheskiy-proekt-blagoustroystva-uchastka-text-only-quality-expansion-r110/workspace/page.json",
+      "size_bytes": 13273,
+      "sha256": "c3936316e694bc9ab0c04d67e3b65bb2af08f896985850e0479301ff478a1582"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47439824497"
+}
