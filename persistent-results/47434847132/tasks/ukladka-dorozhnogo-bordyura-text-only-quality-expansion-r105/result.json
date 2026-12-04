@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105",
+  "name": "Expand existing service page ukladka-dorozhnogo-bordyura with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.33,
+  "started_at_utc": "2026-12-04T22:07:58.589379+00:00",
+  "finished_at_utc": "2026-12-04T22:08:31.922153+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/workspace",
+  "stdout": "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/stdout.log",
+  "stderr": "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+    "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+    "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/artifacts/ukladka-dorozhnogo-bordyura-desktop-qa.png",
+    "tasks/ukladka-dorozhnogo-bordyura-text-only-quality-expansion-r105/artifacts/ukladka-dorozhnogo-bordyura-mobile-qa.png"
+  ],
+  "error": null
+}

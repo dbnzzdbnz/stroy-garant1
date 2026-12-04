@@ -1,0 +1,27 @@
+{
+  "id": "ukladka-georeshyotki-text-only-quality-expansion-r105",
+  "name": "Expand existing service page ukladka-georeshyotki with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.571,
+  "started_at_utc": "2026-12-04T22:08:31.926209+00:00",
+  "finished_at_utc": "2026-12-04T22:09:05.496049+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ukladka-georeshyotki-text-only-quality-expansion-r105\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/workspace",
+  "stdout": "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/stdout.log",
+  "stderr": "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/stderr.log",
+  "artifacts": [
+    "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+    "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/artifacts/ukladka-georeshyotki-deployment-report.json",
+    "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/artifacts/ukladka-georeshyotki-desktop-qa.png",
+    "tasks/ukladka-georeshyotki-text-only-quality-expansion-r105/artifacts/ukladka-georeshyotki-mobile-qa.png"
+  ],
+  "error": null
+}

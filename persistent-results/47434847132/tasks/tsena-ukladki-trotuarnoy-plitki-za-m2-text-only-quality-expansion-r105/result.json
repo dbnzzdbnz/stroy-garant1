@@ -1,0 +1,27 @@
+{
+  "id": "tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105",
+  "name": "Expand existing service page tsena-ukladki-trotuarnoy-plitki-za-m2 with detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 52.103,
+  "started_at_utc": "2026-12-04T22:06:19.430910+00:00",
+  "finished_at_utc": "2026-12-04T22:07:11.535778+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/workspace",
+  "stdout": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/stdout.log",
+  "stderr": "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/stderr.log",
+  "artifacts": [
+    "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/artifacts/site-page-router-tsena-ukladki-trotuarnoy-plitki-za-m2-candidate.php",
+    "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-deployment-report.json",
+    "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-desktop-qa.png",
+    "tasks/tsena-ukladki-trotuarnoy-plitki-za-m2-text-only-quality-expansion-r105/artifacts/tsena-ukladki-trotuarnoy-plitki-za-m2-mobile-qa.png"
+  ],
+  "error": null
+}
