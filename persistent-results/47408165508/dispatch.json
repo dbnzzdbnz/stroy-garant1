@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "108c346cc41adf32966c8022b147b0638f5f09b1",
+  "run_id": "47408165508",
+  "manifests": [
+    {
+      "path": "inbox/text-only-group-route-smoke-r88-v2.json",
+      "name": "Smoke test text-only group overview page with exact URL routing",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 15411,
+  "worker_exit_code": 0,
+  "finished": true
+}

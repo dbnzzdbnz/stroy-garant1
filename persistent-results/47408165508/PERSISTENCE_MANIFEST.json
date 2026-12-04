@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47408165508",
+  "run_attempt": 1,
+  "source_commit": "108c346cc41adf32966c8022b147b0638f5f09b1",
+  "results_branch": "sandbox-results/run-47408165508-attempt-1",
+  "published_at_utc": "2026-12-04T19:28:34.825646+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 7170439,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 514,
+      "sha256": "1980d5ebaccc95d41880a6b599f504e2fbb1b1510900b5c21665bb4d047896d5"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2047,
+      "sha256": "a6c0bc288050f95689cc5de9b48e18997b7c97ffaf4896a260869a9fb8669127"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1343,
+      "sha256": "c5a53ae8145bfb10b08afc793b75c996016e2b838bd0f8390ac83180ee9c23d4"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/artifacts/proektirovanie-landshafta-deployment-report.json",
+      "size_bytes": 6120,
+      "sha256": "0a801f720243e15f35aa5930efefbbeea098cddaefc00ed5813ce56f6410c4e7"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/artifacts/proektirovanie-landshafta-desktop-qa.png",
+      "size_bytes": 2553920,
+      "sha256": "ec0424270534e055669caa624bfb456ec6e06edaf63a3caa14c38a5ed5bb87b7"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/artifacts/proektirovanie-landshafta-mobile-qa.png",
+      "size_bytes": 1353292,
+      "sha256": "c416e3dde9ac8580317a70a5a5ca271233edb0bbb5b220b41257e602007ca332"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/artifacts/site-page-router-proektirovanie-landshafta-candidate.php",
+      "size_bytes": 3195659,
+      "sha256": "6529ac4cabff3ad57b1bb0859be84a935d7ce7cf4ecc7aceb362a521592cc6ad"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/result.json",
+      "size_bytes": 1530,
+      "sha256": "98491fc443c036bc19c92f559f59c76b35a3fc0f36557dbcf14ee7f0fcc8d020"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/stdout.log",
+      "size_bytes": 474,
+      "sha256": "24ead5321886508f9518b26fc1bc5508d7145c13d28124bfc9da69bab142ece4"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/workspace/_cloud_task.py",
+      "size_bytes": 40129,
+      "sha256": "57a5c20084748117d4f1c96167c95274d1021d26dab4e4310d8a94b5db8dc492"
+    },
+    {
+      "path": "tasks/proektirovanie-landshafta-text-only-publish-hub-r88-smoke/workspace/page.json",
+      "size_bytes": 15411,
+      "sha256": "6541373a0751b4ab62b8102ac6d5f28cfb0933a7264891ab64483726a6329040"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47408165508"
+}
