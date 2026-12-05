@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47520821563",
+  "run_attempt": 1,
+  "source_commit": "6804455cc37d8a6d51b43202989eba078359c28d",
+  "results_branch": "sandbox-results/run-47520821563-attempt-1",
+  "published_at_utc": "2026-12-05T12:50:04.870941+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38049826,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 568,
+      "sha256": "e83642c2067fd5d123c98cfcae3c9fa939de8abd3661bcf334a8d77c47903923"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5735,
+      "sha256": "aba1feb2e789339462043656821c7f226188e926ed4599b65cbef38d54d5f73f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2918,
+      "sha256": "a8ceb3aa287173aed692374d012d64cc5d56f483d37f727a693e1f3d96810a40"
+    },
+    {
+      "path": "tasks/lawn-care-r139/artifacts/site-page-router-ukhod-za-gazonom-candidate.php",
+      "size_bytes": 5515143,
+      "sha256": "21bb9b77d85f2fdee77b25a98d3498b98532b3cfc56f982344aa1ac2c2951b0e"
+    },
+    {
+      "path": "tasks/lawn-care-r139/artifacts/ukhod-za-gazonom-deployment-report.json",
+      "size_bytes": 5658,
+      "sha256": "7d8e0b53e40c382ff2bf5131354ede30fbef0edbd2ad604103249fa13bf2ceed"
+    },
+    {
+      "path": "tasks/lawn-care-r139/artifacts/ukhod-za-gazonom-desktop-qa.png",
+      "size_bytes": 2449280,
+      "sha256": "cade1686a4c929cb1df32199123ee930a158017b2cf7ec8b1241f108ebcce462"
+    },
+    {
+      "path": "tasks/lawn-care-r139/artifacts/ukhod-za-gazonom-mobile-qa.png",
+      "size_bytes": 1317146,
+      "sha256": "42957f35ead0b62f1781f0e373366bd7c6f634a5c74cc035c9ac0e869449737e"
+    },
+    {
+      "path": "tasks/lawn-care-r139/result.json",
+      "size_bytes": 1083,
+      "sha256": "51b6849fa74e8b7dcec062f4eda213460de8d603cd2a8edfb7d525aa4ee7954f"
+    },
+    {
+      "path": "tasks/lawn-care-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/lawn-care-r139/stdout.log",
+      "size_bytes": 484,
+      "sha256": "f39eb9588af87d3df7f19070dcf1a2cc472b2b6442842b928146755715264cf7"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/page.json",
+      "size_bytes": 16211,
+      "sha256": "e675ec47d1aaa95922179b77f84e0c1792d1e78e7af262aa62e14d8fa1aa91b4"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-deployment-report.json",
+      "size_bytes": 5711,
+      "sha256": "65e3ffacded4bbe1451172d9287ac99350b5c76521017a250196aef85dade070"
+    },
+    {
+      "path": "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-desktop-qa.png",
+      "size_bytes": 2737247,
+      "sha256": "01f732a74a5a7ba10609026da35f383bf72b0d43675c05cb2705de8ed33ab9d3"
+    },
+    {
+      "path": "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-mobile-qa.png",
+      "size_bytes": 1364994,
+      "sha256": "f37b071e82a7a993ccd46e8556b5a1a44f5cd176ad8ce43e6ed995d10362d134"
+    },
+    {
+      "path": "tasks/metal-picket-r139/artifacts/site-page-router-demontazh-metallicheskogo-shtaketnika-candidate.php",
+      "size_bytes": 5510379,
+      "sha256": "5e85cc1ceedf53b2eedd341aba25bf42a329e4c917ce115d5caaa550f87825e4"
+    },
+    {
+      "path": "tasks/metal-picket-r139/result.json",
+      "size_bytes": 1215,
+      "sha256": "a9680d1a20b57ec6e9f7f2dca6af798c05343f0d694909c9906d925852f9c1c1"
+    },
+    {
+      "path": "tasks/metal-picket-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/metal-picket-r139/stdout.log",
+      "size_bytes": 500,
+      "sha256": "0fe4ea5d6dde292c0bd9a2baf9078494b09c38db54bcfa2eac12cb5f00062bda"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/page.json",
+      "size_bytes": 16436,
+      "sha256": "9248496180c071e7b422824715cc001f742ac40df5a53f5e6d3c2e5279d20598"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/artifacts/site-page-router-snos-chastnykh-domov-candidate.php",
+      "size_bytes": 5521505,
+      "sha256": "7f19e286e82f13c12c1835702f98a14915b63c100b2f543e872bc46931998b9e"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/artifacts/snos-chastnykh-domov-deployment-report.json",
+      "size_bytes": 5898,
+      "sha256": "7860b7c5aa09d8991472b4f81707013009357ff6d2270ebbb96daa0fd5899d11"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/artifacts/snos-chastnykh-domov-desktop-qa.png",
+      "size_bytes": 2514201,
+      "sha256": "ceffa9b44856a5f8243cee4a11161c5104694dad1bb36cb6463d61aebbcdf3f4"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/artifacts/snos-chastnykh-domov-mobile-qa.png",
+      "size_bytes": 1402783,
+      "sha256": "c1762d3c7623b5e6e05945a61de7e267ed41607296a04179a5cf2c363123f6e6"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/result.json",
+      "size_bytes": 1238,
+      "sha256": "00c5576686d03cbd12cdc2b6c726c72a3ba98cd3c0447d10d583815f8e1136f3"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/stdout.log",
+      "size_bytes": 495,
+      "sha256": "cad9e0d191c9c6aa3320197fabeb98a19da35fc07c40a74ee939159955691810"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/page.json",
+      "size_bytes": 18299,
+      "sha256": "cc091e45420f288eab8e004fcdafc3df3468f423902ff4fc72a032f6a2503db9"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-deployment-report.json",
+      "size_bytes": 5799,
+      "sha256": "de9c94d129c35eab8ad65c8aa907d7837d9845bcf174e6a85a115683d0db78b6"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-desktop-qa.png",
+      "size_bytes": 2602990,
+      "sha256": "841b884d685dc25cf15ccba41162079920fac0acdc59fa4a5850a005650ab765"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-mobile-qa.png",
+      "size_bytes": 1370100,
+      "sha256": "956b170092510c110aa6c363556abc2c04f5335ecc014a4a9abf07d41a950f9f"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/artifacts/site-page-router-demontazh-zabora-iz-proflista-candidate.php",
+      "size_bytes": 5497301,
+      "sha256": "f84fa82eebe087475280bea2e65f9070971c2b6bb4e409a75f310fded91f3880"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/result.json",
+      "size_bytes": 1193,
+      "sha256": "1090542855af08086aa6440469a52381661b374ec013ba22ca743c8f3870c812"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/stdout.log",
+      "size_bytes": 492,
+      "sha256": "b4385fc97eef0f407e115bdc720e70cdb15532d0e2604c4f1da6119dd2213eee"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/page.json",
+      "size_bytes": 16948,
+      "sha256": "ba3711d375cf2ce42e927c7fb46892ee9e259dc6ab8829f8170170ee62fc3cf6"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47520821563"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "metal-picket-r139",
+  "name": "Text-only page expansion and desktop-mobile QA for demontazh-metallicheskogo-shtaketnika",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 124.239,
+  "started_at_utc": "2026-12-05T12:42:38.483559+00:00",
+  "finished_at_utc": "2026-12-05T12:44:42.724319+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\metal-picket-r139\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/metal-picket-r139/workspace",
+  "stdout": "tasks/metal-picket-r139/stdout.log",
+  "stderr": "tasks/metal-picket-r139/stderr.log",
+  "artifacts": [
+    "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-deployment-report.json",
+    "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-desktop-qa.png",
+    "tasks/metal-picket-r139/artifacts/demontazh-metallicheskogo-shtaketnika-mobile-qa.png",
+    "tasks/metal-picket-r139/artifacts/site-page-router-demontazh-metallicheskogo-shtaketnika-candidate.php"
+  ],
+  "error": null
+}

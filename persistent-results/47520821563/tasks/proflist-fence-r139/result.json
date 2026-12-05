@@ -1,0 +1,27 @@
+{
+  "id": "proflist-fence-r139",
+  "name": "Text-only page expansion and desktop-mobile QA for demontazh-zabora-iz-proflista",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 145.244,
+  "started_at_utc": "2026-12-05T12:40:13.232693+00:00",
+  "finished_at_utc": "2026-12-05T12:42:38.479525+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proflist-fence-r139\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/proflist-fence-r139/workspace",
+  "stdout": "tasks/proflist-fence-r139/stdout.log",
+  "stderr": "tasks/proflist-fence-r139/stderr.log",
+  "artifacts": [
+    "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-deployment-report.json",
+    "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-desktop-qa.png",
+    "tasks/proflist-fence-r139/artifacts/demontazh-zabora-iz-proflista-mobile-qa.png",
+    "tasks/proflist-fence-r139/artifacts/site-page-router-demontazh-zabora-iz-proflista-candidate.php"
+  ],
+  "error": null
+}
