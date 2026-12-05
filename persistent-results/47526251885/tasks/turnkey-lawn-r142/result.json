@@ -1,0 +1,27 @@
+{
+  "id": "turnkey-lawn-r142",
+  "name": "Text-only page expansion and desktop-mobile QA for gazon-pod-klyuch",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 37.989,
+  "started_at_utc": "2026-12-05T13:42:30.172387+00:00",
+  "finished_at_utc": "2026-12-05T13:43:08.160990+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\turnkey-lawn-r142\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/turnkey-lawn-r142/workspace",
+  "stdout": "tasks/turnkey-lawn-r142/stdout.log",
+  "stderr": "tasks/turnkey-lawn-r142/stderr.log",
+  "artifacts": [
+    "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-deployment-report.json",
+    "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-desktop-qa.png",
+    "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-mobile-qa.png",
+    "tasks/turnkey-lawn-r142/artifacts/site-page-router-gazon-pod-klyuch-candidate.php"
+  ],
+  "error": null
+}

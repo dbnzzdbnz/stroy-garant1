@@ -1,0 +1,27 @@
+{
+  "id": "architectural-forms-r142",
+  "name": "Text-only page expansion and desktop-mobile QA for proektirovanie-malykh-arkhitekturnykh-form",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 37.978,
+  "started_at_utc": "2026-12-05T13:41:52.189510+00:00",
+  "finished_at_utc": "2026-12-05T13:42:30.168310+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\architectural-forms-r142\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/architectural-forms-r142/workspace",
+  "stdout": "tasks/architectural-forms-r142/stdout.log",
+  "stderr": "tasks/architectural-forms-r142/stderr.log",
+  "artifacts": [
+    "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+    "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop-qa.png",
+    "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile-qa.png",
+    "tasks/architectural-forms-r142/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php"
+  ],
+  "error": null
+}

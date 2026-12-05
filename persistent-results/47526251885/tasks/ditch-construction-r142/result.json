@@ -1,0 +1,27 @@
+{
+  "id": "ditch-construction-r142",
+  "name": "Text-only page expansion and desktop-mobile QA for obustroystvo-kanavy",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 46.511,
+  "started_at_utc": "2026-12-05T13:41:05.671428+00:00",
+  "finished_at_utc": "2026-12-05T13:41:52.183688+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ditch-construction-r142\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ditch-construction-r142/workspace",
+  "stdout": "tasks/ditch-construction-r142/stdout.log",
+  "stderr": "tasks/ditch-construction-r142/stderr.log",
+  "artifacts": [
+    "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-deployment-report.json",
+    "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-desktop-qa.png",
+    "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-mobile-qa.png",
+    "tasks/ditch-construction-r142/artifacts/site-page-router-obustroystvo-kanavy-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "screed-demolition-r142",
+  "name": "Text-only page expansion and desktop-mobile QA for demontazh-styazhki",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 38.71,
+  "started_at_utc": "2026-12-05T13:43:08.167075+00:00",
+  "finished_at_utc": "2026-12-05T13:43:46.877190+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\screed-demolition-r142\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/screed-demolition-r142/workspace",
+  "stdout": "tasks/screed-demolition-r142/stdout.log",
+  "stderr": "tasks/screed-demolition-r142/stderr.log",
+  "artifacts": [
+    "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-deployment-report.json",
+    "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-desktop-qa.png",
+    "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-mobile-qa.png",
+    "tasks/screed-demolition-r142/artifacts/site-page-router-demontazh-styazhki-candidate.php"
+  ],
+  "error": null
+}

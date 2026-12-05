@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T13:41:05.661577+00:00",
+  "finished_at_utc": "2026-12-05T13:43:46.879202+00:00",
+  "total_duration_seconds": 161.217,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "ditch-construction-r142",
+      "name": "Text-only page expansion and desktop-mobile QA for obustroystvo-kanavy",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 46.511,
+      "started_at_utc": "2026-12-05T13:41:05.671428+00:00",
+      "finished_at_utc": "2026-12-05T13:41:52.183688+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ditch-construction-r142\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/ditch-construction-r142/workspace",
+      "stdout": "tasks/ditch-construction-r142/stdout.log",
+      "stderr": "tasks/ditch-construction-r142/stderr.log",
+      "artifacts": [
+        "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-deployment-report.json",
+        "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-desktop-qa.png",
+        "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-mobile-qa.png",
+        "tasks/ditch-construction-r142/artifacts/site-page-router-obustroystvo-kanavy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "architectural-forms-r142",
+      "name": "Text-only page expansion and desktop-mobile QA for proektirovanie-malykh-arkhitekturnykh-form",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.978,
+      "started_at_utc": "2026-12-05T13:41:52.189510+00:00",
+      "finished_at_utc": "2026-12-05T13:42:30.168310+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\architectural-forms-r142\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/architectural-forms-r142/workspace",
+      "stdout": "tasks/architectural-forms-r142/stdout.log",
+      "stderr": "tasks/architectural-forms-r142/stderr.log",
+      "artifacts": [
+        "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+        "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop-qa.png",
+        "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile-qa.png",
+        "tasks/architectural-forms-r142/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "turnkey-lawn-r142",
+      "name": "Text-only page expansion and desktop-mobile QA for gazon-pod-klyuch",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.989,
+      "started_at_utc": "2026-12-05T13:42:30.172387+00:00",
+      "finished_at_utc": "2026-12-05T13:43:08.160990+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\turnkey-lawn-r142\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/turnkey-lawn-r142/workspace",
+      "stdout": "tasks/turnkey-lawn-r142/stdout.log",
+      "stderr": "tasks/turnkey-lawn-r142/stderr.log",
+      "artifacts": [
+        "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-deployment-report.json",
+        "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-desktop-qa.png",
+        "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-mobile-qa.png",
+        "tasks/turnkey-lawn-r142/artifacts/site-page-router-gazon-pod-klyuch-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "screed-demolition-r142",
+      "name": "Text-only page expansion and desktop-mobile QA for demontazh-styazhki",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.71,
+      "started_at_utc": "2026-12-05T13:43:08.167075+00:00",
+      "finished_at_utc": "2026-12-05T13:43:46.877190+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\screed-demolition-r142\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/screed-demolition-r142/workspace",
+      "stdout": "tasks/screed-demolition-r142/stdout.log",
+      "stderr": "tasks/screed-demolition-r142/stderr.log",
+      "artifacts": [
+        "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-deployment-report.json",
+        "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-desktop-qa.png",
+        "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-mobile-qa.png",
+        "tasks/screed-demolition-r142/artifacts/site-page-router-demontazh-styazhki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

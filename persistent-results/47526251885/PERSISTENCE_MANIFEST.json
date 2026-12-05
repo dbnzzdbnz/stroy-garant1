@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47526251885",
+  "run_attempt": 1,
+  "source_commit": "f31721b817ffada6e825aa3a843b1fa5121dab52",
+  "results_branch": "sandbox-results/run-47526251885-attempt-1",
+  "published_at_utc": "2026-12-05T13:43:49.377893+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38362559,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "71c21b795163d99121100a54b5b1bef5b49ca5556cdba8cd9eafa4317b9a62e8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5758,
+      "sha256": "bd4b66ae848c713d37b2af5ca2b27d4a93cac81ba1d14b2b9576557e80113241"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2934,
+      "sha256": "2691d9c7369addde6753626f8fa336102f9f95f66a364ba9f5d3c05a2754c930"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-deployment-report.json",
+      "size_bytes": 5801,
+      "sha256": "5c1092d960552df808d20b7ef90f4fd1a1b4bc8cf2a7a6f378654744025fa6c7"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-desktop-qa.png",
+      "size_bytes": 2770451,
+      "sha256": "a472d594e4ed47932c1e90ca0519ff558785e89ec1d4140faf2f615871dc129e"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/artifacts/proektirovanie-malykh-arkhitekturnykh-form-mobile-qa.png",
+      "size_bytes": 1431163,
+      "sha256": "12157f741ac6ddbc86fd14b3ca6a4e2f6a0b15a6ece1a9141187801c2abf47c1"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/artifacts/site-page-router-proektirovanie-malykh-arkhitekturnykh-form-candidate.php",
+      "size_bytes": 5579709,
+      "sha256": "5090e3096e7f87540405f0701771d52d25989273570ad7e3a786d749054991a9"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/result.json",
+      "size_bytes": 1302,
+      "sha256": "35c23fc8f053862d9da4da8ddbee17a01b05cc60abc8aecf435fecfa14058fb3"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/stdout.log",
+      "size_bytes": 516,
+      "sha256": "7a3dc5829985c1504396dcf8ea7b5756810e1c3ebed824961dbf2cecabf56190"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/workspace/page.json",
+      "size_bytes": 16666,
+      "sha256": "7409025a77f0fd389b566ecb627c9a0809030a370398e56bf7f8ca94f9daa34a"
+    },
+    {
+      "path": "tasks/architectural-forms-r142/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-deployment-report.json",
+      "size_bytes": 5900,
+      "sha256": "c765e8d46647ead39fcb8171e03f5edc85b11a06c8288428c42b51624a6cd96c"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-desktop-qa.png",
+      "size_bytes": 2497258,
+      "sha256": "e348270468247c429b59ecb915e822741014667ba6fc8aeb66bf9f48c0efec9d"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/artifacts/obustroystvo-kanavy-mobile-qa.png",
+      "size_bytes": 1400152,
+      "sha256": "8e029a57505aa734abd4dea067784817d239b124635878c010d54ee7edbb2b06"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/artifacts/site-page-router-obustroystvo-kanavy-candidate.php",
+      "size_bytes": 5575504,
+      "sha256": "30a51d42ead13530075b2cfccd891f04c3e7d13ae1bdd98cdb2b1943da32a13d"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/result.json",
+      "size_bytes": 1178,
+      "sha256": "490b6a2c21fb1fa5653bb9fc8939ca3c7412abce440bbe61ccaf49149709acd5"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/stdout.log",
+      "size_bytes": 513,
+      "sha256": "f982d532ce662d659efbce8eb27bfc36c5ecae9193289aa170e10efbb3ff5be7"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/workspace/page.json",
+      "size_bytes": 17435,
+      "sha256": "9c8dc2505a70610fb8b8b4f2f11a0ec15745ab4e0670a183c2a506d599025af9"
+    },
+    {
+      "path": "tasks/ditch-construction-r142/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-deployment-report.json",
+      "size_bytes": 5697,
+      "sha256": "29e45ccea4c149d973220c0c8646f826fd63458222e4546448e87c518d30989e"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-desktop-qa.png",
+      "size_bytes": 2483531,
+      "sha256": "87481f4806b2b076f26f050310ee864886c5b16e49072fecf550bbdff680c1d0"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/artifacts/demontazh-styazhki-mobile-qa.png",
+      "size_bytes": 1367365,
+      "sha256": "3902291476a48dd2c46ff9ecd3be822e5a572aab227c31a4affd898f1347bb95"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/artifacts/site-page-router-demontazh-styazhki-candidate.php",
+      "size_bytes": 5597579,
+      "sha256": "f07ab16a109f19030d68c74e3c3919e15391d9a6afdc46e0bd1e4792d3e0165c"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/result.json",
+      "size_bytes": 1163,
+      "sha256": "40b38561b4b7366ecafe0c9b2ae7b0ec58a551cb32d46acd3cb7818c2c31f4a6"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/stdout.log",
+      "size_bytes": 490,
+      "sha256": "6bbe188051c4b31f08f7a7b437f2f1a6a428162e5471e2b8d7d37821dd059f4b"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/workspace/page.json",
+      "size_bytes": 16941,
+      "sha256": "ba6d865e9864717c0546746a7a7c11d79d93b5e3ed004b7d0b1e1c19320c56c6"
+    },
+    {
+      "path": "tasks/screed-demolition-r142/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-deployment-report.json",
+      "size_bytes": 5630,
+      "sha256": "acfa597b0519be26d80fcbca55669a8dbc00d1d062e38b3cae5f1a82cb84f84b"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-desktop-qa.png",
+      "size_bytes": 2471569,
+      "sha256": "c27bbd761c84dd300ec13e679b42f07a2c22098cf88b583a139d07205147a3c5"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/artifacts/gazon-pod-klyuch-mobile-qa.png",
+      "size_bytes": 1357453,
+      "sha256": "bf3b71a24c17106df2c464d4e27168108502f6f67e932e59c932ac25cd176e7a"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/artifacts/site-page-router-gazon-pod-klyuch-candidate.php",
+      "size_bytes": 5584165,
+      "sha256": "ac38a57374d072f86de334adf3c9c3cf1860d3b44446f87004f9c24fe2dfd153"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/result.json",
+      "size_bytes": 1109,
+      "sha256": "0bd590d807d6eaef32c041370828be044bda2932a37a350ef607b3bc747da4f9"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/stdout.log",
+      "size_bytes": 484,
+      "sha256": "3d0acd6b9ba21ff5f2d411031aa43951ac28d80edf9ceff002149685705b05a7"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/workspace/page.json",
+      "size_bytes": 16754,
+      "sha256": "80d5ba0d66581bfeb49e5effe5cc4c7452bd9bc34fd1947213da0bdb0e12ef30"
+    },
+    {
+      "path": "tasks/turnkey-lawn-r142/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47526251885"
+}
