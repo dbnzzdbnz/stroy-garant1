@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d958a7a1922e59a6f06b4c8d1355bc048b31b10d",
+  "run_id": "47508878468",
+  "manifests": [
+    {
+      "path": "inbox/full-registry-quality-audit-after-seventy-six-expansions-r131.json",
+      "name": "Read-only full registry content audit after 76 service page expansions",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 6122,
+  "worker_exit_code": 0,
+  "finished": true
+}
