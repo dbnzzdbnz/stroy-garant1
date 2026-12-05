@@ -1,0 +1,27 @@
+{
+  "id": "posadka-krupnomerov-text-only-quality-expansion-r122",
+  "name": "Expand existing service page posadka-krupnomerov with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 36.796,
+  "started_at_utc": "2026-12-05T00:10:07.572022+00:00",
+  "finished_at_utc": "2026-12-05T00:10:44.369831+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-krupnomerov-text-only-quality-expansion-r122\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/workspace",
+  "stdout": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/stdout.log",
+  "stderr": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/stderr.log",
+  "artifacts": [
+    "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-deployment-report.json",
+    "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-desktop-qa.png",
+    "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-mobile-qa.png",
+    "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/site-page-router-posadka-krupnomerov-candidate.php"
+  ],
+  "error": null
+}

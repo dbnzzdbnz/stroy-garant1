@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47451971209",
+  "run_attempt": 1,
+  "source_commit": "ccbdc05c641353a7317368258e80f06334fd584b",
+  "results_branch": "sandbox-results/run-47451971209-attempt-1",
+  "published_at_utc": "2026-12-05T00:10:46.527479+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 35071875,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "8870a5144508b25324c83ae84e37f72ea3468b0fd7af60b498bda22c38aa0642"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6956,
+      "sha256": "671a5649c6f869f198aaf2b379b6bdccfcf58198bfff338df7077ba77696222b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4012,
+      "sha256": "02ceb9e712011d289b06fa3d203bfbcce9568dcbb3727e97ac9c6cadda4df1a5"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/artifacts/montazh-livnevoy-kanalizatsii-deployment-report.json",
+      "size_bytes": 6173,
+      "sha256": "51d5536912a15b61f92fd9bc13091161bc8ee2fb92f11435f0e63cb3a4b4315d"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/artifacts/montazh-livnevoy-kanalizatsii-desktop-qa.png",
+      "size_bytes": 2530298,
+      "sha256": "70dcaef4a3931ab5be719fb59e17b1162b45f795699d9e2b1ace0e1b007f09a3"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/artifacts/montazh-livnevoy-kanalizatsii-mobile-qa.png",
+      "size_bytes": 1322279,
+      "sha256": "d55b5871d35afd3ed349d2a4ff7c7ba73fcc588558d04fa5bf1ac559be97cc96"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/artifacts/site-page-router-montazh-livnevoy-kanalizatsii-candidate.php",
+      "size_bytes": 5009325,
+      "sha256": "1dace85d0f9cb30d3bac233dc02a9ca346dd79a91d4f78fd050e4f5529406289"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/result.json",
+      "size_bytes": 1635,
+      "sha256": "bc676a5c3ee9e8afb727608838c19e990710b12c02dd98595745f454e8247b7a"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/stdout.log",
+      "size_bytes": 524,
+      "sha256": "51494abd6e03dff111b279ea88e09c43ba1c209b01bf72bc23ab7c1094f8d4a1"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/workspace/page.json",
+      "size_bytes": 14326,
+      "sha256": "8dad034cf4a7a85182649a57336ab5a61aed3130b8bf6d74188e18033a01eaa1"
+    },
+    {
+      "path": "tasks/montazh-livnevoy-kanalizatsii-text-only-quality-expansion-r122/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-deployment-report.json",
+      "size_bytes": 5875,
+      "sha256": "247f9e1eb2474e0ac8a2e82a98c163fb2af32e0310b882ce0c492c02b37003e2"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-desktop-qa.png",
+      "size_bytes": 2385329,
+      "sha256": "bce630d82ea86ec815b970132366cbeca8d1cc2353ed7bae726653eb1fd26609"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-mobile-qa.png",
+      "size_bytes": 1262007,
+      "sha256": "d73b13bb2e61f8c1887a5f92813de6ca8792272b95bbab02f8f9b78683777537"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/site-page-router-obrezka-grush-candidate.php",
+      "size_bytes": 4996118,
+      "sha256": "0f621de4a927f1db53c26233437f44d0fa2974c33dd92404d09e3a7b92fca57f"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/result.json",
+      "size_bytes": 1411,
+      "sha256": "e6d8a21f1c27e39fffcc69a82908f774136575d7fe01a1194d4dbf87f6d31bf7"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/stdout.log",
+      "size_bytes": 492,
+      "sha256": "b1179b8fce3f975c8f2b332cd54d944689d9a6b3ad8d292b88f50342561fe070"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/workspace/page.json",
+      "size_bytes": 13695,
+      "sha256": "5a4a12bce89d398e2bbfa7e2129a39eb808eea69cbd619316f2622abdba93384"
+    },
+    {
+      "path": "tasks/obrezka-grush-text-only-quality-expansion-r122/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-deployment-report.json",
+      "size_bytes": 5854,
+      "sha256": "9db03e16beb1f091bfd346bc10be0998fe3639ecbd29c761247fec3375b5dd0d"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-desktop-qa.png",
+      "size_bytes": 2389267,
+      "sha256": "f74d8d50ff4d71ada91df87cf499d4e26e85681c38d96ffa057b10cc9a93894d"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/posadka-krupnomerov-mobile-qa.png",
+      "size_bytes": 1298313,
+      "sha256": "88edbdbf805e1ef48c8228a54df6f8f511edac2a0abb5e4a889c8d1fd8b8b096"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/artifacts/site-page-router-posadka-krupnomerov-candidate.php",
+      "size_bytes": 5023084,
+      "sha256": "d06676f95cebedb2669a034a143a7596837bf72cf0b779f1db4041410d0ed248"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/result.json",
+      "size_bytes": 1495,
+      "sha256": "2889b90ad5b57d0984ad9c53026b5219ab7bcc0b5bacc9883c6ce15db9659ab8"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/stdout.log",
+      "size_bytes": 476,
+      "sha256": "6b4971ada9f432db98aecda4cfe5b627f094cbee2e8354a907a6f26b597fcb24"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/workspace/page.json",
+      "size_bytes": 14418,
+      "sha256": "9c9b59c4ee92be7ea0866fa56149118b1083f8152fb617ac942a366253d94253"
+    },
+    {
+      "path": "tasks/posadka-krupnomerov-text-only-quality-expansion-r122/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/artifacts/site-page-router-valka-derevev-candidate.php",
+      "size_bytes": 4983816,
+      "sha256": "62795fd4820bb2613b6ace769db15fa05960fce41c3dc11cd9c688d64112bf1f"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/artifacts/valka-derevev-deployment-report.json",
+      "size_bytes": 5754,
+      "sha256": "d15e1ae64182b3ab75bcd03584fdbc7a1ce70cbc233562378accb45dceef11ce"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/artifacts/valka-derevev-desktop-qa.png",
+      "size_bytes": 2382026,
+      "sha256": "7b07d192a98de225d5ea506154831ec6fe9ce83a9c55efbcfb478bec59adb25a"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/artifacts/valka-derevev-mobile-qa.png",
+      "size_bytes": 1250863,
+      "sha256": "8b6892586ed0e729f5dfc4594a1eb9ba9397c2ecc26f2a1f83beca5f0cdce4c6"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/result.json",
+      "size_bytes": 1409,
+      "sha256": "12b690f255241c6393280de63c441a8c1f366cc1b38fad5620d6732907db1f32"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/stdout.log",
+      "size_bytes": 479,
+      "sha256": "b4eff6df159f2f1dfabc489fcdfec85605ba95e80a9b2d01041a7c19657d8592"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/workspace/page.json",
+      "size_bytes": 13738,
+      "sha256": "112b54e7aa063610415c15dcf8f47eeaeee9151ac5b6e8c11db45fd943750922"
+    },
+    {
+      "path": "tasks/valka-derevev-text-only-quality-expansion-r122/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47451971209"
+}

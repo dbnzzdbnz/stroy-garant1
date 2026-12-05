@@ -1,0 +1,27 @@
+{
+  "id": "obrezka-grush-text-only-quality-expansion-r122",
+  "name": "Expand existing service page obrezka-grush with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 34.901,
+  "started_at_utc": "2026-12-05T00:08:57.266979+00:00",
+  "finished_at_utc": "2026-12-05T00:09:32.169375+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-grush-text-only-quality-expansion-r122\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/obrezka-grush-text-only-quality-expansion-r122/workspace",
+  "stdout": "tasks/obrezka-grush-text-only-quality-expansion-r122/stdout.log",
+  "stderr": "tasks/obrezka-grush-text-only-quality-expansion-r122/stderr.log",
+  "artifacts": [
+    "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-deployment-report.json",
+    "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-desktop-qa.png",
+    "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/obrezka-grush-mobile-qa.png",
+    "tasks/obrezka-grush-text-only-quality-expansion-r122/artifacts/site-page-router-obrezka-grush-candidate.php"
+  ],
+  "error": null
+}
