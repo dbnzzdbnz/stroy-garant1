@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four shortest remaining service pages with original detailed text-only content r126",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126",
+      "name": "Expand existing service page posadka-khvoynykh-rasteniy with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r126/posadka-khvoynykh-rasteniy.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126",
+      "name": "Expand existing service page vyravnivanie-zemli-motoblokom with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r126/vyravnivanie-zemli-motoblokom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "osushenie-uchastka-text-only-quality-expansion-r126",
+      "name": "Expand existing service page osushenie-uchastka with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r126/osushenie-uchastka.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126",
+      "name": "Expand existing service page vyravnivanie-uchastka-traktorom with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r126/vyravnivanie-uchastka-traktorom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
