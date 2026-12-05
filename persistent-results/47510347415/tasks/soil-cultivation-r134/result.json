@@ -1,0 +1,27 @@
+{
+  "id": "soil-cultivation-r134",
+  "name": "Text-only page expansion and desktop/mobile verification for kultivatsiya-zemli",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 72.179,
+  "started_at_utc": "2026-12-05T10:41:50.893223+00:00",
+  "finished_at_utc": "2026-12-05T10:43:03.074111+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soil-cultivation-r134\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/soil-cultivation-r134/workspace",
+  "stdout": "tasks/soil-cultivation-r134/stdout.log",
+  "stderr": "tasks/soil-cultivation-r134/stderr.log",
+  "artifacts": [
+    "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-deployment-report.json",
+    "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-desktop-qa.png",
+    "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-mobile-qa.png",
+    "tasks/soil-cultivation-r134/artifacts/site-page-router-kultivatsiya-zemli-candidate.php"
+  ],
+  "error": null
+}

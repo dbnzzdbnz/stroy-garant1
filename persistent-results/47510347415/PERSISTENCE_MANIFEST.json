@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47510347415",
+  "run_attempt": 1,
+  "source_commit": "5f85cca6cacd1db3e449ef1ea3f34c003e89ae65",
+  "results_branch": "sandbox-results/run-47510347415-attempt-1",
+  "published_at_utc": "2026-12-05T10:43:05.039041+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 37487652,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "23fe70147b703b4d00212e47b0e0ff000340b7d451ec3546c4dc254c3ea46905"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5893,
+      "sha256": "a2b7fc2a395120ab328b1631ace842d1b525beb1e4d278492a4bc69a23f97cb9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3088,
+      "sha256": "d7d622ac81987cbe1037513f244ecc8a577591930750838fadec72b5bf86cbca"
+    },
+    {
+      "path": "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-deployment-report.json",
+      "size_bytes": 5634,
+      "sha256": "23bf4d46bb2b9f2ef2822b2cf3dc0d58a1f3d05bb8b4d1b2f693a0e393ac7f3d"
+    },
+    {
+      "path": "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-desktop-qa.png",
+      "size_bytes": 2483474,
+      "sha256": "64f0caf699485b5a71900f66781a7404424b23b7eb7c51e04c1d25b59aa14cc6"
+    },
+    {
+      "path": "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-mobile-qa.png",
+      "size_bytes": 1383945,
+      "sha256": "f0f527d201d81d21faa9643f76bdce01318d8d31b301187ec2b0db9ec168e31f"
+    },
+    {
+      "path": "tasks/home-drain-r134/artifacts/site-page-router-drenazh-vokrug-doma-candidate.php",
+      "size_bytes": 5274474,
+      "sha256": "08aed405107700c02d1c69dbf8de8cb3f15f87e2602f397df2c42710b883a25b"
+    },
+    {
+      "path": "tasks/home-drain-r134/result.json",
+      "size_bytes": 1116,
+      "sha256": "c6cd9e0ce2b1fc30b3794a9880bceb500a3ce78d3d081e8d03517bda60737475"
+    },
+    {
+      "path": "tasks/home-drain-r134/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/home-drain-r134/stdout.log",
+      "size_bytes": 492,
+      "sha256": "89647903c7b50ada74a4cb45fd8cb4fbfddb77643a2c34ed6bb9622027d856fc"
+    },
+    {
+      "path": "tasks/home-drain-r134/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/home-drain-r134/workspace/page.json",
+      "size_bytes": 17106,
+      "sha256": "7a2ea27ff8b22cbbf11d4f2f63fefd9bd10022425d57e9144aaf69d20fbbc75f"
+    },
+    {
+      "path": "tasks/home-drain-r134/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-deployment-report.json",
+      "size_bytes": 5873,
+      "sha256": "014e33183a778cb31dce6747d5cd9631cce1356b05760beb8bc03c33778f44f3"
+    },
+    {
+      "path": "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-desktop-qa.png",
+      "size_bytes": 2860577,
+      "sha256": "bca7dac631c187923c279ae58601d9cc30c9cf31709c89e945719329abe27831"
+    },
+    {
+      "path": "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-mobile-qa.png",
+      "size_bytes": 1400711,
+      "sha256": "0bb3e5526036f2495bdc9e47111197e877431ce814224f7cef34a7154e4d7408"
+    },
+    {
+      "path": "tasks/parking-base-r134/artifacts/site-page-router-moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-candidate.php",
+      "size_bytes": 5289499,
+      "sha256": "e8976ab701708eca3c99fb8a68f91819d89641c789028f80b5046ce14755b787"
+    },
+    {
+      "path": "tasks/parking-base-r134/result.json",
+      "size_bytes": 1319,
+      "sha256": "d841fbd5a11be5d5c6b7b796fbf2a48b54a5f53eb279acf8425d9c4b8b0282f1"
+    },
+    {
+      "path": "tasks/parking-base-r134/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/parking-base-r134/stdout.log",
+      "size_bytes": 520,
+      "sha256": "16fbefbdd4218ff27450691df2b5d69a72cc629d5603e5f3b6fd33ffd25f8d2d"
+    },
+    {
+      "path": "tasks/parking-base-r134/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/parking-base-r134/workspace/page.json",
+      "size_bytes": 16343,
+      "sha256": "608928bb8775395d671698e5b30145169028367f0dd87fafc761c6817519626f"
+    },
+    {
+      "path": "tasks/parking-base-r134/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-deployment-report.json",
+      "size_bytes": 5842,
+      "sha256": "f45f587e98f14db1002ee58543c9a710a49722dbd787bc9a2468ffd76adbbbcb"
+    },
+    {
+      "path": "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-desktop-qa.png",
+      "size_bytes": 2720326,
+      "sha256": "eedf1e2c46ad8c53ac34d95db0fceafeca4e78d6ba526efc0d257c1cb51a2225"
+    },
+    {
+      "path": "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-mobile-qa.png",
+      "size_bytes": 1396925,
+      "sha256": "20df38c63b3d630ead6df71200b0f9f9081be3086691ad0c053418e06042b733"
+    },
+    {
+      "path": "tasks/sand-path-r134/artifacts/site-page-router-moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-candidate.php",
+      "size_bytes": 5304049,
+      "sha256": "b7d039d5bd9e091c06796022d067b3e89944616964e4a46d2b075a27454501c7"
+    },
+    {
+      "path": "tasks/sand-path-r134/result.json",
+      "size_bytes": 1287,
+      "sha256": "a2a9f9d9f3ba6a5f705fc2445d3ac0d2dc604ca88dd1c27e4db4b45801bcdd90"
+    },
+    {
+      "path": "tasks/sand-path-r134/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/sand-path-r134/stdout.log",
+      "size_bytes": 519,
+      "sha256": "c23ae8e21b640bb41cdfd9fbfa8824919c85553b3c177a4c6040c352af840c1e"
+    },
+    {
+      "path": "tasks/sand-path-r134/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/sand-path-r134/workspace/page.json",
+      "size_bytes": 15723,
+      "sha256": "0d8d951d5031e014fb99f3d5d98b1c476d166130edf82800879e1fe613a9543e"
+    },
+    {
+      "path": "tasks/sand-path-r134/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-deployment-report.json",
+      "size_bytes": 5757,
+      "sha256": "d6931742179f8f9e36e14dfd6f5ef9368221a1bbed5b9e1ae604c60c36838b6f"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-desktop-qa.png",
+      "size_bytes": 2459297,
+      "sha256": "249ee76b13cc42b0a4916e0f83eb916daa26f34ceb757a73c45fa216afc17bb1"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-mobile-qa.png",
+      "size_bytes": 1350678,
+      "sha256": "9d3a12ab32269089b2af769bcafc4fa37bb8553c7ead6ce941b10b3ce7905c48"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/artifacts/site-page-router-kultivatsiya-zemli-candidate.php",
+      "size_bytes": 5318783,
+      "sha256": "21d095db6a30ab098b9ebf153be56262f2921b5f99d327411d8328248dd2c6a3"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/result.json",
+      "size_bytes": 1165,
+      "sha256": "8544baeaa43a716e7d9e80fbe5344ac330c3b8c5b1e589f93b5681571b9681b1"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/stdout.log",
+      "size_bytes": 501,
+      "sha256": "8c100dfcebdfd1e45007d88a21f7c2ff08ece8a34308ec5a051ff6666fdf80dd"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/workspace/page.json",
+      "size_bytes": 16308,
+      "sha256": "bb3130be8eddd1bed6224bcd01b0535ae0f5d6de2f6559874771f43edd8185be"
+    },
+    {
+      "path": "tasks/soil-cultivation-r134/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47510347415"
+}

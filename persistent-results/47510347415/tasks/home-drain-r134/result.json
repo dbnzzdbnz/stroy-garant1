@@ -1,0 +1,27 @@
+{
+  "id": "home-drain-r134",
+  "name": "Text-only page expansion and desktop/mobile verification for drenazh-vokrug-doma",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 59.506,
+  "started_at_utc": "2026-12-05T10:38:36.567417+00:00",
+  "finished_at_utc": "2026-12-05T10:39:36.075207+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\home-drain-r134\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/home-drain-r134/workspace",
+  "stdout": "tasks/home-drain-r134/stdout.log",
+  "stderr": "tasks/home-drain-r134/stderr.log",
+  "artifacts": [
+    "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-deployment-report.json",
+    "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-desktop-qa.png",
+    "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-mobile-qa.png",
+    "tasks/home-drain-r134/artifacts/site-page-router-drenazh-vokrug-doma-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "parking-base-r134",
+  "name": "Text-only page expansion and desktop/mobile verification for moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 56.093,
+  "started_at_utc": "2026-12-05T10:39:36.079258+00:00",
+  "finished_at_utc": "2026-12-05T10:40:32.173637+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parking-base-r134\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/parking-base-r134/workspace",
+  "stdout": "tasks/parking-base-r134/stdout.log",
+  "stderr": "tasks/parking-base-r134/stderr.log",
+  "artifacts": [
+    "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-deployment-report.json",
+    "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-desktop-qa.png",
+    "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-mobile-qa.png",
+    "tasks/parking-base-r134/artifacts/site-page-router-moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-candidate.php"
+  ],
+  "error": null
+}

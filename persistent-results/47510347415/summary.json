@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T10:38:36.543471+00:00",
+  "finished_at_utc": "2026-12-05T10:43:03.076130+00:00",
+  "total_duration_seconds": 266.529,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "home-drain-r134",
+      "name": "Text-only page expansion and desktop/mobile verification for drenazh-vokrug-doma",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 59.506,
+      "started_at_utc": "2026-12-05T10:38:36.567417+00:00",
+      "finished_at_utc": "2026-12-05T10:39:36.075207+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\home-drain-r134\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/home-drain-r134/workspace",
+      "stdout": "tasks/home-drain-r134/stdout.log",
+      "stderr": "tasks/home-drain-r134/stderr.log",
+      "artifacts": [
+        "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-deployment-report.json",
+        "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-desktop-qa.png",
+        "tasks/home-drain-r134/artifacts/drenazh-vokrug-doma-mobile-qa.png",
+        "tasks/home-drain-r134/artifacts/site-page-router-drenazh-vokrug-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "parking-base-r134",
+      "name": "Text-only page expansion and desktop/mobile verification for moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 56.093,
+      "started_at_utc": "2026-12-05T10:39:36.079258+00:00",
+      "finished_at_utc": "2026-12-05T10:40:32.173637+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\parking-base-r134\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parking-base-r134/workspace",
+      "stdout": "tasks/parking-base-r134/stdout.log",
+      "stderr": "tasks/parking-base-r134/stderr.log",
+      "artifacts": [
+        "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-deployment-report.json",
+        "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-desktop-qa.png",
+        "tasks/parking-base-r134/artifacts/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-mobile-qa.png",
+        "tasks/parking-base-r134/artifacts/site-page-router-moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "sand-path-r134",
+      "name": "Text-only page expansion and desktop/mobile verification for moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 78.708,
+      "started_at_utc": "2026-12-05T10:40:32.179723+00:00",
+      "finished_at_utc": "2026-12-05T10:41:50.889167+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\sand-path-r134\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/sand-path-r134/workspace",
+      "stdout": "tasks/sand-path-r134/stdout.log",
+      "stderr": "tasks/sand-path-r134/stderr.log",
+      "artifacts": [
+        "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-deployment-report.json",
+        "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-desktop-qa.png",
+        "tasks/sand-path-r134/artifacts/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-mobile-qa.png",
+        "tasks/sand-path-r134/artifacts/site-page-router-moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "soil-cultivation-r134",
+      "name": "Text-only page expansion and desktop/mobile verification for kultivatsiya-zemli",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 72.179,
+      "started_at_utc": "2026-12-05T10:41:50.893223+00:00",
+      "finished_at_utc": "2026-12-05T10:43:03.074111+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\soil-cultivation-r134\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/soil-cultivation-r134/workspace",
+      "stdout": "tasks/soil-cultivation-r134/stdout.log",
+      "stderr": "tasks/soil-cultivation-r134/stderr.log",
+      "artifacts": [
+        "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-deployment-report.json",
+        "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-desktop-qa.png",
+        "tasks/soil-cultivation-r134/artifacts/kultivatsiya-zemli-mobile-qa.png",
+        "tasks/soil-cultivation-r134/artifacts/site-page-router-kultivatsiya-zemli-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
