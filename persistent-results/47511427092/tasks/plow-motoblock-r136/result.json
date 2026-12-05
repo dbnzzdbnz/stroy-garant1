@@ -1,0 +1,27 @@
+{
+  "id": "plow-motoblock-r136",
+  "name": "Text-only page expansion and desktop/mobile verification for vspashka-zemli-motoblokom",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 61.33,
+  "started_at_utc": "2026-12-05T10:54:19.749900+00:00",
+  "finished_at_utc": "2026-12-05T10:55:21.080459+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plow-motoblock-r136\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/plow-motoblock-r136/workspace",
+  "stdout": "tasks/plow-motoblock-r136/stdout.log",
+  "stderr": "tasks/plow-motoblock-r136/stderr.log",
+  "artifacts": [
+    "tasks/plow-motoblock-r136/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+    "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+    "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-desktop-qa.png",
+    "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-mobile-qa.png"
+  ],
+  "error": null
+}

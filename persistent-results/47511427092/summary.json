@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T10:51:45.090643+00:00",
+  "finished_at_utc": "2026-12-05T10:56:44.878903+00:00",
+  "total_duration_seconds": 299.791,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "stump-excavator-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for korchyovka-pney-ekskavatorom",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 67.895,
+      "started_at_utc": "2026-12-05T10:51:45.102521+00:00",
+      "finished_at_utc": "2026-12-05T10:52:52.997343+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-excavator-r136\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stump-excavator-r136/workspace",
+      "stdout": "tasks/stump-excavator-r136/stdout.log",
+      "stderr": "tasks/stump-excavator-r136/stderr.log",
+      "artifacts": [
+        "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+        "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-desktop-qa.png",
+        "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-mobile-qa.png",
+        "tasks/stump-excavator-r136/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "paving-general-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for moshchenie-trotuarnoy-plitki",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 86.741,
+      "started_at_utc": "2026-12-05T10:52:53.003161+00:00",
+      "finished_at_utc": "2026-12-05T10:54:19.744057+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\paving-general-r136\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/paving-general-r136/workspace",
+      "stdout": "tasks/paving-general-r136/stdout.log",
+      "stderr": "tasks/paving-general-r136/stderr.log",
+      "artifacts": [
+        "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+        "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-desktop-qa.png",
+        "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-mobile-qa.png",
+        "tasks/paving-general-r136/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "plow-motoblock-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for vspashka-zemli-motoblokom",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 61.33,
+      "started_at_utc": "2026-12-05T10:54:19.749900+00:00",
+      "finished_at_utc": "2026-12-05T10:55:21.080459+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plow-motoblock-r136\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/plow-motoblock-r136/workspace",
+      "stdout": "tasks/plow-motoblock-r136/stdout.log",
+      "stderr": "tasks/plow-motoblock-r136/stderr.log",
+      "artifacts": [
+        "tasks/plow-motoblock-r136/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+        "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+        "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-desktop-qa.png",
+        "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "trenching-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for kopka-transhei",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 83.792,
+      "started_at_utc": "2026-12-05T10:55:21.086292+00:00",
+      "finished_at_utc": "2026-12-05T10:56:44.878903+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\trenching-r136\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/trenching-r136/workspace",
+      "stdout": "tasks/trenching-r136/stdout.log",
+      "stderr": "tasks/trenching-r136/stderr.log",
+      "artifacts": [
+        "tasks/trenching-r136/artifacts/kopka-transhei-deployment-report.json",
+        "tasks/trenching-r136/artifacts/kopka-transhei-desktop-qa.png",
+        "tasks/trenching-r136/artifacts/kopka-transhei-mobile-qa.png",
+        "tasks/trenching-r136/artifacts/site-page-router-kopka-transhei-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

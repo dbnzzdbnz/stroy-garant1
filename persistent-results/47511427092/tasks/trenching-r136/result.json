@@ -1,0 +1,27 @@
+{
+  "id": "trenching-r136",
+  "name": "Text-only page expansion and desktop/mobile verification for kopka-transhei",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 83.792,
+  "started_at_utc": "2026-12-05T10:55:21.086292+00:00",
+  "finished_at_utc": "2026-12-05T10:56:44.878903+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\trenching-r136\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/trenching-r136/workspace",
+  "stdout": "tasks/trenching-r136/stdout.log",
+  "stderr": "tasks/trenching-r136/stderr.log",
+  "artifacts": [
+    "tasks/trenching-r136/artifacts/kopka-transhei-deployment-report.json",
+    "tasks/trenching-r136/artifacts/kopka-transhei-desktop-qa.png",
+    "tasks/trenching-r136/artifacts/kopka-transhei-mobile-qa.png",
+    "tasks/trenching-r136/artifacts/site-page-router-kopka-transhei-candidate.php"
+  ],
+  "error": null
+}

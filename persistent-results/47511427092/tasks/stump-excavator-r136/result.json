@@ -1,0 +1,27 @@
+{
+  "id": "stump-excavator-r136",
+  "name": "Text-only page expansion and desktop/mobile verification for korchyovka-pney-ekskavatorom",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 67.895,
+  "started_at_utc": "2026-12-05T10:51:45.102521+00:00",
+  "finished_at_utc": "2026-12-05T10:52:52.997343+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-excavator-r136\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/stump-excavator-r136/workspace",
+  "stdout": "tasks/stump-excavator-r136/stdout.log",
+  "stderr": "tasks/stump-excavator-r136/stderr.log",
+  "artifacts": [
+    "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+    "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-desktop-qa.png",
+    "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-mobile-qa.png",
+    "tasks/stump-excavator-r136/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php"
+  ],
+  "error": null
+}

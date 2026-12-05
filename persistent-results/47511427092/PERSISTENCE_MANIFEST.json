@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47511427092",
+  "run_attempt": 1,
+  "source_commit": "1a42e24a08deb58b79b79e23f30071d9ba770f5a",
+  "results_branch": "sandbox-results/run-47511427092-attempt-1",
+  "published_at_utc": "2026-12-05T10:56:46.767743+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 37238284,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "1c5357cb8cba5dbeeaa1d046cf3c6cfc76a1116f439aef963e61504d83916356"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5672,
+      "sha256": "42b1d336a61b630406b49642c89c9be2bc3a925152feb58c85a95f6aa2d791f8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2862,
+      "sha256": "66ca685aa8e7160c6a69e76f8e9bee135f2848dccb153ebdafc5fc2a4ff26357"
+    },
+    {
+      "path": "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 5711,
+      "sha256": "28ad1d960005beb81ba796735ca3a2971f2626eb956802d3ef7975d83f01911c"
+    },
+    {
+      "path": "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-desktop-qa.png",
+      "size_bytes": 2594546,
+      "sha256": "79c87b1df215b19b54386ff80d719eb857d6c844dd96931411f3f9a7b3f1c522"
+    },
+    {
+      "path": "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-mobile-qa.png",
+      "size_bytes": 1367845,
+      "sha256": "8e5ff30d020fb2582d765864b7cbaf972bd4fe9df116ddd535c3f019bf65d652"
+    },
+    {
+      "path": "tasks/paving-general-r136/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 5346776,
+      "sha256": "e44b50ada567afdf3298095059fd5ea56bdbc9581c63f5472bbf441cba12b036"
+    },
+    {
+      "path": "tasks/paving-general-r136/result.json",
+      "size_bytes": 1197,
+      "sha256": "051b310e2b9c14924a59d4f9a204b9de3d85d323333505d661391fa8821a2d1d"
+    },
+    {
+      "path": "tasks/paving-general-r136/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/paving-general-r136/stdout.log",
+      "size_bytes": 492,
+      "sha256": "cf853d37cfcc1f5e5387f32c6077a7777d0d2eaea14270fa879e8e2d895f4e3e"
+    },
+    {
+      "path": "tasks/paving-general-r136/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/paving-general-r136/workspace/page.json",
+      "size_bytes": 16458,
+      "sha256": "2a5c28236031a1b1438999e12dcdf89b17e864f496b527fa3f5933c87e3dd875"
+    },
+    {
+      "path": "tasks/paving-general-r136/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/artifacts/site-page-router-vspashka-zemli-motoblokom-candidate.php",
+      "size_bytes": 5360637,
+      "sha256": "408cdf17b14c590cdee425b37aa1ab5302eb9e002e904d9c7e0f0f37b4ac2e5a"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-deployment-report.json",
+      "size_bytes": 5635,
+      "sha256": "d6ba52de3713413ee6800458a2f2f7392b3df9c2d78f890d60948ded73c42147"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-desktop-qa.png",
+      "size_bytes": 2564538,
+      "sha256": "26060d911d7ec25591472741151b8888cd0cbab7a0d37e341f6ba60ef8c6aa79"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/artifacts/vspashka-zemli-motoblokom-mobile-qa.png",
+      "size_bytes": 1347624,
+      "sha256": "05b17c9a1f8cae598c2b969f8c4344892bb6275e688c00c424d0ec93fcdf5ca0"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/result.json",
+      "size_bytes": 1181,
+      "sha256": "023645063a398f3002fddd23bc0c848e86017dcf435f4ab1cda1d12813d51dc5"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/stdout.log",
+      "size_bytes": 508,
+      "sha256": "a5bcb2073f9b37c11eb3c31fd509a74e7d72770e79a8054856c47380a24d202f"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/workspace/page.json",
+      "size_bytes": 15209,
+      "sha256": "42ef3a343eb5f59d7290f20593a249d5d967668b29dea5df85333490a52de8ee"
+    },
+    {
+      "path": "tasks/plow-motoblock-r136/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-deployment-report.json",
+      "size_bytes": 5699,
+      "sha256": "798dcb4d407e1a2efd4f830719675c994fa8c84a7b1d123463207495b28f75c7"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-desktop-qa.png",
+      "size_bytes": 2577444,
+      "sha256": "c6b0b51bd2582e6028fa07571d6c7f74023be042e1e1b1ff4ab92477fe154572"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/artifacts/korchyovka-pney-ekskavatorom-mobile-qa.png",
+      "size_bytes": 1342321,
+      "sha256": "74b92635d92f005f671270a5ce1e3ba821f9bdd7bad5f49c52a50fc62c76e12c"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/artifacts/site-page-router-korchyovka-pney-ekskavatorom-candidate.php",
+      "size_bytes": 5331750,
+      "sha256": "44bf7033cb2404b02965a868a44c896ddb939164f62e127a095107d434563ec1"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/result.json",
+      "size_bytes": 1206,
+      "sha256": "ea21e6d968762f2e5005e51b54597d418b893839ae30b54b0a064d67abc7ca5e"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/stdout.log",
+      "size_bytes": 503,
+      "sha256": "ba37886bf4b2be434cc199727d8e99c7892fdef83c0968aff434c34cf3a53bdb"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/workspace/page.json",
+      "size_bytes": 15891,
+      "sha256": "509899fd9ff8e24441de84dbfe2a43b00ce6349d4aea84f6b31b5da8ed987c1f"
+    },
+    {
+      "path": "tasks/stump-excavator-r136/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/trenching-r136/artifacts/kopka-transhei-deployment-report.json",
+      "size_bytes": 5634,
+      "sha256": "9a55169bf05d86f514b2440237d0317f1d618dbf4a173c5fda4651803951c3a6"
+    },
+    {
+      "path": "tasks/trenching-r136/artifacts/kopka-transhei-desktop-qa.png",
+      "size_bytes": 2446980,
+      "sha256": "dfdc79e9eb33e439316fa07541cf705bbae6ff8fe447c7cdc728248055ddf465"
+    },
+    {
+      "path": "tasks/trenching-r136/artifacts/kopka-transhei-mobile-qa.png",
+      "size_bytes": 1340909,
+      "sha256": "966f32886e75027928ff5aba7fd388166755a15afab00b26d4c81a4d5f5610eb"
+    },
+    {
+      "path": "tasks/trenching-r136/artifacts/site-page-router-kopka-transhei-candidate.php",
+      "size_bytes": 5375064,
+      "sha256": "9031d2b8eef3c24aca06ae06633ce8f37a999ea21b7f2189e30fff4bbeec0d8f"
+    },
+    {
+      "path": "tasks/trenching-r136/result.json",
+      "size_bytes": 1082,
+      "sha256": "5df94025b6745616c83c89ab0710061a535b615b5e2fbe5050e7f126d0db7fc7"
+    },
+    {
+      "path": "tasks/trenching-r136/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/trenching-r136/stdout.log",
+      "size_bytes": 492,
+      "sha256": "72ba8fc557b2e7f25e7617ccb3b0c1f138cc4994b4a6b7da35fca1586851caee"
+    },
+    {
+      "path": "tasks/trenching-r136/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/trenching-r136/workspace/page.json",
+      "size_bytes": 15990,
+      "sha256": "32190e88f3a8a4f27c95004b3b7ef6b2fd8e2d0b6ab187a699faa65d2e7add27"
+    },
+    {
+      "path": "tasks/trenching-r136/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47511427092"
+}

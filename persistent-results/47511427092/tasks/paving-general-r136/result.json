@@ -1,0 +1,27 @@
+{
+  "id": "paving-general-r136",
+  "name": "Text-only page expansion and desktop/mobile verification for moshchenie-trotuarnoy-plitki",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 86.741,
+  "started_at_utc": "2026-12-05T10:52:53.003161+00:00",
+  "finished_at_utc": "2026-12-05T10:54:19.744057+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\paving-general-r136\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/paving-general-r136/workspace",
+  "stdout": "tasks/paving-general-r136/stdout.log",
+  "stderr": "tasks/paving-general-r136/stderr.log",
+  "artifacts": [
+    "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-deployment-report.json",
+    "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-desktop-qa.png",
+    "tasks/paving-general-r136/artifacts/moshchenie-trotuarnoy-plitki-mobile-qa.png",
+    "tasks/paving-general-r136/artifacts/site-page-router-moshchenie-trotuarnoy-plitki-candidate.php"
+  ],
+  "error": null
+}
