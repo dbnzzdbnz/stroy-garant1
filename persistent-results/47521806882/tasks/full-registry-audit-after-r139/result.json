@@ -1,0 +1,26 @@
+{
+  "id": "full-registry-audit-after-r139",
+  "name": "Read-only Chrome DOM audit of all 192 service registry URLs after r139",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 76.18,
+  "started_at_utc": "2026-12-05T12:51:25.584555+00:00",
+  "finished_at_utc": "2026-12-05T12:52:41.767148+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\full-registry-audit-after-r139\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/full-registry-audit-after-r139/workspace",
+  "stdout": "tasks/full-registry-audit-after-r139/stdout.log",
+  "stderr": "tasks/full-registry-audit-after-r139/stderr.log",
+  "artifacts": [
+    "tasks/full-registry-audit-after-r139/artifacts/full-service-registry-dom-audit-summary.json",
+    "tasks/full-registry-audit-after-r139/artifacts/full-service-registry-dom-audit-summary.md",
+    "tasks/full-registry-audit-after-r139/artifacts/full-service-registry-dom-audit.json"
+  ],
+  "error": null
+}
