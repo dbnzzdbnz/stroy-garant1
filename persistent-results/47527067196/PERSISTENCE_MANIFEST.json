@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47527067196",
+  "run_attempt": 1,
+  "source_commit": "6d85ca54a0bbda9abaf9daf550c4a176610e9773",
+  "results_branch": "sandbox-results/run-47527067196-attempt-1",
+  "published_at_utc": "2026-12-05T14:01:36.987635+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38490514,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "77261b2c4adf41089f29867eb1e81abe890f2ccde2fdc47071d39ca3b3733b23"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5682,
+      "sha256": "4c18a1c8b01dc32011f2501392560238721b450c053491f90d7c8bd76144cab6"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2867,
+      "sha256": "929ac6f193018ad2cdbead1481d007f1b19f23a9f7efb0f97dd168027b0856fb"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-deployment-report.json",
+      "size_bytes": 5998,
+      "sha256": "340ada1008d8f104ad090954d48ce53ab036d973985fe11e963656d94944204e"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-desktop-qa.png",
+      "size_bytes": 2644571,
+      "sha256": "d5647ccb554e65e762e394f3450d8bf954e9818ede0cac02e4e0885c4142eb43"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-mobile-qa.png",
+      "size_bytes": 1404196,
+      "sha256": "32630b80262867f10674575fa69ab1e8e95f0e2a0feed7fcd425909cf19352de"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/artifacts/site-page-router-demontazh-kirpichnykh-domov-candidate.php",
+      "size_bytes": 5614149,
+      "sha256": "4e54ffbbb9e81e582da9fe85d5f53e233504fea8c21ebaf8f1cb10eba08c2c4e"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/result.json",
+      "size_bytes": 1255,
+      "sha256": "42ef9e5983ef9b4b31529ff1847f9c85b1a8123b2a55e34b6c24cadf8c27ab96"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/stdout.log",
+      "size_bytes": 502,
+      "sha256": "f704948c9944c28449831983fcca632c5335eb83879e6f88d81e07737423ac36"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/workspace/page.json",
+      "size_bytes": 17393,
+      "sha256": "2580e167efb36c6e196cfb0cdba29061e0ac90ce71b5b51d7c5caf3915d29f6d"
+    },
+    {
+      "path": "tasks/brick-house-demolition-r143/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+      "size_bytes": 5605739,
+      "sha256": "3543e4e2d70a3d29643336ea4da0732588ed0dee0ecd6c3b1501cbd1c79f099c"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+      "size_bytes": 6017,
+      "sha256": "38e158d6a57520e52e536e0c666fee988546aa91f497034cc90a9e492a981f92"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+      "size_bytes": 2593089,
+      "sha256": "7eedc111fbc723f5d694b37a68e7a7210a37be5feb62a287aa271b5a079ba5be"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png",
+      "size_bytes": 1360511,
+      "sha256": "4777117e180dc87f593d3b3e5d9e5d63b42c32de874184629cc6e7daa17ae0c6"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/result.json",
+      "size_bytes": 1146,
+      "sha256": "25ffc97face3786ee810d539fe93a52157dc297eb42797fff6feb2ed1b4b321b"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/stdout.log",
+      "size_bytes": 490,
+      "sha256": "0cb460383925eb85238a02ecbc83b812399267b569ff56d62142f510fc7796c2"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/workspace/page.json",
+      "size_bytes": 15808,
+      "sha256": "77580ad328cdc4a9d21dd5facdaec1feaeac91925810cd80e447f550c58cab1f"
+    },
+    {
+      "path": "tasks/dacha-paths-r143/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+      "size_bytes": 5577,
+      "sha256": "20ab242bb41d2e9af61fa7977a4365e7570056faf53812f1e9cae88bbd5cbc6f"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+      "size_bytes": 2458684,
+      "sha256": "da8765f56d286ed7cb21f15134845c1207773c49eeca40967d73e582afd49dc8"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+      "size_bytes": 1329437,
+      "sha256": "3fbce3300c07bfdf01ac7aa16b2e4af794b92e97579be9c39db4b67a210208c3"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php",
+      "size_bytes": 5609462,
+      "sha256": "2ecdf1e736135c202a5a897bec53cf0e2e2297e39d5e4281600aae210655f9bc"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/result.json",
+      "size_bytes": 1135,
+      "sha256": "bae79d7cc70fedb595bcdb87dd51d9b00de7033dcb4688f096e56ec179f85fa7"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/stdout.log",
+      "size_bytes": 486,
+      "sha256": "fae3b3f32e41b319bffa13d3bb9ab9a9eb8f8090028246ba1a0aad4df01bcffc"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/workspace/page.json",
+      "size_bytes": 15874,
+      "sha256": "f718ed3c814caa8687d03cf46c5b9ca8ae7b3405583792b1b3d470922f438e76"
+    },
+    {
+      "path": "tasks/gravel-paths-r143/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+      "size_bytes": 5602174,
+      "sha256": "36c4fbcde73c95eec907a54aa40885c0445163ac6760c09a8feb8abf85442b13"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-deployment-report.json",
+      "size_bytes": 5806,
+      "sha256": "52d0324ce22f6163ad94243bd6baf57d241960b39b3f97acfc4a04ba4cf7d31a"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-desktop-qa.png",
+      "size_bytes": 2626233,
+      "sha256": "34433b51c5e1fa5358dc8bb5b20823b958f5c62e7e66747da984ec225ba508bd"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-mobile-qa.png",
+      "size_bytes": 1397617,
+      "sha256": "36b6321f726409b046ae76d98fe73f56f4dc665ac5a4cee1bb8acd019710468e"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/result.json",
+      "size_bytes": 1140,
+      "sha256": "f83b6399830b42268daa42f96421815cfe88f6e011dc4f8dec4475c4df336024"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/stdout.log",
+      "size_bytes": 483,
+      "sha256": "0c90abc913bd81ccc6b1fa62999bfab12c6d19ab55eb78beb6d7253bf8e9f092"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/workspace/page.json",
+      "size_bytes": 16604,
+      "sha256": "8e6317c55407fb5c5bd3d152031babf658a4ad385b468288d6b074989a447327"
+    },
+    {
+      "path": "tasks/snow-tractor-r143/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47527067196"
+}

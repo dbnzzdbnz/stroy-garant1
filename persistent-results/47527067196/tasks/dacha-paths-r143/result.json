@@ -1,0 +1,27 @@
+{
+  "id": "dacha-paths-r143",
+  "name": "Text-only page expansion and desktop-mobile QA for ukladka-dorozhek-na-dache",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 267.769,
+  "started_at_utc": "2026-12-05T13:52:33.111641+00:00",
+  "finished_at_utc": "2026-12-05T13:57:00.885451+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dacha-paths-r143\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dacha-paths-r143/workspace",
+  "stdout": "tasks/dacha-paths-r143/stdout.log",
+  "stderr": "tasks/dacha-paths-r143/stderr.log",
+  "artifacts": [
+    "tasks/dacha-paths-r143/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+    "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+    "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+    "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png"
+  ],
+  "error": null
+}

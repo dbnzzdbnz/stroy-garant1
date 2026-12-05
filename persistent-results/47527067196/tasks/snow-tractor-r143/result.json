@@ -1,0 +1,27 @@
+{
+  "id": "snow-tractor-r143",
+  "name": "Text-only page expansion and desktop-mobile QA for uborka-snega-traktorom",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 156.601,
+  "started_at_utc": "2026-12-05T13:49:56.502996+00:00",
+  "finished_at_utc": "2026-12-05T13:52:33.107612+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snow-tractor-r143\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/snow-tractor-r143/workspace",
+  "stdout": "tasks/snow-tractor-r143/stdout.log",
+  "stderr": "tasks/snow-tractor-r143/stderr.log",
+  "artifacts": [
+    "tasks/snow-tractor-r143/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+    "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-deployment-report.json",
+    "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-desktop-qa.png",
+    "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-mobile-qa.png"
+  ],
+  "error": null
+}

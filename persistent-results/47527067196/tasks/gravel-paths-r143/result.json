@@ -1,0 +1,27 @@
+{
+  "id": "gravel-paths-r143",
+  "name": "Text-only page expansion and desktop-mobile QA for dorozhki-iz-shchebnya",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 106.208,
+  "started_at_utc": "2026-12-05T13:57:00.887473+00:00",
+  "finished_at_utc": "2026-12-05T13:58:47.099899+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gravel-paths-r143\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/gravel-paths-r143/workspace",
+  "stdout": "tasks/gravel-paths-r143/stdout.log",
+  "stderr": "tasks/gravel-paths-r143/stderr.log",
+  "artifacts": [
+    "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+    "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+    "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+    "tasks/gravel-paths-r143/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+  ],
+  "error": null
+}

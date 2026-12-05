@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T13:49:56.494931+00:00",
+  "finished_at_utc": "2026-12-05T14:01:35.468717+00:00",
+  "total_duration_seconds": 698.964,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "snow-tractor-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for uborka-snega-traktorom",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 156.601,
+      "started_at_utc": "2026-12-05T13:49:56.502996+00:00",
+      "finished_at_utc": "2026-12-05T13:52:33.107612+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snow-tractor-r143\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/snow-tractor-r143/workspace",
+      "stdout": "tasks/snow-tractor-r143/stdout.log",
+      "stderr": "tasks/snow-tractor-r143/stderr.log",
+      "artifacts": [
+        "tasks/snow-tractor-r143/artifacts/site-page-router-uborka-snega-traktorom-candidate.php",
+        "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-deployment-report.json",
+        "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-desktop-qa.png",
+        "tasks/snow-tractor-r143/artifacts/uborka-snega-traktorom-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "dacha-paths-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for ukladka-dorozhek-na-dache",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 267.769,
+      "started_at_utc": "2026-12-05T13:52:33.111641+00:00",
+      "finished_at_utc": "2026-12-05T13:57:00.885451+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dacha-paths-r143\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/dacha-paths-r143/workspace",
+      "stdout": "tasks/dacha-paths-r143/stdout.log",
+      "stderr": "tasks/dacha-paths-r143/stderr.log",
+      "artifacts": [
+        "tasks/dacha-paths-r143/artifacts/site-page-router-ukladka-dorozhek-na-dache-candidate.php",
+        "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-deployment-report.json",
+        "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-desktop-qa.png",
+        "tasks/dacha-paths-r143/artifacts/ukladka-dorozhek-na-dache-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "gravel-paths-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for dorozhki-iz-shchebnya",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 106.208,
+      "started_at_utc": "2026-12-05T13:57:00.887473+00:00",
+      "finished_at_utc": "2026-12-05T13:58:47.099899+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gravel-paths-r143\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gravel-paths-r143/workspace",
+      "stdout": "tasks/gravel-paths-r143/stdout.log",
+      "stderr": "tasks/gravel-paths-r143/stderr.log",
+      "artifacts": [
+        "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-deployment-report.json",
+        "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-desktop-qa.png",
+        "tasks/gravel-paths-r143/artifacts/dorozhki-iz-shchebnya-mobile-qa.png",
+        "tasks/gravel-paths-r143/artifacts/site-page-router-dorozhki-iz-shchebnya-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "brick-house-demolition-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for demontazh-kirpichnykh-domov",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 168.361,
+      "started_at_utc": "2026-12-05T13:58:47.103178+00:00",
+      "finished_at_utc": "2026-12-05T14:01:35.466705+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-house-demolition-r143\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/brick-house-demolition-r143/workspace",
+      "stdout": "tasks/brick-house-demolition-r143/stdout.log",
+      "stderr": "tasks/brick-house-demolition-r143/stderr.log",
+      "artifacts": [
+        "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-deployment-report.json",
+        "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-desktop-qa.png",
+        "tasks/brick-house-demolition-r143/artifacts/demontazh-kirpichnykh-domov-mobile-qa.png",
+        "tasks/brick-house-demolition-r143/artifacts/site-page-router-demontazh-kirpichnykh-domov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
