@@ -1,0 +1,27 @@
+{
+  "id": "brick-fence-r138",
+  "name": "Text-only service page expansion and desktop/mobile verification for demontazh-kirpichnogo-zabora",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 121.399,
+  "started_at_utc": "2026-12-05T11:41:56.723154+00:00",
+  "finished_at_utc": "2026-12-05T11:43:58.121956+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fence-r138\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/brick-fence-r138/workspace",
+  "stdout": "tasks/brick-fence-r138/stdout.log",
+  "stderr": "tasks/brick-fence-r138/stderr.log",
+  "artifacts": [
+    "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-deployment-report.json",
+    "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-desktop-qa.png",
+    "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-mobile-qa.png",
+    "tasks/brick-fence-r138/artifacts/site-page-router-demontazh-kirpichnogo-zabora-candidate.php"
+  ],
+  "error": null
+}

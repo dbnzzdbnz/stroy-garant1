@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47515523145",
+  "run_attempt": 1,
+  "source_commit": "767c18ae59f337dab8fbfb6a77822981c9330fe6",
+  "results_branch": "sandbox-results/run-47515523145-attempt-1",
+  "published_at_utc": "2026-12-05T11:48:23.130221+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 37770029,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "a15a9e7e4f3fb95026652d503d221c9da23b0cb0c8c22c6e5ec890d25e759c92"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5723,
+      "sha256": "d17b800f01761496c2ec8fcad3b73dfe337d59befdbee8d73a59bc00a1b85ac3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2922,
+      "sha256": "d84e9d1ca7c00b9bb5db6e67315455a357f1691ccf4515155afe60634d05f2a5"
+    },
+    {
+      "path": "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-deployment-report.json",
+      "size_bytes": 5728,
+      "sha256": "10db7057e9309b107daf35c67fa5f38efaeb3c1136d19b8f46929ae74968fb72"
+    },
+    {
+      "path": "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-desktop-qa.png",
+      "size_bytes": 2587087,
+      "sha256": "30357d7017d649ad84a4acb8f52e13b3f888cc963c667d4a0ef6a32a7cd3fd40"
+    },
+    {
+      "path": "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-mobile-qa.png",
+      "size_bytes": 1355205,
+      "sha256": "223afa904804648f73d733e0aab0a67545d31cc5cc3d323447b9633c0cd57e48"
+    },
+    {
+      "path": "tasks/brick-fence-r138/artifacts/site-page-router-demontazh-kirpichnogo-zabora-candidate.php",
+      "size_bytes": 5459220,
+      "sha256": "d389dd24f5d4df3f17a93e521abeb7016cc6b8566cfc85da799692f85d380fe7"
+    },
+    {
+      "path": "tasks/brick-fence-r138/result.json",
+      "size_bytes": 1179,
+      "sha256": "423a9c3a1883f2e95c6abbde9c091e547b5ed4a45ad31f0c68b9b6e387722031"
+    },
+    {
+      "path": "tasks/brick-fence-r138/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/brick-fence-r138/stdout.log",
+      "size_bytes": 491,
+      "sha256": "aaf15c0315a22512b120a4d46bfb2ec4868de0e1f5938ef96827a40b3b986a1d"
+    },
+    {
+      "path": "tasks/brick-fence-r138/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/brick-fence-r138/workspace/page.json",
+      "size_bytes": 16389,
+      "sha256": "00ca0e8aba6a34c1a716b4f0ac5842fc7a5c482f4f51e9b0608fcdace666780d"
+    },
+    {
+      "path": "tasks/brick-fence-r138/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-deployment-report.json",
+      "size_bytes": 5674,
+      "sha256": "80087834e9fe4667652e8037a465b1c4f169cd01834b516cccc5faf8919c0fdb"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-desktop-qa.png",
+      "size_bytes": 2564913,
+      "sha256": "9c73c9bb6d1d4b982a97b2ab14c7192b48c760b74a80eefd695b8400e470f70b"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-mobile-qa.png",
+      "size_bytes": 1328119,
+      "sha256": "0e1e558570c30b9b0a4c7b065376287ba28144000c836d12ed2c81bd9c18d1de"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/artifacts/site-page-router-demontazh-zabora-iz-setki-rabitsy-candidate.php",
+      "size_bytes": 5483493,
+      "sha256": "ccf0235f1d3eef4ee7832e02660a4ba9de2d16bc80473591617b568d398a4098"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/result.json",
+      "size_bytes": 1195,
+      "sha256": "387fb2924b758cf518c4b926eae5ad45a20b9727281bee36f5b3233c018bbb35"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/stdout.log",
+      "size_bytes": 496,
+      "sha256": "d8d85bf3b3100b2e402d2b2f18645c50c0112557e3d7f6bb7a8d8b8631199736"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/workspace/page.json",
+      "size_bytes": 15176,
+      "sha256": "0bb89b4c3e94b6c4f39c0ea5e222521ac4e341290cf1bec940d7ac26f642026c"
+    },
+    {
+      "path": "tasks/mesh-fence-r138/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/artifacts/site-page-router-vspashka-zemli-traktorom-candidate.php",
+      "size_bytes": 5446094,
+      "sha256": "7a86f1127eed78be3e64ba10575aae57897fde4c3243f03e2d930a24544e4f5b"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-deployment-report.json",
+      "size_bytes": 5810,
+      "sha256": "51919d270ca42fc097fae0b7aaba03a54811ebcfd4c2dd7b9fa459f7e0c8e785"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-desktop-qa.png",
+      "size_bytes": 2589442,
+      "sha256": "3d8b4349ae0a965859510ba5f81f079a6e39f5c0d4bd75d948302d62e3d0f586"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-mobile-qa.png",
+      "size_bytes": 1366323,
+      "sha256": "5e6d5dde49a68121cb3c4fd12a11d7c6d0037a6ace57ad008a005076e8a1a98e"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/result.json",
+      "size_bytes": 1168,
+      "sha256": "b641bc37f7e1763963ac6f54f8d272bd5bd0185725fdbc57208bb4bf104e07c3"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/stdout.log",
+      "size_bytes": 507,
+      "sha256": "1746fbd917c48b33c76fb645628d66c2af0ebeeeda508acac71ae54fc8ca5f5a"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/workspace/page.json",
+      "size_bytes": 16220,
+      "sha256": "19e09828bc785e05a16b4cc1cfeb51a14ec9b588af0d1ad77f2124a125049c48"
+    },
+    {
+      "path": "tasks/tractor-plow-r138/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-deployment-report.json",
+      "size_bytes": 5682,
+      "sha256": "0b8c96e525aaf23334fc4cad85f1135bb13929ac5b8db0de65fd8bd42986314a"
+    },
+    {
+      "path": "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-desktop-qa.png",
+      "size_bytes": 2555568,
+      "sha256": "a705f5825a86c9e88dc2bb25411001ace420d810fdead55ff572724b9bb59885"
+    },
+    {
+      "path": "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-mobile-qa.png",
+      "size_bytes": 1321547,
+      "sha256": "d2b6b0372f2fdaae442e29459756a5d2d0f50ddb9a51b61b1bb7d62852333ca8"
+    },
+    {
+      "path": "tasks/wood-fence-r138/artifacts/site-page-router-demontazh-derevyannogo-zabora-candidate.php",
+      "size_bytes": 5471390,
+      "sha256": "32abab2c0cedbeb0cd2da6642bf7382098d701cfe26cd34230ef18e1c41507f3"
+    },
+    {
+      "path": "tasks/wood-fence-r138/result.json",
+      "size_bytes": 1175,
+      "sha256": "366a6311f21cc1842b8cd9978c373995a131aea3191084b9dd4179c857744a52"
+    },
+    {
+      "path": "tasks/wood-fence-r138/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/wood-fence-r138/stdout.log",
+      "size_bytes": 492,
+      "sha256": "4366db66585c19c36282b3fad0258a0bf2b86ab1f172cd884fff5d14a0db00b9"
+    },
+    {
+      "path": "tasks/wood-fence-r138/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/wood-fence-r138/workspace/page.json",
+      "size_bytes": 15199,
+      "sha256": "9921a20b69c4108565f0d7567d86b1a85ed8bfcb3be49f8a6ec05b53abd688ea"
+    },
+    {
+      "path": "tasks/wood-fence-r138/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47515523145"
+}

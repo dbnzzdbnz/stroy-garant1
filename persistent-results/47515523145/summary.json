@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T11:39:51.366973+00:00",
+  "finished_at_utc": "2026-12-05T11:48:19.163634+00:00",
+  "total_duration_seconds": 507.797,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "tractor-plow-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for vspashka-zemli-traktorom",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 125.339,
+      "started_at_utc": "2026-12-05T11:39:51.378092+00:00",
+      "finished_at_utc": "2026-12-05T11:41:56.717080+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tractor-plow-r138\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tractor-plow-r138/workspace",
+      "stdout": "tasks/tractor-plow-r138/stdout.log",
+      "stderr": "tasks/tractor-plow-r138/stderr.log",
+      "artifacts": [
+        "tasks/tractor-plow-r138/artifacts/site-page-router-vspashka-zemli-traktorom-candidate.php",
+        "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-deployment-report.json",
+        "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-desktop-qa.png",
+        "tasks/tractor-plow-r138/artifacts/vspashka-zemli-traktorom-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "brick-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-kirpichnogo-zabora",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 121.399,
+      "started_at_utc": "2026-12-05T11:41:56.723154+00:00",
+      "finished_at_utc": "2026-12-05T11:43:58.121956+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fence-r138\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/brick-fence-r138/workspace",
+      "stdout": "tasks/brick-fence-r138/stdout.log",
+      "stderr": "tasks/brick-fence-r138/stderr.log",
+      "artifacts": [
+        "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-deployment-report.json",
+        "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-desktop-qa.png",
+        "tasks/brick-fence-r138/artifacts/demontazh-kirpichnogo-zabora-mobile-qa.png",
+        "tasks/brick-fence-r138/artifacts/site-page-router-demontazh-kirpichnogo-zabora-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "wood-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-derevyannogo-zabora",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 143.265,
+      "started_at_utc": "2026-12-05T11:43:58.127321+00:00",
+      "finished_at_utc": "2026-12-05T11:46:21.392411+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\wood-fence-r138\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/wood-fence-r138/workspace",
+      "stdout": "tasks/wood-fence-r138/stdout.log",
+      "stderr": "tasks/wood-fence-r138/stderr.log",
+      "artifacts": [
+        "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-deployment-report.json",
+        "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-desktop-qa.png",
+        "tasks/wood-fence-r138/artifacts/demontazh-derevyannogo-zabora-mobile-qa.png",
+        "tasks/wood-fence-r138/artifacts/site-page-router-demontazh-derevyannogo-zabora-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "mesh-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-zabora-iz-setki-rabitsy",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 117.761,
+      "started_at_utc": "2026-12-05T11:46:21.398234+00:00",
+      "finished_at_utc": "2026-12-05T11:48:19.161612+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\mesh-fence-r138\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/mesh-fence-r138/workspace",
+      "stdout": "tasks/mesh-fence-r138/stdout.log",
+      "stderr": "tasks/mesh-fence-r138/stderr.log",
+      "artifacts": [
+        "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-deployment-report.json",
+        "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-desktop-qa.png",
+        "tasks/mesh-fence-r138/artifacts/demontazh-zabora-iz-setki-rabitsy-mobile-qa.png",
+        "tasks/mesh-fence-r138/artifacts/site-page-router-demontazh-zabora-iz-setki-rabitsy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
