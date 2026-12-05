@@ -1,0 +1,32 @@
+SITE_HANDLER_PREFLIGHT=SUCCESS
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "database": {
+    "configured": true,
+    "checked": true,
+    "connected": true,
+    "driver": "mysql"
+  },
+  "available_features": [
+    "backup_list_restore",
+    "database",
+    "database_export",
+    "database_group_restore",
+    "database_idempotency",
+    "database_initialize",
+    "database_table_backups",
+    "database_write",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

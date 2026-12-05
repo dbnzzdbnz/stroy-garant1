@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "40ff95478aea7a728182d7052b639073454ccdf6",
+  "run_id": "47506143179",
+  "manifests": [
+    {
+      "path": "inbox/site-handler-preflight-session-20261205-01.json",
+      "name": "Read-only Site Handler preflight for initial session",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T09:49:26.944098+00:00",
+  "finished_at_utc": "2026-12-05T09:49:29.605710+00:00",
+  "total_duration_seconds": 2.662,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261205-01",
+      "name": "Check authenticated Site Handler and database ping without changes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 2.652,
+      "started_at_utc": "2026-12-05T09:49:26.952181+00:00",
+      "finished_at_utc": "2026-12-05T09:49:29.603681+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\tasks\\site_handler_preflight.py"
+      ],
+      "workspace": "tasks/site-handler-preflight-20261205-01/workspace",
+      "stdout": "tasks/site-handler-preflight-20261205-01/stdout.log",
+      "stderr": "tasks/site-handler-preflight-20261205-01/stderr.log",
+      "artifacts": [
+        "tasks/site-handler-preflight-20261205-01/artifacts/site-handler-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
