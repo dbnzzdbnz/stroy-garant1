@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Read-only full service registry Chrome DOM audit after r142",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "full-registry-audit-after-r142",
+      "name": "Read-only Chrome DOM audit of all 192 service registry URLs after r142",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('audit.py').read_text(encoding='utf-8'), 'audit.py', 'exec'))\n",
+      "files": {
+        "audit.py": {
+          "repository_path": "uploads/registry-quality-audit-after-forty-four-expansions/audit.py"
+        }
+      }
+    }
+  ]
+}
