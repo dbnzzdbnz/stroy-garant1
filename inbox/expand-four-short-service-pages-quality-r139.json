@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four next short service pages text-only r139",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "proflist-fence-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-zabora-iz-proflista (Демонтаж забора из профлиста)",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r139/demontazh-zabora-iz-proflista.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "metal-picket-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-metallicheskogo-shtaketnika (Демонтаж металлического штакетника)",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r139/demontazh-metallicheskogo-shtaketnika.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "lawn-care-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for ukhod-za-gazonom (Уход за газоном)",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r139/ukhod-za-gazonom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "private-house-demolition-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for snos-chastnykh-domov (Снос частных домов)",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r139/snos-chastnykh-domov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
