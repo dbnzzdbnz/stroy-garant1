@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "1e18bc2b3fd91160748a9803542f760cf0d474c6",
+  "run_id": "47526635299",
+  "manifests": [
+    {
+      "path": "inbox/full-registry-quality-audit-after-r142-20261205.json",
+      "name": "Read-only full service registry Chrome DOM audit after r142",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 6122,
+  "worker_exit_code": 0,
+  "finished": true
+}
