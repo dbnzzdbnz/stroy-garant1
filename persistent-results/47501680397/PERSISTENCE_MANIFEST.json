@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47501680397",
+  "run_attempt": 1,
+  "source_commit": "fa3f1303349346915a2f75d886480c9e5a845740",
+  "results_branch": "sandbox-results/run-47501680397-attempt-1",
+  "published_at_utc": "2026-12-05T09:01:13.627413+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 35774153,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "8c7f402a130033ee7b764a97b440bea0a1d49b80c00c0df1b703033783060ab3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7080,
+      "sha256": "832481695218533e463ec2e6929003788f449728add683819a27f2e2692d589c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4127,
+      "sha256": "9eb97447f77035f6772a772577f86a9802e8c4791f7a8ebcd923653e21cbdb6d"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/artifacts/drenazh-fundamenta-deployment-report.json",
+      "size_bytes": 6080,
+      "sha256": "c8452eef75ff5e6c762f0af9ccaab3072462bcdcc1f9dff849f9fa64da73329f"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/artifacts/drenazh-fundamenta-desktop-qa.png",
+      "size_bytes": 2432588,
+      "sha256": "5e9c81bb5ee516c89dccb522338124d3c2007c539d9f2bfc6056ec7c3c6e73be"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/artifacts/drenazh-fundamenta-mobile-qa.png",
+      "size_bytes": 1349773,
+      "sha256": "b13dc57cf518ec1416b27bbd766e927e76508e4417c85236653499ee3c57a1e1"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/artifacts/site-page-router-drenazh-fundamenta-candidate.php",
+      "size_bytes": 5084209,
+      "sha256": "06b622038d37d8e3d6e1ab6dc6133397cc2305f90960e6f522061e2a85ee6995"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/result.json",
+      "size_bytes": 1480,
+      "sha256": "98a14ccd2abddf11795457a85dbe299f3f4f966fead4ac9ff040298cd54d5cad"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/stdout.log",
+      "size_bytes": 492,
+      "sha256": "43e4a0d023692f08eb29e0c731ffdd14807af1194429f5b390429911e41a0022"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/workspace/page.json",
+      "size_bytes": 15805,
+      "sha256": "320d0f289308dafe54080716716abd998aeb59eff6d6c6237a5acc57367f6563"
+    },
+    {
+      "path": "tasks/drenazh-fundamenta-text-only-quality-expansion-r124/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/artifacts/frezerovanie-pney-deployment-report.json",
+      "size_bytes": 5991,
+      "sha256": "3cb4efe82fbe7ceeea9fa1eeb56342be25ce5f1ffef964852175a9872035b607"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/artifacts/frezerovanie-pney-desktop-qa.png",
+      "size_bytes": 2430504,
+      "sha256": "99c54814e5eb16a09484046a9e67e082394bbd6b968578369c8a4c4c852495ea"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/artifacts/frezerovanie-pney-mobile-qa.png",
+      "size_bytes": 1317023,
+      "sha256": "64f330a7b7a749ddc31ab80b96763659ec3dad0d16914c6523b0fa40be4d81bb"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/artifacts/site-page-router-frezerovanie-pney-candidate.php",
+      "size_bytes": 5053753,
+      "sha256": "909dd0f618e50328f35fc49b80193b47484a0b39bb77f1b436df28a390a2b1ce"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/result.json",
+      "size_bytes": 1466,
+      "sha256": "04fc5f5905ad42c9f4e3b955ec102c368898a57e2fe6819a29663af494a432bd"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/stdout.log",
+      "size_bytes": 493,
+      "sha256": "62bc40da1c60e677d2b5bb879f13f7613f835f496e9627f1f26146b84d985699"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/workspace/page.json",
+      "size_bytes": 16031,
+      "sha256": "7aa39cad7cd321b102e7971485a7a5c2ff2576ad0b43d9159507590f53fed7e3"
+    },
+    {
+      "path": "tasks/frezerovanie-pney-text-only-quality-expansion-r124/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/artifacts/koltsevoy-drenazh-vokrug-doma-deployment-report.json",
+      "size_bytes": 6283,
+      "sha256": "a60f8612a1914f7d76bc3e9c7c33d51946f167e6c6070cd0e78be94d54d5cf4f"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/artifacts/koltsevoy-drenazh-vokrug-doma-desktop-qa.png",
+      "size_bytes": 2578581,
+      "sha256": "29d6f202a5cbe8d41c0959d81134b9182bcf8aa6c0a717636d81cf5d547d58b2"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/artifacts/koltsevoy-drenazh-vokrug-doma-mobile-qa.png",
+      "size_bytes": 1353576,
+      "sha256": "b62fa5ee68265e1c14402b2e9cd946468843350a4d77b90491289c2cfe0333e8"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/artifacts/site-page-router-koltsevoy-drenazh-vokrug-doma-candidate.php",
+      "size_bytes": 5069267,
+      "sha256": "02d82dc6c69013c9677d58949e1aefb48df551fc2ce12366efb87f1a975a0875"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/result.json",
+      "size_bytes": 1634,
+      "sha256": "ccf6241ce4137659fe331f9edacbeb4fdf55174a130ff90908e572df5e492273"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/stdout.log",
+      "size_bytes": 503,
+      "sha256": "3aec65e10602fc5428b864d99b2f74c392fcff968080cd93351fba5dbe0cc2dd"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/workspace/page.json",
+      "size_bytes": 16391,
+      "sha256": "fa4705bb4dcecca77e8c93ad0bf3b1748ae20e4c1664c87f8424a14c0e24ac85"
+    },
+    {
+      "path": "tasks/koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/site-page-router-ustroystvo-drenazha-candidate.php",
+      "size_bytes": 5039050,
+      "sha256": "93a9b9c6ba54d98658a88818986e368d1d0151a2ab35ebbb8119ea5e5ba14d65"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-deployment-report.json",
+      "size_bytes": 6142,
+      "sha256": "f1f9a5d6c63170d57daa115d58dd0e00bb62098bbe9084642da4691f2472959d"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-desktop-qa.png",
+      "size_bytes": 2449353,
+      "sha256": "6625e7896a945babef0bdd774ee5c990006e7806cfb7504add5bd799a0e67f3b"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-mobile-qa.png",
+      "size_bytes": 1367022,
+      "sha256": "b5cb4650f9f5e15afc8a6b40259203533a4f00d2a4ed5e6d9ef7a30a81f2e874"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/result.json",
+      "size_bytes": 1494,
+      "sha256": "71841e7ea291eb7450f893185d3cd7e7da06d332497740382773cf63012e3340"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/stdout.log",
+      "size_bytes": 493,
+      "sha256": "a165ee5b2a5534a8da4242cb9ff4c8a9876d8bcaa5b6a86f87cea141adfa2d4c"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/workspace/page.json",
+      "size_bytes": 17041,
+      "sha256": "bf323fb0234223e8f24dddbc91d7a343a166c9bcf0d88bf47a5b8496e9be8414"
+    },
+    {
+      "path": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47501680397"
+}

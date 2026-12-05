@@ -1,0 +1,27 @@
+{
+  "id": "ustroystvo-drenazha-text-only-quality-expansion-r124",
+  "name": "Expand existing service page ustroystvo-drenazha with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 53.12,
+  "started_at_utc": "2026-12-05T08:57:54.434124+00:00",
+  "finished_at_utc": "2026-12-05T08:58:47.554462+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\ustroystvo-drenazha-text-only-quality-expansion-r124\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/workspace",
+  "stdout": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/stdout.log",
+  "stderr": "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/stderr.log",
+  "artifacts": [
+    "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/site-page-router-ustroystvo-drenazha-candidate.php",
+    "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-deployment-report.json",
+    "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-desktop-qa.png",
+    "tasks/ustroystvo-drenazha-text-only-quality-expansion-r124/artifacts/ustroystvo-drenazha-mobile-qa.png"
+  ],
+  "error": null
+}
