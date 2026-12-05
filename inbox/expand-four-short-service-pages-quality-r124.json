@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "name": "Expand four shortest remaining service pages with original detailed text-only content r124",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "ustroystvo-drenazha-text-only-quality-expansion-r124",
+      "name": "Expand existing service page ustroystvo-drenazha with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r124/ustroystvo-drenazha.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "frezerovanie-pney-text-only-quality-expansion-r124",
+      "name": "Expand existing service page frezerovanie-pney with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r124/frezerovanie-pney.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "koltsevoy-drenazh-vokrug-doma-text-only-quality-expansion-r124",
+      "name": "Expand existing service page koltsevoy-drenazh-vokrug-doma with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r124/koltsevoy-drenazh-vokrug-doma.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    },
+    {
+      "id": "drenazh-fundamenta-text-only-quality-expansion-r124",
+      "name": "Expand existing service page drenazh-fundamenta with original detailed text-only content and verify desktop and mobile layout",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r124/drenazh-fundamenta.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      },
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n"
+    }
+  ]
+}
