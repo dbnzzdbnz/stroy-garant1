@@ -1,0 +1,27 @@
+{
+  "id": "building-demolition-r145",
+  "name": "Text-only page expansion and desktop-mobile QA for snos-zdaniy-i-sooruzheniy",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 64.876,
+  "started_at_utc": "2026-12-05T14:20:02.133801+00:00",
+  "finished_at_utc": "2026-12-05T14:21:07.010837+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\building-demolition-r145\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/building-demolition-r145/workspace",
+  "stdout": "tasks/building-demolition-r145/stdout.log",
+  "stderr": "tasks/building-demolition-r145/stderr.log",
+  "artifacts": [
+    "tasks/building-demolition-r145/artifacts/site-page-router-snos-zdaniy-i-sooruzheniy-candidate.php",
+    "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-deployment-report.json",
+    "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-desktop-qa.png",
+    "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-mobile-qa.png"
+  ],
+  "error": null
+}

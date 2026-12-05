@@ -1,0 +1,27 @@
+{
+  "id": "topographic-survey-r145",
+  "name": "Text-only page expansion and desktop-mobile QA for topograficheskaya-syomka",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 108.104,
+  "started_at_utc": "2026-12-05T14:22:12.972083+00:00",
+  "finished_at_utc": "2026-12-05T14:24:01.075198+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\topographic-survey-r145\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/topographic-survey-r145/workspace",
+  "stdout": "tasks/topographic-survey-r145/stdout.log",
+  "stderr": "tasks/topographic-survey-r145/stderr.log",
+  "artifacts": [
+    "tasks/topographic-survey-r145/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+    "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-deployment-report.json",
+    "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-desktop-qa.png",
+    "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-mobile-qa.png"
+  ],
+  "error": null
+}

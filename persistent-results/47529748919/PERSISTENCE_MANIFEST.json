@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47529748919",
+  "run_attempt": 1,
+  "source_commit": "1b30c87192f0099b4faebf3aa1c039f65dce9931",
+  "results_branch": "sandbox-results/run-47529748919-attempt-1",
+  "published_at_utc": "2026-12-05T14:24:02.915888+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38775941,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "bc43894a527dc0a26f541ab462ed2e0a098df29eab2fcedf80b90065e8c7f030"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5866,
+      "sha256": "9291acde1ed38bbb4181a5275f04368e2c559af11f15ec40a37eb80fe23ee987"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3043,
+      "sha256": "2601d87b1daa5b016a835b947a37d70a63962d54f634cdf2a8c6315dada32ee8"
+    },
+    {
+      "path": "tasks/building-demolition-r145/artifacts/site-page-router-snos-zdaniy-i-sooruzheniy-candidate.php",
+      "size_bytes": 5637258,
+      "sha256": "9c854c3f590f454cb225c7b2ab32df9594bd505b3ffcc332e333891f4640e625"
+    },
+    {
+      "path": "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-deployment-report.json",
+      "size_bytes": 5693,
+      "sha256": "ad124b8febaaa030be049ef678663df0a3e4b503bc535b45b74adf0ceb8e5120"
+    },
+    {
+      "path": "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-desktop-qa.png",
+      "size_bytes": 2605389,
+      "sha256": "52a9dbd79d75c085c9d8d65f90615091266adb2f36a54b97cf4abee8c7688778"
+    },
+    {
+      "path": "tasks/building-demolition-r145/artifacts/snos-zdaniy-i-sooruzheniy-mobile-qa.png",
+      "size_bytes": 1364110,
+      "sha256": "bc7ad63cf09e3567f99a9ea5279811d14314b7ee300fb2d09c3c75629e8dcdc0"
+    },
+    {
+      "path": "tasks/building-demolition-r145/result.json",
+      "size_bytes": 1217,
+      "sha256": "7630bc4707150be66eeec28c38133acc42225baa787606228d4fbf846f9fe338"
+    },
+    {
+      "path": "tasks/building-demolition-r145/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/building-demolition-r145/stdout.log",
+      "size_bytes": 500,
+      "sha256": "6a51d9b9f2cca6fed8a991945dbaf3a21df115cb17bcd6c4f2c6d40fed703e53"
+    },
+    {
+      "path": "tasks/building-demolition-r145/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/building-demolition-r145/workspace/page.json",
+      "size_bytes": 16217,
+      "sha256": "cbd6f0454dc4a54c53791afbeb9db9cbf49292508eb642815bb88e0e17ab294d"
+    },
+    {
+      "path": "tasks/building-demolition-r145/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-deployment-report.json",
+      "size_bytes": 5754,
+      "sha256": "dab444b2f1b5b4ce8614e67de3c8d24589a7e7f10746b0208222a23c0fe1ca6c"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-desktop-qa.png",
+      "size_bytes": 2727077,
+      "sha256": "e758d07ae4abba5a49637aa3177ca2b2127ce64a4b3104081bf65ee0fad15daa"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/artifacts/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-mobile-qa.png",
+      "size_bytes": 1359136,
+      "sha256": "9277189c6cdff2b9566567f13ad685f217e238910479246b57a5fad5e3755903"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/artifacts/site-page-router-ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki-candidate.php",
+      "size_bytes": 5640290,
+      "sha256": "84cce2bda6155615ab73005fe592d9138448c993f2058c1876e1a5ba0e579dee"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/result.json",
+      "size_bytes": 1277,
+      "sha256": "ace22f575558958d86dfa445226dcd239bc264c845f0a473f40dbaeb832783f0"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/stdout.log",
+      "size_bytes": 508,
+      "sha256": "8efd50c150b2a363a1891058f32a4ea933ee06998f4843751e90a91066a4ccd9"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/workspace/page.json",
+      "size_bytes": 15775,
+      "sha256": "1a18c0c260c429a581f56e2b4521d7492eb2439e7d71cd451a76d30c504484c0"
+    },
+    {
+      "path": "tasks/paved-car-park-r145/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/artifacts/site-page-router-uborka-snega-motoblokom-candidate.php",
+      "size_bytes": 5634097,
+      "sha256": "ef3df01a15e52b9cfa93ce930f865a35bdbb008c4e869fed9d90e8c0c35f4201"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/artifacts/uborka-snega-motoblokom-deployment-report.json",
+      "size_bytes": 5474,
+      "sha256": "92bf0a8be061281cdbbfa4b5bc40f910381c3f6de9a1a0291f794722c466395e"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/artifacts/uborka-snega-motoblokom-desktop-qa.png",
+      "size_bytes": 2589029,
+      "sha256": "1d00d2dfe93650d37f1441ca4047d469951860cf3a80774ed749ee1bf5df2a18"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/artifacts/uborka-snega-motoblokom-mobile-qa.png",
+      "size_bytes": 1367310,
+      "sha256": "673aa7825f4db81d4ffb611c4f2bf59d2b8df6bc388c8fa341e832e8c3810bc5"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/result.json",
+      "size_bytes": 1162,
+      "sha256": "30915e7ee37870c91ea5aa9cddbf1ec9af6837e32f6f3918e129c3ce36b8900b"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/stdout.log",
+      "size_bytes": 484,
+      "sha256": "b0c94b8f89acea85e54cdf7ba1f3cc3a74e37e361a7ae53cc6f6010469d8c9eb"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/workspace/page.json",
+      "size_bytes": 15420,
+      "sha256": "310779939f47f27c4d8106bde99f355cf364a0114c135b9c8ec6d781bad78fa1"
+    },
+    {
+      "path": "tasks/snow-motoblock-r145/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/artifacts/site-page-router-topograficheskaya-syomka-candidate.php",
+      "size_bytes": 5642957,
+      "sha256": "1269798d54fd7381376adcfe6cb698d04667b49470326cc0238e5252210a3a90"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-deployment-report.json",
+      "size_bytes": 5755,
+      "sha256": "38f437d57054d43bf85196e5bc8006ed1473efea8cb3adbdc5ede3c29733c62c"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-desktop-qa.png",
+      "size_bytes": 2585917,
+      "sha256": "04b554f2eda1fc2ed6c7d3445143b8efbdd8e17638711e7040ec07e419efadb4"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/artifacts/topograficheskaya-syomka-mobile-qa.png",
+      "size_bytes": 1381036,
+      "sha256": "37783a8be19371ec7c5a46c00b655d4377d48fb8b56879f3959aa277500a6dd4"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/result.json",
+      "size_bytes": 1204,
+      "sha256": "3d5e6b03741270f77d66c0b6cab9e26e16092ffe3bc988adeb70e3a5cc153465"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/stdout.log",
+      "size_bytes": 498,
+      "sha256": "61822446c13f7e780ab411362afe1fad2c48ec59445268277abde157e2e20d2e"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/workspace/page.json",
+      "size_bytes": 16099,
+      "sha256": "bc291e154c33b09f814f8df10cdb8eb38b648253727ffd4163d66b56e382c3bf"
+    },
+    {
+      "path": "tasks/topographic-survey-r145/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47529748919"
+}
