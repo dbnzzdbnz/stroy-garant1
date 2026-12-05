@@ -130,3 +130,23 @@
 - r149: [№240](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47570601039), попытки 1–4 — runner не назначен.
 - r150: [№241](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47571017359), попытки 1–2 — runner не назначен.
 - [Изолированный тест Ubuntu/Windows №1](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47571166559) — оба runner не назначены.
+
+
+## Новая подготовка — r151
+
+Подготовлены ещё три страницы (публикационный манифест пока не отправлен из-за блокировки GitHub-hosted runner):
+
+1. [Заборы из металлического штакетника](https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/) — материал `uploads/text-only-service-pages-quality-r151/zabory-iz-metallicheskogo-shtaketnika.json`.
+2. [Демонтаж каркасных домов](https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/) — материал `uploads/text-only-service-pages-quality-r151/demontazh-karkasnykh-domov.json`.
+3. [Устройство подпорных стенок](https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/) — материал `uploads/text-only-service-pages-quality-r151/ustroystvo-podpornykh-stenok.json`.
+
+Для каждой страницы: 11 тематических разделов, 10 FAQ, 3 ссылки на подтверждённые в реестре связанные услуги. Все три материала — текстовые данные без фотографий и image-полей.
+
+## Дополнительная диагностика GitHub Actions — 6 декабря 2026 г.
+
+- Официальная страница GitHub Status при повторной проверке показывает все системы и компонент Actions как Operational: https://www.githubstatus.com/.
+- В публичном GitHub Community есть свежие сообщения других пользователей с аналогичной ошибкой до назначения hosted runner: runner_id=0, 0 шагов, отсутствие логов; одно сообщение датировано 29 ноября, другое — 4 декабря 2026 г. Это указывает на похожий класс проблемы планирования/выделения runner, но не устанавливает причину для данного репозитория.
+- Документация GitHub подтверждает, что лимиты compute usage и бюджет для private repositories зависят от плана аккаунта: https://docs.github.com/en/actions/concepts/billing-and-usage.
+- Для r149 и r150 выполнены повторные запуски; каждый раз runner не назначен. Изолированная проверка ubuntu-latest и windows-latest также не получила runner. Временный диагностический workflow удалён.
+
+**Текущий статус публикации:** последняя подтверждённая — r148 (3/3); r149 (3 страницы), r150 (3 страницы) и r151 (3 страницы) подготовлены, но не засчитаны опубликованными. Счётчик остаётся **138/159**, остаток **21 страница услуги**.
