@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47509367120",
+  "run_attempt": 1,
+  "source_commit": "c95aff5d908b383d1a1c67fcc9ce7442eda9f30e",
+  "results_branch": "sandbox-results/run-47509367120-attempt-1",
+  "published_at_utc": "2026-12-05T10:30:08.928362+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 37042693,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "005b12a42ff5b236829dc579e4397f0d1ad86c355413c71684cdeb16ba32796e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5721,
+      "sha256": "b0c39f0cf27487c51fd0ba9ab34e9852f29cb1dc3441f29e3bdfa00aa929dfd8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2917,
+      "sha256": "4670f56747a068a380b1ef5d5eb8fbcf92a774d578f059e32de195ec39ddfceb"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-deployment-report.json",
+      "size_bytes": 5659,
+      "sha256": "781eef3fff7c759596aeff8687ba70455171fc3c8791de789d5a7b51b69c96c3"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-desktop-qa.png",
+      "size_bytes": 2600127,
+      "sha256": "be9f9df7665440ff1b709972e784fd70237762b1d2c33d41ee413e2e42010ca3"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-mobile-qa.png",
+      "size_bytes": 1373714,
+      "sha256": "045b59f3acca4dbbb267b1046ba5d16f418ef731fdded1b9418c87d1a5cc6431"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/artifacts/site-page-router-obrezka-plodovykh-derevev-candidate.php",
+      "size_bytes": 5215939,
+      "sha256": "2260861ceb4ecb80cc4aaad5b4228d846d0c2e31d01b58d91414589649ef7051"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/result.json",
+      "size_bytes": 1155,
+      "sha256": "084e4f32ec55e3cbb26fd67e23b42e39bb02acd85f5f3c18e13877c76ae3608b"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/stdout.log",
+      "size_bytes": 503,
+      "sha256": "a6611e7de1f33c126cb065fe6fbe5158ae92bf72bb0288cd29e20112ca4df7f8"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/workspace/page.json",
+      "size_bytes": 17396,
+      "sha256": "c47fffb22688177ee105ef522d12553f8e43fe9309bc030b0d130f430054c872"
+    },
+    {
+      "path": "tasks/fruit-prune-r130/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/stump-grind-r130/artifacts/site-page-router-udalenie-pney-drobleniem-candidate.php",
+      "size_bytes": 5229702,
+      "sha256": "10570c2b56c91049d96098abcce01c7eca359868b739d2600b3102d8e072d7f1"
+    },
+    {
+      "path": "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-deployment-report.json",
+      "size_bytes": 5676,
+      "sha256": "ebca81d32784fece43d85c7104f13967d4553f13c570819de1b82e18fb06f88c"
+    },
+    {
+      "path": "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-desktop-qa.png",
+      "size_bytes": 2576421,
+      "sha256": "b0453ac2e4b5a75998fe25a3af3c2f4fbb2f7dc62299b0a6dc3eceb8d82ee9f6"
+    },
+    {
+      "path": "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-mobile-qa.png",
+      "size_bytes": 1347857,
+      "sha256": "ef9e491b153748b42ff6826c718c3f4d7484964b2153eb290d6778c5c9500d88"
+    },
+    {
+      "path": "tasks/stump-grind-r130/result.json",
+      "size_bytes": 1149,
+      "sha256": "3d10e4edc53a72ffc291db0bf11c3f16c6ca44ae1f5ddb5432dc071b452bba40"
+    },
+    {
+      "path": "tasks/stump-grind-r130/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/stump-grind-r130/stdout.log",
+      "size_bytes": 499,
+      "sha256": "ac138c7f8fc31c538e6eee5a7552d163b3ee8e5b3dab018be83200c95015f19c"
+    },
+    {
+      "path": "tasks/stump-grind-r130/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/stump-grind-r130/workspace/page.json",
+      "size_bytes": 15768,
+      "sha256": "2a3ed069a5886ebba6b14e989cc6aa626e25af4ea0f43c1b67ba203757a942ec"
+    },
+    {
+      "path": "tasks/stump-grind-r130/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/stump-roots-r130/artifacts/site-page-router-udalenie-korney-pney-candidate.php",
+      "size_bytes": 5259223,
+      "sha256": "8634e799212d23f0618fe035a1b766d5110087a1ff833cea574a73b953ae9e60"
+    },
+    {
+      "path": "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-deployment-report.json",
+      "size_bytes": 5706,
+      "sha256": "c7eb0fdb8b28532aedb27dc713828e164ffc7bb33170a46c8c0a0cd171c46eb4"
+    },
+    {
+      "path": "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-desktop-qa.png",
+      "size_bytes": 2460513,
+      "sha256": "7e436436c21ed86b2cb3cdfe623dbe6d3f570a70d76af9dae6f7d5e08c139a8e"
+    },
+    {
+      "path": "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-mobile-qa.png",
+      "size_bytes": 1364016,
+      "sha256": "b123912424290d885c3af9324c6b1a2707bb44c7f0f1b5f277aec9160cfc07ca"
+    },
+    {
+      "path": "tasks/stump-roots-r130/result.json",
+      "size_bytes": 1129,
+      "sha256": "0af5c859393614698675300d564dc6ac776dac4802b3626bafa03f144c0587b6"
+    },
+    {
+      "path": "tasks/stump-roots-r130/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/stump-roots-r130/stdout.log",
+      "size_bytes": 495,
+      "sha256": "589b9d1ccc89a5762a1ac1df08fa43c59eddaf20d4bd238ea757307445f4fc55"
+    },
+    {
+      "path": "tasks/stump-roots-r130/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/stump-roots-r130/workspace/page.json",
+      "size_bytes": 16447,
+      "sha256": "181b6c6c4d582f83580a23998833dfd248f33fbf9afe9d3f6a7311281ec2a7c4"
+    },
+    {
+      "path": "tasks/stump-roots-r130/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+      "size_bytes": 5245293,
+      "sha256": "7026fd477efeaf3a17e65433942a220de02c620200ed78092394a7d164a701b7"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+      "size_bytes": 5806,
+      "sha256": "7f7a487f2cfc21e562db058065a7dc433ce9c3ee1102d81471a2e0cf0b466889"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop-qa.png",
+      "size_bytes": 2744064,
+      "sha256": "84089d5c2b46b08646eee1f0ce8641e09434c81308d968ebd1f40a3b4161ca2e"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile-qa.png",
+      "size_bytes": 1380969,
+      "sha256": "7642e2be2d36dd58bd403c242bce56c273f48dfbda69cc7d7b4ff2c7290a579c"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/result.json",
+      "size_bytes": 1282,
+      "sha256": "c4ad6a075e27d8ecbf375b0e6bc8de331e5c23c186103b9236233a3705369fcb"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/stdout.log",
+      "size_bytes": 511,
+      "sha256": "6b89128be087e0b50fb7065ac7d7fbca40feae32e67e9c065601f050d984b316"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/workspace/page.json",
+      "size_bytes": 16608,
+      "sha256": "7069a8ac07aa3451704cc6ca9fed8351b1c111eb114faf9743468886ca149b10"
+    },
+    {
+      "path": "tasks/tile-concrete-r130/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47509367120"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tile-concrete-r130",
+  "name": "Text-only page expansion and desktop/mobile verification for ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 38.17,
+  "started_at_utc": "2026-12-05T10:28:50.072074+00:00",
+  "finished_at_utc": "2026-12-05T10:29:28.243688+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-concrete-r130\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tile-concrete-r130/workspace",
+  "stdout": "tasks/tile-concrete-r130/stdout.log",
+  "stderr": "tasks/tile-concrete-r130/stderr.log",
+  "artifacts": [
+    "tasks/tile-concrete-r130/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+    "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+    "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop-qa.png",
+    "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile-qa.png"
+  ],
+  "error": null
+}

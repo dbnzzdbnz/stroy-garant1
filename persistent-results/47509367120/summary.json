@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T10:27:30.155995+00:00",
+  "finished_at_utc": "2026-12-05T10:30:07.090801+00:00",
+  "total_duration_seconds": 156.934,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fruit-prune-r130",
+      "name": "Text-only page expansion and desktop/mobile verification for obrezka-plodovykh-derevev",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 42.158,
+      "started_at_utc": "2026-12-05T10:27:30.169927+00:00",
+      "finished_at_utc": "2026-12-05T10:28:12.329477+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fruit-prune-r130\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fruit-prune-r130/workspace",
+      "stdout": "tasks/fruit-prune-r130/stdout.log",
+      "stderr": "tasks/fruit-prune-r130/stderr.log",
+      "artifacts": [
+        "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-deployment-report.json",
+        "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-desktop-qa.png",
+        "tasks/fruit-prune-r130/artifacts/obrezka-plodovykh-derevev-mobile-qa.png",
+        "tasks/fruit-prune-r130/artifacts/site-page-router-obrezka-plodovykh-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "stump-grind-r130",
+      "name": "Text-only page expansion and desktop/mobile verification for udalenie-pney-drobleniem",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 37.73,
+      "started_at_utc": "2026-12-05T10:28:12.333530+00:00",
+      "finished_at_utc": "2026-12-05T10:28:50.066005+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-grind-r130\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stump-grind-r130/workspace",
+      "stdout": "tasks/stump-grind-r130/stdout.log",
+      "stderr": "tasks/stump-grind-r130/stderr.log",
+      "artifacts": [
+        "tasks/stump-grind-r130/artifacts/site-page-router-udalenie-pney-drobleniem-candidate.php",
+        "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-deployment-report.json",
+        "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-desktop-qa.png",
+        "tasks/stump-grind-r130/artifacts/udalenie-pney-drobleniem-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tile-concrete-r130",
+      "name": "Text-only page expansion and desktop/mobile verification for ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.17,
+      "started_at_utc": "2026-12-05T10:28:50.072074+00:00",
+      "finished_at_utc": "2026-12-05T10:29:28.243688+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-concrete-r130\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tile-concrete-r130/workspace",
+      "stdout": "tasks/tile-concrete-r130/stdout.log",
+      "stderr": "tasks/tile-concrete-r130/stderr.log",
+      "artifacts": [
+        "tasks/tile-concrete-r130/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-candidate.php",
+        "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-deployment-report.json",
+        "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-desktop-qa.png",
+        "tasks/tile-concrete-r130/artifacts/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "stump-roots-r130",
+      "name": "Text-only page expansion and desktop/mobile verification for udalenie-korney-pney",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.84,
+      "started_at_utc": "2026-12-05T10:29:28.247741+00:00",
+      "finished_at_utc": "2026-12-05T10:30:07.089228+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-roots-r130\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stump-roots-r130/workspace",
+      "stdout": "tasks/stump-roots-r130/stdout.log",
+      "stderr": "tasks/stump-roots-r130/stderr.log",
+      "artifacts": [
+        "tasks/stump-roots-r130/artifacts/site-page-router-udalenie-korney-pney-candidate.php",
+        "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-deployment-report.json",
+        "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-desktop-qa.png",
+        "tasks/stump-roots-r130/artifacts/udalenie-korney-pney-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
