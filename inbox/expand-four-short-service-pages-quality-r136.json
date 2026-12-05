@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four shortest remaining service pages with original detailed text-only content r136",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "stump-excavator-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for korchyovka-pney-ekskavatorom",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r136/korchyovka-pney-ekskavatorom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "paving-general-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for moshchenie-trotuarnoy-plitki",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r136/moshchenie-trotuarnoy-plitki.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "plow-motoblock-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for vspashka-zemli-motoblokom",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r136/vspashka-zemli-motoblokom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "trenching-r136",
+      "name": "Text-only page expansion and desktop/mobile verification for kopka-transhei",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r136/kopka-transhei.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
