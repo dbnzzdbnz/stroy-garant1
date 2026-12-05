@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four next short service pages text-only r143",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "snow-tractor-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for uborka-snega-traktorom",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r143/uborka-snega-traktorom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "dacha-paths-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for ukladka-dorozhek-na-dache",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r143/ukladka-dorozhek-na-dache.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "gravel-paths-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for dorozhki-iz-shchebnya",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r143/dorozhki-iz-shchebnya.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "brick-house-demolition-r143",
+      "name": "Text-only page expansion and desktop-mobile QA for demontazh-kirpichnykh-domov",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r143/demontazh-kirpichnykh-domov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
