@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler preflight for initial session",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261205-01",
+      "name": "Check authenticated Site Handler and database ping without changes",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 120
+    }
+  ]
+}
