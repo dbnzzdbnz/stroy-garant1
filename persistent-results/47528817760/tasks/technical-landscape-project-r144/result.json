@@ -1,0 +1,27 @@
+{
+  "id": "technical-landscape-project-r144",
+  "name": "Text-only page expansion and desktop-mobile QA for tekhnicheskiy-proekt-blagoustroystva-uchastka",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 68.5,
+  "started_at_utc": "2026-12-05T14:09:20.698532+00:00",
+  "finished_at_utc": "2026-12-05T14:10:29.198233+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\technical-landscape-project-r144\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/technical-landscape-project-r144/workspace",
+  "stdout": "tasks/technical-landscape-project-r144/stdout.log",
+  "stderr": "tasks/technical-landscape-project-r144/stderr.log",
+  "artifacts": [
+    "tasks/technical-landscape-project-r144/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+    "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+    "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop-qa.png",
+    "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile-qa.png"
+  ],
+  "error": null
+}

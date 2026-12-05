@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T14:09:20.684363+00:00",
+  "finished_at_utc": "2026-12-05T14:13:28.007013+00:00",
+  "total_duration_seconds": 247.324,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "technical-landscape-project-r144",
+      "name": "Text-only page expansion and desktop-mobile QA for tekhnicheskiy-proekt-blagoustroystva-uchastka",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 68.5,
+      "started_at_utc": "2026-12-05T14:09:20.698532+00:00",
+      "finished_at_utc": "2026-12-05T14:10:29.198233+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\technical-landscape-project-r144\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/technical-landscape-project-r144/workspace",
+      "stdout": "tasks/technical-landscape-project-r144/stdout.log",
+      "stderr": "tasks/technical-landscape-project-r144/stderr.log",
+      "artifacts": [
+        "tasks/technical-landscape-project-r144/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+        "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+        "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop-qa.png",
+        "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "garage-slab-r144",
+      "name": "Text-only page expansion and desktop-mobile QA for fundamentnaya-plita-pod-garazh",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 60.21,
+      "started_at_utc": "2026-12-05T14:10:29.202297+00:00",
+      "finished_at_utc": "2026-12-05T14:11:29.413576+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\garage-slab-r144\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/garage-slab-r144/workspace",
+      "stdout": "tasks/garage-slab-r144/stdout.log",
+      "stderr": "tasks/garage-slab-r144/stderr.log",
+      "artifacts": [
+        "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+        "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+        "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+        "tasks/garage-slab-r144/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "monolithic-foundation-r144",
+      "name": "Text-only page expansion and desktop-mobile QA for monolitnyy-fundament",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 65.071,
+      "started_at_utc": "2026-12-05T14:11:29.419339+00:00",
+      "finished_at_utc": "2026-12-05T14:12:34.489878+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\monolithic-foundation-r144\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/monolithic-foundation-r144/workspace",
+      "stdout": "tasks/monolithic-foundation-r144/stdout.log",
+      "stderr": "tasks/monolithic-foundation-r144/stderr.log",
+      "artifacts": [
+        "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-deployment-report.json",
+        "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-desktop-qa.png",
+        "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-mobile-qa.png",
+        "tasks/monolithic-foundation-r144/artifacts/site-page-router-monolitnyy-fundament-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "geogrid-installation-r144",
+      "name": "Text-only page expansion and desktop-mobile QA for ukladka-georeshyotki",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 53.51,
+      "started_at_utc": "2026-12-05T14:12:34.495963+00:00",
+      "finished_at_utc": "2026-12-05T14:13:28.007013+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geogrid-installation-r144\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geogrid-installation-r144/workspace",
+      "stdout": "tasks/geogrid-installation-r144/stdout.log",
+      "stderr": "tasks/geogrid-installation-r144/stderr.log",
+      "artifacts": [
+        "tasks/geogrid-installation-r144/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+        "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-deployment-report.json",
+        "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-desktop-qa.png",
+        "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

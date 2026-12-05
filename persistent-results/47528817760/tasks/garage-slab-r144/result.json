@@ -1,0 +1,27 @@
+{
+  "id": "garage-slab-r144",
+  "name": "Text-only page expansion and desktop-mobile QA for fundamentnaya-plita-pod-garazh",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 60.21,
+  "started_at_utc": "2026-12-05T14:10:29.202297+00:00",
+  "finished_at_utc": "2026-12-05T14:11:29.413576+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\garage-slab-r144\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/garage-slab-r144/workspace",
+  "stdout": "tasks/garage-slab-r144/stdout.log",
+  "stderr": "tasks/garage-slab-r144/stderr.log",
+  "artifacts": [
+    "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+    "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+    "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+    "tasks/garage-slab-r144/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php"
+  ],
+  "error": null
+}

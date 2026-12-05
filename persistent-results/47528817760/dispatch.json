@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "1e4ae46c83c33e9b1f698f2e26ae1cc20c5be019",
+  "run_id": "47528817760",
+  "manifests": [
+    {
+      "path": "inbox/expand-four-short-service-pages-quality-r144.json",
+      "name": "Expand four next short service pages text-only r144",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 205249,
+  "worker_exit_code": 0,
+  "finished": true
+}

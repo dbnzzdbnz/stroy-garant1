@@ -1,0 +1,27 @@
+{
+  "id": "monolithic-foundation-r144",
+  "name": "Text-only page expansion and desktop-mobile QA for monolitnyy-fundament",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 65.071,
+  "started_at_utc": "2026-12-05T14:11:29.419339+00:00",
+  "finished_at_utc": "2026-12-05T14:12:34.489878+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\monolithic-foundation-r144\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/monolithic-foundation-r144/workspace",
+  "stdout": "tasks/monolithic-foundation-r144/stdout.log",
+  "stderr": "tasks/monolithic-foundation-r144/stderr.log",
+  "artifacts": [
+    "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-deployment-report.json",
+    "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-desktop-qa.png",
+    "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-mobile-qa.png",
+    "tasks/monolithic-foundation-r144/artifacts/site-page-router-monolitnyy-fundament-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47528817760",
+  "run_attempt": 1,
+  "source_commit": "1e4ae46c83c33e9b1f698f2e26ae1cc20c5be019",
+  "results_branch": "sandbox-results/run-47528817760-attempt-1",
+  "published_at_utc": "2026-12-05T14:13:30.223986+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38762594,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "5da03159ae933ede94efc3167d391c5ae5ad99842497e929c73fa1b1acde5c69"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5972,
+      "sha256": "b0c276ab115421c6e5d5d50f6e1fe8bb7c62ceeead6124e2142ac67ed9139e29"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3135,
+      "sha256": "53e09a80d379cf9c514ec3ad34824cd4ddf6e3b9113fb555f1e2bee9f8a4b60b"
+    },
+    {
+      "path": "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-deployment-report.json",
+      "size_bytes": 5725,
+      "sha256": "61e73ea8c48f95abd979a983601c5ee0c69b98e5f0204489d63e1eb2549a64c9"
+    },
+    {
+      "path": "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-desktop-qa.png",
+      "size_bytes": 2589182,
+      "sha256": "9ef881c5b074c31a389c94a0905728bbaf11299a1a1f606fdd95c0a9f116c29f"
+    },
+    {
+      "path": "tasks/garage-slab-r144/artifacts/fundamentnaya-plita-pod-garazh-mobile-qa.png",
+      "size_bytes": 1372794,
+      "sha256": "e51dfeef0d3330a4c096d1b921f9c649ded02646f134734e1ebc248a33d33530"
+    },
+    {
+      "path": "tasks/garage-slab-r144/artifacts/site-page-router-fundamentnaya-plita-pod-garazh-candidate.php",
+      "size_bytes": 5622741,
+      "sha256": "9a3c4088f259f8a3ac9e8aa2569535329b749dfac83798936d00a09aca56d33d"
+    },
+    {
+      "path": "tasks/garage-slab-r144/result.json",
+      "size_bytes": 1169,
+      "sha256": "32be758f7a7cf82427d5291787a226ca100ebac352cc64c2110c97879633c34d"
+    },
+    {
+      "path": "tasks/garage-slab-r144/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/garage-slab-r144/stdout.log",
+      "size_bytes": 488,
+      "sha256": "9ced5bdb81c7d66e7545ad8bed7663ccc40f490adc69352e19128aeb5732a19d"
+    },
+    {
+      "path": "tasks/garage-slab-r144/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/garage-slab-r144/workspace/page.json",
+      "size_bytes": 16053,
+      "sha256": "6ac77875da1f62560adf0257a50d5eb78abebe8a6b5a1672008646e565187ee2"
+    },
+    {
+      "path": "tasks/garage-slab-r144/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+      "size_bytes": 5630538,
+      "sha256": "afbaecccaa70de76e95ba46cc4dc7542ceeb0134f0028e1123732aca2fa07d8a"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-deployment-report.json",
+      "size_bytes": 5674,
+      "sha256": "1a180f8878ff9063f0c5f840276d8e6d6fdfacfbd2aeb81097437e0a1fbfe8b1"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-desktop-qa.png",
+      "size_bytes": 2453153,
+      "sha256": "804019ff4bb386ac98cf7d053c4564a1250844a466ecd86d9fef2658ec789c0f"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-mobile-qa.png",
+      "size_bytes": 1359372,
+      "sha256": "c944ae345a5f7e21909b227a75b87e2a210cf2a038dc1ca337b5ed0f389503a9"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/result.json",
+      "size_bytes": 1200,
+      "sha256": "af972526734defa29776891b5210b9d921ed22b189cc813ef8c495d64a3c9a37"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/stdout.log",
+      "size_bytes": 478,
+      "sha256": "c85ab220383a601a7d7640f8c118906302af9caa15b42fea4fc1ddf170369437"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/workspace/page.json",
+      "size_bytes": 15700,
+      "sha256": "19966b93ddddef0e9c6a51ddc12be43f19210a3dc1356de248887b5e07d136a4"
+    },
+    {
+      "path": "tasks/geogrid-installation-r144/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-deployment-report.json",
+      "size_bytes": 5681,
+      "sha256": "c7c9cd0857280750ae64265b3bb8f78e86d44a463fd3ef96120fa2e48e3d4023"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-desktop-qa.png",
+      "size_bytes": 2616597,
+      "sha256": "39e389b310f79f7f90af0833e39c8e6969f8f837a0b44f0cc65b6f9f15fe646b"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/artifacts/monolitnyy-fundament-mobile-qa.png",
+      "size_bytes": 1404615,
+      "sha256": "fb19ff6e58489f489590dff42e463fd49eacf63b81366be8ed2b0354eab95632"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/artifacts/site-page-router-monolitnyy-fundament-candidate.php",
+      "size_bytes": 5627314,
+      "sha256": "4afab475a818dc1f8af2e0a2a51a7ccac26329ee990fffdde85bd4af03d6f002"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/result.json",
+      "size_bytes": 1210,
+      "sha256": "614e03079eec15b21307ecfe9d6641c4b4d14dc731a5e12ad2ace1a8353398f2"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/stdout.log",
+      "size_bytes": 478,
+      "sha256": "7ee41055da97c896f1cbe0f867fb1489ddbb02b121106086dce00c828b782591"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/workspace/page.json",
+      "size_bytes": 16834,
+      "sha256": "dfc8506be352584e87880d15632bf6805f522a8418141f384e489052a32efa0f"
+    },
+    {
+      "path": "tasks/monolithic-foundation-r144/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/artifacts/site-page-router-tekhnicheskiy-proekt-blagoustroystva-uchastka-candidate.php",
+      "size_bytes": 5618364,
+      "sha256": "dd0234b507977a6c32bf834655445d28700b352bb908e78ccbac3960478cc8d1"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-deployment-report.json",
+      "size_bytes": 6065,
+      "sha256": "4b87c3c62a831a6f95231e9f22a6b532181f686e72a1f36586809ba11e1e8669"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-desktop-qa.png",
+      "size_bytes": 2792805,
+      "sha256": "54ab80471bd7483539a56e44846cf2651b1bd7387954b6fb98ab5df4f8a6c5bd"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/artifacts/tekhnicheskiy-proekt-blagoustroystva-uchastka-mobile-qa.png",
+      "size_bytes": 1429740,
+      "sha256": "e8c92481168bceb1dbaf6f1f337b5aea87eaed2fd0eabb876b9f3a4828b7349a"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/result.json",
+      "size_bytes": 1387,
+      "sha256": "60b15225189ff1176994ef9af616a7f9a718d6653d2208a471a7a2793ca14df9"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/stdout.log",
+      "size_bytes": 519,
+      "sha256": "7c5006b5535af0c295647e4d496426b8b0d4b3ee9bcd113c090caff4625175b7"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/workspace/page.json",
+      "size_bytes": 17222,
+      "sha256": "b6ac3ad9e992b789baa2d7f67bf9b389ea70391adc58d430e09fc26c5337ae75"
+    },
+    {
+      "path": "tasks/technical-landscape-project-r144/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47528817760"
+}

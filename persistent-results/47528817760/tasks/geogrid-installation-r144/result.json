@@ -1,0 +1,27 @@
+{
+  "id": "geogrid-installation-r144",
+  "name": "Text-only page expansion and desktop-mobile QA for ukladka-georeshyotki",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 53.51,
+  "started_at_utc": "2026-12-05T14:12:34.495963+00:00",
+  "finished_at_utc": "2026-12-05T14:13:28.007013+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geogrid-installation-r144\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/geogrid-installation-r144/workspace",
+  "stdout": "tasks/geogrid-installation-r144/stdout.log",
+  "stderr": "tasks/geogrid-installation-r144/stderr.log",
+  "artifacts": [
+    "tasks/geogrid-installation-r144/artifacts/site-page-router-ukladka-georeshyotki-candidate.php",
+    "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-deployment-report.json",
+    "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-desktop-qa.png",
+    "tasks/geogrid-installation-r144/artifacts/ukladka-georeshyotki-mobile-qa.png"
+  ],
+  "error": null
+}

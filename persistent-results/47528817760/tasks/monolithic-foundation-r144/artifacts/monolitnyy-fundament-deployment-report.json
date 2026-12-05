@@ -1,0 +1,136 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+  "slug": "monolitnyy-fundament",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "9a3c4088f259f8a3ac9e8aa2569535329b749dfac83798936d00a09aca56d33d",
+  "router_after_sha256": "4afab475a818dc1f8af2e0a2a51a7ccac26329ee990fffdde85bd4af03d6f002",
+  "router_backup": "private-backups/site-page-router.20261205_171225.5f75c438.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Монолитный фундамент — обследование грунта, армирование и бетонирование | Строй Гарант",
+      "description": "Монолитный фундамент: оценка участка, выбор конструктивной схемы, земляные работы, подготовка основания, опалубка, армирование и бетонирование.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+      "h1": [
+        "Монолитный фундамент"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Исходные данные и инженерные условия",
+        "Выбор типа монолитного основания",
+        "Разметка осей и отметок",
+        "Земляные работы и подготовка котлована",
+        "Подстилающие слои и уплотнение основания",
+        "Опалубка и геометрия конструкции",
+        "Армирование и защитный слой",
+        "Гидроизоляция и защита от влаги",
+        "Дренаж и поверхностный водоотвод",
+        "Бетонирование и уплотнение смеси",
+        "Уход за бетоном и контроль набора прочности",
+        "Контроль качества и приёмка",
+        "Подготовка к дальнейшему строительству",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1198,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+        "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Монолитный фундамент",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\monolithic-foundation-r144\\artifacts\\site-page-router-monolitnyy-fundament-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 5627314,
+    "sha256": "4afab475a818dc1f8af2e0a2a51a7ccac26329ee990fffdde85bd4af03d6f002",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}
