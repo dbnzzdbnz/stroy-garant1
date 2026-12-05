@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47567832444",
+  "run_attempt": 1,
+  "source_commit": "a004109285f82bba44443bb23c3bd162c027cb98",
+  "results_branch": "sandbox-results/run-47567832444-attempt-1",
+  "published_at_utc": "2026-12-05T20:56:50.134975+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28887766,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "240350473943cb5a3e6f5e39484342fefb8cb41f7b86e09b543bd1e0a8875590"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4375,
+      "sha256": "93ea352481988dafd353c42cfe41dc0c8396d1e4e3823b2e7f06cc96c1505a28"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2272,
+      "sha256": "5ecdb414f41ffe437a1fc78a9a1889638b505448d1ec75cbe0cee238a9e59758"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/artifacts/site-page-router-zabory-iz-profnastila-candidate.php",
+      "size_bytes": 5670134,
+      "sha256": "0ed03abaa7b2cb3aac5b3c6592d4e753841e8cf46138cb46c7adc3d78e44cfce"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-deployment-report.json",
+      "size_bytes": 5492,
+      "sha256": "d1a7e5de88f6a3e0290d6fd933e6d61151c5ac96e12371769e8661eb09ec9c5f"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-desktop-qa.png",
+      "size_bytes": 2542936,
+      "sha256": "95542f98fca42adc7e649db48f4ecba5461bd6a8196c823836e24fb4588fa6a4"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-mobile-qa.png",
+      "size_bytes": 1336851,
+      "sha256": "b79dffbc37ce1efac58be9e7da85e9123f1c2f3f4d64f31c94013e374e6f57a4"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/result.json",
+      "size_bytes": 1148,
+      "sha256": "4b8e938d6bcc599831645cb4ea534239ba1c18a791338fd3defee65158589b5a"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/stdout.log",
+      "size_bytes": 479,
+      "sha256": "e36e58c909a53d63c48db020d8cbdc22a858c5f0ead36ca329af1bb2789e95b7"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/workspace/page.json",
+      "size_bytes": 14483,
+      "sha256": "2ade1bc1736929849cde920ab46838fe2616bfdc09a3e9ded30cea74ec530045"
+    },
+    {
+      "path": "tasks/fences-profnastil-r148/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+      "size_bytes": 5657,
+      "sha256": "3f46d96ad708623faadcefa598265dc6705e08afd28b4c461c43588a95a5b93f"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+      "size_bytes": 2590408,
+      "sha256": "b85b2d98780c4f11b9664a5bc8643439e53eb3e48ab6356548612ff6def201c1"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+      "size_bytes": 1362428,
+      "sha256": "54f9d673690eb944911fe15b2105642cbd4e4c6264f7a8bb3f3d0f39d2cd9be0"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php",
+      "size_bytes": 5667577,
+      "sha256": "9f05f8d2a6cf1f18124e25255b78b11c80851f6213d3c02bea22a75da1d57bab"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/result.json",
+      "size_bytes": 1235,
+      "sha256": "98cfa5ac2da706f154b14a4c5d98e1fef25f9f39dc9d823eceee22f64c9a5af6"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/stdout.log",
+      "size_bytes": 515,
+      "sha256": "855723c1cb8958bf94be18ba4565452404d68303063de8d74f8825256d10205c"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/workspace/page.json",
+      "size_bytes": 16127,
+      "sha256": "835dc283a636fb16b1cbaebd651e5fbe7bdc7862fbe57b34263e500eae60b0ba"
+    },
+    {
+      "path": "tasks/holiday-lighting-r148/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+      "size_bytes": 5620,
+      "sha256": "7b7cae8fc7a970fd5a86564368112bb0ae5c2478a178f4967c05327a6e740139"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-desktop-qa.png",
+      "size_bytes": 2546433,
+      "sha256": "88239b62a6260f1f120f6089a7170b2296b8b78a374283678d79ba9dd5fe8d8e"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-mobile-qa.png",
+      "size_bytes": 1319211,
+      "sha256": "8a71cfc8db3f1b50bdadddcf7090a4780ca471062dd65714e28d5e7f0d8108a4"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php",
+      "size_bytes": 5672283,
+      "sha256": "f5ef48a70d83b102b63f31c4d7fd79b1c1855173219907e9b0554f9837329fc3"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/result.json",
+      "size_bytes": 1149,
+      "sha256": "4d192a660d2d82df795de2e9f3d7616340f837bc4586cf14194031e0a9c9a38b"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/stdout.log",
+      "size_bytes": 505,
+      "sha256": "f62d9f419bf52cb001de192094dba99f691ac2c414171519c9903a68866878bc"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/workspace/page.json",
+      "size_bytes": 15029,
+      "sha256": "fe620542bbe95de6d2da61e35eb470a559a9e4d3b14ce8179a5505a7416c2210"
+    },
+    {
+      "path": "tasks/lawn-soil-prep-r148/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47567832444"
+}

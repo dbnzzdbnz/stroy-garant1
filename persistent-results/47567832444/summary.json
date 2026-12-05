@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T20:52:20.707568+00:00",
+  "finished_at_utc": "2026-12-05T20:56:48.410869+00:00",
+  "total_duration_seconds": 267.703,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "holiday-lighting-r148",
+      "name": "Holiday lighting page with corrected confirmed internal links",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 83.466,
+      "started_at_utc": "2026-12-05T20:52:20.717341+00:00",
+      "finished_at_utc": "2026-12-05T20:53:44.183290+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\holiday-lighting-r148\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/holiday-lighting-r148/workspace",
+      "stdout": "tasks/holiday-lighting-r148/stdout.log",
+      "stderr": "tasks/holiday-lighting-r148/stderr.log",
+      "artifacts": [
+        "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+        "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+        "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+        "tasks/holiday-lighting-r148/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "fences-profnastil-r148",
+      "name": "Expand profiled sheet fence service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 106.208,
+      "started_at_utc": "2026-12-05T20:53:44.187332+00:00",
+      "finished_at_utc": "2026-12-05T20:55:30.397230+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fences-profnastil-r148\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fences-profnastil-r148/workspace",
+      "stdout": "tasks/fences-profnastil-r148/stdout.log",
+      "stderr": "tasks/fences-profnastil-r148/stderr.log",
+      "artifacts": [
+        "tasks/fences-profnastil-r148/artifacts/site-page-router-zabory-iz-profnastila-candidate.php",
+        "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-deployment-report.json",
+        "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-desktop-qa.png",
+        "tasks/fences-profnastil-r148/artifacts/zabory-iz-profnastila-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "lawn-soil-prep-r148",
+      "name": "Expand soil preparation for lawn service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 78.007,
+      "started_at_utc": "2026-12-05T20:55:30.401264+00:00",
+      "finished_at_utc": "2026-12-05T20:56:48.408847+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\lawn-soil-prep-r148\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/lawn-soil-prep-r148/workspace",
+      "stdout": "tasks/lawn-soil-prep-r148/stdout.log",
+      "stderr": "tasks/lawn-soil-prep-r148/stderr.log",
+      "artifacts": [
+        "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+        "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-desktop-qa.png",
+        "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-mobile-qa.png",
+        "tasks/lawn-soil-prep-r148/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "lawn-soil-prep-r148",
+  "name": "Expand soil preparation for lawn service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 78.007,
+  "started_at_utc": "2026-12-05T20:55:30.401264+00:00",
+  "finished_at_utc": "2026-12-05T20:56:48.408847+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\lawn-soil-prep-r148\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/lawn-soil-prep-r148/workspace",
+  "stdout": "tasks/lawn-soil-prep-r148/stdout.log",
+  "stderr": "tasks/lawn-soil-prep-r148/stderr.log",
+  "artifacts": [
+    "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-deployment-report.json",
+    "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-desktop-qa.png",
+    "tasks/lawn-soil-prep-r148/artifacts/podgotovka-pochvy-pod-gazon-mobile-qa.png",
+    "tasks/lawn-soil-prep-r148/artifacts/site-page-router-podgotovka-pochvy-pod-gazon-candidate.php"
+  ],
+  "error": null
+}

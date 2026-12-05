@@ -1,0 +1,27 @@
+{
+  "id": "holiday-lighting-r148",
+  "name": "Holiday lighting page with corrected confirmed internal links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 83.466,
+  "started_at_utc": "2026-12-05T20:52:20.717341+00:00",
+  "finished_at_utc": "2026-12-05T20:53:44.183290+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\holiday-lighting-r148\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/holiday-lighting-r148/workspace",
+  "stdout": "tasks/holiday-lighting-r148/stdout.log",
+  "stderr": "tasks/holiday-lighting-r148/stderr.log",
+  "artifacts": [
+    "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+    "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-desktop-qa.png",
+    "tasks/holiday-lighting-r148/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-mobile-qa.png",
+    "tasks/holiday-lighting-r148/artifacts/site-page-router-novogodnee-osveshchenie-zagorodnogo-doma-candidate.php"
+  ],
+  "error": null
+}
