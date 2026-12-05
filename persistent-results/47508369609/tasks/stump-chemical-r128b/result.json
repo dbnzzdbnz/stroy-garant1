@@ -1,0 +1,22 @@
+{
+  "id": "stump-chemical-r128b",
+  "name": "Text-only expansion and desktop/mobile verification: Химическое удаление пней",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.002,
+  "started_at_utc": "2026-12-05T10:15:42.189900+00:00",
+  "finished_at_utc": "2026-12-05T10:15:42.191923+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-chemical-r128b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/stump-chemical-r128b/workspace",
+  "stdout": "tasks/stump-chemical-r128b/stdout.log",
+  "stderr": "tasks/stump-chemical-r128b/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 83-92: character maps to <undefined>"
+}

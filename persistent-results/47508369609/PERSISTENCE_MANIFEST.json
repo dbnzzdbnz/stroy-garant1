@@ -1,0 +1,155 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47508369609",
+  "run_attempt": 1,
+  "source_commit": "3955efd1763829280f0354f5198a378330739194",
+  "results_branch": "sandbox-results/run-47508369609-attempt-1",
+  "published_at_utc": "2026-12-05T10:15:45.555256+00:00",
+  "persisted_file_count": 27,
+  "persisted_bytes": 214300,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 545,
+      "sha256": "f1410144425fda3a6bc380fb8e77af1e842a78c671657f3893aeb3393b2ac06d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4726,
+      "sha256": "3f8df0f2585dcde296852a221ebb5524fb859207b70b28edc8169e91341c868c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2114,
+      "sha256": "66662a179dd764fdd7367c02f69d5dbbd2796e7e24cb200c8e920cf713c754b4"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/result.json",
+      "size_bytes": 910,
+      "sha256": "763626ba4b8f79053f428247f09a9bff38970d92ee65c7b0dc2e14b1fc708a4e"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/workspace/page.json",
+      "size_bytes": 15979,
+      "sha256": "9e10dca0170488535de6044e3d6daadb18df0463d3064747fa15f8735277f7e1"
+    },
+    {
+      "path": "tasks/spil-derevev-r128b/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/result.json",
+      "size_bytes": 941,
+      "sha256": "f81fcc4446dc5e8bf0bcf9fe55ccff1763ad983d85d0902d92838530cc32150f"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/workspace/page.json",
+      "size_bytes": 16408,
+      "sha256": "30e0594d0c5d21915d716c1a8fd71912ca4590b552ec71a1bb7985eeed772fa8"
+    },
+    {
+      "path": "tasks/stump-chemical-r128b/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/result.json",
+      "size_bytes": 965,
+      "sha256": "f5b5181d3e94969bf83cedd3bbf349700234dfcc0efbc0b34dd9ca10eec14d6a"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/workspace/page.json",
+      "size_bytes": 15693,
+      "sha256": "c73179015b6d5dcfe467755b8f7dd74d67169b7c436b51c59b588b40bcbc57ce"
+    },
+    {
+      "path": "tasks/tile-flex-base-r128b/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/result.json",
+      "size_bytes": 987,
+      "sha256": "09bc41ae5024909ecb65a41eb8e6dacbe6f361291241f7962f58772c3adc301d"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/workspace/page.json",
+      "size_bytes": 15156,
+      "sha256": "11181a98bfc2b7285f266f9e6b03a00edb5216e5ef0010015d31f92dcb1c63e2"
+    },
+    {
+      "path": "tasks/tile-ready-base-r128b/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47508369609"
+}

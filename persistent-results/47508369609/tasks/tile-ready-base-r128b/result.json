@@ -1,0 +1,22 @@
+{
+  "id": "tile-ready-base-r128b",
+  "name": "Text-only expansion and desktop/mobile verification: Укладка тротуарной плитки на готовое основание",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.041,
+  "started_at_utc": "2026-12-05T10:15:42.202056+00:00",
+  "finished_at_utc": "2026-12-05T10:15:42.242602+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-ready-base-r128b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tile-ready-base-r128b/workspace",
+  "stdout": "tasks/tile-ready-base-r128b/stdout.log",
+  "stderr": "tasks/tile-ready-base-r128b/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 84-90: character maps to <undefined>"
+}

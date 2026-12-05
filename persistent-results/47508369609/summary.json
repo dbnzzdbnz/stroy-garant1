@@ -1,0 +1,112 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-05T10:15:42.158018+00:00",
+  "finished_at_utc": "2026-12-05T10:15:42.243854+00:00",
+  "total_duration_seconds": 0.084,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 4,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "spil-derevev-r128b",
+      "name": "Text-only expansion and desktop/mobile verification: Спил деревьев",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-05T10:15:42.170160+00:00",
+      "finished_at_utc": "2026-12-05T10:15:42.173950+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-r128b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/spil-derevev-r128b/workspace",
+      "stdout": "tasks/spil-derevev-r128b/stdout.log",
+      "stderr": "tasks/spil-derevev-r128b/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 81-84: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tile-flex-base-r128b",
+      "name": "Text-only expansion and desktop/mobile verification: Укладка плитки с нежёстким основанием",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.003,
+      "started_at_utc": "2026-12-05T10:15:42.180014+00:00",
+      "finished_at_utc": "2026-12-05T10:15:42.184064+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-flex-base-r128b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tile-flex-base-r128b/workspace",
+      "stdout": "tasks/tile-flex-base-r128b/stdout.log",
+      "stderr": "tasks/tile-flex-base-r128b/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 83-89: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "stump-chemical-r128b",
+      "name": "Text-only expansion and desktop/mobile verification: Химическое удаление пней",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-05T10:15:42.189900+00:00",
+      "finished_at_utc": "2026-12-05T10:15:42.191923+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-chemical-r128b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stump-chemical-r128b/workspace",
+      "stdout": "tasks/stump-chemical-r128b/stdout.log",
+      "stderr": "tasks/stump-chemical-r128b/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 83-92: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tile-ready-base-r128b",
+      "name": "Text-only expansion and desktop/mobile verification: Укладка тротуарной плитки на готовое основание",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.041,
+      "started_at_utc": "2026-12-05T10:15:42.202056+00:00",
+      "finished_at_utc": "2026-12-05T10:15:42.242602+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-ready-base-r128b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tile-ready-base-r128b/workspace",
+      "stdout": "tasks/tile-ready-base-r128b/stdout.log",
+      "stderr": "tasks/tile-ready-base-r128b/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 84-90: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

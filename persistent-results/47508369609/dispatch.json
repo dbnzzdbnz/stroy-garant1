@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3955efd1763829280f0354f5198a378330739194",
+  "run_id": "47508369609",
+  "manifests": [
+    {
+      "path": "inbox/expand-four-short-service-pages-quality-r128-retry2.json",
+      "name": "Retry four text-only service page expansions r128 with valid task identifiers",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 202676,
+  "worker_exit_code": 1,
+  "finished": true
+}

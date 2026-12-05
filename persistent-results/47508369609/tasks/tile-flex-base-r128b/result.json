@@ -1,0 +1,22 @@
+{
+  "id": "tile-flex-base-r128b",
+  "name": "Text-only expansion and desktop/mobile verification: Укладка плитки с нежёстким основанием",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.003,
+  "started_at_utc": "2026-12-05T10:15:42.180014+00:00",
+  "finished_at_utc": "2026-12-05T10:15:42.184064+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-flex-base-r128b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tile-flex-base-r128b/workspace",
+  "stdout": "tasks/tile-flex-base-r128b/stdout.log",
+  "stderr": "tasks/tile-flex-base-r128b/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 83-89: character maps to <undefined>"
+}
