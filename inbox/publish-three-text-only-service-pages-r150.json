@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Publish three next text-only service pages r150",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "snow-yard-r150",
+      "name": "Expand snow clearing service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r150/uborka-snega-na-uchastke.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "roll-lawn-r150",
+      "name": "Expand roll lawn service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r150/rulonnyy-gazon.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "road-curb-r150",
+      "name": "Expand road curb laying service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r150/ukladka-dorozhnogo-bordyura.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
