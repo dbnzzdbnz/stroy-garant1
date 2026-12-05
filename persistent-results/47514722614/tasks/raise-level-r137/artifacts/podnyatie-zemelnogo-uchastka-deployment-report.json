@@ -1,0 +1,139 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+  "slug": "podnyatie-zemelnogo-uchastka",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "d640a172619d9f99de9fdefc042b071dda77487fea0bbe415910d7c08482d12c",
+  "router_after_sha256": "cd08b105606d8cd3661986ecc6825082b32542a2a3073fc0bd9090cf31e238e1",
+  "router_backup": "private-backups/site-page-router.20261205_143223.5035715c.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Поднятие земельного участка — отсыпка и изменение отметок | Строй Гарант",
+      "description": "Поднятие участка: обследование рельефа, определение высот, подбор грунта, расчёт объёма, послойная отсыпка, уплотнение и организация водоотвода.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "h1": [
+        "Поднятие земельного участка"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Когда требуется поднятие участка",
+        "Обследование рельефа и исходных отметок",
+        "Подбор материала для отсыпки",
+        "Расчёт объёма и организация доставки",
+        "Подготовка территории перед отсыпкой",
+        "Послойное распределение грунта",
+        "Уплотнение и контроль осадки",
+        "Уклоны и защита от скопления воды",
+        "Работы возле строений и коммуникаций",
+        "Финишная планировка и дальнейшее благоустройство",
+        "Приёмка результата и контроль ограничений",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1207,
+      "main_image_count": 0,
+      "svg_count": 10,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 10,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Поднятие земельного участка",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\raise-level-r137\\artifacts\\site-page-router-podnyatie-zemelnogo-uchastka-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 5418428,
+    "sha256": "cd08b105606d8cd3661986ecc6825082b32542a2a3073fc0bd9090cf31e238e1",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

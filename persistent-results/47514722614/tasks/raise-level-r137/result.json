@@ -1,0 +1,27 @@
+{
+  "id": "raise-level-r137",
+  "name": "Text-only service page expansion and desktop/mobile verification for podnyatie-zemelnogo-uchastka",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 44.776,
+  "started_at_utc": "2026-12-05T11:31:48.530582+00:00",
+  "finished_at_utc": "2026-12-05T11:32:33.308704+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\raise-level-r137\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/raise-level-r137/workspace",
+  "stdout": "tasks/raise-level-r137/stdout.log",
+  "stderr": "tasks/raise-level-r137/stderr.log",
+  "artifacts": [
+    "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-deployment-report.json",
+    "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-desktop-qa.png",
+    "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-mobile-qa.png",
+    "tasks/raise-level-r137/artifacts/site-page-router-podnyatie-zemelnogo-uchastka-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "plow-level-r137",
+  "name": "Text-only service page expansion and desktop/mobile verification for vspashka-s-vyravnivaniem-zemli",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 45.621,
+  "started_at_utc": "2026-12-05T11:30:23.457218+00:00",
+  "finished_at_utc": "2026-12-05T11:31:09.080668+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\plow-level-r137\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/plow-level-r137/workspace",
+  "stdout": "tasks/plow-level-r137/stdout.log",
+  "stderr": "tasks/plow-level-r137/stderr.log",
+  "artifacts": [
+    "tasks/plow-level-r137/artifacts/site-page-router-vspashka-s-vyravnivaniem-zemli-candidate.php",
+    "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-deployment-report.json",
+    "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-desktop-qa.png",
+    "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-mobile-qa.png"
+  ],
+  "error": null
+}

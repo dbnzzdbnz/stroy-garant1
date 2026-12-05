@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47514722614",
+  "run_attempt": 1,
+  "source_commit": "36a2c44704f8935e7b5c7891d464d75d4e5204ae",
+  "results_branch": "sandbox-results/run-47514722614-attempt-1",
+  "published_at_utc": "2026-12-05T11:33:18.352554+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 37543941,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "4f57587b82570f2e230debb4a37f2a3b305b41202bc7f6a3085ca07aeac6c2ac"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5637,
+      "sha256": "dcb3bd609e1ca2df2fcc0ee23629ddd824733ba9b40e9ccbb71bab1af3cb9a41"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2839,
+      "sha256": "1a4a7d973c741b27e47c8af255695c5985dc9df4e235b74097395f4da12fb9a5"
+    },
+    {
+      "path": "tasks/level-site-r137/artifacts/site-page-router-vyravnivanie-uchastka-candidate.php",
+      "size_bytes": 5432134,
+      "sha256": "7427bd1e3c4c4fd6f73a0a3345ba1c4e393aac11c1c6c8b04f9c29dc0caf86e9"
+    },
+    {
+      "path": "tasks/level-site-r137/artifacts/vyravnivanie-uchastka-deployment-report.json",
+      "size_bytes": 5942,
+      "sha256": "937f4b84f486845e42b20f23da42c534109c492a72897771d1d2d94aaec1c3c1"
+    },
+    {
+      "path": "tasks/level-site-r137/artifacts/vyravnivanie-uchastka-desktop-qa.png",
+      "size_bytes": 2436785,
+      "sha256": "45849ca3df54082a954f3f2956b057ba6c7e5068d0b8d99f8cf12234fb8e713c"
+    },
+    {
+      "path": "tasks/level-site-r137/artifacts/vyravnivanie-uchastka-mobile-qa.png",
+      "size_bytes": 1354649,
+      "sha256": "0a618f4c9b5858739ba423037f59d70f9fbdf67fadb4b19f352420303f4df179"
+    },
+    {
+      "path": "tasks/level-site-r137/result.json",
+      "size_bytes": 1134,
+      "sha256": "0086e2ae479cc08b3dab4b0e569f92a252b141502404a30f74ba552415927d1c"
+    },
+    {
+      "path": "tasks/level-site-r137/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/level-site-r137/stdout.log",
+      "size_bytes": 500,
+      "sha256": "05540be70936f3fd21992ddd46fa5ed41dba5febeb0ee9daa2fbfdb29ec5507b"
+    },
+    {
+      "path": "tasks/level-site-r137/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/level-site-r137/workspace/page.json",
+      "size_bytes": 15630,
+      "sha256": "9f53d20bef0fd4e7bc7bd5fc1133dc8adf0f1b64a4a600122a433ff1b69dea07"
+    },
+    {
+      "path": "tasks/level-site-r137/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/plow-level-r137/artifacts/site-page-router-vspashka-s-vyravnivaniem-zemli-candidate.php",
+      "size_bytes": 5389526,
+      "sha256": "ae8c20997caa479161510c5e8d57df85f8a8dd275b758796d7ae0c1a4914d0d4"
+    },
+    {
+      "path": "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-deployment-report.json",
+      "size_bytes": 5788,
+      "sha256": "d709034fa19590fb754a386d1d0f1646f1c1dee0a725fa610a478ffb64ec6ea4"
+    },
+    {
+      "path": "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-desktop-qa.png",
+      "size_bytes": 2594881,
+      "sha256": "adb90beec72fb30d99992ecc46b18e13647924fd690e3c1314a5ffcd46373bed"
+    },
+    {
+      "path": "tasks/plow-level-r137/artifacts/vspashka-s-vyravnivaniem-zemli-mobile-qa.png",
+      "size_bytes": 1380208,
+      "sha256": "b0e8d72197337a2dca3e155aba9b699846a4521ba68073d86604ef1472afa0ab"
+    },
+    {
+      "path": "tasks/plow-level-r137/result.json",
+      "size_bytes": 1179,
+      "sha256": "b72ac96b929811226fb54422273bbd59fce78211b835abcaec3454d428ebdc5d"
+    },
+    {
+      "path": "tasks/plow-level-r137/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/plow-level-r137/stdout.log",
+      "size_bytes": 513,
+      "sha256": "106fe0871f210c48202fb2956ef2db4f0a611cbc0e61acaf8221749066d03056"
+    },
+    {
+      "path": "tasks/plow-level-r137/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/plow-level-r137/workspace/page.json",
+      "size_bytes": 16680,
+      "sha256": "87e29fae1295a60f980f26548fcb05490eac49a7848d1c8472f5f08be9bf33a1"
+    },
+    {
+      "path": "tasks/plow-level-r137/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-deployment-report.json",
+      "size_bytes": 5912,
+      "sha256": "7df698c801b888fe1ac6794f5165e6f3f97dc507d08131ade6fb605eec9c4580"
+    },
+    {
+      "path": "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-desktop-qa.png",
+      "size_bytes": 2599554,
+      "sha256": "e3805311b6941913c7bc1ba3447b907044d9c33afb8d294f1e339e00da554739"
+    },
+    {
+      "path": "tasks/raise-level-r137/artifacts/podnyatie-zemelnogo-uchastka-mobile-qa.png",
+      "size_bytes": 1376234,
+      "sha256": "0b7b509c435c5b1a0cd6534c5e5178b177ac4dd04724207baee7967e2a1a9d0d"
+    },
+    {
+      "path": "tasks/raise-level-r137/artifacts/site-page-router-podnyatie-zemelnogo-uchastka-candidate.php",
+      "size_bytes": 5418428,
+      "sha256": "cd08b105606d8cd3661986ecc6825082b32542a2a3073fc0bd9090cf31e238e1"
+    },
+    {
+      "path": "tasks/raise-level-r137/result.json",
+      "size_bytes": 1178,
+      "sha256": "26e2cd26357fdcdc147558a8ce58b1015406b3c36d5b48f65f03823f7895d7cb"
+    },
+    {
+      "path": "tasks/raise-level-r137/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/raise-level-r137/stdout.log",
+      "size_bytes": 507,
+      "sha256": "c45f0d790910bc100551828618d060e0f59dbe597b20f2eb36ac7fa4269b7ad7"
+    },
+    {
+      "path": "tasks/raise-level-r137/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/raise-level-r137/workspace/page.json",
+      "size_bytes": 16793,
+      "sha256": "903626ca633202fd5dcbaf0b77f28543ea200782a2bbb27b3865742d01826718"
+    },
+    {
+      "path": "tasks/raise-level-r137/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/soil-fill-r137/artifacts/otsypka-uchastka-gruntom-deployment-report.json",
+      "size_bytes": 5832,
+      "sha256": "ecbf37d67446e4eec759635f4ed0b1e782db188a756454246317699a6688db27"
+    },
+    {
+      "path": "tasks/soil-fill-r137/artifacts/otsypka-uchastka-gruntom-desktop-qa.png",
+      "size_bytes": 2559832,
+      "sha256": "a75c0ee4fbdcead452c28e1c9adbf384ef23858f961b3997df866ebc33ebaa44"
+    },
+    {
+      "path": "tasks/soil-fill-r137/artifacts/otsypka-uchastka-gruntom-mobile-qa.png",
+      "size_bytes": 1353389,
+      "sha256": "88682031039cf41d99b9f82493eb78f924921b985975c3bc7c0a5e22f32abebd"
+    },
+    {
+      "path": "tasks/soil-fill-r137/artifacts/site-page-router-otsypka-uchastka-gruntom-candidate.php",
+      "size_bytes": 5404093,
+      "sha256": "d640a172619d9f99de9fdefc042b071dda77487fea0bbe415910d7c08482d12c"
+    },
+    {
+      "path": "tasks/soil-fill-r137/result.json",
+      "size_bytes": 1140,
+      "sha256": "d2ff199a928e8c1b85dda26e57cd4911e0d36a48feb76ad2b8b24fa6ad0ee429"
+    },
+    {
+      "path": "tasks/soil-fill-r137/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/soil-fill-r137/stdout.log",
+      "size_bytes": 503,
+      "sha256": "38c61a788e60ce6ff081ab1899462289971ce348a51dfb058c606f39d1eb10a1"
+    },
+    {
+      "path": "tasks/soil-fill-r137/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/soil-fill-r137/workspace/page.json",
+      "size_bytes": 16119,
+      "sha256": "87fd7a5e150121e72121f7b4d2add1019d0db12f3a8ae51535a815cfa1cf38b0"
+    },
+    {
+      "path": "tasks/soil-fill-r137/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47514722614"
+}
