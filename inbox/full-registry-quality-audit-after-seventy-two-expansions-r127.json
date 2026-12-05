@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Read-only full registry content audit after 72 service page expansions",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "full-registry-content-quality-audit-after-seventy-two-expansions-r127",
+      "name": "Read-only audit all 192 service registry URLs after 72 service page expansions",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('audit.py').read_text(encoding='utf-8'), 'audit.py', 'exec'))\n",
+      "files": {
+        "audit.py": {
+          "repository_path": "uploads/registry-quality-audit-after-forty-four-expansions/audit.py"
+        }
+      }
+    }
+  ]
+}
