@@ -1,0 +1,27 @@
+{
+  "id": "posadka-derevev-text-only-quality-expansion-r120",
+  "name": "Expand existing service page posadka-derevev with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 35.312,
+  "started_at_utc": "2026-12-05T00:00:47.026841+00:00",
+  "finished_at_utc": "2026-12-05T00:01:22.339361+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-derevev-text-only-quality-expansion-r120\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-derevev-text-only-quality-expansion-r120/workspace",
+  "stdout": "tasks/posadka-derevev-text-only-quality-expansion-r120/stdout.log",
+  "stderr": "tasks/posadka-derevev-text-only-quality-expansion-r120/stderr.log",
+  "artifacts": [
+    "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-deployment-report.json",
+    "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-desktop-qa.png",
+    "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-mobile-qa.png",
+    "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/site-page-router-posadka-derevev-candidate.php"
+  ],
+  "error": null
+}

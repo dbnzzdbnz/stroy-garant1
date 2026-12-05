@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-04T23:59:24.258321+00:00",
+  "finished_at_utc": "2026-12-05T00:01:57.880412+00:00",
+  "total_duration_seconds": 153.624,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120",
+      "name": "Expand existing service page proektirovanie-podpornykh-stenok with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.78,
+      "started_at_utc": "2026-12-04T23:59:24.278243+00:00",
+      "finished_at_utc": "2026-12-05T00:00:08.059699+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/workspace",
+      "stdout": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/stdout.log",
+      "stderr": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-deployment-report.json",
+        "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-desktop-qa.png",
+        "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-mobile-qa.png",
+        "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/site-page-router-proektirovanie-podpornykh-stenok-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "obrezka-yablon-text-only-quality-expansion-r120",
+      "name": "Expand existing service page obrezka-yablon with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.959,
+      "started_at_utc": "2026-12-05T00:00:08.063256+00:00",
+      "finished_at_utc": "2026-12-05T00:00:47.022793+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\obrezka-yablon-text-only-quality-expansion-r120\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/obrezka-yablon-text-only-quality-expansion-r120/workspace",
+      "stdout": "tasks/obrezka-yablon-text-only-quality-expansion-r120/stdout.log",
+      "stderr": "tasks/obrezka-yablon-text-only-quality-expansion-r120/stderr.log",
+      "artifacts": [
+        "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-deployment-report.json",
+        "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-desktop-qa.png",
+        "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-mobile-qa.png",
+        "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/site-page-router-obrezka-yablon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "posadka-derevev-text-only-quality-expansion-r120",
+      "name": "Expand existing service page posadka-derevev with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.312,
+      "started_at_utc": "2026-12-05T00:00:47.026841+00:00",
+      "finished_at_utc": "2026-12-05T00:01:22.339361+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-derevev-text-only-quality-expansion-r120\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/posadka-derevev-text-only-quality-expansion-r120/workspace",
+      "stdout": "tasks/posadka-derevev-text-only-quality-expansion-r120/stdout.log",
+      "stderr": "tasks/posadka-derevev-text-only-quality-expansion-r120/stderr.log",
+      "artifacts": [
+        "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-deployment-report.json",
+        "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-desktop-qa.png",
+        "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-mobile-qa.png",
+        "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/site-page-router-posadka-derevev-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120",
+      "name": "Expand existing service page proektirovanie-lesnykh-uchastkov with original detailed text-only content and verify desktop and mobile layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.536,
+      "started_at_utc": "2026-12-05T00:01:22.343411+00:00",
+      "finished_at_utc": "2026-12-05T00:01:57.878399+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/workspace",
+      "stdout": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/stdout.log",
+      "stderr": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/stderr.log",
+      "artifacts": [
+        "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-deployment-report.json",
+        "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-desktop-qa.png",
+        "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-mobile-qa.png",
+        "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/site-page-router-proektirovanie-lesnykh-uchastkov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

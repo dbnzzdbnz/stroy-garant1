@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47450853855",
+  "run_attempt": 1,
+  "source_commit": "7a72032a7b5cd4a53339258ca5b4764d86776110",
+  "results_branch": "sandbox-results/run-47450853855-attempt-1",
+  "published_at_utc": "2026-12-05T00:01:59.334905+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 35169759,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "dce61d6e2a1092529429bf0333d9e9b33f5870dda36081f87141e4b03474c641"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7223,
+      "sha256": "22ab7cba19d1039ab810815c5abb2701a9d4bd0966404774ffda6a0eec2f6ff8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4260,
+      "sha256": "af9034555bffc3949d7cb4ab00050fd334309a99f61679a129e31b485051f4f9"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-deployment-report.json",
+      "size_bytes": 5821,
+      "sha256": "cfaed578d0d591980e6cdebd303d1d967517c3d1a62d48ac4611d236e8cc9877"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-desktop-qa.png",
+      "size_bytes": 2397183,
+      "sha256": "5096927f78f01714dc9f84614fb7661c2b5443a0a2ea2dc14c173b5016f73eef"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/obrezka-yablon-mobile-qa.png",
+      "size_bytes": 1291246,
+      "sha256": "efd4c4efb43b1ac41053047f3ca6140ea9cd4f3dc3dc6e4319bb5f9b2dea355d"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/artifacts/site-page-router-obrezka-yablon-candidate.php",
+      "size_bytes": 4924126,
+      "sha256": "e78fd79c5faa53f5649dab93012fa456927c7fa4fe8c9fd6cf0b235f138f24e4"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/result.json",
+      "size_bytes": 1425,
+      "sha256": "1dc8e64d64e17555c523013af8f2b4dc9837e73bd0e7dfb78ab8e43356422a8c"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/stdout.log",
+      "size_bytes": 493,
+      "sha256": "1b4fe584530484f4441a6e111e98efd8287d523783b3c76154b2e09736a6c260"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/workspace/page.json",
+      "size_bytes": 14279,
+      "sha256": "54c435de465e5e6cb2adedf19a413e122bd6477c671d61b39ddb19ca9f204d77"
+    },
+    {
+      "path": "tasks/obrezka-yablon-text-only-quality-expansion-r120/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-deployment-report.json",
+      "size_bytes": 5872,
+      "sha256": "492a678a2f558e27034ce64ec86aa320635e38b8c928459c98ea0569ea694ca4"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-desktop-qa.png",
+      "size_bytes": 2409527,
+      "sha256": "1b6cf35082d8087982a8542fb0a1a254762d8149254550ddfb8a3e940cc5cd1f"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/posadka-derevev-mobile-qa.png",
+      "size_bytes": 1293611,
+      "sha256": "1abd85e100a753b4360ebd4213f138feae8d0cc4f71d545a70c837f9078633f4"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/artifacts/site-page-router-posadka-derevev-candidate.php",
+      "size_bytes": 4938943,
+      "sha256": "066451ea5d4a7181dfc6bf96f63ea9a764caabc9b6f11c861f12dfcae0549bb1"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/result.json",
+      "size_bytes": 1439,
+      "sha256": "1defbc96948d6ca9a6cef88c734b620ef9c9efc3a035e9695eded0d73457cd26"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/stdout.log",
+      "size_bytes": 472,
+      "sha256": "86e8b7dc520befd018266dfeedb58dbcf4af350c4bac924c3a422d7d934f1253"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/workspace/page.json",
+      "size_bytes": 14931,
+      "sha256": "9d469cc80b328752b1c82f7bbf0f118c26549b99bd2d0c84ab211f2860208230"
+    },
+    {
+      "path": "tasks/posadka-derevev-text-only-quality-expansion-r120/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-deployment-report.json",
+      "size_bytes": 6212,
+      "sha256": "42ed8456e16bc5452bf5350384751b7231c84381857ea3a871c7904896963030"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-desktop-qa.png",
+      "size_bytes": 2563536,
+      "sha256": "1e811dc912b0710d9ad00632e49897732cb99b671cb8d4d88f838b867305f6ca"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/proektirovanie-lesnykh-uchastkov-mobile-qa.png",
+      "size_bytes": 1359704,
+      "sha256": "188ef882eb500ff8044e49965c1639242ec78dbb5b5be1810832166ad25e23b2"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/artifacts/site-page-router-proektirovanie-lesnykh-uchastkov-candidate.php",
+      "size_bytes": 4971375,
+      "sha256": "1e4fe2338806bc52c6dbc1cdea40a87db0cd76311d53e1b20a287ecd53612371"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/result.json",
+      "size_bytes": 1677,
+      "sha256": "f86bc3b48ac2e4c62395256773db315d2cd23888104c2d87675fffba4b7d3d6f"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/stdout.log",
+      "size_bytes": 507,
+      "sha256": "fd632bd18c3cb55ba6584e9487494a21301a977e6792178bfa202a0c1cdd1a73"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/workspace/page.json",
+      "size_bytes": 16278,
+      "sha256": "cb997bbe024cff7aede2241d006ce4d49d2aa322c8abed2819ff060cce5f0ee1"
+    },
+    {
+      "path": "tasks/proektirovanie-lesnykh-uchastkov-text-only-quality-expansion-r120/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-deployment-report.json",
+      "size_bytes": 6024,
+      "sha256": "96ed702e0b16a781337ce9e59e7ae2176fe625dfbf0c6959b69d437f88d250ca"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-desktop-qa.png",
+      "size_bytes": 2537150,
+      "sha256": "06bd69130c4b63b13648ba28ef80b88d1068b6e076c9ea567ed49b48f7613af3"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/proektirovanie-podpornykh-stenok-mobile-qa.png",
+      "size_bytes": 1326708,
+      "sha256": "c9f6004d67b1e6409b8019d3828caea6f123ec25cc29cf33f87b7a70aa79370f"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/artifacts/site-page-router-proektirovanie-podpornykh-stenok-candidate.php",
+      "size_bytes": 4911645,
+      "sha256": "53ae0c2afb2c274fcbc2b99b23feb45349704ed82f77e16d3445adb9b7721cae"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/result.json",
+      "size_bytes": 1676,
+      "sha256": "41bd64a8e4c42d628f09a3213f272ef11ab55cbc99fc95982ac450c3657592f9"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/stdout.log",
+      "size_bytes": 507,
+      "sha256": "5e206e3e0ae86a926c9166fbb837fb0103cd2a9a698ca04ad4888b7d2782c62f"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/workspace/page.json",
+      "size_bytes": 15481,
+      "sha256": "c7295b8d0633e8b8a3a4e485f04e9a628e6d43756a420cacf0c05fc318e1c547"
+    },
+    {
+      "path": "tasks/proektirovanie-podpornykh-stenok-text-only-quality-expansion-r120/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47450853855"
+}
