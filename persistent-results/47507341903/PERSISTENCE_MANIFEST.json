@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47507341903",
+  "run_attempt": 1,
+  "source_commit": "610dfb1f4ea79fc55a690f25c4288753497c941a",
+  "results_branch": "sandbox-results/run-47507341903-attempt-1",
+  "published_at_utc": "2026-12-05T10:06:39.847016+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 36283671,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 552,
+      "sha256": "e70731dcdac6fdb2fa99bead090e6569ddc9e2bbcf6610b85e65d6c63c791071"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 7378,
+      "sha256": "49b5757ed529305825d1c97e05653973900dcf92ae614af1fcc11fac002599b0"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4404,
+      "sha256": "bd36fc0bf1b1cd8ef2c99d72af4d9fb382f5bfb565f1437f2677a8c969b6cc98"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-deployment-report.json",
+      "size_bytes": 5696,
+      "sha256": "eaf557c92eebf5132d402f34400c806fa8a5582990cc61185e61619157147d6d"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-desktop-qa.png",
+      "size_bytes": 2447565,
+      "sha256": "b6c5831e976e7458b77e6edf9e04a871043e3239cdbd9734dc567fcb878504a4"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-mobile-qa.png",
+      "size_bytes": 1322477,
+      "sha256": "504a9526795ebcb089bd64f6f2d69bdf306b30b740573d35220a180252923fbc"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/site-page-router-osushenie-uchastka-candidate.php",
+      "size_bytes": 5130327,
+      "sha256": "71af33c59761ca75f4d78146674ae9bd357d06a4c53501ef701d17d2539955a1"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/result.json",
+      "size_bytes": 1481,
+      "sha256": "3e20ff95cb1c8b52b41b1ca7f446e7c291836a23da602993464dd1264714fdd4"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/stdout.log",
+      "size_bytes": 491,
+      "sha256": "5377f9a599d79edc48da8bee5bbd64fb00785e860d92d6ae353a5b82c4996ec4"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/workspace/page.json",
+      "size_bytes": 16164,
+      "sha256": "aa7fafe07a0ef630f0064781099af2c30c41468eda1fca7d23b12db7754d9366"
+    },
+    {
+      "path": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-deployment-report.json",
+      "size_bytes": 5549,
+      "sha256": "6b50c50e01ffeb12da40a73fc55aa57e5045924f08ab82ae07bc9b7985e7c98e"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-desktop-qa.png",
+      "size_bytes": 2581058,
+      "sha256": "1085743180625c3fce46674539d60dc6fc3b41f7a2ce6d33a6b03ca166895784"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-mobile-qa.png",
+      "size_bytes": 1341351,
+      "sha256": "c3da2632ececf6cfc3b4a8215099359ff37eb4e00424381bbdd0e19a8921d9bc"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/site-page-router-posadka-khvoynykh-rasteniy-candidate.php",
+      "size_bytes": 5100784,
+      "sha256": "65107296034271b5722f66e1115d1045c4e2cfb9d1c3ab9c7a55ba3fdeca7cbc"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/result.json",
+      "size_bytes": 1593,
+      "sha256": "15c7b81eff6132cf03801ab384fc4bafe5b655020d35700ed86c91fef6e83922"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/stdout.log",
+      "size_bytes": 482,
+      "sha256": "5d5d695388df7e485bd59f9a346174e26e05bd27fd05bd61e0b8f64c5362f83b"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/workspace/page.json",
+      "size_bytes": 16793,
+      "sha256": "23125d00abe0fb78f070663b012be8157a31a14900983650ac981d1dea6b071b"
+    },
+    {
+      "path": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/artifacts/site-page-router-vyravnivanie-uchastka-traktorom-candidate.php",
+      "size_bytes": 5145520,
+      "sha256": "b3395e6509a08c1e41f93fd1617470dd14093e70dafe4df60fa87902ce0c12e2"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/artifacts/vyravnivanie-uchastka-traktorom-deployment-report.json",
+      "size_bytes": 5846,
+      "sha256": "e1851e8bd828fd31cb05f88103389c7bcafeb8043c0b89b62b49fe05ba8b5705"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/artifacts/vyravnivanie-uchastka-traktorom-desktop-qa.png",
+      "size_bytes": 2569108,
+      "sha256": "81983bcbd346f0dc7922d7851674fc20e754fb5ef1c96ff7c024968480648f94"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/artifacts/vyravnivanie-uchastka-traktorom-mobile-qa.png",
+      "size_bytes": 1352137,
+      "sha256": "bd4267f1a2f9a51304ddc4d8b16c55b9fd3613907f1d03348c740aa1e569483a"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/result.json",
+      "size_bytes": 1663,
+      "sha256": "279c9eaf53b48c2fbdee42c41bec70b0fca6c73068fe5d23c3f0a237092b9f3d"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/stdout.log",
+      "size_bytes": 509,
+      "sha256": "cc5b19bc2cf0d7a8c6bedb5709624b144e9d1b7ebd9436fb69a8db3ec47b0877"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/workspace/page.json",
+      "size_bytes": 16643,
+      "sha256": "acdd99ec9ad9671c0aace84b22a2521e0f1e02e57cf8e488b74b984aacb3e1a4"
+    },
+    {
+      "path": "tasks/vyravnivanie-uchastka-traktorom-text-only-quality-expansion-r126/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/artifacts/site-page-router-vyravnivanie-zemli-motoblokom-candidate.php",
+      "size_bytes": 5115585,
+      "sha256": "630fc27fd42432700ca4790c31832a78e6c1d227df41e749b18e04f68ea3ede5"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/artifacts/vyravnivanie-zemli-motoblokom-deployment-report.json",
+      "size_bytes": 5830,
+      "sha256": "708e506693a77ced4ba337c683e49b44e3ead8812f832f8da4c36404fe2fa5f2"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/artifacts/vyravnivanie-zemli-motoblokom-desktop-qa.png",
+      "size_bytes": 2566562,
+      "sha256": "843901b5b0d51e48b5599a3c1d97d3956e761906078592a1d84155acac8b2f94"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/artifacts/vyravnivanie-zemli-motoblokom-mobile-qa.png",
+      "size_bytes": 1361808,
+      "sha256": "c377a10ebb207b25dfc83778c13251ef3468c673b609dcd9abcef593082c309f"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/result.json",
+      "size_bytes": 1635,
+      "sha256": "33846359b357b4e394790e07f54db35f2ec8b014d5ecf3b1902133d896236f7c"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/stdout.log",
+      "size_bytes": 507,
+      "sha256": "cf68bd0c2327c3e2906e9593573cca86b26afe6ab08d584b8757b832c74129e6"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/workspace/page.json",
+      "size_bytes": 16297,
+      "sha256": "a8f7cc4d5725b44c7ba7f0c94b4bed24fc925e539593bb2941887b913eb16417"
+    },
+    {
+      "path": "tasks/vyravnivanie-zemli-motoblokom-text-only-quality-expansion-r126/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47507341903"
+}

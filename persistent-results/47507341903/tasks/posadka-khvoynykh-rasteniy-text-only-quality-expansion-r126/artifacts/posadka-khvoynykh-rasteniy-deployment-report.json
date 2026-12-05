@@ -1,0 +1,134 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+  "slug": "posadka-khvoynykh-rasteniy",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "06b622038d37d8e3d6e1ab6dc6133397cc2305f90960e6f522061e2a85ee6995",
+  "router_after_sha256": "65107296034271b5722f66e1115d1045c4e2cfb9d1c3ab9c7a55ba3fdeca7cbc",
+  "router_backup": "private-backups/site-page-router.20261205_130420.0d01ac68.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Посадка хвойных растений на участке — выбор и уход | Строй Гарант",
+      "description": "Посадка хвойных растений: подбор видов под условия участка, оценка почвы, подготовка места, сохранение корневого кома и уход после высадки.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+      "h1": [
+        "Посадка хвойных растений"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Выбор вида и сорта под условия участка",
+        "Освещённость, ветер и микроклимат",
+        "Почва, влажность и отвод лишней воды",
+        "Проверка саженца и корневой системы",
+        "Размещение в композиции и расстояния",
+        "Подготовка места и посадочной ямы",
+        "Сохранение корневого кома при высадке",
+        "Заполнение пространства вокруг корней",
+        "Полив, мульчирование и защита после посадки",
+        "Сезонный уход и контроль приживаемости",
+        "Стоимость, сроки и приёмка посадочных работ",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1198,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Посадка хвойных растений",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126\\artifacts\\site-page-router-posadka-khvoynykh-rasteniy-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 5100784,
+    "sha256": "65107296034271b5722f66e1115d1045c4e2cfb9d1c3ab9c7a55ba3fdeca7cbc",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "osushenie-uchastka-text-only-quality-expansion-r126",
+  "name": "Expand existing service page osushenie-uchastka with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 45.228,
+  "started_at_utc": "2026-12-05T10:05:14.589101+00:00",
+  "finished_at_utc": "2026-12-05T10:05:59.817642+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\osushenie-uchastka-text-only-quality-expansion-r126\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/workspace",
+  "stdout": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/stdout.log",
+  "stderr": "tasks/osushenie-uchastka-text-only-quality-expansion-r126/stderr.log",
+  "artifacts": [
+    "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-deployment-report.json",
+    "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-desktop-qa.png",
+    "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/osushenie-uchastka-mobile-qa.png",
+    "tasks/osushenie-uchastka-text-only-quality-expansion-r126/artifacts/site-page-router-osushenie-uchastka-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126",
+  "name": "Expand existing service page posadka-khvoynykh-rasteniy with original detailed text-only content and verify desktop and mobile layout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 43.699,
+  "started_at_utc": "2026-12-05T10:03:51.980789+00:00",
+  "finished_at_utc": "2026-12-05T10:04:35.681074+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/workspace",
+  "stdout": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/stdout.log",
+  "stderr": "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/stderr.log",
+  "artifacts": [
+    "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-deployment-report.json",
+    "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-desktop-qa.png",
+    "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/posadka-khvoynykh-rasteniy-mobile-qa.png",
+    "tasks/posadka-khvoynykh-rasteniy-text-only-quality-expansion-r126/artifacts/site-page-router-posadka-khvoynykh-rasteniy-candidate.php"
+  ],
+  "error": null
+}
