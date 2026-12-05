@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand next four shortest remaining text-only service pages r138",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "tractor-plow-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for vspashka-zemli-traktorom",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r138/vspashka-zemli-traktorom.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "brick-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-kirpichnogo-zabora",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r138/demontazh-kirpichnogo-zabora.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "wood-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-derevyannogo-zabora",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r138/demontazh-derevyannogo-zabora.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "mesh-fence-r138",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-zabora-iz-setki-rabitsy",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r138/demontazh-zabora-iz-setki-rabitsy.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
