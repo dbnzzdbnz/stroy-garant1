@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four next short service pages text-only r140",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "winter-demolition-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for demontazhnye-raboty-zimoy",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r140/demontazhnye-raboty-zimoy.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "general-plan-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for generalnyy-plan",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r140/generalnyy-plan.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "foundation-insulation-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for uteplenie-fundamenta-doma",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r140/uteplenie-fundamenta-doma.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "surface-plan-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for plan-pokrytiy",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r140/plan-pokrytiy.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
