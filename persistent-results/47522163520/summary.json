@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T12:55:56.699442+00:00",
+  "finished_at_utc": "2026-12-05T12:58:41.978074+00:00",
+  "total_duration_seconds": 165.278,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "winter-demolition-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for demontazhnye-raboty-zimoy",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 46.062,
+      "started_at_utc": "2026-12-05T12:55:56.711337+00:00",
+      "finished_at_utc": "2026-12-05T12:56:42.773046+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\winter-demolition-r140\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/winter-demolition-r140/workspace",
+      "stdout": "tasks/winter-demolition-r140/stdout.log",
+      "stderr": "tasks/winter-demolition-r140/stderr.log",
+      "artifacts": [
+        "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-deployment-report.json",
+        "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-desktop-qa.png",
+        "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-mobile-qa.png",
+        "tasks/winter-demolition-r140/artifacts/site-page-router-demontazhnye-raboty-zimoy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "general-plan-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for generalnyy-plan",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 40.171,
+      "started_at_utc": "2026-12-05T12:56:42.778877+00:00",
+      "finished_at_utc": "2026-12-05T12:57:22.950946+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\general-plan-r140\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/general-plan-r140/workspace",
+      "stdout": "tasks/general-plan-r140/stdout.log",
+      "stderr": "tasks/general-plan-r140/stderr.log",
+      "artifacts": [
+        "tasks/general-plan-r140/artifacts/generalnyy-plan-deployment-report.json",
+        "tasks/general-plan-r140/artifacts/generalnyy-plan-desktop-qa.png",
+        "tasks/general-plan-r140/artifacts/generalnyy-plan-mobile-qa.png",
+        "tasks/general-plan-r140/artifacts/site-page-router-generalnyy-plan-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "foundation-insulation-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for uteplenie-fundamenta-doma",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.917,
+      "started_at_utc": "2026-12-05T12:57:22.954999+00:00",
+      "finished_at_utc": "2026-12-05T12:58:01.873904+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\foundation-insulation-r140\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/foundation-insulation-r140/workspace",
+      "stdout": "tasks/foundation-insulation-r140/stdout.log",
+      "stderr": "tasks/foundation-insulation-r140/stderr.log",
+      "artifacts": [
+        "tasks/foundation-insulation-r140/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+        "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+        "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+        "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "surface-plan-r140",
+      "name": "Text-only page expansion and desktop-mobile QA for plan-pokrytiy",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 40.097,
+      "started_at_utc": "2026-12-05T12:58:01.877710+00:00",
+      "finished_at_utc": "2026-12-05T12:58:41.976048+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\surface-plan-r140\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/surface-plan-r140/workspace",
+      "stdout": "tasks/surface-plan-r140/stdout.log",
+      "stderr": "tasks/surface-plan-r140/stderr.log",
+      "artifacts": [
+        "tasks/surface-plan-r140/artifacts/plan-pokrytiy-deployment-report.json",
+        "tasks/surface-plan-r140/artifacts/plan-pokrytiy-desktop-qa.png",
+        "tasks/surface-plan-r140/artifacts/plan-pokrytiy-mobile-qa.png",
+        "tasks/surface-plan-r140/artifacts/site-page-router-plan-pokrytiy-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "winter-demolition-r140",
+  "name": "Text-only page expansion and desktop-mobile QA for demontazhnye-raboty-zimoy",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 46.062,
+  "started_at_utc": "2026-12-05T12:55:56.711337+00:00",
+  "finished_at_utc": "2026-12-05T12:56:42.773046+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\winter-demolition-r140\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/winter-demolition-r140/workspace",
+  "stdout": "tasks/winter-demolition-r140/stdout.log",
+  "stderr": "tasks/winter-demolition-r140/stderr.log",
+  "artifacts": [
+    "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-deployment-report.json",
+    "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-desktop-qa.png",
+    "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-mobile-qa.png",
+    "tasks/winter-demolition-r140/artifacts/site-page-router-demontazhnye-raboty-zimoy-candidate.php"
+  ],
+  "error": null
+}

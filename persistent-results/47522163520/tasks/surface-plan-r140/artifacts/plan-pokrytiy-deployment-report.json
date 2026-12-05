@@ -1,0 +1,135 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+  "slug": "plan-pokrytiy",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "d7fbb8c14bc422f8d4994b6916c6e7ebbc53954d7af839e3ca7a7e916c4fcdab",
+  "router_after_sha256": "4e3793f2a796b231aa708fe32deee56035afb1f5f9d8620fc271ed2b1b0f6148",
+  "router_backup": "private-backups/site-page-router.20261205_155830.919b34e6.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "План покрытий участка — дорожки, площадки и материалы мощения | Строй Гарант",
+      "description": "План покрытий участка: схема дорожек и площадок, выбор типов поверхностей, размеры, примыкания, уклоны и увязка с рельефом и водоотведением.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "h1": [
+        "План покрытий"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Назначение и структура плана покрытий",
+        "Исходные данные и обследование участка",
+        "Классификация зон по нагрузке",
+        "Геометрия дорожек и ширина проходов",
+        "Парковки, подъезды и разворотные площадки",
+        "Террасы, входные зоны и площадки отдыха",
+        "Выбор материалов и рисунка мощения",
+        "Основание и конструктивные слои",
+        "Уклоны, высотные отметки и отвод воды",
+        "Примыкания, бордюры и границы материалов",
+        "Подсчёт площадей и подготовка к реализации",
+        "Состав выдачи и контроль на площадке",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1228,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/",
+        "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "План покрытий",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\surface-plan-r140\\artifacts\\site-page-router-plan-pokrytiy-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 5550101,
+    "sha256": "4e3793f2a796b231aa708fe32deee56035afb1f5f9d8620fc271ed2b1b0f6148",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

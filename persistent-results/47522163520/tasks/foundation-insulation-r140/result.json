@@ -1,0 +1,27 @@
+{
+  "id": "foundation-insulation-r140",
+  "name": "Text-only page expansion and desktop-mobile QA for uteplenie-fundamenta-doma",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 38.917,
+  "started_at_utc": "2026-12-05T12:57:22.954999+00:00",
+  "finished_at_utc": "2026-12-05T12:58:01.873904+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\foundation-insulation-r140\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/foundation-insulation-r140/workspace",
+  "stdout": "tasks/foundation-insulation-r140/stdout.log",
+  "stderr": "tasks/foundation-insulation-r140/stderr.log",
+  "artifacts": [
+    "tasks/foundation-insulation-r140/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+    "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+    "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+    "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-mobile-qa.png"
+  ],
+  "error": null
+}

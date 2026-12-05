@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47522163520",
+  "run_attempt": 1,
+  "source_commit": "9050ec01a1f69ec5d20c6b01c8fe6c9f12fbfaf0",
+  "results_branch": "sandbox-results/run-47522163520-attempt-1",
+  "published_at_utc": "2026-12-05T12:58:43.839836+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38118701,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "59a3babd17712f25fefe7518bc2cde9ee06b6db4379dd0e04078207efdfcc24b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5638,
+      "sha256": "426a6bdd9633f0f2a2853d0c5985cd351cb196dbb23a9e4a4c6fe4172ceaf5be"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2818,
+      "sha256": "3d36671d956b86b6b1d8aaaa994dfc2eabef0f0a5d1748be1da8fdd5f774c05d"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/artifacts/site-page-router-uteplenie-fundamenta-doma-candidate.php",
+      "size_bytes": 5544762,
+      "sha256": "d7fbb8c14bc422f8d4994b6916c6e7ebbc53954d7af839e3ca7a7e916c4fcdab"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-deployment-report.json",
+      "size_bytes": 5668,
+      "sha256": "8057599ceb5c8cf3bc754b3ffa4ccc2e5bd5e0a6c4d3fde67139d7b3c5e038df"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-desktop-qa.png",
+      "size_bytes": 2594262,
+      "sha256": "9c25488960f94aba28e8ebc6112affeac0f899dc05831eefed5ed043fec47b9b"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/artifacts/uteplenie-fundamenta-doma-mobile-qa.png",
+      "size_bytes": 1394992,
+      "sha256": "1ac701c45625b8f54c942d7f3a0d50faf981cfbcab4e83b5f7a24604b62e61cc"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/result.json",
+      "size_bytes": 1235,
+      "sha256": "b05cc411dec31b4128e7aa45f5e2450758e7851eccbafe9731a81ccb54196e42"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/stdout.log",
+      "size_bytes": 483,
+      "sha256": "faba085381033adea0dff5e2352516c7bc17151032c8b24e8094d4617758c357"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/workspace/page.json",
+      "size_bytes": 16790,
+      "sha256": "ff851a397558d2905c1e321307419a809870493d26f12a5511c0f55db0e5c06e"
+    },
+    {
+      "path": "tasks/foundation-insulation-r140/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/general-plan-r140/artifacts/generalnyy-plan-deployment-report.json",
+      "size_bytes": 5616,
+      "sha256": "1b30294c596733d270d69519a197ca6b628d315224fadf1e032b1f44445331dd"
+    },
+    {
+      "path": "tasks/general-plan-r140/artifacts/generalnyy-plan-desktop-qa.png",
+      "size_bytes": 2479784,
+      "sha256": "74b88466464635576a545b6b5bfbd5915b0eab37c605462c7f91cb389cb54b68"
+    },
+    {
+      "path": "tasks/general-plan-r140/artifacts/generalnyy-plan-mobile-qa.png",
+      "size_bytes": 1378819,
+      "sha256": "85dd0f18dafabf4803682b8bba6b608ce597af9ec2186bffb49920ebc88effe1"
+    },
+    {
+      "path": "tasks/general-plan-r140/artifacts/site-page-router-generalnyy-plan-candidate.php",
+      "size_bytes": 5540075,
+      "sha256": "3cfc7e63f7b2a01a4b71c0bb9c2461b1207da35d8b6800151da9e9002622a872"
+    },
+    {
+      "path": "tasks/general-plan-r140/result.json",
+      "size_bytes": 1104,
+      "sha256": "c4b3f5e4f7dd4cbdedece3c8dca9e9a361dab36bf19a1643215abe695a658894"
+    },
+    {
+      "path": "tasks/general-plan-r140/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/general-plan-r140/stdout.log",
+      "size_bytes": 489,
+      "sha256": "e363bd843ed14365ae18dff8871ea556844d63ce153aff48a4b306415bdbde99"
+    },
+    {
+      "path": "tasks/general-plan-r140/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/general-plan-r140/workspace/page.json",
+      "size_bytes": 17072,
+      "sha256": "d59b25918bd979683ed59c579e629d6ffc46899c154ed9cdc68e0d64faa49769"
+    },
+    {
+      "path": "tasks/general-plan-r140/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/surface-plan-r140/artifacts/plan-pokrytiy-deployment-report.json",
+      "size_bytes": 5655,
+      "sha256": "3086915d3bcf9ab06d5c17044a1e0019b653666b209c260c0f4dd2846fc56607"
+    },
+    {
+      "path": "tasks/surface-plan-r140/artifacts/plan-pokrytiy-desktop-qa.png",
+      "size_bytes": 2472124,
+      "sha256": "be1d3903b7c90e364bdb3d78d2a171f972dcda98bd681f0e7c79c3a89087b295"
+    },
+    {
+      "path": "tasks/surface-plan-r140/artifacts/plan-pokrytiy-mobile-qa.png",
+      "size_bytes": 1375409,
+      "sha256": "709c21aee569b655f7c9fa28c9919c70879fa245b5121f8147a32bc722690fbf"
+    },
+    {
+      "path": "tasks/surface-plan-r140/artifacts/site-page-router-plan-pokrytiy-candidate.php",
+      "size_bytes": 5550101,
+      "sha256": "4e3793f2a796b231aa708fe32deee56035afb1f5f9d8620fc271ed2b1b0f6148"
+    },
+    {
+      "path": "tasks/surface-plan-r140/result.json",
+      "size_bytes": 1094,
+      "sha256": "d5bca8aecdbd44696498f14658017640957e019c81cc9ce2bf4917489a634aed"
+    },
+    {
+      "path": "tasks/surface-plan-r140/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/surface-plan-r140/stdout.log",
+      "size_bytes": 487,
+      "sha256": "6de47e5f7aa743c62e7e8006942baa412c7fd83039f28fdbd6be4607b35fa67d"
+    },
+    {
+      "path": "tasks/surface-plan-r140/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/surface-plan-r140/workspace/page.json",
+      "size_bytes": 16988,
+      "sha256": "c22c909bf59715d355d67b286f9b581bacaefdb3f17fa4ff97be385ad7fbfae8"
+    },
+    {
+      "path": "tasks/surface-plan-r140/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-deployment-report.json",
+      "size_bytes": 5794,
+      "sha256": "e991a0db9ebccdbf3ad4353b1eaa408056c9b1d9758384b42faf8817fd037c99"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-desktop-qa.png",
+      "size_bytes": 2619275,
+      "sha256": "1641466970491ebeed5f766fde31423f9bc0091d28b20f24394661d16a1f4ab5"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/artifacts/demontazhnye-raboty-zimoy-mobile-qa.png",
+      "size_bytes": 1387575,
+      "sha256": "89e2a307748c85be29ca7173eb113625fe1b0ad919f61fa4a17f44066ef19d63"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/artifacts/site-page-router-demontazhnye-raboty-zimoy-candidate.php",
+      "size_bytes": 5535021,
+      "sha256": "fff097fa33e6e737c1359ffcf4a53f5c61e85d0a0c9c6a19d949761f2b776701"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/result.json",
+      "size_bytes": 1199,
+      "sha256": "06852815fb478a3213f7a84c13a586970f14b3c8fdbc09b438156cd1bcbab004"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/stdout.log",
+      "size_bytes": 500,
+      "sha256": "a7a4e0c2bc44cd7161dfeee420146be05d1859f296991f8d4e5add6d80ffe815"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/workspace/page.json",
+      "size_bytes": 17483,
+      "sha256": "ad49ba0bf7fb34106b668b193add928ca42508f41ab0b364425560016146f931"
+    },
+    {
+      "path": "tasks/winter-demolition-r140/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47522163520"
+}
