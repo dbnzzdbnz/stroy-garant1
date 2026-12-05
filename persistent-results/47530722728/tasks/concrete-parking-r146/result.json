@@ -1,0 +1,27 @@
+{
+  "id": "concrete-parking-r146",
+  "name": "Text-only page expansion and desktop-mobile QA for parkovka-iz-betona",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 129.428,
+  "started_at_utc": "2026-12-05T14:32:25.200736+00:00",
+  "finished_at_utc": "2026-12-05T14:34:34.629400+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\concrete-parking-r146\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/concrete-parking-r146/workspace",
+  "stdout": "tasks/concrete-parking-r146/stdout.log",
+  "stderr": "tasks/concrete-parking-r146/stderr.log",
+  "artifacts": [
+    "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-deployment-report.json",
+    "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-desktop-qa.png",
+    "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-mobile-qa.png",
+    "tasks/concrete-parking-r146/artifacts/site-page-router-parkovka-iz-betona-candidate.php"
+  ],
+  "error": null
+}

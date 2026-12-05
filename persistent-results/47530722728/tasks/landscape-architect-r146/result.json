@@ -1,0 +1,27 @@
+{
+  "id": "landscape-architect-r146",
+  "name": "Text-only page expansion and desktop-mobile QA for landshaftnyy-arkhitektor",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 163.414,
+  "started_at_utc": "2026-12-05T14:36:42.255338+00:00",
+  "finished_at_utc": "2026-12-05T14:39:25.671216+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscape-architect-r146\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscape-architect-r146/workspace",
+  "stdout": "tasks/landscape-architect-r146/stdout.log",
+  "stderr": "tasks/landscape-architect-r146/stderr.log",
+  "artifacts": [
+    "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+    "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-desktop-qa.png",
+    "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-mobile-qa.png",
+    "tasks/landscape-architect-r146/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php"
+  ],
+  "error": null
+}

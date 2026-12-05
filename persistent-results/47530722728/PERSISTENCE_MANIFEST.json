@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47530722728",
+  "run_attempt": 1,
+  "source_commit": "692f4f14fb3266d02100220f85f83810fa3d63b3",
+  "results_branch": "sandbox-results/run-47530722728-attempt-1",
+  "published_at_utc": "2026-12-05T14:39:27.143346+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38382327,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "1edf61d998033cb246b1cfe3378c7f64baa2a30e0449ea79cda87a3b762fa1fa"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5827,
+      "sha256": "802a8ebb7e929f3c88838428e3ed53bf4859434bd4a6d049d948cbbac9ce4fc4"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2997,
+      "sha256": "2578ed97bcc3b25eae577093edc19a44f136278cb6266414468bce2eef736d19"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-deployment-report.json",
+      "size_bytes": 5479,
+      "sha256": "c563cb7573db23263b02a9fe7689aef9292f0599a4826ac9748a6f6ad770ac35"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-desktop-qa.png",
+      "size_bytes": 2431595,
+      "sha256": "49bad2e3404758648e771ccdef518d52ae85ee43c9f37b595c2b2fd6183b2ed0"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/artifacts/parkovka-iz-betona-mobile-qa.png",
+      "size_bytes": 1308308,
+      "sha256": "068e83f745345d926d267305dd15ba77ad771d689b55daa56ac12d794766c7cf"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/artifacts/site-page-router-parkovka-iz-betona-candidate.php",
+      "size_bytes": 5648646,
+      "sha256": "4849848b7630bc55a8e3b9373354844153b1cbe48852cac48ccac1688139952c"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/result.json",
+      "size_bytes": 1156,
+      "sha256": "7fda27dd8ac31c0d253b09bed08ee5e41ba5f8d46cf93c6056af996033d1a260"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/stdout.log",
+      "size_bytes": 480,
+      "sha256": "58c2a8bb6b516534513cf0942cb30038b18b54292dcfe119a3540cd0cc49e6d5"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/workspace/page.json",
+      "size_bytes": 14922,
+      "sha256": "cd9c97d9316cae96cad799313fcb480093fc753b48e0bc5a0b5daac61fc630c4"
+    },
+    {
+      "path": "tasks/concrete-parking-r146/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/artifacts/site-page-router-ukladka-granitnoy-bruschatki-candidate.php",
+      "size_bytes": 5652183,
+      "sha256": "9068a7fb9a9982a0ad103e4377c54addcbd1cd5be353d287979074bb44ad75f0"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/artifacts/ukladka-granitnoy-bruschatki-deployment-report.json",
+      "size_bytes": 5500,
+      "sha256": "1fdca293a486f0419e105bd256650e9b3ce246c932f27d1b130d5100e8259584"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/artifacts/ukladka-granitnoy-bruschatki-desktop-qa.png",
+      "size_bytes": 2549468,
+      "sha256": "efd98cd50bf80126edcdc11526fbe36fd5352db38eeb3eba073184c957f7c163"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/artifacts/ukladka-granitnoy-bruschatki-mobile-qa.png",
+      "size_bytes": 1348913,
+      "sha256": "84ae9f51aa7acd3eeef4af4730d88800cc823754d924e2428029afd9cf13867c"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/result.json",
+      "size_bytes": 1188,
+      "sha256": "3c1e9704f93b5e3e363eb4df313d12b8c4ad5aea4815dbf21f3df1dc1bbd124c"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/stdout.log",
+      "size_bytes": 486,
+      "sha256": "2a76b910d3faeb16c66c56539e9f6bca8cec66bce3d76d831b79d152cbdc1d3b"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/workspace/page.json",
+      "size_bytes": 15163,
+      "sha256": "6dd82566b8148d82821dfb5766cefd20ba217a1b073e6c3d881eb93c4524f12c"
+    },
+    {
+      "path": "tasks/granite-pavers-r146/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-deployment-report.json",
+      "size_bytes": 5726,
+      "sha256": "b1685f34eb80ba90a076639b2ea2c462e9b8a25aee4b18ba1fd7c6e513ac26f3"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-desktop-qa.png",
+      "size_bytes": 2579282,
+      "sha256": "a11983e3706ff5a32218118d1c5462cdf013b4dd7556e6f3522612635d191b3b"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/artifacts/landshaftnyy-arkhitektor-mobile-qa.png",
+      "size_bytes": 1377799,
+      "sha256": "48853a541604bfd660cfc0235262c51d1149258650ed8de24f36eaa77037ab27"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/artifacts/site-page-router-landshaftnyy-arkhitektor-candidate.php",
+      "size_bytes": 5655296,
+      "sha256": "101481bdc169d308da94ba851f47a2dbbe438120beae152950dead424b9e4f95"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/result.json",
+      "size_bytes": 1213,
+      "sha256": "0f5ca1796bf88fc2e38371380507f3b6b58b0328ed4eeabe8491cfdcc0d2fcf8"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/stdout.log",
+      "size_bytes": 498,
+      "sha256": "485acd490780eca2280ce1c228f82423b9bb2b0592d9faa31c675068b65bf518"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/workspace/page.json",
+      "size_bytes": 15995,
+      "sha256": "eee63e80badeb8a283303f612eed62927ac462e13784fcb22a7f5a0afc48573c"
+    },
+    {
+      "path": "tasks/landscape-architect-r146/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/artifacts/demontazh-shchitovykh-domov-deployment-report.json",
+      "size_bytes": 5735,
+      "sha256": "f3bb2a83fca31ac2e861ef7ab066834679a23ac61a838971cca5ce1d78c6b989"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/artifacts/demontazh-shchitovykh-domov-desktop-qa.png",
+      "size_bytes": 2585385,
+      "sha256": "6c57f4473d3a51e81440f155cf2ed4874a6a8f3195782ad1e190f16d570d72be"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/artifacts/demontazh-shchitovykh-domov-mobile-qa.png",
+      "size_bytes": 1357999,
+      "sha256": "1fc72111d8086bc50bcdf803d1e5f77ea603f232a13eca34e8a1c6cb7c64e11b"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/artifacts/site-page-router-demontazh-shchitovykh-domov-candidate.php",
+      "size_bytes": 5646577,
+      "sha256": "af3d6ba2230d639e7ed420e5e252659b6175d51c636ea1f73af70b0cd0d04c00"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/result.json",
+      "size_bytes": 1264,
+      "sha256": "85d73d45beda0816a0f44934dedfb22be5dd125e9cd1db35e7b9e99fa722be6b"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/stdout.log",
+      "size_bytes": 502,
+      "sha256": "0068dbf5aa520951369c23ae04ac21850a5ca294f51226fc49cd5bf83e358aea"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/workspace/page.json",
+      "size_bytes": 16356,
+      "sha256": "ac7fac70daedd1df778795b00821067b309223a07af1e58ac9649026ba255e92"
+    },
+    {
+      "path": "tasks/shield-house-demolition-r146/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47530722728"
+}
