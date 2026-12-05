@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Publish three next text-only service pages r149",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "brick-fences-r149",
+      "name": "Expand brick fence service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r149/kirpichnye-zabory.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "landscaping-prices-r149",
+      "name": "Expand landscaping prices page without invented price claims",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r149/tseny-na-blagoustroystvo.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "geoplastika-r149",
+      "name": "Expand geoplastic landscape design service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r149/geoplastika.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
