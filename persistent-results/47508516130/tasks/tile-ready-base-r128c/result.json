@@ -1,0 +1,27 @@
+{
+  "id": "tile-ready-base-r128c",
+  "name": "Text-only page expansion and desktop/mobile verification for ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.944,
+  "started_at_utc": "2026-12-05T10:19:08.792871+00:00",
+  "finished_at_utc": "2026-12-05T10:19:42.736758+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-ready-base-r128c\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tile-ready-base-r128c/workspace",
+  "stdout": "tasks/tile-ready-base-r128c/stdout.log",
+  "stderr": "tasks/tile-ready-base-r128c/stderr.log",
+  "artifacts": [
+    "tasks/tile-ready-base-r128c/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-candidate.php",
+    "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-deployment-report.json",
+    "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-desktop-qa.png",
+    "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-mobile-qa.png"
+  ],
+  "error": null
+}

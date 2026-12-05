@@ -1,0 +1,27 @@
+{
+  "id": "stump-chemical-r128c",
+  "name": "Text-only page expansion and desktop/mobile verification for khimicheskoe-udalenie-pney",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.846,
+  "started_at_utc": "2026-12-05T10:18:34.940886+00:00",
+  "finished_at_utc": "2026-12-05T10:19:08.788824+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-chemical-r128c\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/stump-chemical-r128c/workspace",
+  "stdout": "tasks/stump-chemical-r128c/stdout.log",
+  "stderr": "tasks/stump-chemical-r128c/stderr.log",
+  "artifacts": [
+    "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-deployment-report.json",
+    "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-desktop-qa.png",
+    "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-mobile-qa.png",
+    "tasks/stump-chemical-r128c/artifacts/site-page-router-khimicheskoe-udalenie-pney-candidate.php"
+  ],
+  "error": null
+}

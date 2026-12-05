@@ -1,0 +1,27 @@
+{
+  "id": "spil-derevev-r128c",
+  "name": "Text-only page expansion and desktop/mobile verification for spil-derevev",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 41.055,
+  "started_at_utc": "2026-12-05T10:17:20.286244+00:00",
+  "finished_at_utc": "2026-12-05T10:18:01.343647+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-r128c\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/spil-derevev-r128c/workspace",
+  "stdout": "tasks/spil-derevev-r128c/stdout.log",
+  "stderr": "tasks/spil-derevev-r128c/stderr.log",
+  "artifacts": [
+    "tasks/spil-derevev-r128c/artifacts/site-page-router-spil-derevev-candidate.php",
+    "tasks/spil-derevev-r128c/artifacts/spil-derevev-deployment-report.json",
+    "tasks/spil-derevev-r128c/artifacts/spil-derevev-desktop-qa.png",
+    "tasks/spil-derevev-r128c/artifacts/spil-derevev-mobile-qa.png"
+  ],
+  "error": null
+}

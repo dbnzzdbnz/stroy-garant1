@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-05T10:17:20.272369+00:00",
+  "finished_at_utc": "2026-12-05T10:19:42.738773+00:00",
+  "total_duration_seconds": 142.465,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 4,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "spil-derevev-r128c",
+      "name": "Text-only page expansion and desktop/mobile verification for spil-derevev",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 41.055,
+      "started_at_utc": "2026-12-05T10:17:20.286244+00:00",
+      "finished_at_utc": "2026-12-05T10:18:01.343647+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\spil-derevev-r128c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/spil-derevev-r128c/workspace",
+      "stdout": "tasks/spil-derevev-r128c/stdout.log",
+      "stderr": "tasks/spil-derevev-r128c/stderr.log",
+      "artifacts": [
+        "tasks/spil-derevev-r128c/artifacts/site-page-router-spil-derevev-candidate.php",
+        "tasks/spil-derevev-r128c/artifacts/spil-derevev-deployment-report.json",
+        "tasks/spil-derevev-r128c/artifacts/spil-derevev-desktop-qa.png",
+        "tasks/spil-derevev-r128c/artifacts/spil-derevev-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tile-flex-base-r128c",
+      "name": "Text-only page expansion and desktop/mobile verification for ukladka-plitki-s-nezhyostkim-osnovaniem",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.589,
+      "started_at_utc": "2026-12-05T10:18:01.347681+00:00",
+      "finished_at_utc": "2026-12-05T10:18:34.937100+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-flex-base-r128c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tile-flex-base-r128c/workspace",
+      "stdout": "tasks/tile-flex-base-r128c/stdout.log",
+      "stderr": "tasks/tile-flex-base-r128c/stderr.log",
+      "artifacts": [
+        "tasks/tile-flex-base-r128c/artifacts/site-page-router-ukladka-plitki-s-nezhyostkim-osnovaniem-candidate.php",
+        "tasks/tile-flex-base-r128c/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-deployment-report.json",
+        "tasks/tile-flex-base-r128c/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-desktop-qa.png",
+        "tasks/tile-flex-base-r128c/artifacts/ukladka-plitki-s-nezhyostkim-osnovaniem-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "stump-chemical-r128c",
+      "name": "Text-only page expansion and desktop/mobile verification for khimicheskoe-udalenie-pney",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.846,
+      "started_at_utc": "2026-12-05T10:18:34.940886+00:00",
+      "finished_at_utc": "2026-12-05T10:19:08.788824+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\stump-chemical-r128c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/stump-chemical-r128c/workspace",
+      "stdout": "tasks/stump-chemical-r128c/stdout.log",
+      "stderr": "tasks/stump-chemical-r128c/stderr.log",
+      "artifacts": [
+        "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-deployment-report.json",
+        "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-desktop-qa.png",
+        "tasks/stump-chemical-r128c/artifacts/khimicheskoe-udalenie-pney-mobile-qa.png",
+        "tasks/stump-chemical-r128c/artifacts/site-page-router-khimicheskoe-udalenie-pney-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tile-ready-base-r128c",
+      "name": "Text-only page expansion and desktop/mobile verification for ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.944,
+      "started_at_utc": "2026-12-05T10:19:08.792871+00:00",
+      "finished_at_utc": "2026-12-05T10:19:42.736758+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tile-ready-base-r128c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tile-ready-base-r128c/workspace",
+      "stdout": "tasks/tile-ready-base-r128c/stdout.log",
+      "stderr": "tasks/tile-ready-base-r128c/stderr.log",
+      "artifacts": [
+        "tasks/tile-ready-base-r128c/artifacts/site-page-router-ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-candidate.php",
+        "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-deployment-report.json",
+        "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-desktop-qa.png",
+        "tasks/tile-ready-base-r128c/artifacts/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
