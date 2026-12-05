@@ -1,0 +1,27 @@
+{
+  "id": "eco-parking-r141",
+  "name": "Text-only page expansion and desktop-mobile QA for ekoparkovka-iz-gazonnoy-reshyotki",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 135.431,
+  "started_at_utc": "2026-12-05T13:09:01.739914+00:00",
+  "finished_at_utc": "2026-12-05T13:11:17.173089+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\eco-parking-r141\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/eco-parking-r141/workspace",
+  "stdout": "tasks/eco-parking-r141/stdout.log",
+  "stderr": "tasks/eco-parking-r141/stderr.log",
+  "artifacts": [
+    "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+    "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+    "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-mobile-qa.png",
+    "tasks/eco-parking-r141/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dendroplan-r141",
+  "name": "Text-only page expansion and desktop-mobile QA for dendroplan",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 74.224,
+  "started_at_utc": "2026-12-05T13:05:23.057416+00:00",
+  "finished_at_utc": "2026-12-05T13:06:37.283322+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\dendroplan-r141\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dendroplan-r141/workspace",
+  "stdout": "tasks/dendroplan-r141/stdout.log",
+  "stderr": "tasks/dendroplan-r141/stderr.log",
+  "artifacts": [
+    "tasks/dendroplan-r141/artifacts/dendroplan-deployment-report.json",
+    "tasks/dendroplan-r141/artifacts/dendroplan-desktop-qa.png",
+    "tasks/dendroplan-r141/artifacts/dendroplan-mobile-qa.png",
+    "tasks/dendroplan-r141/artifacts/site-page-router-dendroplan-candidate.php"
+  ],
+  "error": null
+}

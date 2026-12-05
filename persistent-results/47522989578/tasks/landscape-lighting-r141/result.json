@@ -1,0 +1,27 @@
+{
+  "id": "landscape-lighting-r141",
+  "name": "Text-only page expansion and desktop-mobile QA for landshaftnoe-osveshchenie-uchastka",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 83.872,
+  "started_at_utc": "2026-12-05T13:06:37.287361+00:00",
+  "finished_at_utc": "2026-12-05T13:08:01.160789+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscape-lighting-r141\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscape-lighting-r141/workspace",
+  "stdout": "tasks/landscape-lighting-r141/stdout.log",
+  "stderr": "tasks/landscape-lighting-r141/stderr.log",
+  "artifacts": [
+    "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-deployment-report.json",
+    "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-desktop-qa.png",
+    "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-mobile-qa.png",
+    "tasks/landscape-lighting-r141/artifacts/site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php"
+  ],
+  "error": null
+}

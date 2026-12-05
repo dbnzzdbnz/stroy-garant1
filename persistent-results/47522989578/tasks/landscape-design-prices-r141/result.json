@@ -1,0 +1,27 @@
+{
+  "id": "landscape-design-prices-r141",
+  "name": "Text-only page expansion and desktop-mobile QA for tseny-na-landshaftnyy-dizayn",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 60.568,
+  "started_at_utc": "2026-12-05T13:08:01.166849+00:00",
+  "finished_at_utc": "2026-12-05T13:09:01.735850+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscape-design-prices-r141\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscape-design-prices-r141/workspace",
+  "stdout": "tasks/landscape-design-prices-r141/stdout.log",
+  "stderr": "tasks/landscape-design-prices-r141/stderr.log",
+  "artifacts": [
+    "tasks/landscape-design-prices-r141/artifacts/site-page-router-tseny-na-landshaftnyy-dizayn-candidate.php",
+    "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-deployment-report.json",
+    "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-desktop-qa.png",
+    "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-mobile-qa.png"
+  ],
+  "error": null
+}

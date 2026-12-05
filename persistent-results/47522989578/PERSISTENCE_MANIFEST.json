@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47522989578",
+  "run_attempt": 1,
+  "source_commit": "942323c8eee27d28276245d53c8107f73f52285b",
+  "results_branch": "sandbox-results/run-47522989578-attempt-1",
+  "published_at_utc": "2026-12-05T13:11:19.326490+00:00",
+  "persisted_file_count": 43,
+  "persisted_bytes": 38405109,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "78d69bc8ffd34207421a7ccfbeba5c1b8226ffc89ad59a1e8e47cd19776c6471"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5774,
+      "sha256": "ce711df21aaced8ec7e0be4bfa787654479018a07b3349d9be147d70476875fd"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2954,
+      "sha256": "8116b0f7c1e4735589e73bcbd868571cfda919f5120b7f7a7299a017b89a927a"
+    },
+    {
+      "path": "tasks/dendroplan-r141/artifacts/dendroplan-deployment-report.json",
+      "size_bytes": 5722,
+      "sha256": "63e54c4bdfc0382632539380f1207698ef3d64673f8c499fb937664f631931a2"
+    },
+    {
+      "path": "tasks/dendroplan-r141/artifacts/dendroplan-desktop-qa.png",
+      "size_bytes": 2506846,
+      "sha256": "ac9978bf7ce7b20df7b3a14ade3fcdd60d4cac4ea0b83f088e507cc327a25aae"
+    },
+    {
+      "path": "tasks/dendroplan-r141/artifacts/dendroplan-mobile-qa.png",
+      "size_bytes": 1403287,
+      "sha256": "ea381325864ed5c61f6c014c13dd2511eadfa1f02e94c5dc50728f6d8cbc71ce"
+    },
+    {
+      "path": "tasks/dendroplan-r141/artifacts/site-page-router-dendroplan-candidate.php",
+      "size_bytes": 5556052,
+      "sha256": "edf06c8906cde90a7ba76d96449f08dd93035ede9a2eb966c265d030a32186c6"
+    },
+    {
+      "path": "tasks/dendroplan-r141/result.json",
+      "size_bytes": 1061,
+      "sha256": "9e15edc014acf86319c0cf88e9ba04d8490a4e3011d0fc719ee5c9c9d1b6d7f9"
+    },
+    {
+      "path": "tasks/dendroplan-r141/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/dendroplan-r141/stdout.log",
+      "size_bytes": 484,
+      "sha256": "b42955aa620cfc4449123cdfca7b40847181341aaf867d8299fc3df8571759d5"
+    },
+    {
+      "path": "tasks/dendroplan-r141/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/dendroplan-r141/workspace/page.json",
+      "size_bytes": 18011,
+      "sha256": "91403fac4944dba35304eb14361a32191ff0c5f0c8bcd6cce67dcda3e855a276"
+    },
+    {
+      "path": "tasks/dendroplan-r141/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-deployment-report.json",
+      "size_bytes": 5890,
+      "sha256": "18c99b36e83e406cf0a2b69bed96c732cf89d472b5b340a32aef711394ef4b65"
+    },
+    {
+      "path": "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-desktop-qa.png",
+      "size_bytes": 2598032,
+      "sha256": "f1ef4e2052d16922496d94ed11566b7b1519a3f7cd0c80eebd269d3d8e1dbe87"
+    },
+    {
+      "path": "tasks/eco-parking-r141/artifacts/ekoparkovka-iz-gazonnoy-reshyotki-mobile-qa.png",
+      "size_bytes": 1363891,
+      "sha256": "2b1106e2ec4bfc1801c2c32fb3a13906e52ed6b034d6ab6d8def6a1487d13e90"
+    },
+    {
+      "path": "tasks/eco-parking-r141/artifacts/site-page-router-ekoparkovka-iz-gazonnoy-reshyotki-candidate.php",
+      "size_bytes": 5570037,
+      "sha256": "458357f58d06a4768ba407568105de259598d0626e07f0d8fcd209ec4358b5be"
+    },
+    {
+      "path": "tasks/eco-parking-r141/result.json",
+      "size_bytes": 1186,
+      "sha256": "65d2c30aeb84d403f11320915815c30d46b7ced7a5d98ade3d1089a68aa552c9"
+    },
+    {
+      "path": "tasks/eco-parking-r141/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/eco-parking-r141/stdout.log",
+      "size_bytes": 495,
+      "sha256": "c268514469f44ec221e195bbebb43bad308f47a16732707c33de37ade2a0f6e7"
+    },
+    {
+      "path": "tasks/eco-parking-r141/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/eco-parking-r141/workspace/page.json",
+      "size_bytes": 16622,
+      "sha256": "f6c60e9f2897f072b75e4b31f61048512b7ecad6fb01d0c511cfeecc5f84d832"
+    },
+    {
+      "path": "tasks/eco-parking-r141/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/artifacts/site-page-router-tseny-na-landshaftnyy-dizayn-candidate.php",
+      "size_bytes": 5565648,
+      "sha256": "a0f68285ddd0ab39f5a001061316bb7a4e45ffb96c18cf08e67dc2c979b2139e"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-deployment-report.json",
+      "size_bytes": 5828,
+      "sha256": "7b3a08c817c2bcb389610fe6dfe73af7e5e2c787ef6d5b549c9c573b9794618a"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-desktop-qa.png",
+      "size_bytes": 2607944,
+      "sha256": "a0676e8a2961872bcbdb582827b18efaaa6fb6169da94464e19e6dd3674447f1"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/artifacts/tseny-na-landshaftnyy-dizayn-mobile-qa.png",
+      "size_bytes": 1393056,
+      "sha256": "0f6a1d7c2a9e93f3ffa1d672f02e3475fbea945eea1d0e3200fec35a8916d6fd"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/result.json",
+      "size_bytes": 1268,
+      "sha256": "cdd6c358e8a90ff179512d7338aaab548bd4f05bb66109b777004940ef5d3fa7"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/stdout.log",
+      "size_bytes": 490,
+      "sha256": "d0c0ba3f53c184605bfff0176fda3a3f658f40f56a692bbf23697adf5b004e76"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/workspace/page.json",
+      "size_bytes": 16911,
+      "sha256": "de2b9a3e3c08b1b68debcb65488ba8d9c0e17684e764bdb62444ec0a88744743"
+    },
+    {
+      "path": "tasks/landscape-design-prices-r141/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-deployment-report.json",
+      "size_bytes": 5909,
+      "sha256": "13f52ce2d527e3d6d1f2059794400c3a20b719faf3c3a348e169122be58a2ea3"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-desktop-qa.png",
+      "size_bytes": 2629372,
+      "sha256": "4452727e1c9128e5372a2b25585c719a8b5442b92489b1306609317c8501ca25"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/artifacts/landshaftnoe-osveshchenie-uchastka-mobile-qa.png",
+      "size_bytes": 1402106,
+      "sha256": "3a8185059e99a0f79e8b09d9c2f1181470e7d00c90ddb5b465593d6d715bf12d"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/artifacts/site-page-router-landshaftnoe-osveshchenie-uchastka-candidate.php",
+      "size_bytes": 5561069,
+      "sha256": "691db42b9c2e6a5009947ee594009a80cc8079ed275e4c7603875eb92328440d"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/result.json",
+      "size_bytes": 1253,
+      "sha256": "4478a19c5e816957898cb606ab011f354741662c81c48d64e0d3f98613937fff"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/stdout.log",
+      "size_bytes": 496,
+      "sha256": "4b1628b810028543b52e4a3ec9487a262dde2fd2eeb0713bcf23bba1038f246c"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/workspace/page.json",
+      "size_bytes": 17026,
+      "sha256": "3896a7ac962948a4fbf82be76a24ea9610b16d81306780f1d333cbf79348cc28"
+    },
+    {
+      "path": "tasks/landscape-lighting-r141/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47522989578"
+}
