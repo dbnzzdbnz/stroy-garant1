@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "Expand four shortest remaining service pages with original detailed text-only content r128",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "spil-derev-text-only-quality-expansion-r128",
+      "name": "Expand existing service page spil-derev with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r128/spil-derev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "ukladka-plitki-s-nezhyostkim-osnovaniem-text-only-quality-expansion-r128",
+      "name": "Expand existing service page ukladka-plitki-s-nezhyostkim-osnovaniem with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r128/ukladka-plitki-s-nezhyostkim-osnovaniem.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "khimicheskoe-udalenie-pney-text-only-quality-expansion-r128",
+      "name": "Expand existing service page khimicheskoe-udalenie-pney with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r128/khimicheskoe-udalenie-pney.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie-text-only-quality-expansion-r128",
+      "name": "Expand existing service page ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie with original detailed text-only content and verify desktop and mobile layout",
+      "timeout_seconds": 1800,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r128/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
