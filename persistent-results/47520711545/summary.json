@@ -1,0 +1,112 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-05T12:38:56.583283+00:00",
+  "finished_at_utc": "2026-12-05T12:38:56.711238+00:00",
+  "total_duration_seconds": 0.127,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 4,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "proflist-fence-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-zabora-iz-proflista (Демонтаж забора из профлиста)",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-05T12:38:56.593952+00:00",
+      "finished_at_utc": "2026-12-05T12:38:56.595975+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\proflist-fence-r139\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/proflist-fence-r139/workspace",
+      "stdout": "tasks/proflist-fence-r139/stdout.log",
+      "stderr": "tasks/proflist-fence-r139/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 129-136: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "metal-picket-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for demontazh-metallicheskogo-shtaketnika (Демонтаж металлического штакетника)",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-05T12:38:56.600047+00:00",
+      "finished_at_utc": "2026-12-05T12:38:56.602070+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\metal-picket-r139\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/metal-picket-r139/workspace",
+      "stdout": "tasks/metal-picket-r139/stdout.log",
+      "stderr": "tasks/metal-picket-r139/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 135-142: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "lawn-care-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for ukhod-za-gazonom (Уход за газоном)",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-05T12:38:56.607731+00:00",
+      "finished_at_utc": "2026-12-05T12:38:56.609260+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\lawn-care-r139\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/lawn-care-r139/workspace",
+      "stdout": "tasks/lawn-care-r139/stdout.log",
+      "stderr": "tasks/lawn-care-r139/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 111-114: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "private-house-demolition-r139",
+      "name": "Text-only service page expansion and desktop/mobile verification for snos-chastnykh-domov (Снос частных домов)",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-05T12:38:56.613370+00:00",
+      "finished_at_utc": "2026-12-05T12:38:56.615425+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\private-house-demolition-r139\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/private-house-demolition-r139/workspace",
+      "stdout": "tasks/private-house-demolition-r139/stdout.log",
+      "stderr": "tasks/private-house-demolition-r139/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 130-133: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

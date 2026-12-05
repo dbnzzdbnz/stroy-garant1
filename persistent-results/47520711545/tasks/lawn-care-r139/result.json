@@ -1,0 +1,22 @@
+{
+  "id": "lawn-care-r139",
+  "name": "Text-only service page expansion and desktop/mobile verification for ukhod-za-gazonom (Уход за газоном)",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 0.002,
+  "started_at_utc": "2026-12-05T12:38:56.607731+00:00",
+  "finished_at_utc": "2026-12-05T12:38:56.609260+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\lawn-care-r139\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/lawn-care-r139/workspace",
+  "stdout": "tasks/lawn-care-r139/stdout.log",
+  "stderr": "tasks/lawn-care-r139/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 111-114: character maps to <undefined>"
+}

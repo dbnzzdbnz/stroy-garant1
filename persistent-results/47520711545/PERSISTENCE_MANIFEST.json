@@ -1,0 +1,155 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47520711545",
+  "run_attempt": 1,
+  "source_commit": "79c8d62f4bbd21d03583aabda8454501418a75f8",
+  "results_branch": "sandbox-results/run-47520711545-attempt-1",
+  "published_at_utc": "2026-12-05T12:38:59.839282+00:00",
+  "persisted_file_count": 27,
+  "persisted_bytes": 219342,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "5e095a618f5fd6fc924284af95f3124236620a9e5cb0804721f197c6e59b7f36"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4865,
+      "sha256": "91c9dc137d994fbc14dcb230f0239b24e98ad58130bee2068facb0768b1d7bc7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2253,
+      "sha256": "dd66a0da2a55211d33021f725a02c53a8945dfe26234aad7432df9c64cb9d01c"
+    },
+    {
+      "path": "tasks/lawn-care-r139/result.json",
+      "size_bytes": 930,
+      "sha256": "8f0dbe1fe3a70042dfbf65cf3c964b922d54d6c38ce066f64dbf03b099370b34"
+    },
+    {
+      "path": "tasks/lawn-care-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/lawn-care-r139/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/page.json",
+      "size_bytes": 16211,
+      "sha256": "e675ec47d1aaa95922179b77f84e0c1792d1e78e7af262aa62e14d8fa1aa91b4"
+    },
+    {
+      "path": "tasks/lawn-care-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/metal-picket-r139/result.json",
+      "size_bytes": 1004,
+      "sha256": "f421e5c9dea24ea14d6092cb5466e36cba4a69140b1026c7972ddafd7e7d7269"
+    },
+    {
+      "path": "tasks/metal-picket-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/metal-picket-r139/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/page.json",
+      "size_bytes": 16436,
+      "sha256": "9248496180c071e7b422824715cc001f742ac40df5a53f5e6d3c2e5279d20598"
+    },
+    {
+      "path": "tasks/metal-picket-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/result.json",
+      "size_bytes": 1015,
+      "sha256": "39b1139069ac537aac1bffcc1173060185db9e36aca066990cf81452b2b04ddd"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/page.json",
+      "size_bytes": 18299,
+      "sha256": "cc091e45420f288eab8e004fcdafc3df3468f423902ff4fc72a032f6a2503db9"
+    },
+    {
+      "path": "tasks/private-house-demolition-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/result.json",
+      "size_bytes": 993,
+      "sha256": "4785c4d38f7aa1f1b0eabba11035c48890e6bc275990d3b04e0a145f26866155"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/page.json",
+      "size_bytes": 16948,
+      "sha256": "ba3711d375cf2ce42e927c7fb46892ee9e259dc6ab8829f8170170ee62fc3cf6"
+    },
+    {
+      "path": "tasks/proflist-fence-r139/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47520711545"
+}
