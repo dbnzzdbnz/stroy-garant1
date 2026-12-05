@@ -1,0 +1,27 @@
+{
+  "id": "wood-chipping-r147",
+  "name": "Text-only page expansion and desktop-mobile QA for izmelchenie-vetok-v-shchepu",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 199.484,
+  "started_at_utc": "2026-12-05T18:18:31.472223+00:00",
+  "finished_at_utc": "2026-12-05T18:21:50.957770+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\wood-chipping-r147\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/wood-chipping-r147/workspace",
+  "stdout": "tasks/wood-chipping-r147/stdout.log",
+  "stderr": "tasks/wood-chipping-r147/stderr.log",
+  "artifacts": [
+    "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+    "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-desktop-qa.png",
+    "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-mobile-qa.png",
+    "tasks/wood-chipping-r147/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php"
+  ],
+  "error": null
+}

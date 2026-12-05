@@ -1,0 +1,27 @@
+{
+  "id": "driveway-entry-r147",
+  "name": "Text-only page expansion and desktop-mobile QA for ustroystvo-zaezda-na-uchastok",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 259.346,
+  "started_at_utc": "2026-12-05T18:22:04.289751+00:00",
+  "finished_at_utc": "2026-12-05T18:26:23.637817+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\driveway-entry-r147\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/driveway-entry-r147/workspace",
+  "stdout": "tasks/driveway-entry-r147/stdout.log",
+  "stderr": "tasks/driveway-entry-r147/stderr.log",
+  "artifacts": [
+    "tasks/driveway-entry-r147/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+    "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+    "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+    "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png"
+  ],
+  "error": null
+}

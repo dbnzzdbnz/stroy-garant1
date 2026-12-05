@@ -1,0 +1,129 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-05T18:15:03.980178+00:00",
+  "finished_at_utc": "2026-12-05T18:26:23.639476+00:00",
+  "total_duration_seconds": 679.659,
+  "task_count": 4,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "paving-blocks-r147",
+      "name": "Text-only page expansion and desktop-mobile QA for ukladka-trotuarnoy-bruschatki",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 207.47,
+      "started_at_utc": "2026-12-05T18:15:03.995170+00:00",
+      "finished_at_utc": "2026-12-05T18:18:31.466151+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\paving-blocks-r147\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/paving-blocks-r147/workspace",
+      "stdout": "tasks/paving-blocks-r147/stdout.log",
+      "stderr": "tasks/paving-blocks-r147/stderr.log",
+      "artifacts": [
+        "tasks/paving-blocks-r147/artifacts/site-page-router-ukladka-trotuarnoy-bruschatki-candidate.php",
+        "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-deployment-report.json",
+        "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-desktop-qa.png",
+        "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "wood-chipping-r147",
+      "name": "Text-only page expansion and desktop-mobile QA for izmelchenie-vetok-v-shchepu",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 199.484,
+      "started_at_utc": "2026-12-05T18:18:31.472223+00:00",
+      "finished_at_utc": "2026-12-05T18:21:50.957770+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\wood-chipping-r147\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/wood-chipping-r147/workspace",
+      "stdout": "tasks/wood-chipping-r147/stdout.log",
+      "stderr": "tasks/wood-chipping-r147/stderr.log",
+      "artifacts": [
+        "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+        "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-desktop-qa.png",
+        "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-mobile-qa.png",
+        "tasks/wood-chipping-r147/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "holiday-lighting-r147",
+      "name": "Text-only page expansion and desktop-mobile QA for novogodnee-osveshchenie-zagorodnogo-doma",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 13.323,
+      "started_at_utc": "2026-12-05T18:21:50.962608+00:00",
+      "finished_at_utc": "2026-12-05T18:22:04.285694+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\holiday-lighting-r147\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/holiday-lighting-r147/workspace",
+      "stdout": "tasks/holiday-lighting-r147/stdout.log",
+      "stderr": "tasks/holiday-lighting-r147/stderr.log",
+      "artifacts": [
+        "tasks/holiday-lighting-r147/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "driveway-entry-r147",
+      "name": "Text-only page expansion and desktop-mobile QA for ustroystvo-zaezda-na-uchastok",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 259.346,
+      "started_at_utc": "2026-12-05T18:22:04.289751+00:00",
+      "finished_at_utc": "2026-12-05T18:26:23.637817+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\driveway-entry-r147\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/driveway-entry-r147/workspace",
+      "stdout": "tasks/driveway-entry-r147/stdout.log",
+      "stderr": "tasks/driveway-entry-r147/stderr.log",
+      "artifacts": [
+        "tasks/driveway-entry-r147/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+        "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+        "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+        "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

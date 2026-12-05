@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\holiday-lighting-r147\workspace\_cloud_task.py", line 2, in <module>
+    exec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))
+  File "worker.py", line 256, in <module>
+    main_html = build_main()
+                ^^^^^^^^^^^^
+  File "worker.py", line 190, in build_main
+    raise RuntimeError("Fewer than three related services are confirmed in the live registry.")
+RuntimeError: Fewer than three related services are confirmed in the live registry.

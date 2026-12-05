@@ -1,0 +1,27 @@
+{
+  "id": "paving-blocks-r147",
+  "name": "Text-only page expansion and desktop-mobile QA for ukladka-trotuarnoy-bruschatki",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 207.47,
+  "started_at_utc": "2026-12-05T18:15:03.995170+00:00",
+  "finished_at_utc": "2026-12-05T18:18:31.466151+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\paving-blocks-r147\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/paving-blocks-r147/workspace",
+  "stdout": "tasks/paving-blocks-r147/stdout.log",
+  "stderr": "tasks/paving-blocks-r147/stderr.log",
+  "artifacts": [
+    "tasks/paving-blocks-r147/artifacts/site-page-router-ukladka-trotuarnoy-bruschatki-candidate.php",
+    "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-deployment-report.json",
+    "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-desktop-qa.png",
+    "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-mobile-qa.png"
+  ],
+  "error": null
+}

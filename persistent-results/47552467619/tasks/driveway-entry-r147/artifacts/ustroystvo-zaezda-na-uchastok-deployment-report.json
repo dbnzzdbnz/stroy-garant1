@@ -1,0 +1,142 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+  "slug": "ustroystvo-zaezda-na-uchastok",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "938a6eee3c984f15fc55eff4724888b9ea81d324d1c58bf72c29bf1f08f4573a",
+  "router_after_sha256": "3b723b86009811e18e0e94fa574ee2a80989bd03ac702a8248fc3b840942330f",
+  "router_backup": "private-backups/site-page-router.20261205_212611.3a09de61.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Устройство заезда на участок под автомобиль | Строй Гарант",
+      "description": "Устройство заезда на участок: оценка примыкания к дороге и канаве, подготовка основания, водопропуск, укрепление и покрытие.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+      "h1": [
+        "Устройство заезда на участок"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Когда нужен новый или восстановленный заезд",
+        "Обследование дороги и границы участка",
+        "Ширина, радиус и тип транспорта",
+        "Подготовка грунта и основания",
+        "Примыкание к канаве и водопропуск",
+        "Укрепление откосов, краёв и обочины",
+        "Выбор финишного покрытия",
+        "Сопряжение с воротами и внутренней парковкой",
+        "Коммуникации и согласование примыкания",
+        "Что влияет на стоимость устройства заезда",
+        "Как проверяют готовый въезд",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1129,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Устройство заезда на участок",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\driveway-entry-r147\\artifacts\\site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+    "stderr": ""
+  },
+  "upload_id": "ce38fc8bbd04f261af57f44bcf4ecf4c",
+  "resume_attempts": [
+    {
+      "attempt": 1,
+      "received_bytes": 4194304,
+      "error_type": "SiteUploadInterruptedError"
+    }
+  ],
+  "router_upload": {
+    "committed": true,
+    "bytes": 5664736,
+    "sha256": "3b723b86009811e18e0e94fa574ee2a80989bd03ac702a8248fc3b840942330f",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}

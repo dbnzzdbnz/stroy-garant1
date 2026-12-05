@@ -1,0 +1,220 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47552467619",
+  "run_attempt": 1,
+  "source_commit": "00a3319114a7e3bad976b511a0b7646247b5126b",
+  "results_branch": "sandbox-results/run-47552467619-attempt-1",
+  "published_at_utc": "2026-12-05T18:26:25.929215+00:00",
+  "persisted_file_count": 40,
+  "persisted_bytes": 28898126,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "bd132cd912d23ac3691524504e14001aedba791ea3752e37bec8e54dbf1bc50c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5516,
+      "sha256": "59323d1e78fd76c82d4a4f7b3ce70fed979518befd6b6d02bdd6cbd137460a73"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2749,
+      "sha256": "263b0c62c579d5c210c016224cc5a4073064d4d7ea3d1fbcc487e79358cfb47c"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/artifacts/site-page-router-ustroystvo-zaezda-na-uchastok-candidate.php",
+      "size_bytes": 5664736,
+      "sha256": "3b723b86009811e18e0e94fa574ee2a80989bd03ac702a8248fc3b840942330f"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-deployment-report.json",
+      "size_bytes": 5710,
+      "sha256": "0e44097e0209fcd09923762dbde2324d72519ba582d2f3eba7c8a2570ca2f0ae"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-desktop-qa.png",
+      "size_bytes": 2568937,
+      "sha256": "301be0297e9788daa6d4c2fdeecba239618a03e8585439645fd7701efe426b79"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/artifacts/ustroystvo-zaezda-na-uchastok-mobile-qa.png",
+      "size_bytes": 1340424,
+      "sha256": "07cbb5fa53bb067223cf2f1789dd8451713c83912c72e760faa0ccf77f00a450"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/result.json",
+      "size_bytes": 1193,
+      "sha256": "8a3f293db4e07bb7e39682f8414cced8fc1be27ef467e9cf8ab6dea25c034e05"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/stdout.log",
+      "size_bytes": 491,
+      "sha256": "0e25caaadb02d5589a6865bea64c7214ca7eaa63e504a89d5585ec8cf08477b7"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/workspace/page.json",
+      "size_bytes": 15887,
+      "sha256": "864759753a6f8aeac1f55939dbff684436e9c953ececbce982ca7d34c63cad3c"
+    },
+    {
+      "path": "tasks/driveway-entry-r147/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/artifacts/novogodnee-osveshchenie-zagorodnogo-doma-deployment-report.json",
+      "size_bytes": 1073,
+      "sha256": "408ffbc1716509c3c11a3bd69ad1d6254c890d935d2630cc7297e23178f91d8c"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/result.json",
+      "size_bytes": 973,
+      "sha256": "c4a925b02c0551634a36a595d0434ad851e6be6a7f8c60d1bf6738bc3b43a302"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/stderr.log",
+      "size_bytes": 591,
+      "sha256": "3e89b337f6e22bac44145bb1c78c13530f7e92f71cc64e605201eea1297ca7ee"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/stdout.log",
+      "size_bytes": 1114,
+      "sha256": "657567a5a3266d06f616846e9b656c3da639e50196daeb78fd10f6d3eab048b8"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/workspace/page.json",
+      "size_bytes": 16012,
+      "sha256": "2595af3c91db73aa538ce47afec57f89fdb50697bd8a64505b87ebe75510f289"
+    },
+    {
+      "path": "tasks/holiday-lighting-r147/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/artifacts/site-page-router-ukladka-trotuarnoy-bruschatki-candidate.php",
+      "size_bytes": 5658541,
+      "sha256": "6c85dc94e5ea945dbd46b810748ba3ee1834b0318b9a87b389225fd0a925def7"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-deployment-report.json",
+      "size_bytes": 5571,
+      "sha256": "785331c433dd7f3d0ec7c94734779266311927d9c13b9218265651f3a5c13d71"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-desktop-qa.png",
+      "size_bytes": 2551095,
+      "sha256": "568b655df668edc3c033f6bd6e67330b99909b571582756209b14dc8f1b80a2c"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/artifacts/ukladka-trotuarnoy-bruschatki-mobile-qa.png",
+      "size_bytes": 1332916,
+      "sha256": "d294490d5e5426b7eabdd39d5258481471033458d7ca22cafe58c01bb7f73d8a"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/result.json",
+      "size_bytes": 1183,
+      "sha256": "00944c24b13c73351d4d839c6638d97909832c56d3c5b77d5d04def1c50c2076"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/stdout.log",
+      "size_bytes": 487,
+      "sha256": "69f2a70c77d0eac1b1fa93421388d9096fd67faed217d750c279e328da35dae7"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/workspace/page.json",
+      "size_bytes": 15175,
+      "sha256": "33c4dc81ff94f6d62bf25898bc49aa40c6dcb00f4c3a8e21ae11b1858d42a8d1"
+    },
+    {
+      "path": "tasks/paving-blocks-r147/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-deployment-report.json",
+      "size_bytes": 5566,
+      "sha256": "88005958eb81c7d4e1f6a762d6eaff23c0e9ea06929c0403ace34641943e54ac"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-desktop-qa.png",
+      "size_bytes": 2553591,
+      "sha256": "26d0cd7d1f40c7207d58e53023cb87c662f00926a87f2f8e1a2c8a1aafb70290"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/artifacts/izmelchenie-vetok-v-shchepu-mobile-qa.png",
+      "size_bytes": 1330282,
+      "sha256": "714ae3a1c68dd80303c5501498e9e37b7d43f49b7ecaa0ae79cfcdf88fe0383d"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/artifacts/site-page-router-izmelchenie-vetok-v-shchepu-candidate.php",
+      "size_bytes": 5661273,
+      "sha256": "938a6eee3c984f15fc55eff4724888b9ea81d324d1c58bf72c29bf1f08f4573a"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/result.json",
+      "size_bytes": 1174,
+      "sha256": "8a5e647647cacbbbdeac566c7f000ebb1328ff0a53e8a46370e949802e3c41a8"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/stdout.log",
+      "size_bytes": 497,
+      "sha256": "0eb485e011c5e47103aff819b1a134cd27385945dc5102a0377968cede0c3ed8"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/workspace/page.json",
+      "size_bytes": 14981,
+      "sha256": "875c6b6ab03e5e814a600c80ca3aeb89a9927f8760f888c8b030a7dfdf01443e"
+    },
+    {
+      "path": "tasks/wood-chipping-r147/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47552467619"
+}
