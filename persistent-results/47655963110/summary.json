@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T13:37:11.114385+00:00",
+  "finished_at_utc": "2026-12-06T13:37:15.904613+00:00",
+  "total_duration_seconds": 4.79,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-design-final-verification",
+      "name": "Verify live menu captions, accessibility labels, scrollbar styles and all service buttons",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 4.78,
+      "started_at_utc": "2026-12-06T13:37:11.122420+00:00",
+      "finished_at_utc": "2026-12-06T13:37:15.904613+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-design-final-verification\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-design-final-verification/workspace",
+      "stdout": "tasks/homepage-design-final-verification/stdout.log",
+      "stderr": "tasks/homepage-design-final-verification/stderr.log",
+      "artifacts": [
+        "tasks/homepage-design-final-verification/artifacts/homepage-design-final-verification.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

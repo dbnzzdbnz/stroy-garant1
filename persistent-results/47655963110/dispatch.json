@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d0b8c1b7054716782d7b23a261e53f70994f8eba",
+  "run_id": "47655963110",
+  "manifests": [
+    {
+      "path": "inbox/homepage-design-final-verification-20261206.json",
+      "name": "Final public verification of updated homepage navigation and service cards — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

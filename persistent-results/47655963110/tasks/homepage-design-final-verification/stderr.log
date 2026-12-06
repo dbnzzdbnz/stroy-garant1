@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\homepage-design-final-verification\workspace\_cloud_task.py", line 97, in <module>
+    if not results["verified"]:raise RuntimeError("Final verification has unresolved checks; inspect artifact.")
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Final verification has unresolved checks; inspect artifact.

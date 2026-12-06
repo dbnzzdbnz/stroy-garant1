@@ -1,0 +1,55 @@
+{
+  "homepage": {
+    "status": 200,
+    "url": "https://stroy-garant1.ru/?design-check=20261206-verify"
+  },
+  "mega_menu": {
+    "anchor_count": 3,
+    "short_label_examples": {
+      "Вспашка земли на дачном участке": {
+        "short_visible_text_count": 0,
+        "preserved_full_accessible_label": false
+      },
+      "Ливневая канализация и водоотведение": {
+        "short_visible_text_count": 0,
+        "preserved_full_accessible_label": false
+      },
+      "Проектирование малых архитектурных форм": {
+        "short_visible_text_count": 0,
+        "preserved_full_accessible_label": false
+      },
+      "Демонтаж домов и сооружений": {
+        "short_visible_text_count": 0,
+        "preserved_full_accessible_label": false
+      }
+    },
+    "sample_visible_short_labels": [
+      "Вспашка участка",
+      "Ливневая канализация",
+      "Проект МАФ",
+      "Демонтаж домов"
+    ],
+    "full_original_labels_absent_from_visible_menu": true,
+    "full_original_labels_kept_for_accessibility": false,
+    "custom_scrollbar_marker": true,
+    "category_card_marker": true
+  },
+  "service_grid": {
+    "more_button_count": 8,
+    "old_round_button_count": 0,
+    "route_count": 8
+  },
+  "stylesheet": {
+    "status": 200,
+    "url": "https://stroy-garant1.ru/css/homepage-system.css?v=20261206-1",
+    "cta_marker": true,
+    "button_style": true
+  },
+  "file_hashes": {
+    "site-header.php": "246a3648787596137bb0b1dcb11a73c8ae10ee4807783a6c3969c9ea7b088df1",
+    "index.php": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+    "css/homepage-system.css": "dd767f1d28cdd220f5a268f858459fdc052bde8772a319f13d9eb1cc8d8d86f1"
+  },
+  "database_operations": 0,
+  "verified": false
+}
