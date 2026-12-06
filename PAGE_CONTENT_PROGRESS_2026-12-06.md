@@ -188,6 +188,6 @@
 - 6 декабря 2026 г. повторно запущен job партии r149.
 - GitHub назначил hosted runner: `runner_id=1000000446`, `runner_name=GitHub Actions 1000000446`.
 - Шаг `Set up job` завершился успешно; job перешёл в `in_progress`.
-- На последней проверке выполнялся шаг `Check out the exact submitted commit`; шаг `Execute manifests submitted through inbox` ещё не начался.
+- Последняя проверка: `Check out the exact submitted commit` и `Set up Python` завершились успешно; сейчас выполняется `Install Playwright and verify Chrome`. Шаг `Execute manifests submitted through inbox` ещё не начался.
 - Deployment reports и артефактов пока нет. Три страницы r149 остаются неподтверждёнными как опубликованные.
 - Вывод: блокировка **назначения runner** снялась как минимум для одной попытки. Полное восстановление workflow и публикации ещё проверяется.
