@@ -1,0 +1,24 @@
+{
+  "id": "inspect-mobile-catalog-groups",
+  "name": "Read-only extraction of existing mobile category and direct subcategory links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 5.304,
+  "started_at_utc": "2026-12-06T15:00:00.634003+00:00",
+  "finished_at_utc": "2026-12-06T15:00:05.938181+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-mobile-catalog-groups\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-mobile-catalog-groups/workspace",
+  "stdout": "tasks/inspect-mobile-catalog-groups/stdout.log",
+  "stderr": "tasks/inspect-mobile-catalog-groups/stderr.log",
+  "artifacts": [
+    "tasks/inspect-mobile-catalog-groups/artifacts/mobile-catalog-structure.json"
+  ],
+  "error": null
+}
