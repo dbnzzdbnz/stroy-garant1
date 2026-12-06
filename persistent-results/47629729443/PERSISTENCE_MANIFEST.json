@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47629729443",
+  "run_attempt": 1,
+  "source_commit": "672ae929ff8d684215771f274f0e18034e772ec1",
+  "results_branch": "sandbox-results/run-47629729443-attempt-1",
+  "published_at_utc": "2026-12-06T08:50:34.895592+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 29099610,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "10e95cdd82c98fe90e1a7becf3604343482d10dcd21fc7d4dba32eff26cda28e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4426,
+      "sha256": "304699be4a6e2f42d4a2350208cc77c65c5cfeb41ed511befe3b4cebbe4a0e9e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2315,
+      "sha256": "9d01c22a146c07895abdf94ecfa18a05ebf22f72bb28a9234623322ad9093cdc"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-deployment-report.json",
+      "size_bytes": 5702,
+      "sha256": "7913ff89e6625b6add8f1831bfe4c5c7f488177c58b16a40bebcb0556126264d"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-desktop-qa.png",
+      "size_bytes": 2560621,
+      "sha256": "2f281287a29d7e99fb7c0952a51c9339a5f90bdf46b3fb5e3fc6e4b55f562b7a"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-mobile-qa.png",
+      "size_bytes": 1321063,
+      "sha256": "5b69c0ce07e9d7eb30612c51c79e900355e13c0be2e9b39dbef90936004288d3"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/artifacts/site-page-router-demontazh-karkasnykh-domov-candidate.php",
+      "size_bytes": 5690297,
+      "sha256": "deba26cd4574bed1bfb494326b7c261855f603e3a5453577ae672f414064abec"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/result.json",
+      "size_bytes": 1214,
+      "sha256": "cbe48f099f4b0fe7775e4d391a9448fc8cf879059212a8ee555467137a1db616"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/stdout.log",
+      "size_bytes": 501,
+      "sha256": "b7ac834cbc166c20923526833653544d635236c86a0e5049a709abeacbd1a559"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/workspace/page.json",
+      "size_bytes": 14791,
+      "sha256": "b4853a9e376999392dc819182e019d46450ca168d8296a5d5d7379b85986f748"
+    },
+    {
+      "path": "tasks/frame-house-demolition-r151/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/artifacts/site-page-router-zabory-iz-metallicheskogo-shtaketnika-candidate.php",
+      "size_bytes": 5688522,
+      "sha256": "1eb01fc429a789b89522ff846f768f69528441893d387e622fc34e81f7fbbd69"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-deployment-report.json",
+      "size_bytes": 5591,
+      "sha256": "40ab606ec52179f843e14ab626b498d11755b8b953ef42fc7fe32efd35d79f65"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-desktop-qa.png",
+      "size_bytes": 2718923,
+      "sha256": "2d25a922fd7bd7dbb8466350b1ab41cb146df3412c33b5beadd8651268f5f01e"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-mobile-qa.png",
+      "size_bytes": 1368720,
+      "sha256": "ef974121f47bb871135275199ebf0ad21ab11087b469da8e8c50bc39c71a613c"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/result.json",
+      "size_bytes": 1218,
+      "sha256": "b114d8b41102a76db47fd1ac873c94c11cd53d7b90ac3f530f9e5456f3c74e82"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/stdout.log",
+      "size_bytes": 495,
+      "sha256": "3a7e00d218f498a91c4819eeed953589d6b9ba7519f3c17406e4db93ad713b82"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/workspace/page.json",
+      "size_bytes": 15362,
+      "sha256": "cefd8f0309ec918686d2e534dc33088efc74fc0486fd29c2ced72022d65e50d0"
+    },
+    {
+      "path": "tasks/metal-picket-fence-r151/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/artifacts/site-page-router-ustroystvo-podpornykh-stenok-candidate.php",
+      "size_bytes": 5692693,
+      "sha256": "e3b384acea4db18b5fe8cdc4d76143c2f7d49d5f0231e6f669f46651f12989db"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-deployment-report.json",
+      "size_bytes": 5643,
+      "sha256": "5b681ad5758d588419f08143142a515d6e96de8f6ae73e86e4c5898d14575e3e"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-desktop-qa.png",
+      "size_bytes": 2549076,
+      "sha256": "bc49288088fca174f9834a1f693c4e37a485f6b88fd2f1be67e8340822b81400"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-mobile-qa.png",
+      "size_bytes": 1330612,
+      "sha256": "06908767a148c04206ae1a10c862edfbf1ff76339b7399d5fe6b6b5cf0694112"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/result.json",
+      "size_bytes": 1151,
+      "sha256": "9b7e64d41d38313cdeeeddf36bd476c9b14d08e3b8e4693e4704ae117dc4fccf"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/stdout.log",
+      "size_bytes": 486,
+      "sha256": "4982c5bf0d3f28b96658e25537efb7b1659fd57d41bf621ad8d05fd2ee41d4fc"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/workspace/page.json",
+      "size_bytes": 14774,
+      "sha256": "ff3f6d4898ee674e2b73a699e8f956f926303db09e125a8c991aa467616a03a7"
+    },
+    {
+      "path": "tasks/retaining-walls-r151/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47629729443"
+}

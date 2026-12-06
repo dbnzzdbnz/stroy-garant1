@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T08:48:45.917281+00:00",
+  "finished_at_utc": "2026-12-06T08:50:33.185675+00:00",
+  "total_duration_seconds": 107.266,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "metal-picket-fence-r151",
+      "name": "Expand metal picket fence service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 44.422,
+      "started_at_utc": "2026-12-06T08:48:45.929474+00:00",
+      "finished_at_utc": "2026-12-06T08:49:30.353203+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\metal-picket-fence-r151\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/metal-picket-fence-r151/workspace",
+      "stdout": "tasks/metal-picket-fence-r151/stdout.log",
+      "stderr": "tasks/metal-picket-fence-r151/stderr.log",
+      "artifacts": [
+        "tasks/metal-picket-fence-r151/artifacts/site-page-router-zabory-iz-metallicheskogo-shtaketnika-candidate.php",
+        "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-deployment-report.json",
+        "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-desktop-qa.png",
+        "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "frame-house-demolition-r151",
+      "name": "Expand frame house demolition service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 34.298,
+      "started_at_utc": "2026-12-06T08:49:30.357243+00:00",
+      "finished_at_utc": "2026-12-06T08:50:04.657051+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\frame-house-demolition-r151\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/frame-house-demolition-r151/workspace",
+      "stdout": "tasks/frame-house-demolition-r151/stdout.log",
+      "stderr": "tasks/frame-house-demolition-r151/stderr.log",
+      "artifacts": [
+        "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-deployment-report.json",
+        "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-desktop-qa.png",
+        "tasks/frame-house-demolition-r151/artifacts/demontazh-karkasnykh-domov-mobile-qa.png",
+        "tasks/frame-house-demolition-r151/artifacts/site-page-router-demontazh-karkasnykh-domov-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "retaining-walls-r151",
+      "name": "Expand retaining walls service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 28.52,
+      "started_at_utc": "2026-12-06T08:50:04.661075+00:00",
+      "finished_at_utc": "2026-12-06T08:50:33.183654+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\retaining-walls-r151\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/retaining-walls-r151/workspace",
+      "stdout": "tasks/retaining-walls-r151/stdout.log",
+      "stderr": "tasks/retaining-walls-r151/stderr.log",
+      "artifacts": [
+        "tasks/retaining-walls-r151/artifacts/site-page-router-ustroystvo-podpornykh-stenok-candidate.php",
+        "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-deployment-report.json",
+        "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-desktop-qa.png",
+        "tasks/retaining-walls-r151/artifacts/ustroystvo-podpornykh-stenok-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

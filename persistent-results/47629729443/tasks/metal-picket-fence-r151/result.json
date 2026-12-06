@@ -1,0 +1,27 @@
+{
+  "id": "metal-picket-fence-r151",
+  "name": "Expand metal picket fence service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 44.422,
+  "started_at_utc": "2026-12-06T08:48:45.929474+00:00",
+  "finished_at_utc": "2026-12-06T08:49:30.353203+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\metal-picket-fence-r151\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/metal-picket-fence-r151/workspace",
+  "stdout": "tasks/metal-picket-fence-r151/stdout.log",
+  "stderr": "tasks/metal-picket-fence-r151/stderr.log",
+  "artifacts": [
+    "tasks/metal-picket-fence-r151/artifacts/site-page-router-zabory-iz-metallicheskogo-shtaketnika-candidate.php",
+    "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-deployment-report.json",
+    "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-desktop-qa.png",
+    "tasks/metal-picket-fence-r151/artifacts/zabory-iz-metallicheskogo-shtaketnika-mobile-qa.png"
+  ],
+  "error": null
+}
