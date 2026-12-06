@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read exact service template markup and form handling sources",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "inspect-service-source-targeted",
+      "name": "Find exact accordion markup, SVG icon render, service template insertion point and native lead form",
+      "code": "from __future__ import annotations\nimport os,sys,json,re,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nspec={\n \"site-page-router.php\":[\"Дорожки из щебня\",\"Что входит в подраздел\",\"M20 7 10 17l-5-5\",\"sg-service-main\",\"sg-service-page-intro\",\"sg-service-sidebar--info\",\"function sgp_\"],\n \"site-header.php\":[\"<form class=\\\"sg-callback-form\\\"\",\"data-sg-mail-form\",\"service-pages.css\",\"internal-pages.css\"],\n \"css/service-pages.css\":[\"summary::after\",\"summary:after\",\"details\",\"sg-service-main\",\"sg-svg\"],\n \"css/internal-pages.css\":[\".sg-lead{\",\".sg-lead \",\"details summary\",\"sg-callback-form\"],\n \"js/contact-ui.js\":[\"data-sg-mail-form\",\"page_url\",\"FormData\",\"sg-callback-form\"],\n \"form-handler.php\":[\"personal_data_consent\",\"form_name\",\"page_url\"]\n}\nout={}\nfor path,needles in spec.items():\n try:\n  raw=api.read_bytes(path)\n  txt=raw.decode(\"utf-8-sig\",errors=\"replace\")\n  matches=[]\n  for needle in needles:\n   start=0; found=0\n   while found<20:\n    idx=txt.lower().find(needle.lower(),start)\n    if idx<0:break\n    a=max(0,idx-1800); b=min(len(txt),idx+3200)\n    matches.append({\"needle\":needle,\"offset\":idx,\"context\":txt[a:b]})\n    start=idx+max(1,len(needle));found+=1\n  out[path]={\"bytes\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"matches\":matches}\n except Exception as e: out[path]={\"error\":repr(e)[:400]}\nresult={\"status\":\"targeted_service_source_audit\",\"files\":out}\np=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);p.mkdir(parents=True,exist_ok=True)\n(p/\"targeted-service-source-audit.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nif \"error\" in out.get(\"site-page-router.php\",{}):\n raise SystemExit(\"Unable to read generic service page router.\")\n",
+      "timeout_seconds": 900
+    }
+  ]
+}
