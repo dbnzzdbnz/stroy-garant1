@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Locate dynamic route templates for services and company pages",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "locate-router-page-routes",
+      "name": "Read-only scan of site-page-router.php for /uslugi and /o-kompanii route blocks",
+      "code": "from __future__ import annotations\nimport json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nh=api.handler_capabilities(); ping=api.ping(); caps=api.capabilities(refresh=True)\nif not isinstance(ping,dict) or not isinstance(caps,dict): raise RuntimeError(\"Preflight failed\")\npath=\"site-page-router.php\"\nraw=api.read_bytes(path)\ntext=raw.decode(\"utf-8-sig\",errors=\"replace\")\nterms=[\"/uslugi/\",\"/o-kompanii/\",\"Каталог услуг\",\"О компании\",\"sg-fillable-slot\",\"$pageBodyHtml\",\"pageBodyHtml\",\"Выберите направление\"]\nresults={}\nfor term in terms:\n  hits=[]; start=0\n  while len(hits)<40:\n    idx=text.find(term,start)\n    if idx<0: break\n    hits.append(idx); start=idx+len(term)\n  snippets=[]\n  for idx in hits[:18]:\n    snippets.append({\"offset\":idx,\"context\":text[max(0,idx-900):min(len(text),idx+3000)]})\n  results[term]={\"count\":len(hits),\"snippets\":snippets}\n# Also summarize PHP route dispatch declarations with likely keys/functions.\nlines=text.splitlines()\nmatches=[]\nfor n,line in enumerate(lines):\n if re.search(r\"(?:REQUEST_URI|parse_url|route|pageBodyHtml|pageTitle|услуги|о-компании)\",line,re.I):\n  if len(matches)<220: matches.append({\"line\":n+1,\"text\":line[:500]})\nreport={\"status\":\"success\",\"path\":path,\"bytes\":len(raw),\"sha256\":api.hash(path).get(\"sha256\"),\"matches\":results,\"route_lines\":matches}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"router-route-locations.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"ROUTER_ROUTE_SCAN=SUCCESS\")\nprint(json.dumps(report,ensure_ascii=False,indent=2)[:50000])\n",
+      "timeout_seconds": 900
+    }
+  ]
+}
