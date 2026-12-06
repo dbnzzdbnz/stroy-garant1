@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "66c4835a72c8a466a21585d737149c1495f538d0",
+  "run_id": "47663666443",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-edge-verification-20261206-01.json",
+      "name": "Verify deployed interactive two-column masonry mega menu on desktop and mobile using Edge — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

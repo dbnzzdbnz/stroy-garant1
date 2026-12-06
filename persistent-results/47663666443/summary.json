@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T14:55:34.701029+00:00",
+  "finished_at_utc": "2026-12-06T14:56:22.383754+00:00",
+  "total_duration_seconds": 47.684,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-mega-menu-edge-desktop-mobile",
+      "name": "Browser-test the live menu using installed Edge or install Playwright Chromium; verify backups, images, hover and touch",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 47.674,
+      "started_at_utc": "2026-12-06T14:55:34.709615+00:00",
+      "finished_at_utc": "2026-12-06T14:56:22.383754+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-mega-menu-edge-desktop-mobile\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-mega-menu-edge-desktop-mobile/workspace",
+      "stdout": "tasks/verify-mega-menu-edge-desktop-mobile/stdout.log",
+      "stderr": "tasks/verify-mega-menu-edge-desktop-mobile/stderr.log",
+      "artifacts": [
+        "tasks/verify-mega-menu-edge-desktop-mobile/artifacts/mega-menu-desktop.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
