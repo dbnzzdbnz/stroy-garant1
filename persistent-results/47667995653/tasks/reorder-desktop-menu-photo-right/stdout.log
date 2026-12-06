@@ -1,0 +1,355 @@
+{
+  "status": "success",
+  "file": "site-header.php",
+  "old_sha256": "6d13cd0a364977837a1872df375b815a88f57f414ff36cc1ce0c443108e5ec7f",
+  "new_sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+  "write_result": {
+    "path": "site-header.php",
+    "operation": "write",
+    "bytes": 221166,
+    "sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+    "backup": "private-backups/site-header.20261206_183748.c3f2d0d7.php.bak"
+  },
+  "backup_matches": [
+    {
+      "backup_id": "private-backups/site-header.20261206_183748.c3f2d0d7.php.bak",
+      "original_path": "site-header.php",
+      "created_at": 1796571468,
+      "sha256": "6d13cd0a364977837a1872df375b815a88f57f414ff36cc1ce0c443108e5ec7f"
+    },
+    {
+      "backup_id": "private-backups/site-header.20261206_183529.62a977e0.php.bak",
+      "original_path": "site-header.php",
+      "created_at": 1796571329,
+      "sha256": "6d13cd0a364977837a1872df375b815a88f57f414ff36cc1ce0c443108e5ec7f"
+    },
+    {
+      "backup_id": "private-backups/site-header.20261206_183326.f0abdd60.php.bak",
+      "original_path": "site-header.php",
+      "created_at": 1796571206,
+      "sha256": "6d13cd0a364977837a1872df375b815a88f57f414ff36cc1ce0c443108e5ec7f"
+    }
+  ],
+  "database_modified": false,
+  "other_site_files_modified": false,
+  "mobile_css_changed": false,
+  "final_sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+  "desktop": {
+    "http": 200,
+    "tab_count": 8,
+    "panel_count": 8,
+    "child_link_count": 25,
+    "parent_button_heights": [
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58,
+      58
+    ],
+    "parent_min_height": 58,
+    "submenu_button_min_height": 48,
+    "submenu_button_max_height": 48,
+    "submenu_is_shorter_than_parent_buttons": true,
+    "category_layouts": [
+      {
+        "category": 1,
+        "selected": "1",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 203.234375,
+          "width": 594,
+          "height": 330,
+          "right": 951,
+          "bottom": 533.234375
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 203.234375,
+          "width": 396,
+          "height": 330,
+          "right": 1365,
+          "bottom": 533.234375
+        },
+        "child_link_count": 2,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48
+        ]
+      },
+      {
+        "category": 2,
+        "selected": "2",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 208.234375,
+          "width": 594,
+          "height": 330,
+          "right": 951,
+          "bottom": 538.234375
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 208.234375,
+          "width": 396,
+          "height": 330,
+          "right": 1365,
+          "bottom": 538.234375
+        },
+        "child_link_count": 3,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "category": 3,
+        "selected": "3",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 205.63656616210938,
+          "width": 594,
+          "height": 330.0000305175781,
+          "right": 951,
+          "bottom": 535.6365966796875
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 205.63656616210938,
+          "width": 396,
+          "height": 330.0000305175781,
+          "right": 1365,
+          "bottom": 535.6365966796875
+        },
+        "child_link_count": 4,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "category": 4,
+        "selected": "4",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 204.97923278808594,
+          "width": 594,
+          "height": 330,
+          "right": 951,
+          "bottom": 534.9792327880859
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 204.97923278808594,
+          "width": 396,
+          "height": 330,
+          "right": 1365,
+          "bottom": 534.9792327880859
+        },
+        "child_link_count": 1,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48
+        ]
+      },
+      {
+        "category": 5,
+        "selected": "5",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 205.6370086669922,
+          "width": 594,
+          "height": 329.99993896484375,
+          "right": 951,
+          "bottom": 535.6369476318359
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 205.6370086669922,
+          "width": 396,
+          "height": 329.99993896484375,
+          "right": 1365,
+          "bottom": 535.6369476318359
+        },
+        "child_link_count": 5,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "category": 6,
+        "selected": "6",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 206.44667053222656,
+          "width": 594,
+          "height": 330,
+          "right": 951,
+          "bottom": 536.4466705322266
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 205.63807678222656,
+          "width": 396,
+          "height": 330,
+          "right": 1365,
+          "bottom": 535.6380767822266
+        },
+        "child_link_count": 5,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "category": 7,
+        "selected": "7",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 205.63754272460938,
+          "width": 594,
+          "height": 330.0000305175781,
+          "right": 951,
+          "bottom": 535.6375732421875
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 205.63754272460938,
+          "width": 396,
+          "height": 330.0000305175781,
+          "right": 1365,
+          "bottom": 535.6375732421875
+        },
+        "child_link_count": 4,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "category": 8,
+        "selected": "8",
+        "panel_visible": true,
+        "submenu_box": {
+          "x": 357,
+          "y": 205.6370086669922,
+          "width": 594,
+          "height": 329.99993896484375,
+          "right": 951,
+          "bottom": 535.6369476318359
+        },
+        "photo_box": {
+          "x": 969,
+          "y": 205.6370086669922,
+          "width": 396,
+          "height": 329.99993896484375,
+          "right": 1365,
+          "bottom": 535.6369476318359
+        },
+        "child_link_count": 1,
+        "masonry_columns": "2",
+        "child_button_heights": [
+          48
+        ]
+      }
+    ],
+    "image_sources": [
+      "assets/urban-service-parent-01-landscape-design-2026.png",
+      "assets/urban-service-parent-02-landscape-works-2026.png",
+      "assets/urban-service-parent-03-engineering-communications-2026.png",
+      "assets/urban-service-parent-04-greening-2026.png",
+      "assets/urban-service-parent-05-site-improvement-2026.png",
+      "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+      "assets/urban-service-parent-07-demolition-2026.png",
+      "assets/urban-service-parent-08-engineering-survey-2026.png"
+    ],
+    "images_http": [
+      {
+        "src": "assets/urban-service-parent-01-landscape-design-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-02-landscape-works-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-03-engineering-communications-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-04-greening-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-05-site-improvement-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-07-demolition-2026.png",
+        "http": 200
+      },
+      {
+        "src": "assets/urban-service-parent-08-engineering-survey-2026.png",
+        "http": 200
+      }
+    ],
+    "hover_before": {
+      "transform": "none",
+      "shadow": "rgba(8, 39, 25, 0.043) 0px 5px 15px 0px",
+      "border": "rgb(200, 220, 185)"
+    },
+    "hover_after": {
+      "transform": "matrix(1, 0, 0, 1, 0, -3)",
+      "shadow": "rgba(42, 91, 29, 0.15) 0px 12px 25px 0px",
+      "border": "rgb(91, 158, 22)"
+    }
+  },
+  "mobile": {
+    "http": 200,
+    "tabs": 8,
+    "panels": 8,
+    "child_links": 25,
+    "selected_after_real_tap": "5",
+    "selected_panel_visible": true,
+    "masonry_columns": "2",
+    "full_list_open": true,
+    "preserved_group_count": 8,
+    "preserved_original_link_count": 192,
+    "images_match_homepage": true,
+    "horizontal_overflow": false
+  },
+  "browser_js_errors": [],
+  "errors": [],
+  "site_file_modified": "site-header.php"
+}
