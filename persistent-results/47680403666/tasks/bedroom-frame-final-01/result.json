@@ -1,0 +1,27 @@
+{
+  "id": "bedroom-frame-final-01",
+  "name": "Download Mixkit clip, extract 14s frame, check in Yandex Images, delete MP4",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 34.458,
+  "started_at_utc": "2026-12-06T17:39:57.074467+00:00",
+  "finished_at_utc": "2026-12-06T17:40:31.534459+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-frame-final-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/bedroom-frame-final-01/workspace",
+  "stdout": "tasks/bedroom-frame-final-01/stdout.log",
+  "stderr": "tasks/bedroom-frame-final-01/stderr.log",
+  "artifacts": [
+    "tasks/bedroom-frame-final-01/artifacts/bedroom_after_renovation_frame_14s.jpg",
+    "tasks/bedroom-frame-final-01/artifacts/final_frame_report.json",
+    "tasks/bedroom-frame-final-01/artifacts/final_frame_report.md",
+    "tasks/bedroom-frame-final-01/artifacts/yandex_reverse_search_check.png"
+  ],
+  "error": null
+}

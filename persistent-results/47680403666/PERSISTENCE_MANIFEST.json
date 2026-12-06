@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47680403666",
+  "run_attempt": 1,
+  "source_commit": "83415f58601f555849d4deb86918f9878e4e1eaa",
+  "results_branch": "sandbox-results/run-47680403666-attempt-1",
+  "published_at_utc": "2026-12-06T17:40:33.022845+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 834985,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 492,
+      "sha256": "1779d0055a327bfc96ae4640fda5c8baa7ddff161ac07d2e2443083c6bad0f11"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1642,
+      "sha256": "80bcb929a797ad3fc1b84990fd9ce46abc5d7cb1e1988f861ea51cb833475296"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 974,
+      "sha256": "0ace7b857a636114e7f86fab8909d4a47c63410754e5f8347f53c7d5da9ef4c3"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/artifacts/bedroom_after_renovation_frame_14s.jpg",
+      "size_bytes": 203030,
+      "sha256": "0bcadc616f6237dfec0ad63b512b02ad985a72e05f3bbef11f8fe5a0c9712eda"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/artifacts/final_frame_report.json",
+      "size_bytes": 3005,
+      "sha256": "dd5f727c27a82e75251cb536889435e2e07bb1e50b83ee8f580b3e08aeb8920b"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/artifacts/final_frame_report.md",
+      "size_bytes": 2775,
+      "sha256": "beefd90794bcd4851a498c817f67cf1549e88f3bac91aa3ee2731c579f147a18"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/artifacts/yandex_reverse_search_check.png",
+      "size_bytes": 611336,
+      "sha256": "0eda5a4b25beda681ca4fa2391affdc8523b5a376bf7294948073d077acff4a3"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/result.json",
+      "size_bytes": 1127,
+      "sha256": "dedc7368c7470d08ef0a8701eed19946551f165769544440021855e0ae7f471e"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/stdout.log",
+      "size_bytes": 844,
+      "sha256": "95754ec33a70494f8af806ae63bb0149b8bb52fb7d7589f2eacf2f8939febf2c"
+    },
+    {
+      "path": "tasks/bedroom-frame-final-01/workspace/_cloud_task.py",
+      "size_bytes": 9760,
+      "sha256": "d881c5d36f01f2d5a2ef46313f594011b4616ec57c4e2dbbc03ff97e0a028f98"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47680403666"
+}
