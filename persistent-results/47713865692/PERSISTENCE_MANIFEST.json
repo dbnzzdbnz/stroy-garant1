@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47713865692",
+  "run_attempt": 1,
+  "source_commit": "bbd7857d9e9485dc318e461429e740d6aea540c1",
+  "results_branch": "sandbox-results/run-47713865692-attempt-1",
+  "published_at_utc": "2026-12-06T23:05:43.630226+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 351819,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "afe0997f06c69035c25d5018700ab2e6acc89d4380623aa90ade5af9a019a4fb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1423,
+      "sha256": "1ea47b64341b3fca0472762c60d01ff04682f2cc96ae368b3c45f68604c1c129"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 785,
+      "sha256": "952d2c24ed2678ba672ef1b79f2a2c652e4e79498853149c9417fe9628706b9a"
+    },
+    {
+      "path": "tasks/locate-router-page-routes/artifacts/router-route-locations.json",
+      "size_bytes": 283221,
+      "sha256": "948e5ab25a5dc4575c4094ccd5a59d10c5cf33f8af8d9d39e14ff667d05cd92e"
+    },
+    {
+      "path": "tasks/locate-router-page-routes/result.json",
+      "size_bytes": 919,
+      "sha256": "2c89c566f8a3fab99b506744baf3a1e750aae150357afc44bcba6b4df629aba4"
+    },
+    {
+      "path": "tasks/locate-router-page-routes/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/locate-router-page-routes/stdout.log",
+      "size_bytes": 63141,
+      "sha256": "8504e2fddaf6f5974407ade85f475875f3142d4d9050999b99ccc061c1427369"
+    },
+    {
+      "path": "tasks/locate-router-page-routes/workspace/_cloud_task.py",
+      "size_bytes": 1823,
+      "sha256": "f608954d6480cc1f42eee75a1882fddc22844b3411972a6acf4065c1ffcb088d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47713865692"
+}

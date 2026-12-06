@@ -1,0 +1,24 @@
+{
+  "id": "locate-router-page-routes",
+  "name": "Read-only scan of site-page-router.php for /uslugi and /o-kompanii route blocks",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 12.786,
+  "started_at_utc": "2026-12-06T23:05:29.508819+00:00",
+  "finished_at_utc": "2026-12-06T23:05:42.294278+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\locate-router-page-routes\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/locate-router-page-routes/workspace",
+  "stdout": "tasks/locate-router-page-routes/stdout.log",
+  "stderr": "tasks/locate-router-page-routes/stderr.log",
+  "artifacts": [
+    "tasks/locate-router-page-routes/artifacts/router-route-locations.json"
+  ],
+  "error": null
+}
