@@ -1,0 +1,26 @@
+{
+  "id": "audit-service-request-gallery-layout",
+  "name": "Audit target roll lawn page and scan service pages for misplaced request blocks and single-column galleries",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 12.571,
+  "started_at_utc": "2026-12-06T21:53:07.816364+00:00",
+  "finished_at_utc": "2026-12-06T21:53:20.386330+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-service-request-gallery-layout\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit-service-request-gallery-layout/workspace",
+  "stdout": "tasks/audit-service-request-gallery-layout/stdout.log",
+  "stderr": "tasks/audit-service-request-gallery-layout/stderr.log",
+  "artifacts": [
+    "tasks/audit-service-request-gallery-layout/artifacts/service-request-gallery-audit.json",
+    "tasks/audit-service-request-gallery-layout/artifacts/ukladka-rulonnogo-gazona-before-desktop.png",
+    "tasks/audit-service-request-gallery-layout/artifacts/ukladka-rulonnogo-gazona-before-mobile.png"
+  ],
+  "error": null
+}

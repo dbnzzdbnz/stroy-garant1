@@ -1,0 +1,367 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "target": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+  "sitemap_url_count": 0,
+  "service_url_count": 1,
+  "site_files": {
+    "js/contact-ui.js": {
+      "bytes": 24077,
+      "sha256": "31f560d0fb83b37c073b3597eb69f5f686d595b5965f349c400a8e04b003a984"
+    },
+    "css/service-pages.css": {
+      "bytes": 45449,
+      "sha256": "b188ca877acd5e218775bb5436b8dcd97fc32b87c3d35907612371e706b76c3f"
+    },
+    "site-header.php": {
+      "bytes": 221166,
+      "sha256": "15e9b89cce8da91db1f5c08fd6f0da50ecf6df4fd31bfe87bf96d3e9af877fd6"
+    },
+    "site-footer.php": {
+      "bytes": 14242,
+      "sha256": "9d0bca2a4970bf09d35f71225095e8cbd5ca4b3a33e8500cc8615b9d12b5365d"
+    }
+  },
+  "request_marker_present": true,
+  "insertion_excerpt": "ld = requestForm?.querySelector('input[name=\"page_url\"]');\n    if (pageUrlField) pageUrlField.value = window.location.origin + window.location.pathname;\n\n    // Put the request block in a full-width grid row before the sidebar and page content.\n    // On mobile this prevents the long service navigation from pushing the form far below the fold.\n    const serviceLayout = serviceMain.closest('.sg-service-layout');\n    const serviceSidebar = serviceLayout\n      ? Array.from(serviceLayout.children).find(child =>\n          child.matches('.sg-service-sidebar:not(.sg-service-sidebar--info)'))\n      : null;\n    if (serviceLayout && !serviceLayout.classList.contains('sg-service-layout--catalog')) {\n      serviceLayout.insertBefore(requestBlock, serviceSidebar || serviceMain);\n    } else {\n      serviceMain.prepend(requestBlock);\n    }\n  };\n\n  sgInitServicePageEnhancements();\n\n  let lastDrawerTrigger = null;\n  let lastModalTrigger = null;\n\n  const loadDrawerMap = () => {\n    const frame = drawer?.querySelector('[data-sg-map-frame]');\n    if (!frame || frame.dataset.loaded === 'true') return;\n    const source = frame.dataset.mapSrc;\n    if (source) {\n      frame.src = source;\n      frame.dataset.loaded = 'true';\n    }\n  };\n\n  const openDrawer = trigger => {\n    if (!drawer || !backdrop) return;\n    lastDrawerTrigger = trigger || drawerTrigger || mobileDrawerTrigger;\n    drawer.classList.add('is-open');\n    loadDrawerMap();\n    drawer.setAttribute('aria-hidden', 'false');\n    backdrop.classList.add('is-visible');\n    backdrop.setAttribute('aria-hidden', 'false');\n    document.body.classList.add('sg-drawer-open');\n    drawerTrigger?.set",
+  "service_gallery_css_rules": [],
+  "scanned": [
+    {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "http": 200,
+      "title": "Укладка рулонного газона — подготовка основания и монтаж дернины | Строй Гарант",
+      "h1": "Укладка рулонного газона",
+      "requestCount": 1,
+      "requests": [
+        {
+          "ancestry": [
+            "section.sg-service-request",
+            "div.sg-service-layout",
+            "div.sg-container.sg-internal-content",
+            "main#main.sg-internal-page",
+            "body",
+            "html"
+          ],
+          "insideServiceMain": false,
+          "rect": {
+            "x": 140,
+            "y": 727,
+            "width": 1160,
+            "height": 498
+          },
+          "gridColumn": "1 / -1",
+          "display": "grid"
+        }
+      ],
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "label": "div.service-gallery",
+          "ancestry": [
+            "div.service-gallery",
+            "main",
+            "div.sg-service-main",
+            "div.sg-service-layout",
+            "div.sg-container.sg-internal-content",
+            "main#main.sg-internal-page",
+            "body"
+          ],
+          "rect": {
+            "x": 478,
+            "y": 1446,
+            "width": 822,
+            "height": 2180
+          },
+          "display": "block",
+          "columns": "none",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "overflow": "visible",
+          "childCount": 4,
+          "items": [
+            {
+              "label": "figure",
+              "rect": {
+                "x": 518,
+                "y": 1446,
+                "width": 742,
+                "height": 533
+              },
+              "display": "block",
+              "borderRadius": "0px",
+              "gridColumn": "auto",
+              "imageCount": 1,
+              "imageRadius": "0px",
+              "caption": "Площадка для укладки рулонной дернины",
+              "captionLabel": "figcaption",
+              "captionStyle": {
+                "color": "rgb(29, 43, 36)",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "background": "rgba(0, 0, 0, 0)",
+                "padding": "0px"
+              }
+            },
+            {
+              "label": "figure",
+              "rect": {
+                "x": 518,
+                "y": 1995,
+                "width": 742,
+                "height": 533
+              },
+              "display": "block",
+              "borderRadius": "0px",
+              "gridColumn": "auto",
+              "imageCount": 1,
+              "imageRadius": "0px",
+              "caption": "Подготовка и планировка основания",
+              "captionLabel": "figcaption",
+              "captionStyle": {
+                "color": "rgb(29, 43, 36)",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "background": "rgba(0, 0, 0, 0)",
+                "padding": "0px"
+              }
+            },
+            {
+              "label": "figure",
+              "rect": {
+                "x": 518,
+                "y": 2544,
+                "width": 742,
+                "height": 533
+              },
+              "display": "block",
+              "borderRadius": "0px",
+              "gridColumn": "auto",
+              "imageCount": 1,
+              "imageRadius": "0px",
+              "caption": "Раскладка и стыковка рулонов",
+              "captionLabel": "figcaption",
+              "captionStyle": {
+                "color": "rgb(29, 43, 36)",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "background": "rgba(0, 0, 0, 0)",
+                "padding": "0px"
+              }
+            },
+            {
+              "label": "figure",
+              "rect": {
+                "x": 518,
+                "y": 3093,
+                "width": 742,
+                "height": 533
+              },
+              "display": "block",
+              "borderRadius": "0px",
+              "gridColumn": "auto",
+              "imageCount": 1,
+              "imageRadius": "0px",
+              "caption": "Готовое травяное покрытие после укладки",
+              "captionLabel": "figcaption",
+              "captionStyle": {
+                "color": "rgb(29, 43, 36)",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "background": "rgba(0, 0, 0, 0)",
+                "padding": "0px"
+              }
+            }
+          ]
+        }
+      ],
+      "target_full": {
+        "title": "Укладка рулонного газона — подготовка основания и монтаж дернины | Строй Гарант",
+        "h1": "Укладка рулонного газона",
+        "main": {
+          "x": 478,
+          "y": 1309,
+          "width": 822,
+          "height": 5519
+        },
+        "mainLabel": "div.sg-service-main",
+        "requestCount": 1,
+        "requests": [
+          {
+            "ancestry": [
+              "section.sg-service-request",
+              "div.sg-service-layout",
+              "div.sg-container.sg-internal-content",
+              "main#main.sg-internal-page",
+              "body",
+              "html"
+            ],
+            "insideServiceMain": false,
+            "rect": {
+              "x": 140,
+              "y": 727,
+              "width": 1160,
+              "height": 498
+            },
+            "gridColumn": "1 / -1",
+            "display": "grid"
+          }
+        ],
+        "galleryCount": 1,
+        "galleries": [
+          {
+            "label": "div.service-gallery",
+            "ancestry": [
+              "div.service-gallery",
+              "main",
+              "div.sg-service-main",
+              "div.sg-service-layout",
+              "div.sg-container.sg-internal-content",
+              "main#main.sg-internal-page",
+              "body"
+            ],
+            "rect": {
+              "x": 478,
+              "y": 1446,
+              "width": 822,
+              "height": 2180
+            },
+            "display": "block",
+            "columns": "none",
+            "gap": "normal",
+            "borderRadius": "0px",
+            "overflow": "visible",
+            "childCount": 4,
+            "items": [
+              {
+                "label": "figure",
+                "rect": {
+                  "x": 518,
+                  "y": 1446,
+                  "width": 742,
+                  "height": 533
+                },
+                "display": "block",
+                "borderRadius": "0px",
+                "gridColumn": "auto",
+                "imageCount": 1,
+                "imageRadius": "0px",
+                "caption": "Площадка для укладки рулонной дернины",
+                "captionLabel": "figcaption",
+                "captionStyle": {
+                  "color": "rgb(29, 43, 36)",
+                  "fontSize": "16px",
+                  "fontWeight": "400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "padding": "0px"
+                }
+              },
+              {
+                "label": "figure",
+                "rect": {
+                  "x": 518,
+                  "y": 1995,
+                  "width": 742,
+                  "height": 533
+                },
+                "display": "block",
+                "borderRadius": "0px",
+                "gridColumn": "auto",
+                "imageCount": 1,
+                "imageRadius": "0px",
+                "caption": "Подготовка и планировка основания",
+                "captionLabel": "figcaption",
+                "captionStyle": {
+                  "color": "rgb(29, 43, 36)",
+                  "fontSize": "16px",
+                  "fontWeight": "400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "padding": "0px"
+                }
+              },
+              {
+                "label": "figure",
+                "rect": {
+                  "x": 518,
+                  "y": 2544,
+                  "width": 742,
+                  "height": 533
+                },
+                "display": "block",
+                "borderRadius": "0px",
+                "gridColumn": "auto",
+                "imageCount": 1,
+                "imageRadius": "0px",
+                "caption": "Раскладка и стыковка рулонов",
+                "captionLabel": "figcaption",
+                "captionStyle": {
+                  "color": "rgb(29, 43, 36)",
+                  "fontSize": "16px",
+                  "fontWeight": "400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "padding": "0px"
+                }
+              },
+              {
+                "label": "figure",
+                "rect": {
+                  "x": 518,
+                  "y": 3093,
+                  "width": 742,
+                  "height": 533
+                },
+                "display": "block",
+                "borderRadius": "0px",
+                "gridColumn": "auto",
+                "imageCount": 1,
+                "imageRadius": "0px",
+                "caption": "Готовое травяное покрытие после укладки",
+                "captionLabel": "figcaption",
+                "captionStyle": {
+                  "color": "rgb(29, 43, 36)",
+                  "fontSize": "16px",
+                  "fontWeight": "400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "padding": "0px"
+                }
+              }
+            ],
+            "html": "<div class=\"service-gallery\">\n<figure><img src=\"/assets/ukladka-rulonnogo-gazona-overview.webp\" alt=\"Участок перед укладкой рулонного газона возле частного дома\" width=\"512\" height=\"512\" loading=\"eager\" decoding=\"async\"><figcaption>Площадка для укладки рулонной дернины</figcaption></figure>\n<figure><img src=\"/assets/ukladka-rulonnogo-gazona-base-preparation.webp\" alt=\"Подготовленное и выровненное основание для рулонной дернины\" width=\"512\" height=\"512\" loading=\"lazy\" decoding=\"async\"><figcaption>Подготовка и планировка основания</figcaption></figure>\n<figure><img src=\"/assets/ukladka-rulonnogo-gazona-turf-installation.webp\" alt=\"Укладка рулонного газона полосами с плотной стыковкой полотен\" width=\"512\" height=\"512\" loading=\"lazy\" decoding=\"async\"><figcaption>Раскладка и стыковка рулонов</figcaption></figure>\n<figure><img src=\"/assets/ukladka-rulonnogo-gazona-finished.webp\" alt=\"Готовый рулонный газон с ровными краями вдоль дорожки и цветника\" width=\"512\" height=\"512\" loading=\"lazy\" decoding=\"async\"><figcaption>Готовое травяное покрытие после укладки</figcaption></figure>\n</div>"
+          }
+        ]
+      },
+      "screenshots": {
+        "desktop": "ukladka-rulonnogo-gazona-before-desktop.png",
+        "mobile": "ukladka-rulonnogo-gazona-before-mobile.png"
+      },
+      "issues": [
+        "gallery_card_style",
+        "gallery_not_two_column",
+        "request_outside_main"
+      ]
+    }
+  ],
+  "errors": [],
+  "issues": [
+    {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "h1": "Укладка рулонного газона",
+      "issues": [
+        "gallery_card_style",
+        "gallery_not_two_column",
+        "request_outside_main"
+      ],
+      "requestCount": 1,
+      "galleryCount": 1
+    }
+  ],
+  "summary": {
+    "scanned_pages": 1,
+    "http_errors": 0,
+    "pages_with_request_block": 1,
+    "pages_missing_request_block": 0,
+    "pages_with_gallery": 1,
+    "pages_with_gallery_issue": 1,
+    "pages_with_request_issue": 1,
+    "errors": 0
+  }
+}
