@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47682263884",
+  "run_attempt": 1,
+  "source_commit": "1553daafe732ee1902a3db8bf825750d4bbeff46",
+  "results_branch": "sandbox-results/run-47682263884-attempt-1",
+  "published_at_utc": "2026-12-06T17:59:29.201011+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 1215388,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 493,
+      "sha256": "2cfcb957de155566224bf71fe4e1b5860dfc528764612e335117407451695b08"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2006,
+      "sha256": "2582a0f05c39af92b05517b6ebbfe8f9e0688688c27af4811d08fb601cc52123"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1297,
+      "sha256": "a68b8baaddf1ce1cdb69d458eab9eff3f966360e3baa88e7b90949a5192e5be2"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_browser_scan.json",
+      "size_bytes": 3959,
+      "sha256": "0634465ab669e8a2f9deeb4bcde8e58ab4d68f0f58bae1349ca98eb68852eeee"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_browser_scan.md",
+      "size_bytes": 1977,
+      "sha256": "aba980f63db3b24d94a494e31c1760c0eeb8aed82115fb557a2a98565df7109d"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_1_contact_sheet.jpg",
+      "size_bytes": 508676,
+      "sha256": "a8154acb75f334849c795a584b1d7bfd8a1724f294304c61f1ed508d6fd089bc"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_2_contact_sheet.jpg",
+      "size_bytes": 266619,
+      "sha256": "e1d8a2a90c0d4929b2a0ad7e0c39fbd243f6eb42c6da1f751209d71d28c2eebb"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_3_contact_sheet.jpg",
+      "size_bytes": 218422,
+      "sha256": "25642ddeb3ec727fa7da134f152c5b0a71a3c215f933d025d0329198cbd22bd4"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_4_contact_sheet.jpg",
+      "size_bytes": 148773,
+      "sha256": "c56e0be0980ec323b3378ab389833af2d596b284131270436a6313323f1e78cb"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_5_contact_sheet.jpg",
+      "size_bytes": 52423,
+      "sha256": "9e25ac4241bd417c9add27af57d42ba49c899c440c7c6b22a6562161d64fa6fb"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/result.json",
+      "size_bytes": 1478,
+      "sha256": "de8f03278439d25f55df9ae94a8038cf0d2f5a2419eeba90958ada913e23cbda"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/stdout.log",
+      "size_bytes": 759,
+      "sha256": "ad681af5c66e5368d2f6ab0bb4ce83d5b9c747210c8e88106aa4883afb117816"
+    },
+    {
+      "path": "tasks/pexels-bedroom-browser-scan-01/workspace/_cloud_task.py",
+      "size_bytes": 8506,
+      "sha256": "b2fde6333a3e54374af93ebbf70221dc75a3e666f0a59453f62346b8cc9f5a98"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47682263884"
+}

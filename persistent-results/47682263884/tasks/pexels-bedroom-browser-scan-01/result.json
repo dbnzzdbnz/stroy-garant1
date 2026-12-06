@@ -1,0 +1,30 @@
+{
+  "id": "pexels-bedroom-browser-scan-01",
+  "name": "Download and frame-sample five Pexels bedroom videos using Chrome session",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 66.139,
+  "started_at_utc": "2026-12-06T17:58:21.907658+00:00",
+  "finished_at_utc": "2026-12-06T17:59:28.046728+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pexels-bedroom-browser-scan-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pexels-bedroom-browser-scan-01/workspace",
+  "stdout": "tasks/pexels-bedroom-browser-scan-01/stdout.log",
+  "stderr": "tasks/pexels-bedroom-browser-scan-01/stderr.log",
+  "artifacts": [
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_browser_scan.json",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_browser_scan.md",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_1_contact_sheet.jpg",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_2_contact_sheet.jpg",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_3_contact_sheet.jpg",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_4_contact_sheet.jpg",
+    "tasks/pexels-bedroom-browser-scan-01/artifacts/pexels_candidate_5_contact_sheet.jpg"
+  ],
+  "error": null
+}
