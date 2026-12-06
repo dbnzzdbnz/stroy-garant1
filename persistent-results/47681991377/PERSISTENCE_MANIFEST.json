@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47681991377",
+  "run_attempt": 1,
+  "source_commit": "15c5a56f367a4b2245f0502556bb9a514fcee6ce",
+  "results_branch": "sandbox-results/run-47681991377-attempt-1",
+  "published_at_utc": "2026-12-06T17:56:29.963758+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 950353,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 493,
+      "sha256": "fa9b8e4068680514560d46f604fdbc813533b3f280bd9236428a8fcafb3bcbbb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1616,
+      "sha256": "5a91b5834cb82709f4df66b477cfb4bfd83cec15b31f5a565b41c44cae99ecda"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 947,
+      "sha256": "33de381621e93d4f7e39970974df75bcad0a5f40fc4f87bfb24556efdc17fad6"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/artifacts/bedroom_terrace_pan_25s.jpg",
+      "size_bytes": 268061,
+      "sha256": "bce30dd102db38927b1e8350a11bb4dd38a575310e1b256c9d9904aba001c177"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/artifacts/report_4029_25s.json",
+      "size_bytes": 2804,
+      "sha256": "ccfd4c2a6244278bbaf525201e4ec2921cc4f274fcf1de813ce851e56fe27e24"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/artifacts/report_4029_25s.md",
+      "size_bytes": 1950,
+      "sha256": "013d1b161db95b30ade2b4adeb7ecd02ed954123d6c1ee1b361386291a375649"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/artifacts/yandex_check_4029_25s.png",
+      "size_bytes": 666201,
+      "sha256": "4c9bc599a74824c5adf573de8ce571baa93c7465a8d04b2476ad1cc07c92c5df"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/result.json",
+      "size_bytes": 1100,
+      "sha256": "6aa0aee534e955c50ed15b717e089a677a434121b0f0c98b2a33c7f4525801e4"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/stdout.log",
+      "size_bytes": 826,
+      "sha256": "cbd4ad73b3630fc2890af00b1ee3d5644623b6d6845cd426772df0979616fa9a"
+    },
+    {
+      "path": "tasks/bedroom-4029-late-frame/workspace/_cloud_task.py",
+      "size_bytes": 6355,
+      "sha256": "ccf46dedf56929ed1468a5ce4d0ea1cf170d02388f58b670032e299d2f283627"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47681991377"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bedroom-4029-late-frame",
+  "name": "Extract 25s bedroom+terrace frame and reverse-search in Yandex",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 41.708,
+  "started_at_utc": "2026-12-06T17:55:46.497221+00:00",
+  "finished_at_utc": "2026-12-06T17:56:28.205932+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-4029-late-frame\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/bedroom-4029-late-frame/workspace",
+  "stdout": "tasks/bedroom-4029-late-frame/stdout.log",
+  "stderr": "tasks/bedroom-4029-late-frame/stderr.log",
+  "artifacts": [
+    "tasks/bedroom-4029-late-frame/artifacts/bedroom_terrace_pan_25s.jpg",
+    "tasks/bedroom-4029-late-frame/artifacts/report_4029_25s.json",
+    "tasks/bedroom-4029-late-frame/artifacts/report_4029_25s.md",
+    "tasks/bedroom-4029-late-frame/artifacts/yandex_check_4029_25s.png"
+  ],
+  "error": null
+}
