@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ce8e229dd2865948701ce05e27f57b16c7ff2492",
+  "run_id": "47663472499",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-postdeploy-verification-20261206-01.json",
+      "name": "Verify interactive two-column masonry mega menu on desktop and mobile — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
