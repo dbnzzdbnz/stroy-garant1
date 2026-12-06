@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T12:34:23.401309+00:00",
+  "finished_at_utc": "2026-12-06T12:34:27.606911+00:00",
+  "total_duration_seconds": 4.206,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261206",
+      "name": "Verify Site Handler capabilities and site connection without modifications",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 4.152,
+      "started_at_utc": "2026-12-06T12:34:23.455060+00:00",
+      "finished_at_utc": "2026-12-06T12:34:27.606911+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\tasks\\site_handler_preflight.py"
+      ],
+      "workspace": "tasks/site-handler-preflight-20261206/workspace",
+      "stdout": "tasks/site-handler-preflight-20261206/stdout.log",
+      "stderr": "tasks/site-handler-preflight-20261206/stderr.log",
+      "artifacts": [
+        "tasks/site-handler-preflight-20261206/artifacts/site-handler-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
