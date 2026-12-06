@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:38:34.218109+00:00",
+  "finished_at_utc": "2026-12-06T13:38:40.791886+00:00",
+  "total_duration_seconds": 6.575,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-design-visible-link-verification",
+      "name": "Verify actual visible menu link captions and service CTAs on the public homepage",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 6.567,
+      "started_at_utc": "2026-12-06T13:38:34.225107+00:00",
+      "finished_at_utc": "2026-12-06T13:38:40.791886+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-design-visible-link-verification\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-design-visible-link-verification/workspace",
+      "stdout": "tasks/homepage-design-visible-link-verification/stdout.log",
+      "stderr": "tasks/homepage-design-visible-link-verification/stderr.log",
+      "artifacts": [
+        "tasks/homepage-design-visible-link-verification/artifacts/homepage-design-final-verification.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
