@@ -1,0 +1,278 @@
+{
+  "preflight": {
+    "status": "success",
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true,
+      "driver": "mysql"
+    },
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "files": {
+    "site-header.php": {
+      "exists": true,
+      "size_bytes": 193753,
+      "sha256": "246a3648787596137bb0b1dcb11a73c8ae10ee4807783a6c3969c9ea7b088df1"
+    },
+    "index.php": {
+      "exists": true,
+      "size_bytes": 45015,
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8"
+    },
+    "css/homepage-system.css": {
+      "exists": true,
+      "size_bytes": 16846,
+      "sha256": "dd767f1d28cdd220f5a268f858459fdc052bde8772a319f13d9eb1cc8d8d86f1"
+    }
+  },
+  "menu": {
+    "found": true,
+    "class": "mega-menu",
+    "category_count": 8,
+    "anchor_count": 35,
+    "categories": [
+      {
+        "class": "mega-category",
+        "heading": "Ландшафтный дизайн",
+        "links": [
+          {
+            "text": "Ландшафтный дизайн",
+            "href": "/uslugi/landshaftnyy-dizayn/",
+            "title": ""
+          },
+          {
+            "text": "Проект ландшафта",
+            "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+            "title": "Проектирование ландшафта"
+          },
+          {
+            "text": "Другие услуги",
+            "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Ландшафтные работы",
+        "links": [
+          {
+            "text": "Ландшафтные работы",
+            "href": "/uslugi/landshaftnye-raboty/",
+            "title": ""
+          },
+          {
+            "text": "Вспашка участка",
+            "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+            "title": "Вспашка земли на дачном участке"
+          },
+          {
+            "text": "Обустройство газона",
+            "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+            "title": ""
+          },
+          {
+            "text": "Планировка участка",
+            "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+            "title": "Земляные работы и планировка"
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Инженерные сети",
+        "links": [
+          {
+            "text": "Инженерные сети",
+            "href": "/uslugi/inzhenernye-kommunikatsii/",
+            "title": "Инженерные коммуникации"
+          },
+          {
+            "text": "Дренажные системы",
+            "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+            "title": ""
+          },
+          {
+            "text": "Автоматический полив",
+            "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+            "title": ""
+          },
+          {
+            "text": "Ливневая канализация",
+            "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+            "title": "Ливневая канализация и водоотведение"
+          },
+          {
+            "text": "Дополнительные работы",
+            "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Озеленение",
+        "links": [
+          {
+            "text": "Озеленение",
+            "href": "/uslugi/ozelenenie/",
+            "title": ""
+          },
+          {
+            "text": "Посадка растений",
+            "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Благоустройство",
+        "links": [
+          {
+            "text": "Благоустройство",
+            "href": "/uslugi/blagoustroystvo/",
+            "title": ""
+          },
+          {
+            "text": "Мощение и плитка",
+            "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+            "title": ""
+          },
+          {
+            "text": "Отмостка вокруг дома",
+            "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+            "title": ""
+          },
+          {
+            "text": "Парковки и заезды",
+            "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+            "title": ""
+          },
+          {
+            "text": "Дорожки и покрытия",
+            "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+            "title": ""
+          },
+          {
+            "text": "Другие работы",
+            "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Уборка и расчистка",
+        "links": [
+          {
+            "text": "Уборка и расчистка",
+            "href": "/uslugi/uborka-i-raschistka/",
+            "title": ""
+          },
+          {
+            "text": "Обрезка деревьев",
+            "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+            "title": "Обрезка деревьев и кустарников"
+          },
+          {
+            "text": "Корчёвка пней",
+            "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+            "title": "Корчёвка и удаление пней"
+          },
+          {
+            "text": "Удаление деревьев",
+            "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+            "title": ""
+          },
+          {
+            "text": "Расчистка территории",
+            "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+            "title": ""
+          },
+          {
+            "text": "Уборка снега",
+            "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Снос и демонтаж",
+        "links": [
+          {
+            "text": "Снос и демонтаж",
+            "href": "/uslugi/snos-i-demontazh/",
+            "title": ""
+          },
+          {
+            "text": "Демонтаж домов",
+            "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+            "title": "Демонтаж домов и сооружений"
+          },
+          {
+            "text": "Демонтаж фундамента",
+            "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+            "title": ""
+          },
+          {
+            "text": "Демонтаж заборов",
+            "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+            "title": ""
+          },
+          {
+            "text": "Другой демонтаж",
+            "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+            "title": "Другие демонтажные работы"
+          }
+        ]
+      },
+      {
+        "class": "mega-category",
+        "heading": "Инженерный замер",
+        "links": [
+          {
+            "text": "Инженерный замер",
+            "href": "/uslugi/inzhenernyy-zamer/",
+            "title": ""
+          },
+          {
+            "text": "Геодезия и измерения",
+            "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+            "title": ""
+          }
+        ]
+      }
+    ]
+  },
+  "homepage_section": {
+    "heading_found": false,
+    "section_class": null,
+    "images_and_cards": []
+  },
+  "menu_excerpt": "class=\"mega-menu\" aria-label=\"Каталог услуг\">\r\r\n          <div class=\"mega-menu__top\">\r\r\n            <div class=\"mega-menu__intro\">\r\r\n              <span class=\"mega-menu__eyebrow\">Каталог направлений</span>\r\r\n              <strong>Всё для вашего участка — в одном месте</strong>\r\r\n              <span>Выберите направление, подраздел или отдельную услугу — у каждого раздела есть своя страница.</span>\r\r\n            </div>\r\r\n            <a class=\"mega-menu__all\" href=\"/uslugi/\">Все услуги <svg class=\"sg-header-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a>\r\r\n          </div>\r\r\n          <div class=\"mega-menu__grid\">\r\r\n<div class=\"mega-menu__column\"><section class=\"mega-category\" aria-labelledby=\"mega-heading-1-1\"><h3 id=\"mega-heading-1-1\"><a href=\"/uslugi/landshaftnyy-dizayn/\">Ландшафтный дизайн</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\" title=\"Проектирование ландшафта\" aria-label=\"Проектирование ландшафта\">Проект ландшафта</a></h4><ul><li><aВертикальное проектирование<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование автополива<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование лесных участков<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЭскизный проект<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aГенеральный план<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование подпорных стенок<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЛандшафтное освещение<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПлан покрытий<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aТопографическая съёмка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЛандшафтный архитектор<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование ливневой канализации<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aДендроплан<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование малых архитектурных форм<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aГеопластика<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><a3D-визуализация<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование дренажных систем<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aТехнический проект благоустройства участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnyy-dizayn/drugie-uslugi/\">Другие услуги</a></h4><ul><li><aЦены на ландшафтный дизайн<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЛандшафтное освещение участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div></section><section class=\"mega-category\" aria-labelledby=\"mega-heading-1-2\"><h3 id=\"mega-heading-1-2\"><a href=\"/uslugi/landshaftnye-raboty/\">Ландшафтные работы</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/\" title=\"Вспашка земли на дачном участке\" aria-label=\"Вспашка земли на дачном участке\">Вспашка участка</a></h4><ul><li><aВспашка земли трактором<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВспашка земли мини-трактором<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВспашка участка под газон<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВспашка под огород<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВспашка с выравниванием земли<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aКультивация земли<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВспашка земли мотоблоком<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnye-raboty/obustroystvo-gazona/\">Обустройство газона</a></h4><ul><li><aУстройство посевного газона<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка рулонного газона<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУход за газоном<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aГазон под ключ<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/\" title=\"Земляные работы и планировка\" aria-label=\"Земляные работы и планировка\">Планировка участка</a></h4><ul><li><aПоднятие земельного участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОтсыпка участка грунтом<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aРулонный газон<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВыравнивание участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВыравнивание земли мотоблоком<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aВыравнивание участка трактором<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЦены на выравнивание участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aКопка траншеи<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЗемляные работы вручную<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПодготовка почвы под газон<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div></section></div>\r\r\n<div class=\"mega-menu__column\"><section class=\"mega-category\" aria-labelledby=\"mega-heading-2-1\"><h3 id=\"mega-heading-2-1\"><a href=\"/uslugi/inzhenernye-kommunikatsii/\" title=\"Инженерные коммуникации\" aria-label=\"Инженерные коммуникации\">Инженерные сети</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/\">Дренажные системы</a></h4><ul><li><aУстройство дренажа<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aДренаж вокруг дома<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОсушение участка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aДренаж фундамента<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aКольцевой дренаж вокруг дома<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/\">Автоматический полив</a></h4><ul><li><aМонтаж системы автополива<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aАвтополив газона<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/\" title=\"Ливневая канализация и водоотведение\" aria-label=\"Ливневая канализация и водоотведение\">Ливневая канализация</a></h4><ul><li><aМонтаж ливневой канализации<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aМонтаж водостоков<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aМонтаж водоотводных лотков<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОбустройство канавы<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/\">Дополнительные работы</a></h4><ul><li><aНовогоднее освещение загородного дома<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div></section><section class=\"mega-category\" aria-labelledby=\"mega-heading-2-2\"><h3 id=\"mega-heading-2-2\"><a href=\"/uslugi/ozelenenie/\">Озеленение</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/ozelenenie/posadka-rasteniy/\">Посадка растений</a></h4><ul><li><aПосадка деревьев<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПосадка крупномеров<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПосадка хвойных растений<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div></section></div>\r\r\n<div class=\"mega-menu__column\"><section class=\"mega-category\" aria-labelledby=\"mega-heading-3-1\"><h3 id=\"mega-heading-3-1\"><a href=\"/uslugi/blagoustroystvo/\">Благоустройство</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/\">Мощение и плитка</a></h4><ul><li><aМощение тротуарной плитки<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка тротуарной плитки на готовое основание<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aМощение дорожек с устройством песчаного основания<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка плитки с нежёстким основанием<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка тротуарной плитки на бетонное основание<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aМощение парковки с подготовкой капитального основания<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка бордюрного камня<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУкладка дорожного бордюра<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЦена укладки тротуарной плитки за м²<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li></ul></div><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/blagoustroystvo/otmostka-vokrug-doma/\">Отмостка вокруг дома</a></h4><ul><li><aЩебень и гравий<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aБетонная отмостка<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aУстройство утеплённой отмостки<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОтмостка из тротуарной плитки<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОтмостка вокруг ленточного фундамента<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОтмостка вокруг плиты фундамента<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aОтмостка вокруг свайно-винтового фундамента<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden",
+  "homepage_heading_excerpt": null
+}

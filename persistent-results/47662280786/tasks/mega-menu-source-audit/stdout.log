@@ -1,0 +1,132 @@
+{
+  "preflight": {
+    "status": "success",
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true,
+      "driver": "mysql"
+    },
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "files": {
+    "site-header.php": {
+      "exists": true,
+      "size_bytes": 193753,
+      "sha256": "246a3648787596137bb0b1dcb11a73c8ae10ee4807783a6c3969c9ea7b088df1"
+    },
+    "index.php": {
+      "exists": true,
+      "size_bytes": 45015,
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8"
+    },
+    "css/homepage-system.css": {
+      "exists": true,
+      "size_bytes": 16846,
+      "sha256": "dd767f1d28cdd220f5a268f858459fdc052bde8772a319f13d9eb1cc8d8d86f1"
+    }
+  },
+  "menu": {
+    "found": true,
+    "category_count": 8,
+    "anchor_count": 35,
+    "categories": [
+      {
+        "heading": "Ландшафтный дизайн",
+        "hrefs": [
+          "/uslugi/landshaftnyy-dizayn/",
+          "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+          "/uslugi/landshaftnyy-dizayn/drugie-uslugi/"
+        ],
+        "link_count": 3
+      },
+      {
+        "heading": "Ландшафтные работы",
+        "hrefs": [
+          "/uslugi/landshaftnye-raboty/",
+          "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+          "/uslugi/landshaftnye-raboty/obustroystvo-gazona/"
+        ],
+        "link_count": 4
+      },
+      {
+        "heading": "Инженерные сети",
+        "hrefs": [
+          "/uslugi/inzhenernye-kommunikatsii/",
+          "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+          "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/"
+        ],
+        "link_count": 5
+      },
+      {
+        "heading": "Озеленение",
+        "hrefs": [
+          "/uslugi/ozelenenie/",
+          "/uslugi/ozelenenie/posadka-rasteniy/"
+        ],
+        "link_count": 2
+      },
+      {
+        "heading": "Благоустройство",
+        "hrefs": [
+          "/uslugi/blagoustroystvo/",
+          "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+          "/uslugi/blagoustroystvo/otmostka-vokrug-doma/"
+        ],
+        "link_count": 6
+      },
+      {
+        "heading": "Уборка и расчистка",
+        "hrefs": [
+          "/uslugi/uborka-i-raschistka/",
+          "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+          "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/"
+        ],
+        "link_count": 6
+      },
+      {
+        "heading": "Снос и демонтаж",
+        "hrefs": [
+          "/uslugi/snos-i-demontazh/",
+          "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+          "/uslugi/snos-i-demontazh/demontazh-fundamenta/"
+        ],
+        "link_count": 5
+      },
+      {
+        "heading": "Инженерный замер",
+        "hrefs": [
+          "/uslugi/inzhenernyy-zamer/",
+          "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/"
+        ],
+        "link_count": 2
+      }
+    ]
+  },
+  "homepage_section": {
+    "heading_found": false,
+    "section_class": null,
+    "images_and_cards": []
+  }
+}

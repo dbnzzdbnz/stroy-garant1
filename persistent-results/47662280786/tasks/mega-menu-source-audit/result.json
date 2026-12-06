@@ -1,0 +1,24 @@
+{
+  "id": "mega-menu-source-audit",
+  "name": "Check Site Handler and inspect active mega-menu markup and homepage category images",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 6.708,
+  "started_at_utc": "2026-12-06T14:41:39.802842+00:00",
+  "finished_at_utc": "2026-12-06T14:41:46.511649+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\mega-menu-source-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/mega-menu-source-audit/workspace",
+  "stdout": "tasks/mega-menu-source-audit/stdout.log",
+  "stderr": "tasks/mega-menu-source-audit/stderr.log",
+  "artifacts": [
+    "tasks/mega-menu-source-audit/artifacts/mega-menu-source-inspection.json"
+  ],
+  "error": null
+}
