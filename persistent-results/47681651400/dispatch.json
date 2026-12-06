@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b590d5d614fa36649b2570554eb368bc45edb369",
+  "run_id": "47681651400",
+  "manifests": [
+    {
+      "path": "inbox/bedroom-pixabay-browser-20261206-01.json",
+      "name": "Pixabay browser-access retry",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

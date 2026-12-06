@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T17:52:17.151980+00:00",
+  "finished_at_utc": "2026-12-06T17:53:19.485134+00:00",
+  "total_duration_seconds": 62.334,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "bedroom-pixabay-browser-01",
+      "name": "Use Chrome and yt-dlp to extract Pixabay bedroom MP4 streams",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 62.322,
+      "started_at_utc": "2026-12-06T17:52:17.160032+00:00",
+      "finished_at_utc": "2026-12-06T17:53:19.483392+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-pixabay-browser-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/bedroom-pixabay-browser-01/workspace",
+      "stdout": "tasks/bedroom-pixabay-browser-01/stdout.log",
+      "stderr": "tasks/bedroom-pixabay-browser-01/stderr.log",
+      "artifacts": [
+        "tasks/bedroom-pixabay-browser-01/artifacts/pixabay_browser_report.json",
+        "tasks/bedroom-pixabay-browser-01/artifacts/pixabay_browser_report.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
