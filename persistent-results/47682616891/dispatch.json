@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "4cbe28caa7bdb597724ff55c619f9ecf0ec07dba",
+  "run_id": "47682616891",
+  "manifests": [
+    {
+      "path": "inbox/pexels-bedroom-final-36778208-20261206.json",
+      "name": "Final Pexels bedroom still + Yandex reverse search",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

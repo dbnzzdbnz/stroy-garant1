@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47682616891",
+  "run_attempt": 1,
+  "source_commit": "4cbe28caa7bdb597724ff55c619f9ecf0ec07dba",
+  "results_branch": "sandbox-results/run-47682616891-attempt-1",
+  "published_at_utc": "2026-12-06T18:02:39.731681+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 1178210,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 500,
+      "sha256": "133351e7558d7045224435a8c34a2621a15f1079912d1d6ca243b3aef6202fa1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1695,
+      "sha256": "6d166def71b78348bd45dea898e8db3162159ea4a3c19858986ed120f9b1b103"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1020,
+      "sha256": "e71e9c6c82d4aadc620201491979e621ec28be6cb80bb194c283fd2ff261af1f"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/artifacts/pexels_bedroom_36778208_7s.jpg",
+      "size_bytes": 542080,
+      "sha256": "7271b1733997943641498572710838df4816c4c361db68ec11e5fe0de95e1543"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/artifacts/pexels_final_report.json",
+      "size_bytes": 2689,
+      "sha256": "795e1b45bb12457730bcb1d4c2aee8a5a6145a377e72626c6b7ce79724d09ea7"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/artifacts/pexels_final_report.md",
+      "size_bytes": 1979,
+      "sha256": "e5328e1f96104e5afba55e7f50e845954772b2dc2352f1bd9276be511c8b35ec"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/artifacts/yandex_check_pexels_36778208_7s.png",
+      "size_bytes": 619201,
+      "sha256": "9cd155996b3a6c06b04bf1a10feab4ec1e7723d0e02d813fc2e23128216a464f"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/result.json",
+      "size_bytes": 1179,
+      "sha256": "1671d848954756f570ba6b69387bb56bf17444b7ea3ffa263428661451d9f422"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/stdout.log",
+      "size_bytes": 828,
+      "sha256": "01bbfed6d5fa00415d6906d1913831f8741b5bc43cfc4a3b14540e2d6c765f72"
+    },
+    {
+      "path": "tasks/pexels-bedroom-final-36778208/workspace/_cloud_task.py",
+      "size_bytes": 7039,
+      "sha256": "19a6204aa6f60bc371edd8ab26f601a1980117284f399b29215ad58416c07fd2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47682616891"
+}

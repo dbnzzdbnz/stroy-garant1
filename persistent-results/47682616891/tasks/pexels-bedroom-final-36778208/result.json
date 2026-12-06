@@ -1,0 +1,27 @@
+{
+  "id": "pexels-bedroom-final-36778208",
+  "name": "Extract 7.0s frame from Pexels 4K bedroom video and reverse-search",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 37.633,
+  "started_at_utc": "2026-12-06T18:02:00.691499+00:00",
+  "finished_at_utc": "2026-12-06T18:02:38.325891+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\pexels-bedroom-final-36778208\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/pexels-bedroom-final-36778208/workspace",
+  "stdout": "tasks/pexels-bedroom-final-36778208/stdout.log",
+  "stderr": "tasks/pexels-bedroom-final-36778208/stderr.log",
+  "artifacts": [
+    "tasks/pexels-bedroom-final-36778208/artifacts/pexels_bedroom_36778208_7s.jpg",
+    "tasks/pexels-bedroom-final-36778208/artifacts/pexels_final_report.json",
+    "tasks/pexels-bedroom-final-36778208/artifacts/pexels_final_report.md",
+    "tasks/pexels-bedroom-final-36778208/artifacts/yandex_check_pexels_36778208_7s.png"
+  ],
+  "error": null
+}
