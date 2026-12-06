@@ -1,0 +1,2025 @@
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "site_files_modified": false,
+    "database_modified": false,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "inventory": {
+    "total_items": 897,
+    "total_files": 890,
+    "image_files_relevant": [
+      {
+        "path": "assets/avtopoliv-gazona-finished.webp",
+        "size": 93320
+      },
+      {
+        "path": "assets/avtopoliv-gazona-overview.webp",
+        "size": 96230
+      },
+      {
+        "path": "assets/avtopoliv-gazona-sprinkler-installation.webp",
+        "size": 104252
+      },
+      {
+        "path": "assets/avtopoliv-gazona-sprinkler-layout.webp",
+        "size": 86520
+      },
+      {
+        "path": "assets/callback-city-landscape.webp",
+        "size": 2030990
+      },
+      {
+        "path": "assets/favicon-256.png",
+        "size": 123036
+      },
+      {
+        "path": "assets/garden-path-01.webp",
+        "size": 30832
+      },
+      {
+        "path": "assets/garden-path-02.webp",
+        "size": 29820
+      },
+      {
+        "path": "assets/garden-path-03.webp",
+        "size": 14212
+      },
+      {
+        "path": "assets/garden-path-04.webp",
+        "size": 32578
+      },
+      {
+        "path": "assets/gazon-pod-klyuch-install.webp",
+        "size": 80902
+      },
+      {
+        "path": "assets/gazon-pod-klyuch-overview.webp",
+        "size": 110214
+      },
+      {
+        "path": "assets/gazon-pod-klyuch-result.webp",
+        "size": 102594
+      },
+      {
+        "path": "assets/gazon-pod-klyuch-soil.webp",
+        "size": 95344
+      },
+      {
+        "path": "assets/home-hero-landscape-2026.png",
+        "size": 3254426
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-cleaning-refresh-20261204.webp",
+        "size": 111458
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-cleanup.webp",
+        "size": 107204
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-overview-refresh-20261204.webp",
+        "size": 124490
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-overview.webp",
+        "size": 118960
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-result-refresh-20261204.webp",
+        "size": 103562
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-result.webp",
+        "size": 91242
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-soil-refresh-20261204.webp",
+        "size": 114132
+      },
+      {
+        "path": "assets/podgotovka-pochvy-pod-gazon-topsoil.webp",
+        "size": 98086
+      },
+      {
+        "path": "assets/review-avatar-01-landscape-design.png",
+        "size": 265074
+      },
+      {
+        "path": "assets/review-avatar-02-earthworks.png",
+        "size": 246287
+      },
+      {
+        "path": "assets/review-avatar-03-drainage.png",
+        "size": 262775
+      },
+      {
+        "path": "assets/review-avatar-04-irrigation.png",
+        "size": 257757
+      },
+      {
+        "path": "assets/review-avatar-05-planting.png",
+        "size": 257729
+      },
+      {
+        "path": "assets/review-avatar-06-paving.png",
+        "size": 252303
+      },
+      {
+        "path": "assets/review-avatar-07-curbs-parking.png",
+        "size": 246470
+      },
+      {
+        "path": "assets/review-avatar-08-site-clearing.png",
+        "size": 243931
+      },
+      {
+        "path": "assets/review-avatar-09-demolition.png",
+        "size": 229840
+      },
+      {
+        "path": "assets/review-avatar-10-complex-improvement.png",
+        "size": 263194
+      },
+      {
+        "path": "assets/rulonnyy-gazon-install-refresh-20261204.webp",
+        "size": 92628
+      },
+      {
+        "path": "assets/rulonnyy-gazon-install.webp",
+        "size": 97840
+      },
+      {
+        "path": "assets/rulonnyy-gazon-overview-refresh-20261204.webp",
+        "size": 97554
+      },
+      {
+        "path": "assets/rulonnyy-gazon-overview.webp",
+        "size": 103060
+      },
+      {
+        "path": "assets/rulonnyy-gazon-result-refresh-20261204.webp",
+        "size": 99720
+      },
+      {
+        "path": "assets/rulonnyy-gazon-result.webp",
+        "size": 107944
+      },
+      {
+        "path": "assets/rulonnyy-gazon-sod-refresh-20261204.webp",
+        "size": 101210
+      },
+      {
+        "path": "assets/rulonnyy-gazon-soil.webp",
+        "size": 94866
+      },
+      {
+        "path": "assets/service-drainage.svg",
+        "size": 500
+      },
+      {
+        "path": "assets/service-earthworks.svg",
+        "size": 544
+      },
+      {
+        "path": "assets/service-landscaping.svg",
+        "size": 559
+      },
+      {
+        "path": "assets/service-lawn.svg",
+        "size": 538
+      },
+      {
+        "path": "assets/service-parent-01-landscape-design.png",
+        "size": 419116
+      },
+      {
+        "path": "assets/service-parent-02-landscape-works.png",
+        "size": 444713
+      },
+      {
+        "path": "assets/service-parent-03-engineering-communications.png",
+        "size": 445599
+      },
+      {
+        "path": "assets/service-parent-04-greening.png",
+        "size": 424346
+      },
+      {
+        "path": "assets/service-parent-05-site-improvement.png",
+        "size": 406253
+      },
+      {
+        "path": "assets/service-parent-06-cleanup-clearing.png",
+        "size": 452055
+      },
+      {
+        "path": "assets/service-parent-07-demolition.png",
+        "size": 434235
+      },
+      {
+        "path": "assets/service-parent-08-engineering-survey.png",
+        "size": 353452
+      },
+      {
+        "path": "assets/service-paths.svg",
+        "size": 504
+      },
+      {
+        "path": "assets/tree-clearing-01.svg",
+        "size": 2432
+      },
+      {
+        "path": "assets/tree-clearing-02.svg",
+        "size": 2440
+      },
+      {
+        "path": "assets/tree-clearing-03.svg",
+        "size": 2405
+      },
+      {
+        "path": "assets/tree-clearing-04.svg",
+        "size": 2420
+      },
+      {
+        "path": "assets/tree-dismantling-01.svg",
+        "size": 2620
+      },
+      {
+        "path": "assets/tree-dismantling-02.svg",
+        "size": 2588
+      },
+      {
+        "path": "assets/tree-dismantling-03.svg",
+        "size": 2688
+      },
+      {
+        "path": "assets/tree-dismantling-04.svg",
+        "size": 2619
+      },
+      {
+        "path": "assets/tree-felling-01.svg",
+        "size": 2550
+      },
+      {
+        "path": "assets/tree-felling-02.svg",
+        "size": 2683
+      },
+      {
+        "path": "assets/tree-felling-03.svg",
+        "size": 2648
+      },
+      {
+        "path": "assets/tree-felling-04.svg",
+        "size": 2543
+      },
+      {
+        "path": "assets/tree-pruning-01.svg",
+        "size": 2490
+      },
+      {
+        "path": "assets/tree-pruning-02.svg",
+        "size": 2546
+      },
+      {
+        "path": "assets/tree-pruning-03.svg",
+        "size": 2501
+      },
+      {
+        "path": "assets/tree-pruning-04.svg",
+        "size": 2527
+      },
+      {
+        "path": "assets/tseny-na-landshaftnyy-dizayn-project.webp",
+        "size": 78998
+      },
+      {
+        "path": "assets/ukhod-za-gazonom-aeration.webp",
+        "size": 95690
+      },
+      {
+        "path": "assets/ukhod-za-gazonom-mowing.webp",
+        "size": 84290
+      },
+      {
+        "path": "assets/ukhod-za-gazonom-overview.webp",
+        "size": 118046
+      },
+      {
+        "path": "assets/ukhod-za-gazonom-result.webp",
+        "size": 106828
+      },
+      {
+        "path": "assets/ukladka-rulonnogo-gazona-base-preparation.webp",
+        "size": 87664
+      },
+      {
+        "path": "assets/ukladka-rulonnogo-gazona-finished.webp",
+        "size": 90948
+      },
+      {
+        "path": "assets/ukladka-rulonnogo-gazona-overview.webp",
+        "size": 93742
+      },
+      {
+        "path": "assets/ukladka-rulonnogo-gazona-turf-installation.webp",
+        "size": 96656
+      },
+      {
+        "path": "assets/urban-service-parent-01-landscape-design-2026.png",
+        "size": 3666250
+      },
+      {
+        "path": "assets/urban-service-parent-02-landscape-works-2026.png",
+        "size": 2959087
+      },
+      {
+        "path": "assets/urban-service-parent-03-engineering-communications-2026.png",
+        "size": 3306312
+      },
+      {
+        "path": "assets/urban-service-parent-04-greening-2026.png",
+        "size": 3147765
+      },
+      {
+        "path": "assets/urban-service-parent-05-site-improvement-2026.png",
+        "size": 2834962
+      },
+      {
+        "path": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "size": 2955429
+      },
+      {
+        "path": "assets/urban-service-parent-07-demolition-2026.png",
+        "size": 3197688
+      },
+      {
+        "path": "assets/urban-service-parent-08-engineering-survey-2026.png",
+        "size": 2485267
+      },
+      {
+        "path": "assets/ustroystvo-posevnogo-gazona-finished.webp",
+        "size": 97178
+      },
+      {
+        "path": "assets/ustroystvo-posevnogo-gazona-overview.webp",
+        "size": 88928
+      },
+      {
+        "path": "assets/ustroystvo-posevnogo-gazona-seed-sowing.webp",
+        "size": 79536
+      },
+      {
+        "path": "assets/ustroystvo-posevnogo-gazona-soil-preparation.webp",
+        "size": 99648
+      },
+      {
+        "path": "assets/vspashka-pod-ogorod-garden-beds.webp",
+        "size": 114848
+      },
+      {
+        "path": "assets/vspashka-uchastka-pod-gazon-graded-base.webp",
+        "size": 92280
+      },
+      {
+        "path": "assets/vspashka-uchastka-pod-gazon-overview.webp",
+        "size": 108574
+      },
+      {
+        "path": "assets/vspashka-uchastka-pod-gazon-soil-cultivation.webp",
+        "size": 109404
+      },
+      {
+        "path": "assets/vspashka-uchastka-pod-gazon-turf-removal.webp",
+        "size": 111640
+      }
+    ],
+    "interesting_text_files": [
+      {
+        "path": "assets/review-avatar-01-landscape-design.png",
+        "size": 265074
+      },
+      {
+        "path": "assets/review-avatar-02-earthworks.png",
+        "size": 246287
+      },
+      {
+        "path": "assets/review-avatar-03-drainage.png",
+        "size": 262775
+      },
+      {
+        "path": "assets/review-avatar-04-irrigation.png",
+        "size": 257757
+      },
+      {
+        "path": "assets/review-avatar-05-planting.png",
+        "size": 257729
+      },
+      {
+        "path": "assets/review-avatar-06-paving.png",
+        "size": 252303
+      },
+      {
+        "path": "assets/review-avatar-07-curbs-parking.png",
+        "size": 246470
+      },
+      {
+        "path": "assets/review-avatar-08-site-clearing.png",
+        "size": 243931
+      },
+      {
+        "path": "assets/review-avatar-09-demolition.png",
+        "size": 229840
+      },
+      {
+        "path": "assets/review-avatar-10-complex-improvement.png",
+        "size": 263194
+      },
+      {
+        "path": "assets/service-drainage.svg",
+        "size": 500
+      },
+      {
+        "path": "assets/service-earthworks.svg",
+        "size": 544
+      },
+      {
+        "path": "assets/service-landscaping.svg",
+        "size": 559
+      },
+      {
+        "path": "assets/service-lawn.svg",
+        "size": 538
+      },
+      {
+        "path": "assets/service-parent-01-landscape-design.png",
+        "size": 419116
+      },
+      {
+        "path": "assets/service-parent-02-landscape-works.png",
+        "size": 444713
+      },
+      {
+        "path": "assets/service-parent-03-engineering-communications.png",
+        "size": 445599
+      },
+      {
+        "path": "assets/service-parent-04-greening.png",
+        "size": 424346
+      },
+      {
+        "path": "assets/service-parent-05-site-improvement.png",
+        "size": 406253
+      },
+      {
+        "path": "assets/service-parent-06-cleanup-clearing.png",
+        "size": 452055
+      },
+      {
+        "path": "assets/service-parent-07-demolition.png",
+        "size": 434235
+      },
+      {
+        "path": "assets/service-parent-08-engineering-survey.png",
+        "size": 353452
+      },
+      {
+        "path": "assets/service-paths.svg",
+        "size": 504
+      },
+      {
+        "path": "assets/urban-service-parent-01-landscape-design-2026.png",
+        "size": 3666250
+      },
+      {
+        "path": "assets/urban-service-parent-02-landscape-works-2026.png",
+        "size": 2959087
+      },
+      {
+        "path": "assets/urban-service-parent-03-engineering-communications-2026.png",
+        "size": 3306312
+      },
+      {
+        "path": "assets/urban-service-parent-04-greening-2026.png",
+        "size": 3147765
+      },
+      {
+        "path": "assets/urban-service-parent-05-site-improvement-2026.png",
+        "size": 2834962
+      },
+      {
+        "path": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "size": 2955429
+      },
+      {
+        "path": "assets/urban-service-parent-07-demolition-2026.png",
+        "size": 3197688
+      },
+      {
+        "path": "assets/urban-service-parent-08-engineering-survey-2026.png",
+        "size": 2485267
+      },
+      {
+        "path": "company-information.html",
+        "size": 9325
+      },
+      {
+        "path": "css/homepage-system.css",
+        "size": 16846
+      },
+      {
+        "path": "css/internal-pages.css",
+        "size": 19666
+      },
+      {
+        "path": "css/service-pages.css",
+        "size": 48384
+      },
+      {
+        "path": "css/site-enhancements.css",
+        "size": 10491
+      },
+      {
+        "path": "css/site-floating-ui.css",
+        "size": 6895
+      },
+      {
+        "path": "css/style.css",
+        "size": 13841
+      },
+      {
+        "path": "js/contact-ui.js",
+        "size": 24963
+      },
+      {
+        "path": "js/main.js",
+        "size": 2367
+      },
+      {
+        "path": "js/mobile-navigation.js",
+        "size": 4545
+      },
+      {
+        "path": "private-backups/css_service-pages.css.20261206_163652.145e38e81a.bak",
+        "size": 37726
+      },
+      {
+        "path": "private-backups/css_service-pages.css.20261206_164238.d31a6cc8b7.bak",
+        "size": 45305
+      },
+      {
+        "path": "private-backups/css_service-pages.css.20261206_220229.b188ca877a.bak",
+        "size": 45449
+      },
+      {
+        "path": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+        "size": 47784
+      },
+      {
+        "path": "private-backups/css_service-pages.css.20261206_223729.b8dec74288.bak",
+        "size": 48120
+      },
+      {
+        "path": "private-backups/js_contact-ui.js.20261206_163652.693480c6d4.bak",
+        "size": 16285
+      },
+      {
+        "path": "private-backups/js_contact-ui.js.20261206_164238.cbaf3d02a0.bak",
+        "size": 23924
+      },
+      {
+        "path": "private-backups/js_contact-ui.js.20261206_220229.31f560d0fb.bak",
+        "size": 24077
+      },
+      {
+        "path": "private-backups/site-header.php.20261206_163652.02c8e61096.bak",
+        "size": 221166
+      },
+      {
+        "path": "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak",
+        "size": 221166
+      },
+      {
+        "path": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak",
+        "size": 221166
+      },
+      {
+        "path": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+        "size": 221173
+      },
+      {
+        "path": "private-backups/site-header.php.20261206_223729.8dde6442b9.bak",
+        "size": 221190
+      },
+      {
+        "path": "service-pages.json",
+        "size": 47433
+      },
+      {
+        "path": "service-terms.html",
+        "size": 9827
+      },
+      {
+        "path": "site-header.php",
+        "size": 221187
+      }
+    ],
+    "read_errors": []
+  },
+  "source_matches": [
+    {
+      "path": "css/homepage-system.css",
+      "bytes": 16846,
+      "matches": [
+        {
+          "term": "review",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_163652.02c8e61096.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+      "bytes": 221173,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_223729.8dde6442b9.bak",
+      "bytes": 221190,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "site-header.php",
+      "bytes": 221187,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "source_context": {
+    "css/homepage-system.css": {},
+    "private-backups/site-header.php.20261206_163652.02c8e61096.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_220229.15e9b89cce.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_222742.7e76f19d49.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_223729.8dde6442b9.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "site-header.php": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    }
+  },
+  "browser": {
+    "home": {
+      "url": "https://stroy-garant1.ru/",
+      "http": 200,
+      "title": "Строй Гарант — земляные работы и благоустройство участков под ключ",
+      "h1": [
+        "Участок мечты —от земли до идеального сада"
+      ],
+      "h2": [
+        "Меню сайта",
+        "Свяжитесь с нами",
+        "Вызвать мастера",
+        "Создаём пространство для жизни",
+        "От идеи до участка, в котором всё на своём месте",
+        "Благоустройство, которое начинается с деталей",
+        "Благоустройство без лишней сложности",
+        "Наши работы и идеи для участка",
+        "Наши отзывы и мнение клиентов",
+        "Строй Гарант — пространство, продуманное до деталей",
+        "Поговорим о вашем участке?"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\nКрасивые участки начинаются с правильной основы\nУчасток мечты —\nот земли до идеального сада\n\nЗемляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.\n\nВызвать мастера\nСмотреть услуги\nПланировка\nучастка\nГазон\nпод ключ\nДренаж\nи мощение\nСоздаём пространство\nдля жизни\nПродумываем территорию как единое пространство: рельеф, водоотведение, покрытия, газон и растения. Каждый этап работает на общий результат.\nКомплексный\nподход\nПланирование\nэтапов\nВнимание\nк деталям\n01\nЛандшафтный дизайн\n\nПроектирование сада, рельефа и функциональных зон участка.\n\nПодробнее\n02\nЛандшафтные работы\n\nПланировка территории, подготовка грунта и устройство газона.\n\nПодробнее\n03\nИнженерные коммуникации\n\nДренаж, автополив и решения для отвода дождевой воды.\n\nПодробнее\n04\nОзеленение\n\nПосадка деревьев, кустарников и создание цветников.\n\nПодробнее\n05\nБлагоустройство\n\nМощение дорожек, устройство площадок, парковок и отмостки.\n\nПодробнее\n06\nУборка и расчистка\n\nРасчистка территории, покос, обрезка и уборка растительных отходов.\n\nПодробнее\n07\nСнос и демонтаж\n\nДемонтаж старых строений, фундаментов и ограждений.\n\nПодробнее\n08\nИнженерный замер\n\nГеодезические измерения и подготовка данных для планирования.\n\nПодробнее\n\nПодробные страницы услуг готовятся. Пока все пункты каталога ведут на эту заглушку; отдельные страницы и точные адреса добавим после утверждения структуры.\n\nПОНЯТНЫЙ ПРОЦЕСС\nОт идеи до участка,\nв котором всё на своём месте\n\nХорошее благоустройство начинается не с отдельных работ, а с понимания того, как территория должна выглядеть и использоваться.\n\n01\nИзучаем участок\n\nУчитываем рельеф, состояние грунта, особенности территории и ваши пожелания.\n\n02\nПродумываем план\n\nОпределяем состав работ и последовательность: от подготовки основания до финального озеленения.\n\n03\nСоздаём пространство\n\nОбъединяем инженерные решения, покрытия и растения в цельный и удобный участок.\n\nЦЕЛОСТНЫЙ РЕЗУЛЬТАТ\nБлагоустройство, которое\nначинается с деталей\n\nРовный рельеф, грамотный дренаж, удобные дорожки и продуманное озеленение дополняют друг друга. Так участок становится красивым, функциональным и комфортным в повседневной жизни.\n\nОбсудить задачу\nЕдиная логика территории\nИнженерия и эстетика\nУдобство на каждый день\nПродуманные материалы\nПОЛЕЗНО ЗНАТЬ\nБлагоустройство\nбез лишней сложности\n\nСобрали ответы на вопросы, которые чаще всего возникают перед началом работ на участке.\n\nС чего начинается благоустройство участка?\n\nС оценки территории: рельефа, грунта, водоотведения и задач, которые должно решать пространство. После этого проще определить последовательность работ.\n\nМожно ли заказать только одну услугу?\n\nДа. Можно начать с отдельного этапа — например, планировки, дренажа или устройства газона — либо объединить несколько направлений в общий проект.\n\nЧто входит в комплексное благоустройство?\n\nВ зависимости от участка это могут быть земляные работы, подготовка основания, устройство дорожек, дренаж, газон и озеленение.\n\nПОРТФОЛИО НАПРАВЛЕНИЙ\nНаши работы\nи идеи для участка\n\nПосмотрите, какие задачи можно решить — от ландшафтного оформления до инженерной подготовки и благоустройства.\n\nИзображения в этой галерее — визуализации направлений услуг, а не документальные фотографии выполненных объектов.\nВизуализация\n01\nЛандшафтный дизайн\n\nСад с газоном и продуманными цветниками\n\nВизуализация\n02\nЛандшафтные работы\n\nПодготовка территории и планировка грунта\n\nВизуализация\n03\nИнженерные коммуникации\n\nДренаж и инженерные решения участка\n\nВизуализация\n04\nОзеленение\n\nПосадка деревьев и оформление сада\n\nВизуализация\n05\nМощение и дорожки\n\nКаменные дорожки и аккуратные покрытия\n\nВизуализация\n06\nУборка и расчистка\n\nПодготовленная и очищенная территория\n\nВизуализация\n07\nСнос и демонтаж\n\nДемонтаж старых строений на участке\n\nВизуализация\n08\nИнженерный замер\n\nГеодезические измерения территории\n\nЛистайте стрелками или перетягивайте карточки мышью\nПодробнее\nДОВЕРИЕ НАЧИНАЕТСЯ С ОПЫТА\nНаши отзывы\nи мнение клиентов\n\nЗдесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.\n\nПортреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывами; фотографии клиентов размещайте только с их согласия.\nДемонстрационный пример №1\nИИ‑иллюстрация · не фото заказчика\nМакет текстаЛандшафтное проектирование\n\nПример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №2\nИИ‑иллюстрация · не фото заказчика\nМакет текстаПодготовка участка и земляные работы\n\nПример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №3\nИИ‑иллюстрация · не фото заказчика\nМакет текстаДренаж и водоотведение\n\nПример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №4\nИИ‑иллюстрация · не фото заказчика\nМакет текстаАвтоматический полив\n\nПример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №5\nИИ‑иллюстрация · не фото заказчика\nМакет текстаОзеленение и посадки\n\nПример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №6\nИИ‑иллюстрация · не фото заказчика\nМакет текстаУкладка тротуарной плитки\n\nПример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №7\nИИ‑иллюстрация · не фото заказчика\nМакет текстаБордюры и парковки\n\nПример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №8\nИИ‑иллюстрация · не фото заказчика\nМакет текстаРасчистка территории\n\nПример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №9\nИИ‑иллюстрация · не фото заказчика\nМакет текстаДемонтаж и подготовка площадки\n\nПример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационный пример №10\nИИ‑иллюстрация · не фото заказчика\nМакет текстаКомплексное благоустройство\n\nПример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nДемонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.\nПодробнее\nСТРОЙ ГАРАНТ\nОт первого плана\nдо продуманного сада\nО КОМПАНИИ\nСтрой Гарант —\nпространство, продуманное до деталей\n\nПомогаем комплексно обустроить участок: от планировки территории и инженерных коммуникаций до мощения, озеленения и финальных деталей сада.\n\nРассматриваем территорию как единое пространство. Учитываем рельеф, водоотведение, покрытия, функциональные зоны и растения, чтобы этапы работ дополняли друг друга.\n\nЛандшафтные и земляные работы\nДренаж и инженерные коммуникации\nМощение и благоустройство\nОзеленение и посадки\nПодробнее\nПоговорим о вашем участке?\n\nРасскажите, каким вы хотите видеть пространство. Вместе определим, с чего начать и какие работы помогут прийти к нужному результату.\n\nОставьте заявку — обсудим вашу задачу, этапы работ и удобное время для связи.\nВызвать мастера\nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "service_grid": {
+        "outerHTML": "<div class=\"service-grid\">\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"></path><path d=\"M4 21c3-6 7-9 13-13\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnye-raboty/\" aria-label=\"Подробнее: Ландшафтные работы\" title=\"Открыть раздел: Ландшафтные работы\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">03</span><h3>Инженерные коммуникации</h3><p>Дренаж, автополив и решения для отвода дождевой воды.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernye-kommunikatsii/\" aria-label=\"Подробнее: Инженерные коммуникации\" title=\"Открыть раздел: Инженерные коммуникации\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">04</span><h3>Озеленение</h3><p>Посадка деревьев, кустарников и создание цветников.</p><a class=\"service-card__more\" href=\"/uslugi/ozelenenie/\" aria-label=\"Подробнее: Озеленение\" title=\"Открыть раздел: Озеленение\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">05</span><h3>Благоустройство</h3><p>Мощение дорожек, устройство площадок, парковок и отмостки.</p><a class=\"service-card__more\" href=\"/uslugi/blagoustroystvo/\" aria-label=\"Подробнее: Благоустройство\" title=\"Открыть раздел: Благоустройство\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"></path><path d=\"m14 4 2-2 4 4-2 2\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">06</span><h3>Уборка и расчистка</h3><p>Расчистка территории, покос, обрезка и уборка растительных отходов.</p><a class=\"service-card__more\" href=\"/uslugi/uborka-i-raschistka/\" aria-label=\"Подробнее: Уборка и расчистка\" title=\"Открыть раздел: Уборка и расчистка\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"service-card__more\" href=\"/uslugi/snos-i-demontazh/\" aria-label=\"Подробнее: Снос и демонтаж\" title=\"Открыть раздел: Снос и демонтаж\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\"></circle><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4M12 8v4l3 2\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения и подготовка данных для планирования.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernyy-zamer/\" aria-label=\"Подробнее: Инженерный замер\" title=\"Открыть раздел: Инженерный замер\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>\n\n\n          </div>",
+        "display": "grid",
+        "gridTemplateColumns": "330.5px 330.5px 330.5px 330.5px",
+        "children": [
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "01\nЛандшафтный дизайн\n\nПроектирование сада, рельефа и функциональных зон участка.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"></path><path d=\"M4 21c3-6 7-9 13-13\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "02\nЛандшафтные работы\n\nПланировка территории, подготовка грунта и устройство газона.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnye-raboty/\" aria-label=\"Подробнее: Ландшафтные работы\" title=\"Открыть раздел: Ландшафтные работы\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "03\nИнженерные коммуникации\n\nДренаж, автополив и решения для отвода дождевой воды.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">03</span><h3>Инженерные коммуникации</h3><p>Дренаж, автополив и решения для отвода дождевой воды.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernye-kommunikatsii/\" aria-label=\"Подробнее: Инженерные коммуникации\" title=\"Открыть раздел: Инженерные коммуникации\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "04\nОзеленение\n\nПосадка деревьев, кустарников и создание цветников.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">04</span><h3>Озеленение</h3><p>Посадка деревьев, кустарников и создание цветников.</p><a class=\"service-card__more\" href=\"/uslugi/ozelenenie/\" aria-label=\"Подробнее: Озеленение\" title=\"Открыть раздел: Озеленение\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "05\nБлагоустройство\n\nМощение дорожек, устройство площадок, парковок и отмостки.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">05</span><h3>Благоустройство</h3><p>Мощение дорожек, устройство площадок, парковок и отмостки.</p><a class=\"service-card__more\" href=\"/uslugi/blagoustroystvo/\" aria-label=\"Подробнее: Благоустройство\" title=\"Открыть раздел: Благоустройство\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "06\nУборка и расчистка\n\nРасчистка территории, покос, обрезка и уборка растительных отходов.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"></path><path d=\"m14 4 2-2 4 4-2 2\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">06</span><h3>Уборка и расчистка</h3><p>Расчистка территории, покос, обрезка и уборка растительных отходов.</p><a class=\"service-card__more\" href=\"/uslugi/uborka-i-raschistka/\" aria-label=\"Подробнее: Уборка и расчистка\" title=\"Открыть раздел: Уборка и расчистка\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "07\nСнос и демонтаж\n\nДемонтаж старых строений, фундаментов и ограждений.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"service-card__more\" href=\"/uslugi/snos-i-demontazh/\" aria-label=\"Подробнее: Снос и демонтаж\" title=\"Открыть раздел: Снос и демонтаж\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          },
+          {
+            "tag": "ARTICLE",
+            "cls": "service-card",
+            "text": "08\nИнженерный замер\n\nГеодезические измерения и подготовка данных для планирования.\n\nПодробнее",
+            "html": "<article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\"></circle><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4M12 8v4l3 2\"></path></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения и подготовка данных для планирования.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernyy-zamer/\" aria-label=\"Подробнее: Инженерный замер\" title=\"Открыть раздел: Инженерный замер\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></article>"
+          }
+        ]
+      },
+      "mega_cards": [
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 396,
+          "height": 330,
+          "img": {
+            "src": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/landshaftnye-raboty/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/ozelenenie/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-04-greening-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/blagoustroystvo/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/uborka-i-raschistka/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/snos-i-demontazh/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-07-demolition-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "text": "",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 230.03125,
+          "height": 112,
+          "img": {
+            "src": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/landshaftnye-raboty/",
+          "text": "НАПРАВЛЕНИЕ 02Ландшафтные работыВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "text": "НАПРАВЛЕНИЕ 03Инженерные коммуникацииВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/ozelenenie/",
+          "text": "НАПРАВЛЕНИЕ 04ОзеленениеВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-04-greening-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/blagoustroystvo/",
+          "text": "НАПРАВЛЕНИЕ 05БлагоустройствоВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/uborka-i-raschistka/",
+          "text": "НАПРАВЛЕНИЕ 06Уборка и расчисткаВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/snos-i-demontazh/",
+          "text": "НАПРАВЛЕНИЕ 07Снос и демонтажВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-07-demolition-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        },
+        {
+          "cls": "mega-menu__photo-card",
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "text": "НАПРАВЛЕНИЕ 08Инженерный замерВсе услуги направления",
+          "cardBackground": "none",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "dataSrc": null,
+            "srcset": null,
+            "loading": "lazy",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": "1"
+          }
+        }
+      ],
+      "review_candidates": [],
+      "sections": [
+        {
+          "tag": "SECTION",
+          "cls": "hero",
+          "id": "top",
+          "text": "Красивые участки начинаются с правильной основы\nУчасток мечты —\nот земли до идеального сада\n\nЗемляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.\n\nВызвать мастера\nСмотреть услуги\nПланировка"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "intro",
+          "id": "services",
+          "text": "Создаём пространство\nдля жизни\nПродумываем территорию как единое пространство: рельеф, водоотведение, покрытия, газон и растения. Каждый этап работает на общий результат.\nКомплексный\nподход\nПланирование\nэтапов\nВнимание\nк деталям\n01\nЛандшафтный дизайн"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "01\nЛандшафтный дизайн\n\nПроектирование сада, рельефа и функциональных зон участка.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "02\nЛандшафтные работы\n\nПланировка территории, подготовка грунта и устройство газона.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "03\nИнженерные коммуникации\n\nДренаж, автополив и решения для отвода дождевой воды.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "04\nОзеленение\n\nПосадка деревьев, кустарников и создание цветников.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "05\nБлагоустройство\n\nМощение дорожек, устройство площадок, парковок и отмостки.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "06\nУборка и расчистка\n\nРасчистка территории, покос, обрезка и уборка растительных отходов.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "07\nСнос и демонтаж\n\nДемонтаж старых строений, фундаментов и ограждений.\n\nПодробнее"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "service-card",
+          "id": "",
+          "text": "08\nИнженерный замер\n\nГеодезические измерения и подготовка данных для планирования.\n\nПодробнее"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section section--soft",
+          "id": "approach",
+          "text": "ПОНЯТНЫЙ ПРОЦЕСС\nОт идеи до участка,\nв котором всё на своём месте\n\nХорошее благоустройство начинается не с отдельных работ, а с понимания того, как территория должна выглядеть и использоваться.\n\n01\nИзучаем участок\n\nУчитываем рельеф, состояние грунта,"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "process-card",
+          "id": "",
+          "text": "01\nИзучаем участок\n\nУчитываем рельеф, состояние грунта, особенности территории и ваши пожелания."
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "process-card",
+          "id": "",
+          "text": "02\nПродумываем план\n\nОпределяем состав работ и последовательность: от подготовки основания до финального озеленения."
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "process-card",
+          "id": "",
+          "text": "03\nСоздаём пространство\n\nОбъединяем инженерные решения, покрытия и растения в цельный и удобный участок."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section",
+          "id": "projects",
+          "text": "ЦЕЛОСТНЫЙ РЕЗУЛЬТАТ\nБлагоустройство, которое\nначинается с деталей\n\nРовный рельеф, грамотный дренаж, удобные дорожки и продуманное озеленение дополняют друг друга. Так участок становится красивым, функциональным и комфортным в повседневной жизни.\n\nОбс"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section section--soft faq-section",
+          "id": "faq",
+          "text": "ПОЛЕЗНО ЗНАТЬ\nБлагоустройство\nбез лишней сложности\n\nСобрали ответы на вопросы, которые чаще всего возникают перед началом работ на участке.\n\nС чего начинается благоустройство участка?\n\nС оценки территории: рельефа, грунта, водоотведения и задач, кото"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "faq-item",
+          "id": "",
+          "text": "С чего начинается благоустройство участка?\n\nС оценки территории: рельефа, грунта, водоотведения и задач, которые должно решать пространство. После этого проще определить последовательность работ."
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "faq-item",
+          "id": "",
+          "text": "Можно ли заказать только одну услугу?\n\nДа. Можно начать с отдельного этапа — например, планировки, дренажа или устройства газона — либо объединить несколько направлений в общий проект."
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "faq-item",
+          "id": "",
+          "text": "Что входит в комплексное благоустройство?\n\nВ зависимости от участка это могут быть земляные работы, подготовка основания, устройство дорожек, дренаж, газон и озеленение."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section showcase-section",
+          "id": "works",
+          "text": "ПОРТФОЛИО НАПРАВЛЕНИЙ\nНаши работы\nи идеи для участка\n\nПосмотрите, какие задачи можно решить — от ландшафтного оформления до инженерной подготовки и благоустройства.\n\nИзображения в этой галерее — визуализации направлений услуг, а не документальные фот"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n01\nЛандшафтный дизайн\n\nСад с газоном и продуманными цветниками"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n02\nЛандшафтные работы\n\nПодготовка территории и планировка грунта"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n03\nИнженерные коммуникации\n\nДренаж и инженерные решения участка"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n04\nОзеленение\n\nПосадка деревьев и оформление сада"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n05\nМощение и дорожки\n\nКаменные дорожки и аккуратные покрытия"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n06\nУборка и расчистка\n\nПодготовленная и очищенная территория"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n07\nСнос и демонтаж\n\nДемонтаж старых строений на участке"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "portfolio-card",
+          "id": "",
+          "text": "Визуализация\n08\nИнженерный замер\n\nГеодезические измерения территории"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section section--soft review-section",
+          "id": "reviews",
+          "text": "ДОВЕРИЕ НАЧИНАЕТСЯ С ОПЫТА\nНаши отзывы\nи мнение клиентов\n\nЗдесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.\n\nПортреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывам"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №1\nИИ‑иллюстрация · не фото заказчика\nМакет текстаЛандшафтное проектирование\n\nПример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»\n\nТекст и портрет — демонстрационные мате"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №2\nИИ‑иллюстрация · не фото заказчика\nМакет текстаПодготовка участка и земляные работы\n\nПример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»\n\nТекст и портрет — демонстрационные "
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №3\nИИ‑иллюстрация · не фото заказчика\nМакет текстаДренаж и водоотведение\n\nПример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»\n\nТекст и портрет — демонстрационные материа"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №4\nИИ‑иллюстрация · не фото заказчика\nМакет текстаАвтоматический полив\n\nПример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»\n\nТекст и портрет — демонстрационные материалы, не подт"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №5\nИИ‑иллюстрация · не фото заказчика\nМакет текстаОзеленение и посадки\n\nПример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»\n\nТекст и портрет — демонстрационные материа"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №6\nИИ‑иллюстрация · не фото заказчика\nМакет текстаУкладка тротуарной плитки\n\nПример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»\n\nТекст и портрет — демонстрационные м"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №7\nИИ‑иллюстрация · не фото заказчика\nМакет текстаБордюры и парковки\n\nПример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»\n\nТекст и портрет — демонстрационные материалы, не подт"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №8\nИИ‑иллюстрация · не фото заказчика\nМакет текстаРасчистка территории\n\nПример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»\n\nТекст и портрет — демонстрационные материалы, не подтв"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №9\nИИ‑иллюстрация · не фото заказчика\nМакет текстаДемонтаж и подготовка площадки\n\nПример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»\n\nТекст и портрет — демонстрационные материа"
+        },
+        {
+          "tag": "ARTICLE",
+          "cls": "review-card",
+          "id": "",
+          "text": "Демонстрационный пример №10\nИИ‑иллюстрация · не фото заказчика\nМакет текстаКомплексное благоустройство\n\nПример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»\n\nТекст и портрет — демонст"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "section company-section",
+          "id": "about",
+          "text": "СТРОЙ ГАРАНТ\nОт первого плана\nдо продуманного сада\nО КОМПАНИИ\nСтрой Гарант —\nпространство, продуманное до деталей\n\nПомогаем комплексно обустроить участок: от планировки территории и инженерных коммуникаций до мощения, озеленения и финальных деталей с"
+        }
+      ],
+      "images": [],
+      "missing_image_resources": [],
+      "mega_top_nav": [],
+      "mega_cards_after_hover": [
+        {
+          "text": "",
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/landshaftnye-raboty/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/ozelenenie/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-04-greening-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/blagoustroystvo/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/uborka-i-raschistka/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/snos-i-demontazh/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-07-demolition-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "",
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": true
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 02Ландшафтные работыВсе услуги направления",
+          "href": "/uslugi/landshaftnye-raboty/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 03Инженерные коммуникацииВсе услуги направления",
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 04ОзеленениеВсе услуги направления",
+          "href": "/uslugi/ozelenenie/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-04-greening-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 05БлагоустройствоВсе услуги направления",
+          "href": "/uslugi/blagoustroystvo/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 06Уборка и расчисткаВсе услуги направления",
+          "href": "/uslugi/uborka-i-raschistka/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 07Снос и демонтажВсе услуги направления",
+          "href": "/uslugi/snos-i-demontazh/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-07-demolition-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        },
+        {
+          "text": "НАПРАВЛЕНИЕ 08Инженерный замерВсе услуги направления",
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "display": "flex",
+          "visibility": "hidden",
+          "bg": "none",
+          "img": {
+            "src": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "dataSrc": null,
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false
+          }
+        }
+      ]
+    },
+    "services": {
+      "url": "https://stroy-garant1.ru/uslugi/",
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "h2": [
+        "Меню сайта",
+        "Свяжитесь с нами",
+        "Вызвать мастера",
+        "Выберите направление",
+        "Дополнительная информация о каталоге"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\n\nСТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nКаталог услуг\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n Услуги\n\nНАПРАВЛЕНИЯ РАБОТ\n\nВыберите направление\n\nВыберите направление и перейдите к нужной категории работ.\n\nЛандшафтный дизайн\nПроектирование ландшафта\nДругие услуги\nЛандшафтные работы\nВспашка земли на дачном участке\nОбустройство газона\nЗемляные работы и планировка\nИнженерные коммуникации\nДренажные системы\nАвтоматический полив\nЛивневая канализация\nДополнительные работы\nОзеленение\nПосадка растений\nБлагоустройство\nМощение и плитка\nОтмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы\nУборка и расчистка\nОбрезка деревьев и кустарников\nКорчёвка и удаление пней\nУдаление деревьев\nРасчистка территории\nУборка снега\nСнос и демонтаж\nДемонтаж домов и сооружений\nДемонтаж фундамента\nДемонтаж заборов\nДругие демонтажные работы\nИнженерный замер\nГеодезия и измерения\nДополнительная информация о каталоге\n\nРаздел подготовлен к наполнению.\n\nЕСТЬ ВОПРОСЫ?\nОбсудить задачу с командой Строй Гарант\nКонтакты и заявка \nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "service_grid": null,
+      "mega_cards": [],
+      "review_candidates": [],
+      "sections": [
+        {
+          "tag": "SECTION",
+          "cls": "sg-interior-hero",
+          "id": "",
+          "text": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nКаталог услуг\n\nСтраница создана и подготовлена для последующего наполнения."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Ландшафтный дизайн\nПроектирование ландшафта\nДругие услуги"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Ландшафтные работы\nВспашка земли на дачном участке\nОбустройство газона\nЗемляные работы и планировка"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Инженерные коммуникации\nДренажные системы\nАвтоматический полив\nЛивневая канализация\nДополнительные работы"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Озеленение\nПосадка растений"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Благоустройство\nМощение и плитка\nОтмостка вокруг дома\nПарковки и заезды\nДорожки и покрытия\nДругие работы"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Уборка и расчистка\nОбрезка деревьев и кустарников\nКорчёвка и удаление пней\nУдаление деревьев\nРасчистка территории\nУборка снега"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Снос и демонтаж\nДемонтаж домов и сооружений\nДемонтаж фундамента\nДемонтаж заборов\nДругие демонтажные работы"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-service-catalog__category",
+          "id": "",
+          "text": "Инженерный замер\nГеодезия и измерения"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Дополнительная информация о каталоге\n\nРаздел подготовлен к наполнению."
+        }
+      ],
+      "images": [],
+      "missing_image_resources": []
+    },
+    "about": {
+      "url": "https://stroy-garant1.ru/o-kompanii/",
+      "http": 200,
+      "title": "О компании — Строй Гарант",
+      "h1": [
+        "О компании"
+      ],
+      "h2": [
+        "Меню сайта",
+        "Свяжитесь с нами",
+        "Вызвать мастера",
+        "О компании",
+        "О компании и направления деятельности",
+        "Преимущества и подход к работе",
+        "Команда, техника и оборудование",
+        "Реквизиты и сведения об исполнителе"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\n\nСТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nО компании\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n О компании\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\n\nИНФОРМАЦИЯ О КОМПАНИИ\n\nО компании\n\nСтраница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.\n\nО компании и направления деятельности\n\nРаздел подготовлен к наполнению.\n\nПреимущества и подход к работе\n\nРаздел подготовлен к наполнению.\n\nКоманда, техника и оборудование\n\nРаздел подготовлен к наполнению.\n\nРеквизиты и сведения об исполнителе\n\nРаздел подготовлен к наполнению.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с нами, чтобы обсудить вашу задачу\nКонтакты и заявка \nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "service_grid": null,
+      "mega_cards": [],
+      "review_candidates": [],
+      "sections": [
+        {
+          "tag": "SECTION",
+          "cls": "sg-interior-hero",
+          "id": "",
+          "text": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nО компании\n\nСтраница создана и подготовлена для последующего наполнения."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "О компании и направления деятельности\n\nРаздел подготовлен к наполнению."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Преимущества и подход к работе\n\nРаздел подготовлен к наполнению."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Команда, техника и оборудование\n\nРаздел подготовлен к наполнению."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Реквизиты и сведения об исполнителе\n\nРаздел подготовлен к наполнению."
+        }
+      ],
+      "images": [],
+      "missing_image_resources": []
+    },
+    "reviews": {
+      "url": "https://stroy-garant1.ru/otzyvy/",
+      "http": 200,
+      "title": "Отзывы — Строй Гарант",
+      "h1": [
+        "Отзывы"
+      ],
+      "h2": [
+        "Меню сайта",
+        "Свяжитесь с нами",
+        "Вызвать мастера",
+        "Отзывы",
+        "Отзывы клиентов",
+        "Истории и рекомендации",
+        "Площадки с отзывами"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\n\nСТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтзывы\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n Отзывы\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\n\nИНФОРМАЦИЯ О КОМПАНИИ\n\nОтзывы\n\nСтраница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.\n\nОтзывы клиентов\n\nРаздел подготовлен к наполнению.\n\nИстории и рекомендации\n\nРаздел подготовлен к наполнению.\n\nПлощадки с отзывами\n\nРаздел подготовлен к наполнению.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с нами, чтобы обсудить вашу задачу\nКонтакты и заявка \nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "service_grid": null,
+      "mega_cards": [],
+      "review_candidates": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтзывы\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n Отзывы\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\n\nИНФОРМАЦИЯ О КОМПАНИИ\n\nОтзывы\n\nСтраница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.\n\nОтзывы клиентов\n\nРаздел подготовлен к наполнению.\n\nИстории и рекомендации\n\nРаздел подготовлен к наполнению.\n\nПлощадки с отзывами\n\nРаздел подготовлен к наполнению.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с нами, чтобы обсудить вашу задачу\nКонтакты и заявка ",
+      "sections": [
+        {
+          "tag": "SECTION",
+          "cls": "sg-interior-hero",
+          "id": "",
+          "text": "СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nОтзывы\n\nСтраница создана и подготовлена для последующего наполнения."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Отзывы клиентов\n\nРаздел подготовлен к наполнению."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Истории и рекомендации\n\nРаздел подготовлен к наполнению."
+        },
+        {
+          "tag": "SECTION",
+          "cls": "sg-fillable-slot sg-fillable-slot--text",
+          "id": "",
+          "text": "Площадки с отзывами\n\nРаздел подготовлен к наполнению."
+        }
+      ],
+      "images": [],
+      "missing_image_resources": []
+    },
+    "reviews_alt": {
+      "url": "https://stroy-garant1.ru/reviews/",
+      "http": 404,
+      "title": "404 Not Found",
+      "h1": [
+        "Not Found"
+      ],
+      "h2": [],
+      "body_text": "Not Found\n\nThe requested URL was not found on this server.\n\nApache/2.4.71 (Unix) Server at stroy-garant1.ru Port 80",
+      "service_grid": null,
+      "mega_cards": [],
+      "review_candidates": "",
+      "sections": [],
+      "images": [],
+      "missing_image_resources": []
+    }
+  },
+  "console_errors": [],
+  "screenshots": [
+    "home-mega-menu-audit.png",
+    "uslugi-page-audit.png",
+    "about-page-audit.png"
+  ]
+}

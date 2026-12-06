@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d6d6e65b34513009cdf0980bc78637f02c5fb31e",
+  "run_id": "47713028068",
+  "manifests": [
+    {
+      "path": "inbox/20261207-audit-mega-menu-services-about-reviews.json",
+      "name": "Audit mega-menu media, services directory page, reviews and company page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

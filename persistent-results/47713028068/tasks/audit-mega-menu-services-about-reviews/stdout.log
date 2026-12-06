@@ -1,0 +1,254 @@
+SITE_SECTIONS_AUDIT=SUCCESS
+{
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "site_files_modified": false,
+    "database_modified": false,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "inventory_summary": {
+    "total_items": 897,
+    "total_files": 890,
+    "relevant_images": 96,
+    "text_files": 57,
+    "read_errors": 0
+  },
+  "source_matches": [
+    {
+      "path": "css/homepage-system.css",
+      "bytes": 16846,
+      "matches": [
+        {
+          "term": "review",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_163652.02c8e61096.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak",
+      "bytes": 221166,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+      "bytes": 221173,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "private-backups/site-header.php.20261206_223729.8dde6442b9.bak",
+      "bytes": 221190,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "path": "site-header.php",
+      "bytes": 221187,
+      "matches": [
+        {
+          "term": "mega-menu__photo-card",
+          "count": 28
+        },
+        {
+          "term": "service-grid",
+          "count": 4
+        },
+        {
+          "term": "отзыв",
+          "count": 2
+        },
+        {
+          "term": "отзывы",
+          "count": 2
+        },
+        {
+          "term": "review",
+          "count": 25
+        },
+        {
+          "term": "/o-kompanii/",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "source_context": {
+    "css/homepage-system.css": {},
+    "private-backups/site-header.php.20261206_163652.02c8e61096.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_220229.15e9b89cce.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_222742.7e76f19d49.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: ",
+      "service-grid": "isplay: block; color: var(--leaf); }\r\r\n    .intro-copy { max-width: 440px; padding-left: 28px; border-left: 1px solid #dfe9d9; color: #77877c; font-size: 13px; line-height: 1.55; }\r\r\n    .benefits { display: flex; align-items: center; justify-content: space-between; gap: 14px; }\r\r\n    .benefit { min-width: 0; display: flex; align-items: center; gap: 10px; padding-right: 14px; border-right: 1px solid #e1eadc; }\r\r\n    .benefit:last-child { padding-right: 0; border: 0; }\r\r\n    .benefit-icon { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #f6faf1; color: var(--leaf); }\r\r\n    .benefit-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .benefit span:last-child { color: #32493a; font-size: 10px; line-height: 1.35; font-weight: 750; }\r\r\n    .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }\r\r\n    .service-card { min-width: 0; overflow: hidden; border: 1px solid rgba(15,57,31,.05); border-radius: 15px; background: #fff; box-shadow: 0 9px 24px rgba(18,44,27,.07); transition: transform .25s ease, box-shadow .25s ease; }\r\r\n    .service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 32px rgba(18,44,27,.13); }\r\r\n    .service-card__image { height: 280px; position: relative; background: #dfe9d8; }\r\r\n    .service-card__image img { width: 100%; height: 100%; object-fit: cover; }\r\r\n    .service-card__icon { position: absolute; left: 16px; bottom: -16px; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; background: var(--forest); color: var(--lime); box-shadow: 0 4px 12px rgba(0,0,0,.12); }\r\r\n    .service-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }\r\r\n    .service-card__body { min-height: 158px; position: relative; padding: 24px 18px 20px; }\r\r\n    .service-card__number { position: absolute; top: 17px; right: 16px; color: #dce8d6; font-size: 11px; font-weight: 850; }\r\r\n    .service-card h3 { margin: 0 24px 8px 0; color: #143522; font-size: 16px; line-height: 1.2; font-weight: 850; }\r\r\n    .service-card p { max-width: 220px; margin: 0; color: #68786d; font-size: 11px; line-height: 1.48; }\r\r\n    .round-link { position: absolute; right: 16px; bottom: 17px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--leaf); color: #fff; font-size: 18px; font-weight: 800; transition: background .2s ease, transform .2s ease; }\r\r\n    .round-link:hover { background: var(--forest); transform: rotate(45deg); }\r\r\n    .section { padding: 88px 0; }\r\r\n    .section--soft { background: var(--wash); }\r\r\n    .section-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: var(--leaf); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .13em; }\r\r\n    .section-kicker::before { content: \"\"; width: 26px; height: 1px; background: var(--leaf); }\r\r\n    .section-heading { max-width: 710px; margin-bottom: 36px; }\r\r\n    .section-heading p { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }\r\r\n    .process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }\r\r\n    .process-card { position: relative; min-height: 205px; padding: 28px; border: 1px solid #e4ecdf; border-radius: var(--ra",
+      "отзывы": "length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов</span></div>\r\r\n        </button>\r\r\n        <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mobile-mega-tab-1\" aria-controls=\"sg-mobile-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__cat"
+    },
+    "private-backups/site-header.php.20261206_223729.8dde6442b9.bak": {
+      "mega-menu__photo-card": "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform

@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47713028068",
+  "run_attempt": 1,
+  "source_commit": "d6d6e65b34513009cdf0980bc78637f02c5fb31e",
+  "results_branch": "sandbox-results/run-47713028068-attempt-1",
+  "published_at_utc": "2026-12-06T22:58:29.168162+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 5597707,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 531,
+      "sha256": "eef25ae67e617ee60b9c2e245e2ded39b272315c28620b07da8928fb4858f60d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2193,
+      "sha256": "a07087aeda51a7a7fdc14406ba015173d8366da367cf7b1d2169070497950869"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1454,
+      "sha256": "a371529c88916912f8fe728c911b66d1a568bc849c20359e69580ebd96f9139b"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/about-body.txt",
+      "size_bytes": 4082,
+      "sha256": "f4ef169c4c495511a436199e4ba2a8178645985032096eb6c8be2ef2acdbe337"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/about-page-audit.png",
+      "size_bytes": 1540763,
+      "sha256": "38f6a9586d5981d41e4f6c9dc7ce8ee41e44d39651ef6c1948434be7844e3bbb"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/home-body.txt",
+      "size_bytes": 17684,
+      "sha256": "281f43a6acd14708a7750d0108c7ddc1d9c696ff9a22c0cc0d252b2671d36505"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/home-mega-menu-audit.png",
+      "size_bytes": 1917694,
+      "sha256": "f8919d2d35457cee2989cdac50ac225b95868fe3f6d7a7bdea16ce41dffb76ca"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/reviews-body.txt",
+      "size_bytes": 3850,
+      "sha256": "b88f2a881a8f40bf3794e4e7bc4ddea8c7fdda4c7716d8d472e10738d63265b3"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/reviews_alt-body.txt",
+      "size_bytes": 119,
+      "sha256": "298913a5dbff8a53dfd1ada6c11fdbede89f465ed02db34d04d2d127a32b782e"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/services-body.txt",
+      "size_bytes": 4476,
+      "sha256": "f5cc97f6aa62d2472b38b5394024f2141a5165567a4ecc8937a360969f815079"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/site-sections-comprehensive-audit.json",
+      "size_bytes": 195815,
+      "sha256": "8744b6948c9a5a8a9bd28284d57f7e40b3a92d6338e5ae9bc6a7b82d40653426"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/artifacts/uslugi-page-audit.png",
+      "size_bytes": 1844381,
+      "sha256": "124e0e1aab23e64926a21390f8715bb7994962621c8d6c32025c368be133f28c"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/result.json",
+      "size_bytes": 1656,
+      "sha256": "38d2ea5583892fca39a75f4a2ca3675a18adcef666146595312067f1b1f0a0ba"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/stdout.log",
+      "size_bytes": 51757,
+      "sha256": "7c5c828b15c9a34f48b9f6a5a2c5b7919cb54ca6a67565cf6a344d7d2f971bdd"
+    },
+    {
+      "path": "tasks/audit-mega-menu-services-about-reviews/workspace/_cloud_task.py",
+      "size_bytes": 11252,
+      "sha256": "9e51751fe94e2bd9a221ee63b541b29aec528265648289ead6ff2fc8d867c536"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47713028068"
+}

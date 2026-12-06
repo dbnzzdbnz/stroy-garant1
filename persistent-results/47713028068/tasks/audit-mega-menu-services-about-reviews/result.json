@@ -1,0 +1,32 @@
+{
+  "id": "audit-mega-menu-services-about-reviews",
+  "name": "Read-only Site Handler preflight, source scan and browser diagnostics",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 131.983,
+  "started_at_utc": "2026-12-06T22:56:15.493141+00:00",
+  "finished_at_utc": "2026-12-06T22:58:27.476713+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-mega-menu-services-about-reviews\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit-mega-menu-services-about-reviews/workspace",
+  "stdout": "tasks/audit-mega-menu-services-about-reviews/stdout.log",
+  "stderr": "tasks/audit-mega-menu-services-about-reviews/stderr.log",
+  "artifacts": [
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/about-body.txt",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/about-page-audit.png",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/home-body.txt",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/home-mega-menu-audit.png",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/reviews-body.txt",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/reviews_alt-body.txt",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/services-body.txt",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/site-sections-comprehensive-audit.json",
+    "tasks/audit-mega-menu-services-about-reviews/artifacts/uslugi-page-audit.png"
+  ],
+  "error": null
+}
