@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47667554157",
+  "run_attempt": 1,
+  "source_commit": "1446b951591d0be415c3967df28051f27b408bf3",
+  "results_branch": "sandbox-results/run-47667554157-attempt-1",
+  "published_at_utc": "2026-12-06T15:33:53.042850+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 719053,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "976ace889ae2aa0a96405defb179c0a126dd8bd9a86e58456caaee2f133d3984"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1622,
+      "sha256": "57b363859895f07a2363995604b517e27c456b53354e61344cffecefa4d60ec7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 980,
+      "sha256": "eb3f9a2a0fe770ee5a1ec02a405e6d005efe1c44238a63d43065253181aa667f"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/artifacts/desktop-mega-menu-photo-right.png",
+      "size_bytes": 675235,
+      "sha256": "43e916e7eb701aa3d160c9daa8437247aeb6e207a5e47359f4de0df303e772a8"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/artifacts/mega-menu-layout-change.json",
+      "size_bytes": 9643,
+      "sha256": "aec0311b092d91848f379e2da0f7e4848d1b9878235ed6d7ce72e8b4e0b1f307"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/result.json",
+      "size_bytes": 1115,
+      "sha256": "e32a798f9b2a22cc2290d176b44d1fa1502c97a5fde192b7da5bdb729bbae5e1"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/stdout.log",
+      "size_bytes": 9645,
+      "sha256": "26e1e8ee62bd18d7193e1f8066d16c68becc5a9e4d8faaa41f7a4b143922f0a6"
+    },
+    {
+      "path": "tasks/reorder-desktop-menu-photo-right/workspace/_cloud_task.py",
+      "size_bytes": 20289,
+      "sha256": "21d612d3c5e7385edf02a6920564bf4959a8beb036671ee28704b3261a2e3afe"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47667554157"
+}

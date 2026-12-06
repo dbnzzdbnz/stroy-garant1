@@ -1,0 +1,25 @@
+{
+  "id": "reorder-desktop-menu-photo-right",
+  "name": "Reorder desktop mega menu: photo right, masonry subcategories center, compact buttons; verify desktop and mobile",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 29.638,
+  "started_at_utc": "2026-12-06T15:33:21.910379+00:00",
+  "finished_at_utc": "2026-12-06T15:33:51.549017+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reorder-desktop-menu-photo-right\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reorder-desktop-menu-photo-right/workspace",
+  "stdout": "tasks/reorder-desktop-menu-photo-right/stdout.log",
+  "stderr": "tasks/reorder-desktop-menu-photo-right/stderr.log",
+  "artifacts": [
+    "tasks/reorder-desktop-menu-photo-right/artifacts/desktop-mega-menu-photo-right.png",
+    "tasks/reorder-desktop-menu-photo-right/artifacts/mega-menu-layout-change.json"
+  ],
+  "error": "Task process exited with code 1."
+}
