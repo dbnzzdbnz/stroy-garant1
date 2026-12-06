@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47640597896",
+  "run_attempt": 1,
+  "source_commit": "09b7b136ba88acf19cf424bac6c7d4d56ba7c9cb",
+  "results_branch": "sandbox-results/run-47640597896-attempt-1",
+  "published_at_utc": "2026-12-06T10:51:46.516202+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 19022,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 510,
+      "sha256": "48fe1ab745cc1450e68f788e758301ec899a845fc36cad47c82fccdbd5b0309c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1376,
+      "sha256": "11932d259e33935c105996f18e182e52b77e0f5f3e2e2627483a862df1f1bcab"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 748,
+      "sha256": "afee9ad023484b9b0ff3e8c7e9a5cc8841b6c1ce0243f1585e7c8ffe2fff1296"
+    },
+    {
+      "path": "tasks/host-root-files/artifacts/host-root-special-files.json",
+      "size_bytes": 6746,
+      "sha256": "c45a1833c5cdffb3cc95691b299f7422f6b2f565820dfb86bc3912a5aa7f94bf"
+    },
+    {
+      "path": "tasks/host-root-files/result.json",
+      "size_bytes": 872,
+      "sha256": "8a2d2ccc131652e842f80142955f311af8c489305c8b1ea7dae62f71f46d1a84"
+    },
+    {
+      "path": "tasks/host-root-files/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/host-root-files/stdout.log",
+      "size_bytes": 6748,
+      "sha256": "1589e9f9461d4e0f0306d0a756c79500c579b12902f12c0adbef01d755a7b9f0"
+    },
+    {
+      "path": "tasks/host-root-files/workspace/_cloud_task.py",
+      "size_bytes": 2022,
+      "sha256": "7c9c6c08f746f92349ce78166bc47686bc0caaef95211822189183b15d9723cb"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47640597896"
+}

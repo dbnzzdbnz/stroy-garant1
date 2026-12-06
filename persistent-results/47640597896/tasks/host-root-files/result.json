@@ -1,0 +1,24 @@
+{
+  "id": "host-root-files",
+  "name": "Inventory public root files and verify common SEO/system files without modifying production",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 17.332,
+  "started_at_utc": "2026-12-06T10:51:27.733395+00:00",
+  "finished_at_utc": "2026-12-06T10:51:45.065886+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\host-root-files\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/host-root-files/workspace",
+  "stdout": "tasks/host-root-files/stdout.log",
+  "stderr": "tasks/host-root-files/stderr.log",
+  "artifacts": [
+    "tasks/host-root-files/artifacts/host-root-special-files.json"
+  ],
+  "error": null
+}

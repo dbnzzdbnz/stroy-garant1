@@ -1,0 +1,268 @@
+{
+  "status": "success",
+  "mode": "read_only_host_root_inventory",
+  "root_entries": [
+    {
+      "path": ".htaccess",
+      "type": "file",
+      "size": 2023
+    },
+    {
+      "path": "001.png",
+      "type": "file",
+      "size": 2473566
+    },
+    {
+      "path": "1",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "size": 157
+    },
+    {
+      "path": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "company-information.html",
+      "type": "file",
+      "size": 9325
+    },
+    {
+      "path": "css",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "favicon.ico",
+      "type": "file",
+      "size": 123058
+    },
+    {
+      "path": "form-handler.php",
+      "type": "file",
+      "size": 9126
+    },
+    {
+      "path": "index.html",
+      "type": "file",
+      "size": 171504
+    },
+    {
+      "path": "index.php",
+      "type": "file",
+      "size": 44129
+    },
+    {
+      "path": "js",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "kontakty.php",
+      "type": "file",
+      "size": 20447
+    },
+    {
+      "path": "page-checklist-before-sitemap-fix-20261203.html",
+      "type": "file",
+      "size": 95224
+    },
+    {
+      "path": "page-checklist.html",
+      "type": "file",
+      "size": 95086
+    },
+    {
+      "path": "page-template.php",
+      "type": "file",
+      "size": 4933
+    },
+    {
+      "path": "personal-data-consent.html",
+      "type": "file",
+      "size": 10813
+    },
+    {
+      "path": "privacy-policy.html",
+      "type": "file",
+      "size": 15031
+    },
+    {
+      "path": "robots.txt",
+      "type": "file",
+      "size": 113
+    },
+    {
+      "path": "seo_standard_stroy_garant.md",
+      "type": "file",
+      "size": 78270
+    },
+    {
+      "path": "service-pages.json",
+      "type": "file",
+      "size": 47433
+    },
+    {
+      "path": "service-terms.html",
+      "type": "file",
+      "size": 9827
+    },
+    {
+      "path": "site-footer.php",
+      "type": "file",
+      "size": 14234
+    },
+    {
+      "path": "site-header.php",
+      "type": "file",
+      "size": 179221
+    },
+    {
+      "path": "site-page-router.php",
+      "type": "file",
+      "size": 5748992
+    },
+    {
+      "path": "sitemap.xml",
+      "type": "file",
+      "size": 19653
+    },
+    {
+      "path": "spasibo.php",
+      "type": "file",
+      "size": 2681
+    },
+    {
+      "path": "styleguide.html",
+      "type": "file",
+      "size": 22507
+    },
+    {
+      "path": "Логотип «Стройгарант» с экскаватором.png",
+      "type": "file",
+      "size": 1709982
+    }
+  ],
+  "special_file_checks": {
+    "robots.txt": {
+      "exists": true,
+      "type": "file",
+      "size": 113,
+      "modified_at": null
+    },
+    "sitemap.xml": {
+      "exists": true,
+      "type": "file",
+      "size": 19653,
+      "modified_at": null
+    },
+    "sitemap_index.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "sitemap-index.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    ".htaccess": {
+      "exists": true,
+      "type": "file",
+      "size": 2023,
+      "modified_at": null
+    },
+    "404.html": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "404.php": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "403.html": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "500.html": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "favicon.ico": {
+      "exists": true,
+      "type": "file",
+      "size": 123058,
+      "modified_at": null
+    },
+    "favicon.svg": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "site.webmanifest": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "manifest.json": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "browserconfig.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "humans.txt": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "security.txt": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "ads.txt": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "llms.txt": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "feed.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "rss.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "atom.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "crossdomain.xml": {
+      "exists": "unknown",
+      "error": "SiteFileNotFoundError:Запрошенный файл или путь не найден."
+    },
+    "index.html": {
+      "exists": true,
+      "type": "file",
+      "size": 171504,
+      "modified_at": null
+    },
+    "index.php": {
+      "exists": true,
+      "type": "file",
+      "size": 44129,
+      "modified_at": null
+    }
+  },
+  "modified": false,
+  "database_modified": false
+}
