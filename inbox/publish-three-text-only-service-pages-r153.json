@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Publish three text-only service pages r153",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "basement-blind-area-r153",
+      "name": "Expand blind area around basement level service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r153/otmostka-vokrug-tsokolnogo-etazha.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "car-parking-r153",
+      "name": "Expand car parking service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r153/parkovka-pod-mashinu.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "used-road-slabs-parking-r153",
+      "name": "Expand used road slabs parking service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r153/parkovka-iz-bu-dorozhnykh-plit.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
