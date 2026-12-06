@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T09:09:43.245023+00:00",
+  "finished_at_utc": "2026-12-06T09:11:40.695278+00:00",
+  "total_duration_seconds": 117.447,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "basement-blind-area-r153",
+      "name": "Expand blind area around basement level service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 42.823,
+      "started_at_utc": "2026-12-06T09:09:43.254818+00:00",
+      "finished_at_utc": "2026-12-06T09:10:26.079753+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\basement-blind-area-r153\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/basement-blind-area-r153/workspace",
+      "stdout": "tasks/basement-blind-area-r153/stdout.log",
+      "stderr": "tasks/basement-blind-area-r153/stderr.log",
+      "artifacts": [
+        "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-deployment-report.json",
+        "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-desktop-qa.png",
+        "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-mobile-qa.png",
+        "tasks/basement-blind-area-r153/artifacts/site-page-router-otmostka-vokrug-tsokolnogo-etazha-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "car-parking-r153",
+      "name": "Expand car parking service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 36.184,
+      "started_at_utc": "2026-12-06T09:10:26.082273+00:00",
+      "finished_at_utc": "2026-12-06T09:11:02.267833+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\car-parking-r153\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/car-parking-r153/workspace",
+      "stdout": "tasks/car-parking-r153/stdout.log",
+      "stderr": "tasks/car-parking-r153/stderr.log",
+      "artifacts": [
+        "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-deployment-report.json",
+        "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-desktop-qa.png",
+        "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-mobile-qa.png",
+        "tasks/car-parking-r153/artifacts/site-page-router-parkovka-pod-mashinu-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "used-road-slabs-parking-r153",
+      "name": "Expand used road slabs parking service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 38.423,
+      "started_at_utc": "2026-12-06T09:11:02.270289+00:00",
+      "finished_at_utc": "2026-12-06T09:11:40.694861+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\used-road-slabs-parking-r153\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/used-road-slabs-parking-r153/workspace",
+      "stdout": "tasks/used-road-slabs-parking-r153/stdout.log",
+      "stderr": "tasks/used-road-slabs-parking-r153/stderr.log",
+      "artifacts": [
+        "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-deployment-report.json",
+        "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-desktop-qa.png",
+        "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-mobile-qa.png",
+        "tasks/used-road-slabs-parking-r153/artifacts/site-page-router-parkovka-iz-bu-dorozhnykh-plit-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

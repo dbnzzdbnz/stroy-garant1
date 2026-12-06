@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47631567816",
+  "run_attempt": 1,
+  "source_commit": "c51df83aea411778c9640a42422fb65599e6ef40",
+  "results_branch": "sandbox-results/run-47631567816-attempt-1",
+  "published_at_utc": "2026-12-06T09:11:42.166905+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28769330,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "6b78b42e5319ad12125b20de895abd7406c53bc0568fd8dd948a1fbdf85ccf39"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4388,
+      "sha256": "2797ca52b63ea50d96b6969dd2376a05427c712fc93ac9a6b8296d4bb82f7d9a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2279,
+      "sha256": "b0f3a0a050dc3d751ba25b6f58748828dc9edbbde511e364ac88110d01c0f725"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-deployment-report.json",
+      "size_bytes": 5699,
+      "sha256": "3e92d764cdbf3bdedcb36754ce68ba97ae74a2623c8f41529daeb6a441ba95bd"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-desktop-qa.png",
+      "size_bytes": 2548798,
+      "sha256": "6de8c9743d59b760ae0f50d944611b9ebf8011db3be9c31cc7f790570141600c"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/artifacts/otmostka-vokrug-tsokolnogo-etazha-mobile-qa.png",
+      "size_bytes": 1314680,
+      "sha256": "63f297534f95daab4616d980ec910f58da9f67a2a150710bca343d7fa62c9cdd"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/artifacts/site-page-router-otmostka-vokrug-tsokolnogo-etazha-candidate.php",
+      "size_bytes": 5733248,
+      "sha256": "f4a35b6c765136607a425bf06f993945ec30b40cb001b07eb1c1aea6d9b60fa9"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/result.json",
+      "size_bytes": 1225,
+      "sha256": "52095069a6355df2067857999cdfc86a6f7b8dadc7430b3a9e1bbd4103b075e3"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/stdout.log",
+      "size_bytes": 498,
+      "sha256": "de06f9554234edb09f416ea94f2de204745a53ec94a04c460e971f8853b69068"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/workspace/page.json",
+      "size_bytes": 14088,
+      "sha256": "6e7cc189834e8d89caf902828362a38931cb1500c85b6b870ad793d3a23c1e4b"
+    },
+    {
+      "path": "tasks/basement-blind-area-r153/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-deployment-report.json",
+      "size_bytes": 5331,
+      "sha256": "06c5901ac1203016d8dbb8b10dbfb1b5ea7eb578e07a741780290a6c4164baa8"
+    },
+    {
+      "path": "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-desktop-qa.png",
+      "size_bytes": 2375151,
+      "sha256": "d7aa72204ed7592e3008c693f2381745c5700feb32927f41fd06ca01bf5b8d2f"
+    },
+    {
+      "path": "tasks/car-parking-r153/artifacts/parkovka-pod-mashinu-mobile-qa.png",
+      "size_bytes": 1287986,
+      "sha256": "5e5599eef6eaff60537127221b5df87be3404af2a343d49ebc8733e5eaea502d"
+    },
+    {
+      "path": "tasks/car-parking-r153/artifacts/site-page-router-parkovka-pod-mashinu-candidate.php",
+      "size_bytes": 5742851,
+      "sha256": "fe09eed39ebb111b906898154ec9c80a76d91b824505272d7313ce3325821550"
+    },
+    {
+      "path": "tasks/car-parking-r153/result.json",
+      "size_bytes": 1080,
+      "sha256": "32c3446cc744ade352476991242e38429fcbce3e1124b01549fe349697ec37ee"
+    },
+    {
+      "path": "tasks/car-parking-r153/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/car-parking-r153/stdout.log",
+      "size_bytes": 481,
+      "sha256": "a46278d73f2b948a25d177e5d4d8293236df8249ab03e4a20c58fa1da14203f6"
+    },
+    {
+      "path": "tasks/car-parking-r153/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/car-parking-r153/workspace/page.json",
+      "size_bytes": 13276,
+      "sha256": "6872ffb04e0ed937fcef4a428a33a4a2569f791ff0f73633943f2d49a8f709f9"
+    },
+    {
+      "path": "tasks/car-parking-r153/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-deployment-report.json",
+      "size_bytes": 5593,
+      "sha256": "116def0ed36141a977d13a6035b6c44d36f48fa74e2656207f5a0dfb8a52d736"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-desktop-qa.png",
+      "size_bytes": 2534522,
+      "sha256": "d911f2b947c64eb81fbd5fa2be36cb37633093afb68b36be3fce1fd37c32db65"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/artifacts/parkovka-iz-bu-dorozhnykh-plit-mobile-qa.png",
+      "size_bytes": 1305320,
+      "sha256": "ac706018cf66558c4f6048fb4e2895f4d6bb6734efac2625aa27f2e37d941a71"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/artifacts/site-page-router-parkovka-iz-bu-dorozhnykh-plit-candidate.php",
+      "size_bytes": 5751796,
+      "sha256": "1afb75877ab2b86d8778b60f4a91da2ed77dfb8845f119985d68cfa125aab34a"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/result.json",
+      "size_bytes": 1240,
+      "sha256": "51217e05723f93098b8435f1c2b750b1c31a63504adcb084626947fe900fc2bd"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/stdout.log",
+      "size_bytes": 492,
+      "sha256": "8453a777b841fdbb1a92a211c3fef28c67ef6778b6e1464e74886492d7432561"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/workspace/page.json",
+      "size_bytes": 13899,
+      "sha256": "dadeae813364e716816b2ea37432864163c4806b916ee6023dc3b99fd50bafec"
+    },
+    {
+      "path": "tasks/used-road-slabs-parking-r153/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47631567816"
+}

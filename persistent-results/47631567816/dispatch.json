@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c51df83aea411778c9640a42422fb65599e6ef40",
+  "run_id": "47631567816",
+  "manifests": [
+    {
+      "path": "inbox/publish-three-text-only-service-pages-r153.json",
+      "name": "Publish three text-only service pages r153",
+      "task_count": 3
+    }
+  ],
+  "task_count": 3,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 145843,
+  "worker_exit_code": 0,
+  "finished": true
+}
