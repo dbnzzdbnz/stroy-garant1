@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47711141216",
+  "run_attempt": 1,
+  "source_commit": "f0401d385371fae3420dca4c469d1fe3e650e1d1",
+  "results_branch": "sandbox-results/run-47711141216-attempt-1",
+  "published_at_utc": "2026-12-06T22:39:40.462751+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 2000748,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "5efae90808ca43dbe3b33949a083ab369e60bb09db11d094633ef96faac154e7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1806,
+      "sha256": "bb414b6beb1cfaabb5d3a85647025a9d828f8abc733d849ad8d46bf0f908c712"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1120,
+      "sha256": "522d06900b6b47220d16038c86cb2a7b09a727886919479af5eb1ce3142d55d5"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/artifacts/request-copy-after-desktop.png",
+      "size_bytes": 1267933,
+      "sha256": "f8dc1753e0290a0edfa155b60d0e767ce7881cbfb74ad7eb6f97a939c5a24d45"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/artifacts/request-copy-after-mobile.png",
+      "size_bytes": 286750,
+      "sha256": "293fa2115aa6f783bd5712dbec19d5c618d8d5d2e5a8e594cdca93c229eaa24a"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/artifacts/request-copy-global-fix-report.json",
+      "size_bytes": 139722,
+      "sha256": "d40e6e6a3902bf35d76a9926041b7b61e2082601764d2b0a8fea50458bd6eb1a"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/artifacts/service-pages.css.new",
+      "size_bytes": 48384,
+      "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/artifacts/site-header.php.new",
+      "size_bytes": 221187,
+      "sha256": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/result.json",
+      "size_bytes": 1285,
+      "sha256": "74fd193644f80144d5447fc64f43b9f9370dfb5033fb250a0e1936122fa79aff"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/stdout.log",
+      "size_bytes": 2520,
+      "sha256": "4a330f92e1979b26b5688d6d36a701aeb7d9a1021fcb8871407014415dcb2891"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/workspace/_cloud_task.py",
+      "size_bytes": 13191,
+      "sha256": "8dda6bd12bc134740638de32e342f0ff1dac32202b490cd9ef1e70be0f2ec982"
+    },
+    {
+      "path": "tasks/fix-request-copy-global-white/workspace/input/service-pages.json",
+      "size_bytes": 16326,
+      "sha256": "bdd4b885220952f04370ffda4460ac15837d1721c971e2413242637fd2cd3baa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47711141216"
+}

@@ -1,0 +1,72 @@
+REQUEST_COPY_GLOBAL_FIX=SUCCESS
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "database_modified": false
+  },
+  "changed_files": [
+    {
+      "path": "css/service-pages.css",
+      "bytes_before": 48120,
+      "bytes_after": 48384,
+      "sha256_before": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+      "sha256_after": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023",
+      "write_result": {
+        "upload_id": "2fbadd82fc7cf1460589fc2e7fb02b8a",
+        "path": "css/service-pages.css",
+        "bytes": 48384,
+        "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023",
+        "backup": "private-backups/css/service-pages.20261207_013735.ed7c1c2c.css.bak",
+        "committed": true
+      }
+    },
+    {
+      "path": "site-header.php",
+      "bytes_before": 221190,
+      "bytes_after": 221187,
+      "sha256_before": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+      "sha256_after": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023",
+      "write_result": {
+        "upload_id": "44c06fd6c9c00dc6fb52a377804d22fa",
+        "path": "site-header.php",
+        "bytes": 221187,
+        "sha256": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023",
+        "backup": "private-backups/site-header.20261207_013738.553876c0.php.bak",
+        "committed": true
+      }
+    }
+  ],
+  "backups": {
+    "css/service-pages.css": {
+      "path": "private-backups/css_service-pages.css.20261206_223729.b8dec74288.bak",
+      "sha256_verified": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a"
+    },
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_223729.8dde6442b9.bak",
+      "sha256_verified": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d"
+    }
+  },
+  "verification": {
+    "write_readback_verified": true,
+    "registered_service_pages": 159,
+    "desktop_passed": 159,
+    "desktop_total": 159,
+    "mobile_passed": 159,
+    "mobile_total": 159,
+    "all_318_checks_passed": true,
+    "failures": [],
+    "screenshot_files": [
+      "request-copy-after-desktop.png",
+      "request-copy-after-mobile.png"
+    ]
+  },
+  "database_modified": false
+}

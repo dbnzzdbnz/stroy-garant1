@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T22:37:24.222578+00:00",
+  "finished_at_utc": "2026-12-06T22:39:38.803424+00:00",
+  "total_duration_seconds": 134.581,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix-request-copy-global-white",
+      "name": "Apply global white paragraph style and browser-verify desktop/mobile across 159 service pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 134.571,
+      "started_at_utc": "2026-12-06T22:37:24.232404+00:00",
+      "finished_at_utc": "2026-12-06T22:39:38.801398+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fix-request-copy-global-white\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix-request-copy-global-white/workspace",
+      "stdout": "tasks/fix-request-copy-global-white/stdout.log",
+      "stderr": "tasks/fix-request-copy-global-white/stderr.log",
+      "artifacts": [
+        "tasks/fix-request-copy-global-white/artifacts/request-copy-after-desktop.png",
+        "tasks/fix-request-copy-global-white/artifacts/request-copy-after-mobile.png",
+        "tasks/fix-request-copy-global-white/artifacts/request-copy-global-fix-report.json",
+        "tasks/fix-request-copy-global-white/artifacts/service-pages.css.new",
+        "tasks/fix-request-copy-global-white/artifacts/site-header.php.new"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

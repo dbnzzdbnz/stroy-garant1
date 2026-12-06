@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "f0401d385371fae3420dca4c469d1fe3e650e1d1",
+  "run_id": "47711141216",
+  "manifests": [
+    {
+      "path": "inbox/20261207-fix-request-copy-global-white.json",
+      "name": "Set shared request-panel paragraph to solid white on all 159 service pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
