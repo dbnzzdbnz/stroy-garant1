@@ -1,0 +1,24 @@
+{
+  "id": "rendered-menu-audit",
+  "name": "Inspect live rendered parent categories, clickable subcategories and original homepage card images",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 1.919,
+  "started_at_utc": "2026-12-06T14:46:55.146432+00:00",
+  "finished_at_utc": "2026-12-06T14:46:57.065143+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\rendered-menu-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/rendered-menu-audit/workspace",
+  "stdout": "tasks/rendered-menu-audit/stdout.log",
+  "stderr": "tasks/rendered-menu-audit/stderr.log",
+  "artifacts": [
+    "tasks/rendered-menu-audit/artifacts/rendered-menu-and-home-images.json"
+  ],
+  "error": null
+}
