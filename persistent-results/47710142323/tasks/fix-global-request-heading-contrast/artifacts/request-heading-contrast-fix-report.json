@@ -1,0 +1,216 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified_before_task": false
+  },
+  "selector": ".sg-service-main .sg-service-request .sg-service-request__visual-copy h2",
+  "style": {
+    "color": "#fff !important",
+    "-webkit-text-fill-color": "#fff !important",
+    "text-shadow": "0 2px 8px rgba(0, 0, 0, .38) !important"
+  },
+  "old_css_sha256": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+  "old_header_sha256": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+  "new_css_sha256": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+  "new_header_sha256": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+  "old_cache_reference": "service-pages.css?v=20261207-gallery1",
+  "new_cache_reference": "service-pages.css?v=20261207-request-heading-contrast1",
+  "backups": {
+    "css/service-pages.css": {
+      "path": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+      "sha256": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+      "copy_result": {
+        "path": "css/service-pages.css",
+        "destination": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+        "operation": "copy"
+      }
+    },
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+      "sha256": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+      "copy_result": {
+        "path": "site-header.php",
+        "destination": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+        "operation": "copy"
+      }
+    }
+  },
+  "changed_files": [
+    {
+      "path": "css/service-pages.css",
+      "bytes_before": 47784,
+      "bytes_after": 48120,
+      "sha256_after": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+      "write_result": {
+        "path": "css/service-pages.css",
+        "operation": "write",
+        "bytes": 48120,
+        "sha256": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+        "backup": "private-backups/css/service-pages.20261207_012747.49c1a9cd.css.bak"
+      }
+    },
+    {
+      "path": "site-header.php",
+      "bytes_before": 221173,
+      "bytes_after": 221190,
+      "sha256_after": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+      "write_result": {
+        "path": "site-header.php",
+        "operation": "write",
+        "bytes": 221190,
+        "sha256": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+        "backup": "private-backups/site-header.20261207_012749.a1c9c8cb.php.bak"
+      }
+    }
+  ],
+  "browser": [
+    {
+      "name": "target_desktop",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "heading": {
+          "x": 517,
+          "y": 1435,
+          "width": 309,
+          "height": 73
+        },
+        "color": "rgb(255, 255, 255)",
+        "textFill": "rgb(255, 255, 255)",
+        "textShadow": "rgba(0, 0, 0, 0.38) 0px 2px 8px",
+        "fontSize": "30px",
+        "fontWeight": "850",
+        "stylesheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-request-heading-contrast1",
+        "horizontalOverflow": false
+      },
+      "issues": [],
+      "screenshot": "target_desktop_after.png"
+    },
+    {
+      "name": "target_mobile",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "heading": {
+          "x": 39,
+          "y": 2452,
+          "width": 312,
+          "height": 54
+        },
+        "color": "rgb(255, 255, 255)",
+        "textFill": "rgb(255, 255, 255)",
+        "textShadow": "rgba(0, 0, 0, 0.38) 0px 2px 8px",
+        "fontSize": "22px",
+        "fontWeight": "850",
+        "stylesheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-request-heading-contrast1",
+        "horizontalOverflow": false
+      },
+      "issues": [],
+      "screenshot": "target_mobile_after.png"
+    },
+    {
+      "name": "roll_lawn",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "heading": {
+          "x": 517,
+          "y": 1024,
+          "width": 309,
+          "height": 114
+        },
+        "color": "rgb(255, 255, 255)",
+        "textFill": "rgb(255, 255, 255)",
+        "textShadow": "rgba(0, 0, 0, 0.38) 0px 2px 8px",
+        "fontSize": "34px",
+        "fontWeight": "850",
+        "stylesheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-request-heading-contrast1",
+        "horizontalOverflow": false
+      },
+      "issues": []
+    },
+    {
+      "name": "mini_tractor",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "heading": {
+          "x": 517,
+          "y": 1024,
+          "width": 309,
+          "height": 114
+        },
+        "color": "rgb(255, 255, 255)",
+        "textFill": "rgb(255, 255, 255)",
+        "textShadow": "rgba(0, 0, 0, 0.38) 0px 2px 8px",
+        "fontSize": "34px",
+        "fontWeight": "850",
+        "stylesheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-request-heading-contrast1",
+        "horizontalOverflow": false
+      },
+      "issues": []
+    },
+    {
+      "name": "auto_irrigation",
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "heading": {
+          "x": 517,
+          "y": 1045,
+          "width": 309,
+          "height": 114
+        },
+        "color": "rgb(255, 255, 255)",
+        "textFill": "rgb(255, 255, 255)",
+        "textShadow": "rgba(0, 0, 0, 0.38) 0px 2px 8px",
+        "fontSize": "34px",
+        "fontWeight": "850",
+        "stylesheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-request-heading-contrast1",
+        "horizontalOverflow": false
+      },
+      "issues": []
+    }
+  ],
+  "browser_errors": [],
+  "database_modified": false,
+  "sitemap_modified": false,
+  "failures": []
+}

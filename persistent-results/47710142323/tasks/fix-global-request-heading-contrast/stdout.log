@@ -1,0 +1,60 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "tested_pages": 5,
+  "all_headings_white_and_shadowed": true,
+  "screenshots": [
+    "target_desktop_after.png",
+    "target_mobile_after.png"
+  ],
+  "changed_files": [
+    {
+      "path": "css/service-pages.css",
+      "bytes_before": 47784,
+      "bytes_after": 48120,
+      "sha256_after": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+      "write_result": {
+        "path": "css/service-pages.css",
+        "operation": "write",
+        "bytes": 48120,
+        "sha256": "b8dec74288d460c53446888eee4f03bda20869138841395feb2f248feabd0b1a",
+        "backup": "private-backups/css/service-pages.20261207_012747.49c1a9cd.css.bak"
+      }
+    },
+    {
+      "path": "site-header.php",
+      "bytes_before": 221173,
+      "bytes_after": 221190,
+      "sha256_after": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+      "write_result": {
+        "path": "site-header.php",
+        "operation": "write",
+        "bytes": 221190,
+        "sha256": "8dde6442b90e105fe6564a7f25c7475325ea9a7d4ee40fc406a1b5e7b50c982d",
+        "backup": "private-backups/site-header.20261207_012749.a1c9c8cb.php.bak"
+      }
+    }
+  ],
+  "backups": {
+    "css/service-pages.css": {
+      "path": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+      "sha256": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+      "copy_result": {
+        "path": "css/service-pages.css",
+        "destination": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+        "operation": "copy"
+      }
+    },
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+      "sha256": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+      "copy_result": {
+        "path": "site-header.php",
+        "destination": "private-backups/site-header.php.20261206_222742.7e76f19d49.bak",
+        "operation": "copy"
+      }
+    }
+  },
+  "database_modified": false,
+  "sitemap_modified": false
+}

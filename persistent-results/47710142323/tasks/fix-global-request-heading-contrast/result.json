@@ -1,0 +1,26 @@
+{
+  "id": "fix-global-request-heading-contrast",
+  "name": "Set shared request hero heading to white with subtle shadow on every service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 28.877,
+  "started_at_utc": "2026-12-06T22:27:38.205414+00:00",
+  "finished_at_utc": "2026-12-06T22:28:07.084487+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fix-global-request-heading-contrast\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/fix-global-request-heading-contrast/workspace",
+  "stdout": "tasks/fix-global-request-heading-contrast/stdout.log",
+  "stderr": "tasks/fix-global-request-heading-contrast/stderr.log",
+  "artifacts": [
+    "tasks/fix-global-request-heading-contrast/artifacts/request-heading-contrast-fix-report.json",
+    "tasks/fix-global-request-heading-contrast/artifacts/target_desktop_after.png",
+    "tasks/fix-global-request-heading-contrast/artifacts/target_mobile_after.png"
+  ],
+  "error": null
+}
