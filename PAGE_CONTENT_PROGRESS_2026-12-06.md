@@ -266,5 +266,15 @@
 - Для каждой подготовлено 11 тематических разделов, 10 FAQ и по 3 связанные услуги, проверенные по реестру; в JSON отсутствуют поля изображений.
 - Манифест создан в `inbox/publish-three-text-only-blind-area-service-pages-r152.json`, workers=1.
 - GitHub Actions назначил runner; checkout, Python, Playwright/Chrome и валидация runtime завершились успешно.
-- На последней проверке шаг `Execute manifests submitted through inbox` выполнялся; deployment reports ещё не получены.
+- На последней проверке шаг `Execute manifests submitted through inbox` всё ещё выполнялся; подготовительные шаги успешны, deployment reports и Actions artifacts ещё не появились.
 - Уникальный прогресс остаётся **146/159 (91,8%)**, остаток **13** — до подтверждения публикаций.
+
+
+## Подготовлена партия r153 (манифест пока не отправлен)
+
+Материалы созданы в `uploads/text-only-service-pages-quality-r153/`:
+1. Отмостка вокруг цокольного этажа — `otmostka-vokrug-tsokolnogo-etazha.json`.
+2. Парковка под машину — `parkovka-pod-mashinu.json`.
+3. Парковка из б/у дорожных плит — `parkovka-iz-bu-dorozhnykh-plit.json`.
+
+Для каждой страницы подготовлены 11 тематических разделов, 10 FAQ и три связанные услуги из реестра. Материалы не содержат полей изображений. Манифест будет отправлен только после завершения r152, чтобы запись в `site-page-router.php` оставалась последовательной.
