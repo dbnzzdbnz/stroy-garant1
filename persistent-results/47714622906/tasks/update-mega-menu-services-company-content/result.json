@@ -1,0 +1,22 @@
+{
+  "id": "update-mega-menu-services-company-content",
+  "name": "Fix root-relative mega menu image paths; add homepage category grid, 20 illustrative object rows and honest reviews note to /uslugi/; rewrite /o-kompanii/ with content and CTAs",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 31.577,
+  "started_at_utc": "2026-12-06T23:11:37.490232+00:00",
+  "finished_at_utc": "2026-12-06T23:12:09.068315+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\update-mega-menu-services-company-content\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/update-mega-menu-services-company-content/workspace",
+  "stdout": "tasks/update-mega-menu-services-company-content/stdout.log",
+  "stderr": "tasks/update-mega-menu-services-company-content/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

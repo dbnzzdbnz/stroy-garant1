@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ff02fd542d4232fc832ccd4fbd4e4d96d37d7c20",
+  "run_id": "47714622906",
+  "manifests": [
+    {
+      "path": "inbox/20261207-update-mega-menu-services-company-content.json",
+      "name": "Restore mega-menu images and fill services and company pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
