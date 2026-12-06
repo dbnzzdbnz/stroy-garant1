@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e388dfb098f7b2b9f0ea52149453d9ab9157cf73",
+  "run_id": "47664919714",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-corrected-verification-20261206-01.json",
+      "name": "Final corrected browser verification for desktop and mobile service mega menus — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

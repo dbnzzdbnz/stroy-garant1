@@ -1,0 +1,24 @@
+{
+  "id": "verify-corrected-desktop-mobile-mega-menu",
+  "name": "Verify 8 desktop hover switches, subcategory tile hover, 8 mobile tap switches, images and all preserved deep links",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 49.192,
+  "started_at_utc": "2026-12-06T15:07:44.868364+00:00",
+  "finished_at_utc": "2026-12-06T15:08:34.061921+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-corrected-desktop-mobile-mega-menu\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-corrected-desktop-mobile-mega-menu/workspace",
+  "stdout": "tasks/verify-corrected-desktop-mobile-mega-menu/stdout.log",
+  "stderr": "tasks/verify-corrected-desktop-mobile-mega-menu/stderr.log",
+  "artifacts": [
+    "tasks/verify-corrected-desktop-mobile-mega-menu/artifacts/mega-menu-desktop-verified.png"
+  ],
+  "error": "Task process exited with code 1."
+}
