@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Locate the active homepage service-grid stylesheet — 2026-12-06",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "service-grid-css-audit",
+      "name": "Find CSS source for service-grid cards and CTA styles",
+      "code": "from __future__ import annotations\nimport hashlib, json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ndef rule(src, sel):\n    m=re.search(re.escape(sel)+r\"\\s*\\{\",src)\n    if not m:return None\n    start=m.start(); pos=m.end()-1; depth=0; quote=None; esc=False\n    for i in range(pos,len(src)):\n        c=src[i]\n        if quote:\n            if esc:esc=False\n            elif ord(c)==92:esc=True\n            elif c==quote:quote=None\n            continue\n        if c in (\"'\",'\"'):quote=c\n        elif c==\"{\":depth+=1\n        elif c==\"}\":\n            depth-=1\n            if depth==0:return src[start:i+1]\n    return src[start:start+600]\npaths=[\"css/homepage-system.css\",\"css/style.css\",\"css/service-pages.css\",\"css/site-enhancements.css\",\"css/site-floating-ui.css\",\"css/internal-pages.css\"]\nreport={\"files\":{}}\nhome=api.read_bytes(\"index.php\").decode(\"utf-8\",errors=\"replace\")\nreport[\"index_php\"]={\"sha256\":api.hash(\"index.php\").get(\"sha256\"),\n \"stylesheets\":re.findall(r\"<link\\b[^>]*rel=['\\\"]stylesheet['\\\"][^>]*>\",home,re.I),\n \"style_tags\":len(re.findall(r\"</style\\s*>\",home,re.I)),\n \"service_grid_markup_pos\":home.find('class=\"service-grid')}\nfor path in paths:\n try:\n  raw=api.read_bytes(path); src=raw.decode(\"utf-8\",errors=\"replace\")\n  entry={\"bytes\":len(raw),\"sha256\":api.hash(path).get(\"sha256\"),\"service_related_selectors\":{}}\n  for sel in [\".service-grid\",\".service-card\",\".service-card__image\",\".service-card__body\",\".service-card__number\",\".service-card h3\",\".service-card p\",\".round-link\",\".service-card__more\"]:\n   r=rule(src,sel)\n   if r:entry[\"service_related_selectors\"][sel]=r\n  entry[\"service_tokens\"]=len(re.findall(r\"service-grid|service-card|round-link\",src,re.I))\n  report[\"files\"][path]=entry\n except Exception as e:report[\"files\"][path]={\"error\":str(e)}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);out.mkdir(parents=True,exist_ok=True)\n(out/\"service-grid-css-audit.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"SERVICE_GRID_CSS_AUDIT_COMPLETE\",[(p,v.get(\"service_tokens\",0)) for p,v in report[\"files\"].items()])\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
