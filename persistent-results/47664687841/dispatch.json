@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b0073fb7b38c02693ba04add0f6e7bcdd8d23ca2",
+  "run_id": "47664687841",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-final-browser-verification-20261206-01.json",
+      "name": "Final browser verification of desktop and mobile mega menu including full deep-link fallback — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T15:05:32.480244+00:00",
+  "finished_at_utc": "2026-12-06T15:06:18.779571+00:00",
+  "total_duration_seconds": 46.3,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-final-desktop-mobile-mega-menu",
+      "name": "Test desktop category hover, masonry tile effects, original images, mobile drawer tap selection and all 192 preserved links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 46.29,
+      "started_at_utc": "2026-12-06T15:05:32.488057+00:00",
+      "finished_at_utc": "2026-12-06T15:06:18.777552+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-final-desktop-mobile-mega-menu\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-final-desktop-mobile-mega-menu/workspace",
+      "stdout": "tasks/verify-final-desktop-mobile-mega-menu/stdout.log",
+      "stderr": "tasks/verify-final-desktop-mobile-mega-menu/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
