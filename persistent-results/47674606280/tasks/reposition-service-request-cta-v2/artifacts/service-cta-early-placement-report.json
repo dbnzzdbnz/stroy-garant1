@@ -1,0 +1,431 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru/",
+  "updated_files": [
+    {
+      "path": "site-header.php",
+      "sha256_before": "d42e8eb5b91fc7c6b4de27ce306dccc5fe666849b60871fec313df8ecaad9c65",
+      "sha256_after": "15e9b89cce8da91db1f5c08fd6f0da50ecf6df4fd31bfe87bf96d3e9af877fd6",
+      "bytes": 221166,
+      "write_result": {
+        "path": "site-header.php",
+        "operation": "write",
+        "bytes": 221166,
+        "sha256": "15e9b89cce8da91db1f5c08fd6f0da50ecf6df4fd31bfe87bf96d3e9af877fd6",
+        "backup": "private-backups/site-header.20261206_194241.35d68a40.php.bak"
+      }
+    },
+    {
+      "path": "site-footer.php",
+      "sha256_before": "0b4a4f80a4b3594debffc642c2a1419b0a88177012244bf3d68a5b112780c64a",
+      "sha256_after": "9d0bca2a4970bf09d35f71225095e8cbd5ca4b3a33e8500cc8615b9d12b5365d",
+      "bytes": 14242,
+      "write_result": {
+        "path": "site-footer.php",
+        "operation": "write",
+        "bytes": 14242,
+        "sha256": "9d0bca2a4970bf09d35f71225095e8cbd5ca4b3a33e8500cc8615b9d12b5365d",
+        "backup": "private-backups/site-footer.20261206_194243.35cc3c15.php.bak"
+      }
+    },
+    {
+      "path": "css/service-pages.css",
+      "sha256_before": "d31a6cc8b7f188da4e543795b762ac0de7b2ca1411a49939bcc0dc6c58dc9f1d",
+      "sha256_after": "b188ca877acd5e218775bb5436b8dcd97fc32b87c3d35907612371e706b76c3f",
+      "bytes": 45449,
+      "write_result": {
+        "path": "css/service-pages.css",
+        "operation": "write",
+        "bytes": 45449,
+        "sha256": "b188ca877acd5e218775bb5436b8dcd97fc32b87c3d35907612371e706b76c3f",
+        "backup": "private-backups/css/service-pages.20261206_194245.fa2e2b87.css.bak"
+      }
+    },
+    {
+      "path": "js/contact-ui.js",
+      "sha256_before": "cbaf3d02a0351bd1f433074ad2a29a325e44fe97e787e5da91b9dd03e0a63c1a",
+      "sha256_after": "31f560d0fb83b37c073b3597eb69f5f686d595b5965f349c400a8e04b003a984",
+      "bytes": 24077,
+      "write_result": {
+        "path": "js/contact-ui.js",
+        "operation": "write",
+        "bytes": 24077,
+        "sha256": "31f560d0fb83b37c073b3597eb69f5f686d595b5965f349c400a8e04b003a984",
+        "backup": "private-backups/js/contact-ui.20261206_194246.ea2259ce.js.bak"
+      }
+    }
+  ],
+  "backups": {
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak",
+      "result": {
+        "path": "site-header.php",
+        "destination": "private-backups/site-header.php.20261206_164238.d42e8eb5b9.bak",
+        "operation": "copy"
+      }
+    },
+    "site-footer.php": {
+      "path": "private-backups/site-footer.php.20261206_164238.0b4a4f80a4.bak",
+      "result": {
+        "path": "site-footer.php",
+        "destination": "private-backups/site-footer.php.20261206_164238.0b4a4f80a4.bak",
+        "operation": "copy"
+      }
+    },
+    "css/service-pages.css": {
+      "path": "private-backups/css_service-pages.css.20261206_164238.d31a6cc8b7.bak",
+      "result": {
+        "path": "css/service-pages.css",
+        "destination": "private-backups/css_service-pages.css.20261206_164238.d31a6cc8b7.bak",
+        "operation": "copy"
+      }
+    },
+    "js/contact-ui.js": {
+      "path": "private-backups/js_contact-ui.js.20261206_164238.cbaf3d02a0.bak",
+      "result": {
+        "path": "js/contact-ui.js",
+        "destination": "private-backups/js_contact-ui.js.20261206_164238.cbaf3d02a0.bak",
+        "operation": "copy"
+      }
+    }
+  },
+  "placement": "A full-width first row inside each service page .sg-service-layout, before the sidebar and main content. It therefore appears before the long mobile sidebar.",
+  "qa": {
+    "pages": {
+      "driveways_group": {
+        "desktop": {
+          "http": 200,
+          "title": "Дорожки и покрытия — виды работ и стоимость | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 1160,
+              "parentWidth": 1160,
+              "top": 663.8,
+              "gridColumn": "1 / -1",
+              "visualWidth": 544.3,
+              "contentWidth": 613.8,
+              "columns": "544.25px 613.75px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 822,
+              "parentWidth": 822,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "driveways_group-desktop-top-cta.png",
+          "form_handler_test": {
+            "intercepted": 1,
+            "statusVisible": true,
+            "state": "error",
+            "message": "QA: тестовая отправка перехвачена браузером."
+          }
+        },
+        "mobile": {
+          "http": 200,
+          "title": "Дорожки и покрытия — виды работ и стоимость | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "top": 550.7,
+              "gridColumn": "1 / -1",
+              "visualWidth": 356,
+              "contentWidth": 356,
+              "columns": "356px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "driveways_group-mobile-top-cta.png"
+        }
+      },
+      "gravel_service": {
+        "desktop": {
+          "http": 200,
+          "title": "Дорожки из щебня — устройство основания, бордюров и насыпного покрытия | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 1160,
+              "parentWidth": 1160,
+              "top": 663.8,
+              "gridColumn": "1 / -1",
+              "visualWidth": 544.3,
+              "contentWidth": 613.8,
+              "columns": "544.25px 613.75px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 822,
+              "parentWidth": 822,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "gravel_service-desktop-top-cta.png"
+        },
+        "mobile": {
+          "http": 200,
+          "title": "Дорожки из щебня — устройство основания, бордюров и насыпного покрытия | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "top": 510.9,
+              "gridColumn": "1 / -1",
+              "visualWidth": 356,
+              "contentWidth": 356,
+              "columns": "356px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "gravel_service-mobile-top-cta.png"
+        }
+      },
+      "topographic_service": {
+        "desktop": {
+          "http": 200,
+          "title": "Топографическая съёмка участка: план и измерения | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 1160,
+              "parentWidth": 1160,
+              "top": 727,
+              "gridColumn": "1 / -1",
+              "visualWidth": 544.3,
+              "contentWidth": 613.8,
+              "columns": "544.25px 613.75px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 822,
+              "parentWidth": 822,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "topographic_service-desktop-top-cta.png"
+        },
+        "mobile": {
+          "http": 200,
+          "title": "Топографическая съёмка участка: план и измерения | Строй Гарант",
+          "layout_order": [
+            [
+              "sg-service-request",
+              "sg-service-sidebar",
+              "sg-service-main"
+            ]
+          ],
+          "request_block_count": 1,
+          "request_block": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "top": 566.1,
+              "gridColumn": "1 / -1",
+              "visualWidth": 356,
+              "contentWidth": 356,
+              "columns": "356px",
+              "background": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+            }
+          ],
+          "form": [
+            {
+              "registered": true,
+              "action": "https://stroy-garant1.ru/form-handler.php",
+              "method": "post",
+              "pageUrl": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+              "nameRequired": true,
+              "phoneRequired": true,
+              "consentRequired": true,
+              "honeypot": true
+            }
+          ],
+          "lead_width": [
+            {
+              "width": 358,
+              "parentWidth": 358,
+              "maxWidth": "none"
+            }
+          ],
+          "faq": {
+            "count": 10,
+            "svgCount": 10,
+            "pseudo": [
+              "none",
+              "none"
+            ]
+          },
+          "horizontal_overflow": false,
+          "screenshot": "topographic_service-mobile-top-cta.png"
+        }
+      }
+    },
+    "browser_errors": [],
+    "real_form_submissions": 0
+  },
+  "failures": [],
+  "real_form_submissions": 0
+}

@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47674606280",
+  "run_attempt": 1,
+  "source_commit": "3afb1ded4e24d6e85032220d7f8094ce564acca4",
+  "results_branch": "sandbox-results/run-47674606280-attempt-1",
+  "published_at_utc": "2026-12-06T16:43:11.034297+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 5500550,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 522,
+      "sha256": "86fb5f2daecb1999d70327be79bd4d8ccdf6bb02a7da49272ad38e18db43fa59"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2083,
+      "sha256": "dc4506ebf35c1c3f9252f191b73c30bf076dab4ac59b3fc177b1137948f007b3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1371,
+      "sha256": "878675ed766e495d1d9855b642edab6a478bf3912f3d3c16c18002891ee98ecd"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/driveways_group-desktop-top-cta.png",
+      "size_bytes": 1444635,
+      "sha256": "8976b9bcf8e4936104f1f3062c7a4e8af4d78e0cc69c91f9155b491975a6e400"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/driveways_group-mobile-top-cta.png",
+      "size_bytes": 352143,
+      "sha256": "2b348d10a71e124310ee577f31cb65b6f6e28f4b344a5a011301cccdd1fe3340"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/gravel_service-desktop-top-cta.png",
+      "size_bytes": 1445401,
+      "sha256": "ca6da4f2e7acf083f581065d73ed3ba906f2669fe15f8d25371329f5604c6bd8"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/gravel_service-mobile-top-cta.png",
+      "size_bytes": 344384,
+      "sha256": "eb7375615e8917262a7b172bca9cb9fcbb329489e236c4686a2a2bc5381597f3"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/service-cta-early-placement-report.json",
+      "size_bytes": 15259,
+      "sha256": "1657d0a70c3a0aed831b0712673926c50acf05daf151c141eebd9b94578fe574"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/topographic_service-desktop-top-cta.png",
+      "size_bytes": 1514124,
+      "sha256": "b75a83cbe899401fb826392f74ff26d0ae0267eef5d3bf210e017efb4e627cef"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/artifacts/topographic_service-mobile-top-cta.png",
+      "size_bytes": 352818,
+      "sha256": "1ecf85f833228a07f8036aba8eab7ff85ad076939f42ab9cb476cabce8fc05ea"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/result.json",
+      "size_bytes": 1555,
+      "sha256": "673eb0a561b4fb9db12222f7cc8bd8ddca46c9a4b88da4a97d79dc8dd682a8ad"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/stderr.log",
+      "size_bytes": 389,
+      "sha256": "4da1005cb41d603391131228d3cc689a6009ba2e0d771f47ab9ff5d8505134c4"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/stdout.log",
+      "size_bytes": 15261,
+      "sha256": "b05b4afdd5b936623b227b96ab70f8a298199394607b1c7409c6b05d0eaf26f1"
+    },
+    {
+      "path": "tasks/reposition-service-request-cta-v2/workspace/_cloud_task.py",
+      "size_bytes": 10605,
+      "sha256": "980200babb193c4407ef92de2beb8f411ee5bb58fdb03067cc221669332e0fe6"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47674606280"
+}

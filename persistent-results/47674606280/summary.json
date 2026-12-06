@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T16:42:35.030875+00:00",
+  "finished_at_utc": "2026-12-06T16:43:09.514148+00:00",
+  "total_duration_seconds": 34.482,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reposition-service-request-cta-v2",
+      "name": "Place shared CTA as full-width row ahead of service navigation and retest desktop/mobile",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 34.472,
+      "started_at_utc": "2026-12-06T16:42:35.040696+00:00",
+      "finished_at_utc": "2026-12-06T16:43:09.512135+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reposition-service-request-cta-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reposition-service-request-cta-v2/workspace",
+      "stdout": "tasks/reposition-service-request-cta-v2/stdout.log",
+      "stderr": "tasks/reposition-service-request-cta-v2/stderr.log",
+      "artifacts": [
+        "tasks/reposition-service-request-cta-v2/artifacts/driveways_group-desktop-top-cta.png",
+        "tasks/reposition-service-request-cta-v2/artifacts/driveways_group-mobile-top-cta.png",
+        "tasks/reposition-service-request-cta-v2/artifacts/gravel_service-desktop-top-cta.png",
+        "tasks/reposition-service-request-cta-v2/artifacts/gravel_service-mobile-top-cta.png",
+        "tasks/reposition-service-request-cta-v2/artifacts/service-cta-early-placement-report.json",
+        "tasks/reposition-service-request-cta-v2/artifacts/topographic_service-desktop-top-cta.png",
+        "tasks/reposition-service-request-cta-v2/artifacts/topographic_service-mobile-top-cta.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
