@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T17:44:11.164698+00:00",
+  "finished_at_utc": "2026-12-06T17:44:54.320828+00:00",
+  "total_duration_seconds": 43.155,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "bedroom-mixkit-round2-01",
+      "name": "Download and sample five alternative Mixkit bedroom videos",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 43.133,
+      "started_at_utc": "2026-12-06T17:44:11.185340+00:00",
+      "finished_at_utc": "2026-12-06T17:44:54.318811+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-mixkit-round2-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/bedroom-mixkit-round2-01/workspace",
+      "stdout": "tasks/bedroom-mixkit-round2-01/stdout.log",
+      "stderr": "tasks/bedroom-mixkit-round2-01/stderr.log",
+      "artifacts": [
+        "tasks/bedroom-mixkit-round2-01/artifacts/candidate_1_contact_sheet.jpg",
+        "tasks/bedroom-mixkit-round2-01/artifacts/candidate_2_contact_sheet.jpg",
+        "tasks/bedroom-mixkit-round2-01/artifacts/candidate_3_contact_sheet.jpg",
+        "tasks/bedroom-mixkit-round2-01/artifacts/candidate_4_contact_sheet.jpg",
+        "tasks/bedroom-mixkit-round2-01/artifacts/candidate_5_contact_sheet.jpg",
+        "tasks/bedroom-mixkit-round2-01/artifacts/round2_report.json",
+        "tasks/bedroom-mixkit-round2-01/artifacts/round2_report.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47680715067",
+  "run_attempt": 1,
+  "source_commit": "3aa8f3f8df3531d84769a39f75a02f33d6b62faf",
+  "results_branch": "sandbox-results/run-47680715067-attempt-1",
+  "published_at_utc": "2026-12-06T17:44:56.045226+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 2333659,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 483,
+      "sha256": "1ed2239c34df26caeb536f86541003d87be7733bfd1aa034d6781c7ffceb7db8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1872,
+      "sha256": "1fd92107973f35238aed0dd6dc2eea117c25b3dcf77f8f0eb7729bd73cd0dab5"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1169,
+      "sha256": "17573008fc6a5cd181046c9667559883d503de346d45b927d1e4e329241bc85c"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/candidate_1_contact_sheet.jpg",
+      "size_bytes": 1322788,
+      "sha256": "0ac9d1352015c32085bf081b2242df7b73b6a14b71483e975e34cdb0d3d3d98f"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/candidate_2_contact_sheet.jpg",
+      "size_bytes": 179037,
+      "sha256": "477bbe9a1ca9eb33d2ee30f8c8522102a6687224c7b6c03bf68f2f274da912a4"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/candidate_3_contact_sheet.jpg",
+      "size_bytes": 324298,
+      "sha256": "3652f3bca22583c4f5fce0a5876817e2ae7bbcf3146b884eb7466c1280ce9037"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/candidate_4_contact_sheet.jpg",
+      "size_bytes": 198638,
+      "sha256": "cfea66b29c75a37e0666a20399a1aa07d69759e2b18dab1a7449b16f2921c23f"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/candidate_5_contact_sheet.jpg",
+      "size_bytes": 292275,
+      "sha256": "53744e8ccf7b933c49b87c25964fb92c90bc8dc273929a91b8e7d71d947951c5"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/round2_report.json",
+      "size_bytes": 3302,
+      "sha256": "a533e985e6d30a45f1c42162446c69edcd20a274d2dac1b26e8a7179af07c1e9"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/artifacts/round2_report.md",
+      "size_bytes": 1775,
+      "sha256": "bff613bae527930c2afab3dbe22e95cc080b331c5aa9a9063622378d632f3273"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/result.json",
+      "size_bytes": 1344,
+      "sha256": "2ccbb873b1f323066241f656791122284d517aa62bb02bc847319c4897ad9e96"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/stdout.log",
+      "size_bytes": 742,
+      "sha256": "9e0c81fc51c73f201f5463e4a15eda81639010d607257c32bec14856f137a6fb"
+    },
+    {
+      "path": "tasks/bedroom-mixkit-round2-01/workspace/_cloud_task.py",
+      "size_bytes": 5936,
+      "sha256": "2ec1c813063f82fcbd04945648b132b712268b6f384794587320903308f21cef"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47680715067"
+}
