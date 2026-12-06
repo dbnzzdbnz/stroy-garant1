@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "165e017a1335970047cbdd264eca1a3fac005a1f",
+  "run_id": "47672048370",
+  "manifests": [
+    {
+      "path": "inbox/service-page-ui-lead-audit-20261206-02.json",
+      "name": "Read-only audit of service page lead form and UI components",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

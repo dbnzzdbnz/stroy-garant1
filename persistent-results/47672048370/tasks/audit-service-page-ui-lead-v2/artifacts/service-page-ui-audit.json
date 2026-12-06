@@ -1,0 +1,1390 @@
+{
+  "status": "service_page_ui_audit_complete",
+  "site": "stroy-garant1.ru",
+  "handler_features": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": true,
+    "database_initialize": true,
+    "database_export": true,
+    "database_table_backups": true,
+    "database_write": true,
+    "database_group_restore": true,
+    "database_idempotency": true
+  },
+  "file_count": 874,
+  "extension_counts": {
+    ".png": 41,
+    ".jpg": 9,
+    ".md": 2,
+    ".webp": 596,
+    ".svg": 196,
+    ".php": 9,
+    ".html": 8,
+    ".css": 6,
+    ".ico": 1,
+    ".js": 3,
+    ".txt": 1,
+    ".json": 1,
+    ".xml": 1
+  },
+  "image_asset_count": 646,
+  "image_asset_paths": [
+    "001.png",
+    "1/Благоустройство.jpg",
+    "1/Инженерные коммуникации.jpg",
+    "1/Инженерный замер.jpg",
+    "1/Ландшафтные работы.jpg",
+    "1/Ландшафтный дизайн.jpg",
+    "1/Мощение тротуарной плитки.jpg",
+    "1/Озеленение.jpg",
+    "1/Снос и демонтаж.jpg",
+    "1/Уборка и расчистка.jpg",
+    "1/шапка.png",
+    "assets/3d-vizualizatsiya-materials.webp",
+    "assets/3d-vizualizatsiya-model.webp",
+    "assets/3d-vizualizatsiya-overview.webp",
+    "assets/3d-vizualizatsiya-result.webp",
+    "assets/avtopoliv-gazona-finished.webp",
+    "assets/avtopoliv-gazona-overview.webp",
+    "assets/avtopoliv-gazona-sprinkler-installation.webp",
+    "assets/avtopoliv-gazona-sprinkler-layout.webp",
+    "assets/betonnaya-otmostka-base-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+    "assets/betonnaya-otmostka-result-refresh-20261204.webp",
+    "assets/board-path-01.webp",
+    "assets/board-path-02.webp",
+    "assets/board-path-03.webp",
+    "assets/board-path-04.webp",
+    "assets/brick-fence-columns-foundation.webp",
+    "assets/brick-fence-masonry-removal.webp",
+    "assets/brick-fence-overview.webp",
+    "assets/brick-fence-rubble-sorting.webp",
+    "assets/bruschatka-path-01.webp",
+    "assets/bruschatka-path-02.webp",
+    "assets/bruschatka-path-03.webp",
+    "assets/bruschatka-path-04.webp",
+    "assets/callback-city-landscape.webp",
+    "assets/city-landscaping-hero.webp",
+    "assets/concrete-foundation-breaker.webp",
+    "assets/concrete-foundation-cleared-site.webp",
+    "assets/concrete-foundation-overview.webp",
+    "assets/concrete-foundation-rebar.webp",
+    "assets/concrete-path-01.webp",
+    "assets/concrete-path-02.webp",
+    "assets/concrete-path-03.webp",
+    "assets/concrete-path-04.webp",
+    "assets/contacts-hero-ai.webp",
+    "assets/demontazh-bani-breaker.webp",
+    "assets/demontazh-bani-cleared-site.webp",
+    "assets/demontazh-bani-overview.webp",
+    "assets/demontazh-bani-rebar.webp",
+    "assets/demontazh-karkasnykh-domov-overview-20261204-r66.webp",
+    "assets/demontazh-karkasnykh-domov-process-20261204-r66.webp",
+    "assets/demontazh-karkasnykh-domov-result-20261204-r66.webp",
+    "assets/demontazh-karkasnykh-domov-survey-20261204-r66.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+    "assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+    "assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+    "assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+    "assets/demontazh-lentochnogo-fundamenta-breaker.webp",
+    "assets/demontazh-lentochnogo-fundamenta-cleared-site.webp",
+    "assets/demontazh-lentochnogo-fundamenta-overview.webp",
+    "assets/demontazh-lentochnogo-fundamenta-rebar.webp",
+    "assets/demontazh-otmostki-breaker.webp",
+    "assets/demontazh-otmostki-cleared-site.webp",
+    "assets/demontazh-otmostki-overview.webp",
+    "assets/demontazh-otmostki-rebar.webp",
+    "assets/demontazh-shchitovykh-domov-overview-20261204-r66.webp",
+    "assets/demontazh-shchitovykh-domov-process-20261204-r66.webp",
+    "assets/demontazh-shchitovykh-domov-result-20261204-r66.webp",
+    "assets/demontazh-shchitovykh-domov-survey-20261204-r66.webp",
+    "assets/demontazh-styazhki-breaker.webp",
+    "assets/demontazh-styazhki-cleared-site.webp",
+    "assets/demontazh-styazhki-overview.webp",
+    "assets/demontazh-styazhki-rebar.webp",
+    "assets/demontazh-trotuarnoy-plitki-breaker.webp",
+    "assets/demontazh-trotuarnoy-plitki-cleared-site.webp",
+    "assets/demontazh-trotuarnoy-plitki-overview.webp",
+    "assets/demontazh-trotuarnoy-plitki-rebar.webp",
+    "assets/demontazh-verandy-breaker.webp",
+    "assets/demontazh-verandy-cleared-site.webp",
+    "assets/demontazh-verandy-overview.webp",
+    "assets/demontazh-verandy-rebar.webp",
+    "assets/dendroplan-inventory.webp",
+    "assets/dendroplan-overview.webp",
+    "assets/dendroplan-result.webp",
+    "assets/dendroplan-scheme.webp",
+    "assets/drenazh-fundamenta-excavation.webp",
+    "assets/drenazh-fundamenta-filter.webp",
+    "assets/drenazh-fundamenta-finished.webp",
+    "assets/drenazh-fundamenta-overview.webp",
+    "assets/drenazh-vokrug-doma-overview.webp",
+    "assets/drenazh-vokrug-doma-pipe.webp",
+    "assets/drenazh-vokrug-doma-trench.webp",
+    "assets/drenazh-vokrug-doma-well.webp",
+    "assets/driveway-01.webp",
+    "assets/driveway-02.webp",
+    "assets/driveway-03.webp",
+    "assets/driveway-04.webp",
+    "assets/eskiznyy-proekt-01.png",
+    "assets/eskiznyy-proekt-02.png",
+    "assets/eskiznyy-proekt-03.png",
+    "assets/eskiznyy-proekt-04.png",
+    "assets/favicon-256.png",
+    "assets/feature-hardscaping-2026.png",
+    "assets/fence-01.webp",
+    "assets/fence-02.webp",
+    "assets/fence-03.webp",
+    "assets/fence-04.webp",
+    "assets/fence-brick-01.webp",
+    "assets/fence-profile-overview.webp",
+    "assets/fence-profile-posts-foundation.webp",
+    "assets/fence-profile-sheet-removal.webp",
+    "assets/fence-profile-sorted-materials.webp",
+    "assets/fence-profnastil-01.webp",
+    "assets/fence-shtaketnik-01.webp",
+    "assets/frezerovanie-pney-overview-20261204-r63.webp",
+    "assets/frezerovanie-pney-process-20261204-r63.webp",
+    "assets/frezerovanie-pney-result-20261204-r63.webp",
+    "assets/frezerovanie-pney-survey-20261204-r63.webp",
+    "assets/garden-path-01.webp",
+    "assets/garden-path-02.webp",
+    "assets/garden-path-03.webp",
+    "assets/garden-path-04.webp",
+    "assets/gazon-pod-klyuch-install.webp",
+    "assets/gazon-pod-klyuch-overview.webp",
+    "assets/gazon-pod-klyuch-result.webp",
+    "assets/gazon-pod-klyuch-soil.webp",
+    "assets/generalnyy-plan-layout.webp",
+    "assets/generalnyy-plan-overview.webp",
+    "assets/generalnyy-plan-result.webp",
+    "assets/generalnyy-plan-zoning.webp",
+    "assets/geoplastika-earthworks-20261204-r59.webp",
+    "assets/geoplastika-overview-20261204-r59.webp",
+    "assets/geoplastika-result-20261204-r59.webp",
+    "assets/geoplastika-survey-20261204-r59.webp",
+    "assets/gravel-path-01.webp",
+    "assets/gravel-path-02.webp",
+    "assets/gravel-path-03.webp",
+    "assets/gravel-path-04.webp",
+    "assets/home-hero-city-improvement-2026.webp",
+    "assets/home-hero-landscape-2026.png",
+    "assets/inzhenernyy-zamer-measurement-plan.webp",
+    "assets/inzhenernyy-zamer-overview.webp",
+    "assets/inzhenernyy-zamer-site-points.webp",
+    "assets/inzhenernyy-zamer-total-station.webp",
+    "assets/izmelchenie-vetok-v-shchepu-overview-20261204-r67.webp",
+    "assets/izmelchenie-vetok-v-shchepu-process-20261204-r67.webp",
+    "assets/izmelchenie-vetok-v-shchepu-result-20261204-r67.webp",
+    "assets/izmelchenie-vetok-v-shchepu-survey-20261204-r67.webp",
+    "assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+    "assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+    "assets/koltsevoy-drenazh-vokrug-doma-chamber.webp",
+    "assets/koltsevoy-drenazh-vokrug-doma-filter.webp",
+    "assets/koltsevoy-drenazh-vokrug-doma-overview.webp"
+  ],
+  "relevant_source_file_count": 14,
+  "source_matches": [
+    {
+      "path": "company-information.html",
+      "bytes": 9325,
+      "sha256": "0454ed6ddf5aa61fddbbcf6b15ad97e7cf81ab715e038d384527a056db725750",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 7487,
+          "context": "ав потребителей»</a>, в том числе статьи 8 и 10 об информации об исполнителе и услугах.</div>\n<p class=\"small-note\">Реквизиты и контакты оставлены незаполненными, так как они не подтверждены содержимым текущей главной страницы.</p>\n</article></div></main>\n<footer class=\"legal-footer\"><div class=\"legal-wrap legal-footer-inner\"><span>© 2026 Строй Гарант</span><span><a href=\"/company-information.html\">Сведения об исполнителе</a><a href=\"/privacy-policy.html\">Политика ПДн</a><a href=\"/personal-data-consent.html\">Согласие ПДн</a><a href=\"/service-terms.html\">Условия услуг</a></span></div></footer>\n</body></html>"
+        },
+        {
+          "token": "privacy",
+          "offset": 7426,
+          "context": "ank\" rel=\"noopener noreferrer\">Закон РФ № 2300-1 «О защите прав потребителей»</a>, в том числе статьи 8 и 10 об информации об исполнителе и услугах.</div>\n<p class=\"small-note\">Реквизиты и контакты оставлены незаполненными, так как они не подтверждены содержимым текущей главной страницы.</p>\n</article></div></main>\n<footer class=\"legal-footer\"><div class=\"legal-wrap legal-footer-inner\"><span>© 2026 Строй Гарант</span><span><a href=\"/company-information.html\">Сведения об исполнителе</a><a href=\"/privacy-policy.html\">Политика ПДн</a><a href=\"/personal-data-consent.html\">Согласие ПДн</a><a href=\"/service-terms.html\">Условия услуг</a></span></div></footer>\n</body></html>"
+        }
+      ]
+    },
+    {
+      "path": "css/internal-pages.css",
+      "bytes": 19666,
+      "sha256": "60e2b68d628054c352547c91370465b8d91ff493571ab9b87f896a75fc2e515f",
+      "matches": [
+        {
+          "token": "sg-lead",
+          "offset": 2128,
+          "context": "readcrumbs a:hover{color:#2e583d}\n.sg-breadcrumbs [aria-current=page]{color:#26372d;font-weight:700}\n.sg-internal-content{padding-block:clamp(42px,6vw,76px) 80px}\n.sg-contact-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,.75fr);gap:clamp(32px,6vw,78px);align-items:start}\n.sg-eyebrow--dark{color:#718071;margin:0 0 12px}\n.sg-contact-intro h2,.sg-section-heading h2{margin:0;color:var(--sg-inner-ink);font-size:clamp(27px,3.2vw,42px);line-height:1.12;letter-spacing:-.035em}\n.sg-lead{max-width:660px;margin:17px 0 28px;color:var(--sg-inner-muted);font-size:16px;line-height:1.75}\n.sg-contact-directions{border-top:1px solid var(--sg-inner-line)}\n.sg-direction-card{display:grid;grid-template-columns:44px 1fr;gap:15px;padding:19px 0;border-bottom:1px solid var(--sg-inner-line)}\n.sg-direction-card__number{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:#48664e;background:#eaf0e8;font-size:11px;font-weight:800}\n.sg-direction-card h3,.sg-preparation-card h3{margin:0 0 6px;font-size:16px;line-height:1.35}\n.sg-direction-card p,.sg-preparation-card p{margin:0;color:var(--sg-inner-muted);font-size:14px;line-height:1.65}\n.sg-contact-action{position:relative;padding:30px;overflow:hidden;border:1px solid #e4e9e1;border-radius:18px;background:radial-gradient(circle at 100% 0%,rgba(212,184,128,.18),transparent 38%),#f6f8f4}\n.sg-contact-action__mark{display:grid;place-items:center;width:46px;height:46px;margin-bottom:24px;border-radius:13px;color:#f5f6ef;background:#294333;font-size:13px;letter-spacing:.08em;font-weight:800}\n.sg-contact-action .sg-eyebrow{color:#7f8e7c;margin:0 0 9px}\n.sg-contact-action h2{font-size:27px;line-height:1.15}\n.sg-contact-action>p:not(.sg-eyebrow):not(.sg-contact-action__note){margin:12px 0 20px;color:var(--sg"
+        },
+        {
+          "token": "consent",
+          "offset": 14053,
+          "context": "px;padding:0 13px}\n.sg-contact-form textarea{min-height:124px;padding:12px 13px;resize:vertical;line-height:1.6}\n.sg-contact-form input::placeholder,.sg-contact-form textarea::placeholder{color:#a5aea5}\n.sg-contact-form input:not([type=checkbox]):focus,.sg-contact-form textarea:focus{border-color:#85a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{transform:translateY(-1px);background:#173622}\n.sg-contact-submit:disabled{cursor:default;transform:none;opacity:.72}\n.sg-contact-submit svg{width:19px;height:19px}\n.sg-contact-submit:focus-visible{outline:3px solid rgba(109,157,54,.45);outline-offset:3px}\n.sg-contact-form__status{margin:0;padding:11px 13px;border-radius:8px;font-size:12px;line-height:1.5}\n.sg-contact-form__status[data-state=success]{background:#edf6e9;color:#315b2d}\n.sg-contact-form__status[data-state=error]{background:#fff1ed;color:#9b3b2a}\n.sg-conta"
+        },
+        {
+          "token": "consent",
+          "offset": 14267,
+          "context": "-form input:not([type=checkbox]):focus,.sg-contact-form textarea:focus{border-color:#85a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{transform:translateY(-1px);background:#173622}\n.sg-contact-submit:disabled{cursor:default;transform:none;opacity:.72}\n.sg-contact-submit svg{width:19px;height:19px}\n.sg-contact-submit:focus-visible{outline:3px solid rgba(109,157,54,.45);outline-offset:3px}\n.sg-contact-form__status{margin:0;padding:11px 13px;border-radius:8px;font-size:12px;line-height:1.5}\n.sg-contact-form__status[data-state=success]{background:#edf6e9;color:#315b2d}\n.sg-contact-form__status[data-state=error]{background:#fff1ed;color:#9b3b2a}\n.sg-contact-form__footnote{margin:0;color:#9aa39a;font-size:10px;line-height:1.55}\n.sg-contact-map-section{margin-top:clamp(65px,8vw,104px)}\n.sg-contact-map-heading{display:flex;align-items:flex-end;justify-content:space-be"
+        },
+        {
+          "token": "consent",
+          "offset": 14353,
+          "context": "5a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{transform:translateY(-1px);background:#173622}\n.sg-contact-submit:disabled{cursor:default;transform:none;opacity:.72}\n.sg-contact-submit svg{width:19px;height:19px}\n.sg-contact-submit:focus-visible{outline:3px solid rgba(109,157,54,.45);outline-offset:3px}\n.sg-contact-form__status{margin:0;padding:11px 13px;border-radius:8px;font-size:12px;line-height:1.5}\n.sg-contact-form__status[data-state=success]{background:#edf6e9;color:#315b2d}\n.sg-contact-form__status[data-state=error]{background:#fff1ed;color:#9b3b2a}\n.sg-contact-form__footnote{margin:0;color:#9aa39a;font-size:10px;line-height:1.55}\n.sg-contact-map-section{margin-top:clamp(65px,8vw,104px)}\n.sg-contact-map-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:20px}\n.sg-contact-map-heading .sg-eyebrow{margin:0 0 9px}"
+        },
+        {
+          "token": "consent",
+          "offset": 14472,
+          "context": "ax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{transform:translateY(-1px);background:#173622}\n.sg-contact-submit:disabled{cursor:default;transform:none;opacity:.72}\n.sg-contact-submit svg{width:19px;height:19px}\n.sg-contact-submit:focus-visible{outline:3px solid rgba(109,157,54,.45);outline-offset:3px}\n.sg-contact-form__status{margin:0;padding:11px 13px;border-radius:8px;font-size:12px;line-height:1.5}\n.sg-contact-form__status[data-state=success]{background:#edf6e9;color:#315b2d}\n.sg-contact-form__status[data-state=error]{background:#fff1ed;color:#9b3b2a}\n.sg-contact-form__footnote{margin:0;color:#9aa39a;font-size:10px;line-height:1.55}\n.sg-contact-map-section{margin-top:clamp(65px,8vw,104px)}\n.sg-contact-map-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:20px}\n.sg-contact-map-heading .sg-eyebrow{margin:0 0 9px}\n.sg-contact-map-link{display:inline-flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #dfe8db;border-"
+        },
+        {
+          "token": "checkbox",
+          "offset": 13254,
+          "context": "3;color:#4d7041}\n.sg-contact-form__badge svg{width:23px;height:23px}\n.sg-contact-form__head .sg-eyebrow{margin:0 0 4px;color:#85917f;font-size:9px}\n.sg-contact-form__head h3{margin:0;color:#263c2d;font-size:21px;line-height:1.2}\n.sg-contact-form label{display:grid;gap:7px;color:#394b3d;font-size:11px;font-weight:750}\n.sg-contact-form label>span{display:inline;color:#b27643}\n.sg-contact-form label>small{display:inline;color:#96a096;font-size:10px;font-weight:500}\n.sg-contact-form input:not([type=checkbox]),.sg-contact-form textarea{width:100%;min-width:0;border:1px solid #dfe6dc;border-radius:9px;background:#fff;color:#23372a;font:inherit;font-size:13px;font-weight:500;outline:none;transition:border-color .18s ease,box-shadow .18s ease}\n.sg-contact-form input:not([type=checkbox]){height:46px;padding:0 13px}\n.sg-contact-form textarea{min-height:124px;padding:12px 13px;resize:vertical;line-height:1.6}\n.sg-contact-form input::placeholder,.sg-contact-form textarea::placeholder{color:#a5aea5}\n.sg-contact-form input:not([type=checkbox]):focus,.sg-contact-form textarea:focus{border-color:#85a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;"
+        },
+        {
+          "token": "checkbox",
+          "offset": 13533,
+          "context": "#394b3d;font-size:11px;font-weight:750}\n.sg-contact-form label>span{display:inline;color:#b27643}\n.sg-contact-form label>small{display:inline;color:#96a096;font-size:10px;font-weight:500}\n.sg-contact-form input:not([type=checkbox]),.sg-contact-form textarea{width:100%;min-width:0;border:1px solid #dfe6dc;border-radius:9px;background:#fff;color:#23372a;font:inherit;font-size:13px;font-weight:500;outline:none;transition:border-color .18s ease,box-shadow .18s ease}\n.sg-contact-form input:not([type=checkbox]){height:46px;padding:0 13px}\n.sg-contact-form textarea{min-height:124px;padding:12px 13px;resize:vertical;line-height:1.6}\n.sg-contact-form input::placeholder,.sg-contact-form textarea::placeholder{color:#a5aea5}\n.sg-contact-form input:not([type=checkbox]):focus,.sg-contact-form textarea:focus{border-color:#85a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{tran"
+        },
+        {
+          "token": "checkbox",
+          "offset": 13789,
+          "context": "a{width:100%;min-width:0;border:1px solid #dfe6dc;border-radius:9px;background:#fff;color:#23372a;font:inherit;font-size:13px;font-weight:500;outline:none;transition:border-color .18s ease,box-shadow .18s ease}\n.sg-contact-form input:not([type=checkbox]){height:46px;padding:0 13px}\n.sg-contact-form textarea{min-height:124px;padding:12px 13px;resize:vertical;line-height:1.6}\n.sg-contact-form input::placeholder,.sg-contact-form textarea::placeholder{color:#a5aea5}\n.sg-contact-form input:not([type=checkbox]):focus,.sg-contact-form textarea:focus{border-color:#85a96e;box-shadow:0 0 0 3px rgba(109,157,54,.12)}\n.sg-contact-form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.sg-contact-form__message-label{margin-top:1px}\n.sg-contact-consent{display:grid!important;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:10px!important;color:#788479!important;font-size:10px!important;line-height:1.55;font-weight:500!important}\n.sg-contact-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#426b3e}\n.sg-contact-consent a{color:#436b41;text-decoration:underline;text-decoration-color:#b8c8ad;text-underline-offset:2px}\n.sg-contact-consent a:hover{color:#1d4630}\n.sg-contact-submit{display:flex;align-items:center;justify-content:center;gap:14px;min-height:50px;padding:0 18px;border:0;border-radius:9px;background:#23452e;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .18s ease,transform .18s ease,opacity .18s ease}\n.sg-contact-submit:hover{transform:translateY(-1px);background:#173622}\n.sg-contact-submit:disabled{cursor:default;transform:none;opacity:.72}\n.sg-contact-submit svg{width:19px;height:19px}\n.sg-contact-submit:focus-visible{outline:3px solid rgba(109,157,54,.45);outline-offset:3px}\n.sg"
+        }
+      ]
+    },
+    {
+      "path": "css/service-pages.css",
+      "bytes": 37726,
+      "sha256": "145e38e81a5297da877f160ed35e6056243dbf20652a33055fe8a600530cac44",
+      "matches": [
+        {
+          "token": "sg-svg",
+          "offset": 7272,
+          "context": ".round-link .sg-inline-icon{width:16px;height:16px}\r\n.company-point-icon .sg-inline-icon{width:15px;height:15px}\r\n.sg-contact-social-link b .sg-inline-icon,.sg-contact-bottom__actions .sg-inline-icon,.sg-thank-you-actions .sg-inline-icon{width:14px;height:14px}\r\n.sg-drawer-map-link .sg-inline-icon{margin-left:5px}\r\n\r\n\r\n/* 2026-11-30: fixed sizing for router-generated inline SVG icons */\r\n/* Keep sidebar toggles, placeholders and inline arrows at compact, explicit sizes. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong{flex:1;font-size:clamp(16px,1.8vw,20px);line-height:1.3;font-weight:850;letter-spacing:-.02em}\r\n.sg-service-catalog__parent-icon{display:grid;place-i"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 7302,
+          "context": "dth:16px;height:16px}\r\n.company-point-icon .sg-inline-icon{width:15px;height:15px}\r\n.sg-contact-social-link b .sg-inline-icon,.sg-contact-bottom__actions .sg-inline-icon,.sg-thank-you-actions .sg-inline-icon{width:14px;height:14px}\r\n.sg-drawer-map-link .sg-inline-icon{margin-left:5px}\r\n\r\n\r\n/* 2026-11-30: fixed sizing for router-generated inline SVG icons */\r\n/* Keep sidebar toggles, placeholders and inline arrows at compact, explicit sizes. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong{flex:1;font-size:clamp(16px,1.8vw,20px);line-height:1.3;font-weight:850;letter-spacing:-.02em}\r\n.sg-service-catalog__parent-icon{display:grid;place-items:center;flex:0 0 48px;widt"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 7744,
+          "context": "s. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong{flex:1;font-size:clamp(16px,1.8vw,20px);line-height:1.3;font-weight:850;letter-spacing:-.02em}\r\n.sg-service-catalog__parent-icon{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:#edf4e9;color:#3b6b3e}\r\n.sg-service-catalog__parent-icon .sg-service-category-icon{width:25px;height:25px}\r\n.sg-service-catalog__parent-arrow{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid #dfe9da;border-radius:50%;color:#638450;transition:background .18s ease,transform .18s ease}\r\n.sg-service-catalog__parent:hover .sg-service-catalog__parent-arrow{back"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 9950,
+          "context": "ff;color:#405647;text-decoration:none;transition:background .18s ease,border-color .18s ease,transform .18s ease}\r\n.sg-service-catalog__child:hover{transform:translateY(-1px);border-color:#bdd0b4;background:#f7fbf4;color:#244b2c}\r\n.sg-service-catalog__child-title{font-size:13px;line-height:1.4;font-weight:700}\r\n.sg-service-catalog__child-icon{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#edf4e9;color:#527a45}\r\n.sg-service-catalog__child-icon .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-sidebar__nav{display:grid;gap:9px;padding:14px 0}\r\n.sg-service-side-category{display:block}\r\n.sg-service-side-category__accordion{overflow:hidden;border:1px solid #e3eae0;border-radius:13px;background:#fff}\r\n.sg-service-side-category__summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:9px 11px;color:#293f30;font-size:15px;line-height:1.35;font-weight:850;cursor:pointer;list-style:none}\r\n.sg-service-side-category__summary::-webkit-details-marker{display:none}\r\n.sg-service-side-category__accordion[open]>.sg-service-side-category__summary{background:#f2f7ef;color:#23482d}\r\n.sg-service-side-category__toggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border:1px solid #dce8d7;border-radius:50%;background:#fff;color:#557d48}\r\n.sg-service-side-category__toggle .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-side-category__accordion[open] .sg-toggle-icon__vertical{opacity:0}\r\n.sg-service-side-category__children{display:grid;gap:5px;padding:8px 9px 10px}\r\n.sg-service-side-group{display:grid;gap:5px;padding:0}\r\n.sg-service-side-group__title{display:flex;align-items:center;gap:10px;min-height:43px;paddin"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 10872,
+          "context": "11px;color:#293f30;font-size:15px;line-height:1.35;font-weight:850;cursor:pointer;list-style:none}\r\n.sg-service-side-category__summary::-webkit-details-marker{display:none}\r\n.sg-service-side-category__accordion[open]>.sg-service-side-category__summary{background:#f2f7ef;color:#23482d}\r\n.sg-service-side-category__toggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border:1px solid #dce8d7;border-radius:50%;background:#fff;color:#557d48}\r\n.sg-service-side-category__toggle .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-side-category__accordion[open] .sg-toggle-icon__vertical{opacity:0}\r\n.sg-service-side-category__children{display:grid;gap:5px;padding:8px 9px 10px}\r\n.sg-service-side-group{display:grid;gap:5px;padding:0}\r\n.sg-service-side-group__title{display:flex;align-items:center;gap:10px;min-height:43px;padding:8px 9px;border-radius:10px;color:#526357;font-size:13px;line-height:1.4;font-weight:700;text-decoration:none;transition:background .16s ease,color .16s ease}\r\n.sg-service-side-group__title:hover{background:#f4f8f1;color:#315b37}\r\n.sg-service-side-group__title.is-active{background:#e8f1e4;color:#244a2d;font-weight:850}\r\n.sg-service-side-group__title[aria-current=page]{box-shadow:inset 3px 0 #668b45}\r\n.sg-service-side-group__icon{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:50%;background:#f0f5ed;color:#668b51}\r\n.sg-service-side-group__title.is-active .sg-service-side-group__icon{background:#d9e8d1;color:#315e35}\r\n.sg-service-side-group__icon .sg-svg-icon{width:14px;height:14px;max-width:14px;max-height:14px}\r\n.sg-service-side-service-list{display:grid;gap:3px;margin:0 0 5px 36px;padding:5px 0 4px 11px;border-left:1px solid #dce7d7;list-style:none}\r\n.sg-service-side-servi"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 11940,
+          "context": ":hover{background:#f4f8f1;color:#315b37}\r\n.sg-service-side-group__title.is-active{background:#e8f1e4;color:#244a2d;font-weight:850}\r\n.sg-service-side-group__title[aria-current=page]{box-shadow:inset 3px 0 #668b45}\r\n.sg-service-side-group__icon{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:50%;background:#f0f5ed;color:#668b51}\r\n.sg-service-side-group__title.is-active .sg-service-side-group__icon{background:#d9e8d1;color:#315e35}\r\n.sg-service-side-group__icon .sg-svg-icon{width:14px;height:14px;max-width:14px;max-height:14px}\r\n.sg-service-side-service-list{display:grid;gap:3px;margin:0 0 5px 36px;padding:5px 0 4px 11px;border-left:1px solid #dce7d7;list-style:none}\r\n.sg-service-side-service-list a{display:block;padding:6px 8px;border-radius:7px;color:#657368;font-size:12px;line-height:1.4;text-decoration:none}\r\n.sg-service-side-service-list a:hover{background:#f1f6ee;color:#284d30}\r\n.sg-service-side-service-list a[aria-current=page]{background:#e8f1e4;color:#23482d;font-weight:850}\r\n.sg-service-sidebar__extra a{font-size:12px}\r\n.sg-service-sidebar .sg-svg-icon{flex:0 0 auto}\r\n@media(max-width:980px){\r\n  .sg-service-catalog__children{grid-template-columns:repeat(2,minmax(0,1fr))}\r\n  .sg-service-sidebar{position:static;max-height:none;overflow:visible}\r\n  .sg-service-sidebar__nav{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}\r\n}\r\n@media(max-width:640px){\r\n  .sg-service-catalog{gap:14px;margin:18px 0 28px}\r\n  .sg-service-catalog__category{padding:15px 13px;border-radius:15px}\r\n  .sg-service-catalog__parent{gap:10px;min-height:50px}\r\n  .sg-service-catalog__parent strong{font-size:16px}\r\n  .sg-service-catalog__parent-icon{flex-basis:42px;width:42px;height:42px}\r\n  .sg-service-catalog__parent-arrow{flex-basis:30px;width:30p"
+        },
+        {
+          "token": "sg-svg",
+          "offset": 12540,
+          "context": "splay:grid;gap:3px;margin:0 0 5px 36px;padding:5px 0 4px 11px;border-left:1px solid #dce7d7;list-style:none}\r\n.sg-service-side-service-list a{display:block;padding:6px 8px;border-radius:7px;color:#657368;font-size:12px;line-height:1.4;text-decoration:none}\r\n.sg-service-side-service-list a:hover{background:#f1f6ee;color:#284d30}\r\n.sg-service-side-service-list a[aria-current=page]{background:#e8f1e4;color:#23482d;font-weight:850}\r\n.sg-service-sidebar__extra a{font-size:12px}\r\n.sg-service-sidebar .sg-svg-icon{flex:0 0 auto}\r\n@media(max-width:980px){\r\n  .sg-service-catalog__children{grid-template-columns:repeat(2,minmax(0,1fr))}\r\n  .sg-service-sidebar{position:static;max-height:none;overflow:visible}\r\n  .sg-service-sidebar__nav{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}\r\n}\r\n@media(max-width:640px){\r\n  .sg-service-catalog{gap:14px;margin:18px 0 28px}\r\n  .sg-service-catalog__category{padding:15px 13px;border-radius:15px}\r\n  .sg-service-catalog__parent{gap:10px;min-height:50px}\r\n  .sg-service-catalog__parent strong{font-size:16px}\r\n  .sg-service-catalog__parent-icon{flex-basis:42px;width:42px;height:42px}\r\n  .sg-service-catalog__parent-arrow{flex-basis:30px;width:30px;height:30px}\r\n  .sg-service-catalog__children{grid-template-columns:1fr;gap:8px;margin-top:12px;padding-top:12px}\r\n  .sg-service-catalog__child{min-height:51px;padding:10px 11px}\r\n  .sg-service-catalog__child-title{font-size:14px}\r\n  .sg-service-sidebar{padding:15px 12px}\r\n  .sg-service-sidebar__nav{grid-template-columns:1fr;gap:8px}\r\n  .sg-service-side-category__summary{min-height:50px;padding:10px 11px;font-size:15px}\r\n  .sg-service-side-group__title{min-height:46px;font-size:14px}\r\n  .sg-service-side-service-list{margin-left:31px}\r\n  .sg-service-side-service-list a{padding:8px;font-size:1"
+        },
+        {
+          "token": "summary",
+          "offset": 1233,
+          "context": "text-decoration:none}\r\r\n.sg-service-sidebar__nav{display:grid;gap:13px;padding:15px 0}\r\r\n.sg-service-side-category{display:grid;gap:7px}\r\r\n.sg-service-side-category__title{color:#273b2d;font-size:13px;line-height:1.4;font-weight:800;text-decoration:none}\r\r\n.sg-service-side-category__title:hover,.sg-service-side-group__title:hover{color:#64932f}\r\r\n.sg-service-side-category__groups,.sg-service-side-group__services{padding-left:9px;border-left:1px solid #dfe7dd}\r\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{padding:5px 0;color:#849087;font-size:10px;font-weight:750;cursor:pointer;list-style:none}\r\r\n.sg-service-side-category__groups>summary::-webkit-details-marker,.sg-service-side-group__services>summary::-webkit-details-marker{display:none}\r\r\n/* Expand/collapse indicators are inline SVGs in summary markup. */\r\r\n.sg-service-side-group{display:grid;gap:5px;padding:8px 0 8px 8px}\r\r\n.sg-service-side-group__title{color:#526257;font-size:11px;line-height:1.45;font-weight:750;text-decoration:none}\r\r\n.sg-service-side-group__services ul{display:grid;gap:3px;margin:0;padding:0 0 4px 11px;list-style:none}\r\r\n.sg-service-side-group__services li a{display:block;padding:3px 4px;color:#6b786d;font-size:10px;line-height:1.4;text-decoration:none;border-radius:5px}\r\r\n.sg-service-side-group__services li a:hover{color:#25452f;background:#eef4eb}\r\r\n.sg-service-side-group__services li a[aria-current=page]{color:#23452e;background:#e8f0e4;font-weight:800}\r\r\n.sg-service-sidebar__extra{display:grid;gap:8px;padding-top:14px;border-top:1px solid #e5ebe3}\r\r\n.sg-service-sidebar__extra a,.sg-info-side-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info"
+        },
+        {
+          "token": "summary",
+          "offset": 1274,
+          "context": "ar__nav{display:grid;gap:13px;padding:15px 0}\r\r\n.sg-service-side-category{display:grid;gap:7px}\r\r\n.sg-service-side-category__title{color:#273b2d;font-size:13px;line-height:1.4;font-weight:800;text-decoration:none}\r\r\n.sg-service-side-category__title:hover,.sg-service-side-group__title:hover{color:#64932f}\r\r\n.sg-service-side-category__groups,.sg-service-side-group__services{padding-left:9px;border-left:1px solid #dfe7dd}\r\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{padding:5px 0;color:#849087;font-size:10px;font-weight:750;cursor:pointer;list-style:none}\r\r\n.sg-service-side-category__groups>summary::-webkit-details-marker,.sg-service-side-group__services>summary::-webkit-details-marker{display:none}\r\r\n/* Expand/collapse indicators are inline SVGs in summary markup. */\r\r\n.sg-service-side-group{display:grid;gap:5px;padding:8px 0 8px 8px}\r\r\n.sg-service-side-group__title{color:#526257;font-size:11px;line-height:1.45;font-weight:750;text-decoration:none}\r\r\n.sg-service-side-group__services ul{display:grid;gap:3px;margin:0;padding:0 0 4px 11px;list-style:none}\r\r\n.sg-service-side-group__services li a{display:block;padding:3px 4px;color:#6b786d;font-size:10px;line-height:1.4;text-decoration:none;border-radius:5px}\r\r\n.sg-service-side-group__services li a:hover{color:#25452f;background:#eef4eb}\r\r\n.sg-service-side-group__services li a[aria-current=page]{color:#23452e;background:#e8f0e4;font-weight:800}\r\r\n.sg-service-sidebar__extra{display:grid;gap:8px;padding-top:14px;border-top:1px solid #e5ebe3}\r\r\n.sg-service-sidebar__extra a,.sg-info-side-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info-side-links{display:grid;gap:10px;margin:"
+        },
+        {
+          "token": "summary",
+          "offset": 1409,
+          "context": "r:#273b2d;font-size:13px;line-height:1.4;font-weight:800;text-decoration:none}\r\r\n.sg-service-side-category__title:hover,.sg-service-side-group__title:hover{color:#64932f}\r\r\n.sg-service-side-category__groups,.sg-service-side-group__services{padding-left:9px;border-left:1px solid #dfe7dd}\r\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{padding:5px 0;color:#849087;font-size:10px;font-weight:750;cursor:pointer;list-style:none}\r\r\n.sg-service-side-category__groups>summary::-webkit-details-marker,.sg-service-side-group__services>summary::-webkit-details-marker{display:none}\r\r\n/* Expand/collapse indicators are inline SVGs in summary markup. */\r\r\n.sg-service-side-group{display:grid;gap:5px;padding:8px 0 8px 8px}\r\r\n.sg-service-side-group__title{color:#526257;font-size:11px;line-height:1.45;font-weight:750;text-decoration:none}\r\r\n.sg-service-side-group__services ul{display:grid;gap:3px;margin:0;padding:0 0 4px 11px;list-style:none}\r\r\n.sg-service-side-group__services li a{display:block;padding:3px 4px;color:#6b786d;font-size:10px;line-height:1.4;text-decoration:none;border-radius:5px}\r\r\n.sg-service-side-group__services li a:hover{color:#25452f;background:#eef4eb}\r\r\n.sg-service-side-group__services li a[aria-current=page]{color:#23452e;background:#e8f0e4;font-weight:800}\r\r\n.sg-service-sidebar__extra{display:grid;gap:8px;padding-top:14px;border-top:1px solid #e5ebe3}\r\r\n.sg-service-sidebar__extra a,.sg-info-side-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info-side-links{display:grid;gap:10px;margin:0;padding:14px 0 16px;list-style:none}\r\r\n.sg-service-main{min-width:0}\r\r\n.sg-service-page-intro{margin:0 0 24px}\r\r\n.sg-service-page-int"
+        },
+        {
+          "token": "summary",
+          "offset": 1474,
+          "context": "oration:none}\r\r\n.sg-service-side-category__title:hover,.sg-service-side-group__title:hover{color:#64932f}\r\r\n.sg-service-side-category__groups,.sg-service-side-group__services{padding-left:9px;border-left:1px solid #dfe7dd}\r\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{padding:5px 0;color:#849087;font-size:10px;font-weight:750;cursor:pointer;list-style:none}\r\r\n.sg-service-side-category__groups>summary::-webkit-details-marker,.sg-service-side-group__services>summary::-webkit-details-marker{display:none}\r\r\n/* Expand/collapse indicators are inline SVGs in summary markup. */\r\r\n.sg-service-side-group{display:grid;gap:5px;padding:8px 0 8px 8px}\r\r\n.sg-service-side-group__title{color:#526257;font-size:11px;line-height:1.45;font-weight:750;text-decoration:none}\r\r\n.sg-service-side-group__services ul{display:grid;gap:3px;margin:0;padding:0 0 4px 11px;list-style:none}\r\r\n.sg-service-side-group__services li a{display:block;padding:3px 4px;color:#6b786d;font-size:10px;line-height:1.4;text-decoration:none;border-radius:5px}\r\r\n.sg-service-side-group__services li a:hover{color:#25452f;background:#eef4eb}\r\r\n.sg-service-side-group__services li a[aria-current=page]{color:#23452e;background:#e8f0e4;font-weight:800}\r\r\n.sg-service-sidebar__extra{display:grid;gap:8px;padding-top:14px;border-top:1px solid #e5ebe3}\r\r\n.sg-service-sidebar__extra a,.sg-info-side-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info-side-links{display:grid;gap:10px;margin:0;padding:14px 0 16px;list-style:none}\r\r\n.sg-service-main{min-width:0}\r\r\n.sg-service-page-intro{margin:0 0 24px}\r\r\n.sg-service-page-intro .sg-eyebrow{margin:0 0 10px}\r\r\n.sg-service-page-intro h2{margi"
+        },
+        {
+          "token": "summary",
+          "offset": 1571,
+          "context": "#64932f}\r\r\n.sg-service-side-category__groups,.sg-service-side-group__services{padding-left:9px;border-left:1px solid #dfe7dd}\r\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{padding:5px 0;color:#849087;font-size:10px;font-weight:750;cursor:pointer;list-style:none}\r\r\n.sg-service-side-category__groups>summary::-webkit-details-marker,.sg-service-side-group__services>summary::-webkit-details-marker{display:none}\r\r\n/* Expand/collapse indicators are inline SVGs in summary markup. */\r\r\n.sg-service-side-group{display:grid;gap:5px;padding:8px 0 8px 8px}\r\r\n.sg-service-side-group__title{color:#526257;font-size:11px;line-height:1.45;font-weight:750;text-decoration:none}\r\r\n.sg-service-side-group__services ul{display:grid;gap:3px;margin:0;padding:0 0 4px 11px;list-style:none}\r\r\n.sg-service-side-group__services li a{display:block;padding:3px 4px;color:#6b786d;font-size:10px;line-height:1.4;text-decoration:none;border-radius:5px}\r\r\n.sg-service-side-group__services li a:hover{color:#25452f;background:#eef4eb}\r\r\n.sg-service-side-group__services li a[aria-current=page]{color:#23452e;background:#e8f0e4;font-weight:800}\r\r\n.sg-service-sidebar__extra{display:grid;gap:8px;padding-top:14px;border-top:1px solid #e5ebe3}\r\r\n.sg-service-sidebar__extra a,.sg-info-side-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info-side-links{display:grid;gap:10px;margin:0;padding:14px 0 16px;list-style:none}\r\r\n.sg-service-main{min-width:0}\r\r\n.sg-service-page-intro{margin:0 0 24px}\r\r\n.sg-service-page-intro .sg-eyebrow{margin:0 0 10px}\r\r\n.sg-service-page-intro h2{margin:0 0 12px;color:#22362a;font-size:clamp(26px,3vw,38px);line-height:1.14;letter-spacing:-.03em}\r\r"
+        },
+        {
+          "token": "summary",
+          "offset": 7626,
+          "context": "outer-generated inline SVG icons */\r\n/* Keep sidebar toggles, placeholders and inline arrows at compact, explicit sizes. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong{flex:1;font-size:clamp(16px,1.8vw,20px);line-height:1.3;font-weight:850;letter-spacing:-.02em}\r\n.sg-service-catalog__parent-icon{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:#edf4e9;color:#3b6b3e}\r\n.sg-service-catalog__parent-icon .sg-service-category-icon{width:25px;height:25px}\r\n.sg-service-catalog__parent-arrow{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid #dfe9da;border-radius:50%;color:#638450;transiti"
+        },
+        {
+          "token": "summary",
+          "offset": 7667,
+          "context": "eep sidebar toggles, placeholders and inline arrows at compact, explicit sizes. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong{flex:1;font-size:clamp(16px,1.8vw,20px);line-height:1.3;font-weight:850;letter-spacing:-.02em}\r\n.sg-service-catalog__parent-icon{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:#edf4e9;color:#3b6b3e}\r\n.sg-service-catalog__parent-icon .sg-service-category-icon{width:25px;height:25px}\r\n.sg-service-catalog__parent-arrow{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid #dfe9da;border-radius:50%;color:#638450;transition:background .18s ease,transform .18s ea"
+        },
+        {
+          "token": "summary",
+          "offset": 10265,
+          "context": "g-service-catalog__child-icon{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#edf4e9;color:#527a45}\r\n.sg-service-catalog__child-icon .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-sidebar__nav{display:grid;gap:9px;padding:14px 0}\r\n.sg-service-side-category{display:block}\r\n.sg-service-side-category__accordion{overflow:hidden;border:1px solid #e3eae0;border-radius:13px;background:#fff}\r\n.sg-service-side-category__summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:9px 11px;color:#293f30;font-size:15px;line-height:1.35;font-weight:850;cursor:pointer;list-style:none}\r\n.sg-service-side-category__summary::-webkit-details-marker{display:none}\r\n.sg-service-side-category__accordion[open]>.sg-service-side-category__summary{background:#f2f7ef;color:#23482d}\r\n.sg-service-side-category__toggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border:1px solid #dce8d7;border-radius:50%;background:#fff;color:#557d48}\r\n.sg-service-side-category__toggle .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-side-category__accordion[open] .sg-toggle-icon__vertical{opacity:0}\r\n.sg-service-side-category__children{display:grid;gap:5px;padding:8px 9px 10px}\r\n.sg-service-side-group{display:grid;gap:5px;padding:0}\r\n.sg-service-side-group__title{display:flex;align-items:center;gap:10px;min-height:43px;padding:8px 9px;border-radius:10px;color:#526357;font-size:13px;line-height:1.4;font-weight:700;text-decoration:none;transition:background .16s ease,color .16s ease}\r\n.sg-service-side-group__title:hover{background:#f4f8f1;color:#315b37}\r\n.sg-service-side-group__title.is-active{background:#e8f1e4;color:#244a2d;font-weigh"
+        },
+        {
+          "token": "summary",
+          "offset": 10499,
+          "context": ";max-height:15px}\r\n.sg-service-sidebar__nav{display:grid;gap:9px;padding:14px 0}\r\n.sg-service-side-category{display:block}\r\n.sg-service-side-category__accordion{overflow:hidden;border:1px solid #e3eae0;border-radius:13px;background:#fff}\r\n.sg-service-side-category__summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:9px 11px;color:#293f30;font-size:15px;line-height:1.35;font-weight:850;cursor:pointer;list-style:none}\r\n.sg-service-side-category__summary::-webkit-details-marker{display:none}\r\n.sg-service-side-category__accordion[open]>.sg-service-side-category__summary{background:#f2f7ef;color:#23482d}\r\n.sg-service-side-category__toggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border:1px solid #dce8d7;border-radius:50%;background:#fff;color:#557d48}\r\n.sg-service-side-category__toggle .sg-svg-icon{width:15px;height:15px;max-width:15px;max-height:15px}\r\n.sg-service-side-category__accordion[open] .sg-toggle-icon__vertical{opacity:0}\r\n.sg-service-side-category__children{display:grid;gap:5px;padding:8px 9px 10px}\r\n.sg-service-side-group{display:grid;gap:5px;padding:0}\r\n.sg-service-side-group__title{display:flex;align-items:center;gap:10px;min-height:43px;padding:8px 9px;border-radius:10px;color:#526357;font-size:13px;line-height:1.4;font-weight:700;text-decoration:none;transition:background .16s ease,color .16s ease}\r\n.sg-service-side-group__title:hover{background:#f4f8f1;color:#315b37}\r\n.sg-service-side-group__title.is-active{background:#e8f1e4;color:#244a2d;font-weight:850}\r\n.sg-service-side-group__title[aria-current=page]{box-shadow:inset 3px 0 #668b45}\r\n.sg-service-side-group__icon{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:50%;background:#f0f5ed;color:#66"
+        }
+      ]
+    },
+    {
+      "path": "css/site-enhancements.css",
+      "bytes": 10491,
+      "sha256": "28e99dcaa47e1339d6ce19b09610755a6ca199806e8f4b2865695bf1e1d42c54",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 2987,
+          "context": "orm{display:grid;gap:14px}\n.sg-callback-form label{display:grid;gap:7px;color:#31523a;font-size:12px;font-weight:850}\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"]{width:100%;min-height:50px;padding:0 14px;border:1px solid #dce8d5;border-radius:12px;outline:none;background:#fff;color:#193a25;font:inherit;font-size:14px;transition:border-color .2s ease,box-shadow .2s ease}\n.sg-callback-form input:focus{border-color:#79ae3c;box-shadow:0 0 0 3px rgba(121,174,60,.13)}\n.sg-consent{display:flex!important;grid-template-columns:18px 1fr;align-items:flex-start;gap:9px!important;color:#718073!important;font-size:10px!important;line-height:1.55;font-weight:600!important}\n.sg-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#5b941f;flex:none}\n.sg-consent a{color:#4e8522;text-decoration:underline;text-underline-offset:2px}\n.sg-modal-submit{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;width:100%;min-height:54px;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(110deg,#d9f53c,#c5e82a);color:#193019;font:inherit;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(174,209,38,.22);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}\n.sg-modal-submit>span{position:relative;z-index:2}\n.sg-modal-submit::after{content:\"\";position:absolute;z-index:1;top:-65%;left:-55%;width:36%;height:230%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.82),transparent);transform:skewX(-22deg);animation:sg-modal-shine 2.8s ease-in-out infinite;pointer-events:none}\n.sg-modal-submit:hover{background:#050705!important;color:#fff!important;transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.2)}\n.sg-modal-submit:focus-visible{outli"
+        },
+        {
+          "token": "consent",
+          "offset": 3187,
+          "context": "%;min-height:50px;padding:0 14px;border:1px solid #dce8d5;border-radius:12px;outline:none;background:#fff;color:#193a25;font:inherit;font-size:14px;transition:border-color .2s ease,box-shadow .2s ease}\n.sg-callback-form input:focus{border-color:#79ae3c;box-shadow:0 0 0 3px rgba(121,174,60,.13)}\n.sg-consent{display:flex!important;grid-template-columns:18px 1fr;align-items:flex-start;gap:9px!important;color:#718073!important;font-size:10px!important;line-height:1.55;font-weight:600!important}\n.sg-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#5b941f;flex:none}\n.sg-consent a{color:#4e8522;text-decoration:underline;text-underline-offset:2px}\n.sg-modal-submit{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;width:100%;min-height:54px;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(110deg,#d9f53c,#c5e82a);color:#193019;font:inherit;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(174,209,38,.22);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}\n.sg-modal-submit>span{position:relative;z-index:2}\n.sg-modal-submit::after{content:\"\";position:absolute;z-index:1;top:-65%;left:-55%;width:36%;height:230%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.82),transparent);transform:skewX(-22deg);animation:sg-modal-shine 2.8s ease-in-out infinite;pointer-events:none}\n.sg-modal-submit:hover{background:#050705!important;color:#fff!important;transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.2)}\n.sg-modal-submit:focus-visible{outline:3px solid #9cc75e;outline-offset:3px}\n.sg-modal-submit:disabled{opacity:.62;cursor:wait;transform:none}\n.sg-modal-submit:disabled::after{animation-play-state:paused;opacity:0}\n@keyframes sg-modal-s"
+        },
+        {
+          "token": "consent",
+          "offset": 3275,
+          "context": "e;background:#fff;color:#193a25;font:inherit;font-size:14px;transition:border-color .2s ease,box-shadow .2s ease}\n.sg-callback-form input:focus{border-color:#79ae3c;box-shadow:0 0 0 3px rgba(121,174,60,.13)}\n.sg-consent{display:flex!important;grid-template-columns:18px 1fr;align-items:flex-start;gap:9px!important;color:#718073!important;font-size:10px!important;line-height:1.55;font-weight:600!important}\n.sg-consent input{width:16px;height:16px;margin:1px 0 0;accent-color:#5b941f;flex:none}\n.sg-consent a{color:#4e8522;text-decoration:underline;text-underline-offset:2px}\n.sg-modal-submit{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;width:100%;min-height:54px;padding:12px 20px;border:0;border-radius:999px;background:linear-gradient(110deg,#d9f53c,#c5e82a);color:#193019;font:inherit;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(174,209,38,.22);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}\n.sg-modal-submit>span{position:relative;z-index:2}\n.sg-modal-submit::after{content:\"\";position:absolute;z-index:1;top:-65%;left:-55%;width:36%;height:230%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.82),transparent);transform:skewX(-22deg);animation:sg-modal-shine 2.8s ease-in-out infinite;pointer-events:none}\n.sg-modal-submit:hover{background:#050705!important;color:#fff!important;transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.2)}\n.sg-modal-submit:focus-visible{outline:3px solid #9cc75e;outline-offset:3px}\n.sg-modal-submit:disabled{opacity:.62;cursor:wait;transform:none}\n.sg-modal-submit:disabled::after{animation-play-state:paused;opacity:0}\n@keyframes sg-modal-shine{0%{left:-55%}65%,100%{left:135%}}\n.sg-form-status{margin:0;padding:12px 14px;border"
+        }
+      ]
+    },
+    {
+      "path": "css/style.css",
+      "bytes": 13841,
+      "sha256": "f80c31ab264cbc3b2c6bd1907cc0e820cc57f20db4cb0e1d9f75004af4962efe",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 8777,
+          "context": "a(255,255,255,0.7); font-size: 14px; max-width: 300px; }\n.footer h4 { font-size: 16px; margin-bottom: 16px; font-weight: 700; }\n.footer-nav a, .footer-contacts p { display: block; color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 12px; transition: color var(--transition); }\n.footer-nav a:hover { color: var(--color-accent); }\n.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; font-size: 12px; color: rgba(255,255,255,0.5); }\n\n/* Cookie Consent */\n.cookie-banner { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #fff; padding: 20px 30px; border-radius: var(--radius-md); box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 24px; z-index: 999; max-width: 900px; width: 90%; border: 1px solid var(--color-border); }\n.cookie-banner p { font-size: 14px; color: var(--color-text-muted); flex-grow: 1; }\n.cookie-banner .btn { padding: 10px 20px; font-size: 13px; }\n\n/* Style Guide */\n.sg-layout { display: flex; min-height: 100vh; background: var(--color-bg-light); }\n.sg-sidebar { width: 280px; background: var(--color-bg); border-right: 1px solid var(--color-border); padding: 40px 20px; position: fixed; height: 100vh; overflow-y: auto; z-index: 10; }\n.sg-sidebar h2 { font-size: 20px; margin-bottom: 24px; color: var(--color-primary); }\n.sg-nav { display: flex; flex-direction: column; gap: 4px; }\n.sg-nav a { padding: 8px 12px; border-radius: var(--radius-sm); font-size: 14px; color: var(--color-text-muted); transition: var(--transition); display: block; }\n.sg-nav a:hover, .sg-nav a.active { background: rgba(45, 90, 39, 0.08); color: var(--color-primary); font-weight: 600; }\n.sg-main { margin-left: 280px; padding: 60px; width: calc(100% - 280px); max-width: 1200px; }\n.sg-secti"
+        }
+      ]
+    },
+    {
+      "path": "form-handler.php",
+      "bytes": 9126,
+      "sha256": "8c868d4166eb6444ddb766413991b20fe59ba4247e49dac7145ccc9dc68a9a9e",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 2831,
+          "context": "ot: silently accept bots without sending an email.\nif (trim((string)($_POST['website'] ?? '')) !== '') {\n    sg_reply(200, true, 'Обращение принято. Спасибо!', '/spasibo/');\n}\n\n$name = sg_clean_line(sg_post_first(['name', 'fio', 'full_name', 'customer_name']), 100);\n$nameLength = function_exists('mb_strlen') ? mb_strlen($name, 'UTF-8') : strlen($name);\nif ($name === '' || $nameLength > 100) {\n    sg_reply(422, false, 'Укажите имя (не более 100 символов).');\n}\n\nif ((string)($_POST['personal_data_consent'] ?? '') !== 'yes') {\n    sg_reply(422, false, 'Необходимо согласие на обработку персональных данных.');\n}\n\n$formType = strtolower(sg_clean_line(sg_post_first(['form_type']), 60));\n$formName = sg_clean_line(sg_post_first(['form_name', 'form_title', 'topic']), 120);\n$phoneRaw = sg_post_first(['phone', 'telephone', 'tel', 'phone_number']);\n$phoneDigits = preg_replace('/\\D+/', '', $phoneRaw) ?? '';\n$phoneEntered = ($phoneRaw !== '');\nif ($phoneEntered) {\n    if (strlen($phoneDigits) === 10) {\n        $phoneDigits = '7' . $phoneDigits;\n    } elseif (strlen($phoneDigits) === 11 && $phoneDigits[0] === '8') {\n        $phoneDigits[0] = '7';\n    }\n    if (strlen($phoneDigits) !== 11 || $phoneDigits[0] !== '7') {\n        sg_reply(422, false, 'Введите корректный российский номер телефона в формате +7 (999) 999-99-99.');\n    }\n}\n$phoneFormatted = '';\nif ($phoneEntered) {\n    $phoneFormatted = '+7 (' . substr($phoneDigits, 1, 3) . ') ' . substr($phoneDigits, 4, 3) . '-' . substr($phoneDigits, 7, 2) . '-' . substr($phoneDigits, 9, 2);\n}\n\n$visitorEmail = trim(sg_post_first(['email', 'mail', 'reply_email']));\n$messageText = str_replace([\"\\r\\n\", \"\\r\"], \"\\n\", sg_post_first(['message', 'comment', 'comments', 'question', 'text']));\n$messageText = trim(strip_tags($messageText));\n$messageSubje"
+        },
+        {
+          "token": "mail(",
+          "offset": 8016,
+          "context": ";\n$body = implode(PHP_EOL, $bodyLines);\n\n$headers = [\n    'From: Stroy Garant <no-reply@stroy-garant1.ru>',\n    'MIME-Version: 1.0',\n    'Content-Type: text/plain; charset=UTF-8',\n    'X-Mailer: PHP/' . PHP_VERSION\n];\nif ($visitorEmail !== '') {\n    // Reply-To is added only after strict FILTER_VALIDATE_EMAIL validation above.\n    $headers[] = 'Reply-To: ' . $visitorEmail;\n}\n\n// One message, addressed to both company inboxes.\n$recipients = 'ava-stroy-garant@yandex.ru, 5954399@mail.ru';\n$sent = @mail($recipients, $subject, $body, implode(chr(13) . chr(10), $headers));\nif (!$sent) {\n    sg_reply(503, false, 'Не удалось отправить обращение. Позвоните +7 (903) 725-20-15 или напишите на ava-stroy-garant@yandex.ru.');\n}\nsg_reply(200, true, 'Обращение принято. Спасибо!', '/spasibo/');\n?>\n"
+        }
+      ]
+    },
+    {
+      "path": "js/contact-ui.js",
+      "bytes": 16285,
+      "sha256": "693480c6d4e5bc9773131b865fac27f234c3fdc0085d182a540268b67584a497",
+      "matches": [
+        {
+          "token": "form-handler",
+          "offset": 8900,
+          "context": "r('[data-sg-form-status]') || mailForm.querySelector('[data-state]');\n      const statusMessage = mailForm.querySelector('[data-sg-status-message]');\n      const original = label?.textContent || 'Отправить';\n      if (button) button.disabled = true;\n      if (label) label.textContent = 'Отправляем…';\n      mailForm.dataset.sending = 'true';\n      if (status) { status.hidden = true; status.dataset.state = ''; }\n      try {\n        const response = await fetch(mailForm.getAttribute('action') || '/form-handler.php', {\n          method: 'POST',\n          body: new FormData(mailForm),\n          credentials: 'same-origin',\n          headers: { 'Accept': 'application/json' }\n        });\n        const result = await response.json().catch(() => null);\n        if (!response.ok || !result || result.success !== true) {\n          throw new Error(result?.message || 'Не удалось отправить сообщение. Попробуйте ещё раз или позвоните нам.');\n        }\n        if (status) { status.hidden = false; status.dataset.state = 'success'; }\n        if (statusMessage) statusMessage.textContent = result.message || 'Обращение принято. Спасибо!';\n        const sgLeadEvent = {\n          event: 'sg_lead_success',\n          form_name: mailForm.querySelector('input[name=\"form_name\"]')?.value || 'site_form',\n          page_url: mailForm.querySelector('input[name=\"page_url\"]')?.value || (window.location.origin + window.location.pathname)\n        };\n        window.dataLayer = window.dataLayer || [];\n        window.dataLayer.push(sgLeadEvent);\n        window.dispatchEvent(new CustomEvent('sg:lead:success', { detail: sgLeadEvent }));\n        const sgMetrikaCounterId = Number(window.SG_YANDEX_METRIKA_COUNTER_ID || 0);\n        if (typeof window.ym === 'function' && Number.isSafeInteger(sgMetrikaCounterId) && sgM"
+        }
+      ]
+    },
+    {
+      "path": "js/main.js",
+      "bytes": 2367,
+      "sha256": "260657dbe9f27764f3c61b8deceff2493a28643c058903b86261fd5b9110e97c",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 1253,
+          "context": "    const sections = document.querySelectorAll('.sg-section');\n            sections.forEach(section => {\n                const sectionTop = section.offsetTop;\n                if (window.scrollY >= sectionTop - 100) current = section.getAttribute('id');\n            });\n            sgLinks.forEach(link => {\n                link.classList.remove('active');\n                if (link.getAttribute('href') === `#${current}`) link.classList.add('active');\n            });\n        });\n    }\n\n    // Cookie Consent\n    const cookieBanner = document.getElementById('cookie-banner');\n    const acceptCookies = document.getElementById('accept-cookies');\n    if (cookieBanner && acceptCookies) {\n        if (localStorage.getItem('cookies-accepted')) cookieBanner.style.display = 'none';\n        acceptCookies.addEventListener('click', () => {\n            localStorage.setItem('cookies-accepted', 'true');\n            cookieBanner.style.display = 'none';\n        });\n    }\n\n    // Modal\n    const modalTrigger = document.getElementById('modal-trigger');\n    const modalOverlay = document.getElementById('modal-overlay');\n    const modalClose = document.getElementById('modal-close');\n    if (modalTrigger && modalOverlay) {\n        modalTrigger.addEventListener('click', (e) => { e.preventDefault(); modalOverlay.classList.add('active'); });\n        modalClose.addEventListener('click', () => modalOverlay.classList.remove('active'));\n        modalOverlay.addEventListener('click', (e) => { if (e.target === modalOverlay) modalOverlay.classList.remove('active'); });\n    }\n});\n"
+        }
+      ]
+    },
+    {
+      "path": "service-terms.html",
+      "bytes": 9827,
+      "sha256": "da3b55a4d7b13466336e930593c242fe152648c08254493cd0fdd130b19e7c24",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 7670,
+          "context": "кой договорной моделью, реквизитами исполнителя и применимыми положениями Закона РФ № 2300-1. Не используйте этот проект вместо договора и не включайте онлайн-акцепт публичной оферты, пока его условия и механизм не проверены.</div>\n</article></div></main>\n<footer class=\"legal-footer\"><div class=\"legal-wrap legal-footer-inner\"><span>© 2026 Строй Гарант</span><span><a href=\"/company-information.html\">Сведения об исполнителе</a><a href=\"/privacy-policy.html\">Политика ПДн</a><a href=\"/personal-data-consent.html\">Согласие ПДн</a><a href=\"/service-terms.html\">Условия услуг</a></span></div></footer>\n</body></html>"
+        },
+        {
+          "token": "privacy",
+          "offset": 7609,
+          "context": "trong>Перед публикацией:</strong> согласуйте текст с фактической договорной моделью, реквизитами исполнителя и применимыми положениями Закона РФ № 2300-1. Не используйте этот проект вместо договора и не включайте онлайн-акцепт публичной оферты, пока его условия и механизм не проверены.</div>\n</article></div></main>\n<footer class=\"legal-footer\"><div class=\"legal-wrap legal-footer-inner\"><span>© 2026 Строй Гарант</span><span><a href=\"/company-information.html\">Сведения об исполнителе</a><a href=\"/privacy-policy.html\">Политика ПДн</a><a href=\"/personal-data-consent.html\">Согласие ПДн</a><a href=\"/service-terms.html\">Условия услуг</a></span></div></footer>\n</body></html>"
+        }
+      ]
+    },
+    {
+      "path": "site-header.php",
+      "bytes": 221166,
+      "sha256": "02c8e61096c1bf84f2f35577103e3f1cb159b7495b5939b308afc0f9d12d42e3",
+      "matches": [
+        {
+          "token": "<form",
+          "offset": 200599,
+          "context": "\"sg-modal-visual-copy\">\r\r\n          <span>СТРОЙ ГАРАНТ · БЛАГОУСТРОЙСТВО</span>\r\r\n          <strong>Создаём комфортное пространство — от идеи до результата</strong>\r\r\n        </div>\r\r\n      </div>\r\r\n      <div class=\"sg-modal-content\">\r\r\n        <span class=\"sg-modal-kicker\">СТРОЙ ГАРАНТ · ЗАЯВКА</span>\r\r\n        <h2 id=\"sg-modal-title\">Вызвать мастера</h2>\r\r\n        <p class=\"sg-modal-description\">Оставьте имя и телефон — мы свяжемся с вами, чтобы обсудить задачу и удобное время.</p>\r\r\n        <form class=\"sg-callback-form\" id=\"sg-callback-form\" action=\"/form-handler.php\" method=\"post\" data-sg-mail-form>\r\r\n          <input type=\"hidden\" name=\"form_name\" value=\"Вызвать мастера\">\r\r\n          <input type=\"hidden\" name=\"page_url\" value=\"\">\r\r\n          <div class=\"sg-form-honeypot\" aria-hidden=\"true\"><label>Оставьте поле пустым<input type=\"text\" name=\"website\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\r\r\n          <label>Ваше имя\r\r\n            <input type=\"text\" name=\"name\" autocomplete=\"name\" maxlength=\"100\" placeholder=\"Как к вам обращаться\" required>\r\r\n          </label>\r\r\n          <label>Телефон\r\r\n            <input type=\"tel\" name=\"phone\" inputmode=\"numeric\" autocomplete=\"tel\" placeholder=\"+7 (___) ___-__-__\" maxlength=\"18\" pattern=\"\\+7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}\" title=\"Введите номер в формате +7 (999) 999-99-99\" required>\r\r\n          </label>\r\r\n          <label class=\"sg-consent\">\r\r\n            <input type=\"checkbox\" name=\"personal_data_consent\" value=\"yes\" required>\r\r\n            <span>Согласен на обработку персональных данных в соответствии с <a href=\"/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">политикой конфиденциальности</a> и <a href=\"/personal-data-consent/\" target=\"_blank\" rel=\"noopener noreferrer\">согласием на обработку данных<"
+        },
+        {
+          "token": "<details",
+          "offset": 90469,
+          "context": "ine--3\" d=\"M4 17h16\"/></svg>\r\r\n        </button>\r\r\n        <button class=\"sg-mobile-call-link\" id=\"sg-mobile-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n        </button>\r\r\n      </div>\r\r\n      <nav class=\"main-nav\" aria-label=\"Основная навигация\">\r\r\n\r\r\n      <details class=\"nav-services\">\r\r\n        <summary aria-expanded=\"false\" aria-label=\"Открыть меню услуг\" title=\"Меню\"><span class=\"menu-burger\" aria-hidden=\"true\"><svg class=\"sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"/></svg></span></summary>\r\r\n        <div class=\"mega-menu\" aria-label=\"Каталог услуг\">\r\r\n          <div class=\"mega-menu__top\">\r\r\n            <div class=\"mega-menu__intro\">\r\r\n              <span class=\"mega-menu__eyebrow\">Каталог направлений</span>\r\r\n              <strong>Всё для вашего участка — в одном месте</strong>\r\r\n              <span>Наведите на направление слева — справа появятся фотография и подкатегории с прямыми ссылками.</span>\r\r\n            </div>\r\r\n            <a class=\"mega-menu__all\" href=\"/uslugi/\">Все услуги <svg class=\"sg-header-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a>\r\r\n          </div>\r\r\n          <div class=\"mega-menu__layout\" data-mega-menu><div class=\"mega-menu_"
+        },
+        {
+          "token": "<details",
+          "offset": 152058,
+          "context": "=\"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/\" title=\"Геодезия и измерения\" aria-label=\"Геодезия и измерения\"><span class=\"mega-menu__subcategory-label\">Геодезия и измерения</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></div></div></section></div></div><details class=\"sg-mobile-service-fallback\"><summary>Полный список услуг и вложенных подразделов</summary><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/landshaftnyy-dizayn/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\" title=\"Проектирование ландшафта\" aria-label=\"Проектирование ландшафта\">Проект ландшафта</a></h3><ul><li><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/\" data-service-item=\"Вертикальное проектирование\" title=\"Вертикальное проектирование\" aria-label=\"Вертикальное проектирование\">Вертикальная планировка</a></li><li><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/\" data-service-item=\"Проектирование автополива\" title=\"Проектирование автополива\" aria-label=\"Проектирование автополива\">Проект автополива</a></li>"
+        },
+        {
+          "token": "<details",
+          "offset": 152202,
+          "context": "ategory-label\">Геодезия и измерения</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></div></div></section></div></div><details class=\"sg-mobile-service-fallback\"><summary>Полный список услуг и вложенных подразделов</summary><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/landshaftnyy-dizayn/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\" title=\"Проектирование ландшафта\" aria-label=\"Проектирование ландшафта\">Проект ландшафта</a></h3><ul><li><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/\" data-service-item=\"Вертикальное проектирование\" title=\"Вертикальное проектирование\" aria-label=\"Вертикальное проектирование\">Вертикальная планировка</a></li><li><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/\" data-service-item=\"Проектирование автополива\" title=\"Проектирование автополива\" aria-label=\"Проектирование автополива\">Проект автополива</a></li><li><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/\" data-service-item=\"Проектирование лесных у"
+        },
+        {
+          "token": "<details",
+          "offset": 157039,
+          "context": "=\"/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/\" data-service-item=\"Цены на ландшафтный дизайн\" title=\"Цены на ландшафтный дизайн\" aria-label=\"Цены на ландшафтный дизайн\">Цены на дизайн</a></li><li><a href=\"/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/\" data-service-item=\"Ландшафтное освещение участка\" title=\"Ландшафтное освещение участка\" aria-label=\"Ландшафтное освещение участка\">Освещение участка</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-2\"><summary>Ландшафтные работы</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/landshaftnye-raboty/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/\" title=\"Вспашка земли на дачном участке\" aria-label=\"Вспашка земли на дачном участке\">Вспашка участка</a></h3><ul><li><a href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/\" data-service-item=\"Вспашка земли трактором\">Вспашка земли трактором</a></li><li><a href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/\" data-service-item=\"Вспашка земли мини-трактором\" title=\"Вспашка земли мини-трактором\" aria-label=\"Вспашка земли мини-трактором\">Вспашка мини-трактором</a></li><li><a href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/\" data-service-item=\"Вспашка участка под газон\" title=\"Вспашка уч"
+        },
+        {
+          "token": "<details",
+          "offset": 162398,
+          "context": "e-item=\"Копка траншеи\">Копка траншеи</a></li><li><a href=\"/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/\" data-service-item=\"Земляные работы вручную\">Земляные работы вручную</a></li><li><a href=\"/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/\" data-service-item=\"Подготовка почвы под газон\" title=\"Подготовка почвы под газон\" aria-label=\"Подготовка почвы под газон\">Подготовка почвы</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-3\"><summary>Инженерные коммуникации</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/inzhenernye-kommunikatsii/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/\">Дренажные системы</a></h3><ul><li><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/\" data-service-item=\"Устройство дренажа\">Устройство дренажа</a></li><li><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/\" data-service-item=\"Дренаж вокруг дома\">Дренаж вокруг дома</a></li><li><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/\" data-service-item=\"Осушение участка\">Осушение участка</a></li><li><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/\" data-service-item=\"Дренаж фундамента\">Дренаж фундамента</a></li><li><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokru"
+        },
+        {
+          "token": "<details",
+          "offset": 166050,
+          "context": " канавы</a></li></ul></section><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/\">Дополнительные работы</a></h3><ul><li><a href=\"/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/\" data-service-item=\"Новогоднее освещение загородного дома\" title=\"Новогоднее освещение загородного дома\" aria-label=\"Новогоднее освещение загородного дома\">Новогоднее освещение</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-4\"><summary>Озеленение</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/ozelenenie/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/ozelenenie/posadka-rasteniy/\">Посадка растений</a></h3><ul><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/\" data-service-item=\"Посадка деревьев\">Посадка деревьев</a></li><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/\" data-service-item=\"Посадка крупномеров\">Посадка крупномеров</a></li><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/\" data-service-item=\"Посадка хвойных растений\">Посадка хвойных растений</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-5\"><summary>Благоустройство</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/blagoustroystvo/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\""
+        },
+        {
+          "token": "<details",
+          "offset": 167062,
+          "context": "adka-rasteniy/\">Посадка растений</a></h3><ul><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/\" data-service-item=\"Посадка деревьев\">Посадка деревьев</a></li><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/\" data-service-item=\"Посадка крупномеров\">Посадка крупномеров</a></li><li><a href=\"/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/\" data-service-item=\"Посадка хвойных растений\">Посадка хвойных растений</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-5\"><summary>Благоустройство</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/blagoustroystvo/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/\">Мощение и плитка</a></h3><ul><li><a href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/\" data-service-item=\"Мощение тротуарной плитки\" title=\"Мощение тротуарной плитки\" aria-label=\"Мощение тротуарной плитки\">Мощение плитки</a></li><li><a href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/\" data-service-item=\"Укладка тротуарной плитки на готовое основание\" title=\"Укладка тротуарной плитки на готовое основание\" aria-label=\"Укладка тротуарной плитки на готовое основание\">Плитка на готовом основании</a></li><li><a href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/\" data-service-item=\"Мощение дорожек с устройством песчано"
+        },
+        {
+          "token": "<details",
+          "offset": 178426,
+          "context": "а дома\">Утепление фундамента</a></li><li><a href=\"/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/\" data-service-item=\"Укладка георешётки\">Укладка георешётки</a></li><li><a href=\"/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/\" data-service-item=\"Укрепление откосов\">Укрепление откосов</a></li><li><a href=\"/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/\" data-service-item=\"Цены на благоустройство\">Цены на благоустройство</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-6\"><summary>Уборка и расчистка</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/uborka-i-raschistka/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/\" title=\"Обрезка деревьев и кустарников\" aria-label=\"Обрезка деревьев и кустарников\">Обрезка деревьев</a></h3><ul><li><a href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/\" data-service-item=\"Обрезка плодовых деревьев\" title=\"Обрезка плодовых деревьев\" aria-label=\"Обрезка плодовых деревьев\">Обрезка плодовых</a></li><li><a href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/\" data-service-item=\"Обрезка яблонь\">Обрезка яблонь</a></li><li><a href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/\" data-service-item=\"Обрезка груш\">Обрезка груш</a></li><li><a href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/\" data-"
+        },
+        {
+          "token": "<details",
+          "offset": 184600,
+          "context": "га вручную</a></li><li><a href=\"/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/\" data-service-item=\"Уборка снега в СНТ\">Уборка снега в СНТ</a></li><li><a href=\"/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/\" data-service-item=\"Уборка снега трактором\">Уборка снега трактором</a></li><li><a href=\"/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/\" data-service-item=\"Уборка снега мотоблоком\">Уборка снега мотоблоком</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-7\"><summary>Снос и демонтаж</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/snos-i-demontazh/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\" title=\"Демонтаж домов и сооружений\" aria-label=\"Демонтаж домов и сооружений\">Демонтаж домов</a></h3><ul><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/\" data-service-item=\"Снос старых домов\">Снос старых домов</a></li><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/\" data-service-item=\"Демонтаж щитовых домов\">Демонтаж щитовых домов</a></li><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/\" data-service-item=\"Снос частных домов\">Снос частных домов</a></li><li><a href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/\" data-service-item=\"Демонтаж кирпичных домов\">Демонтаж кирп"
+        },
+        {
+          "token": "<details",
+          "offset": 191335,
+          "context": "trotuarnoy-plitki/\" data-service-item=\"Демонтаж тротуарной плитки\" title=\"Демонтаж тротуарной плитки\" aria-label=\"Демонтаж тротуарной плитки\">Демонтаж плитки</a></li><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/\" data-service-item=\"Демонтаж отмостки\">Демонтаж отмостки</a></li><li><a href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/\" data-service-item=\"Разбор печи в доме\">Разбор печи в доме</a></li></ul></section></div></details><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-8\"><summary>Инженерный замер</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/inzhenernyy-zamer/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3><a href=\"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/\">Геодезия и измерения</a></h3><ul><li><a href=\"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/\" data-service-item=\"Инженерный замер\">Инженерный замер</a></li></ul></section></div></details></div></details></div>\r\r\n</aside>\r\r\n\r\r\n\r\r\n  \r\r\n  <div class=\"sg-contact-backdrop\" id=\"sg-contact-backdrop\" aria-hidden=\"true\"></div>\r\r\n  <aside class=\"sg-contact-drawer\" id=\"sg-contact-drawer\" role=\"dialog\" aria-modal=\"true\"\r\r\n         aria-labelledby=\"sg-contact-drawer-title\" aria-hidden=\"true\" tabindex=\"-1\">\r\r\n    <div class=\"sg-drawer-hero\">\r\r\n      <div class=\"sg-drawer-brandline\"><span class=\"sg-drawer-branddot\"></span> СТРОЙ ГАРАНТ · СВЯЗЬ</div>\r\r\n      <button class=\"sg-drawer-close\" type=\"button\" aria-label=\"Закрыть контакты"
+        },
+        {
+          "token": "summary",
+          "offset": 5465,
+          "context": "ock; margin-top: 5px; color: #65756a; font-size: 11px; line-height: 1.2; letter-spacing: .01em; }\r\r\n    .main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.2vw, 36px); flex: 1; }\r\r\n    .main-nav a { color: #1d3428; font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: f"
+        },
+        {
+          "token": "summary",
+          "offset": 5687,
+          "context": "   .main-nav a { color: #1d3428; font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-grad"
+        },
+        {
+          "token": "summary",
+          "offset": 5760,
+          "context": "-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a); }\r\r\n    .mega-menu__intro { display: grid"
+        },
+        {
+          "token": "summary",
+          "offset": 5815,
+          "context": "in-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a); }\r\r\n    .mega-menu__intro { display: grid; gap: 5px; }\r\r\n    .mega-menu__eyebrow { color: var(--"
+        },
+        {
+          "token": "summary",
+          "offset": 5852,
+          "context": "}\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a); }\r\r\n    .mega-menu__intro { display: grid; gap: 5px; }\r\r\n    .mega-menu__eyebrow { color: var(--lime); font-size: 10px; font-weight: "
+        }
+      ]
+    },
+    {
+      "path": "styleguide.html",
+      "bytes": 22507,
+      "sha256": "d8bdb75238ba75ef8b9049107470f6a029edf9815b15ca0bb6d7291f045637de",
+      "matches": [
+        {
+          "token": "consent",
+          "offset": 1584,
+          "context": "\">13. Адаптивность</a>\n                <a href=\"#accessibility\">14. Доступность</a>\n                <a href=\"#handoff\">15. Инструкция</a>\n                <a href=\"#motion\">16. Анимации</a>\n                <a href=\"#icons\">17. Иконография</a>\n                <a href=\"#surfaces\">18. Фоны</a>\n                <a href=\"#lab\">19. Лаборатория</a>\n                <a href=\"#contrast\">20. Контраст</a>\n                <a href=\"#overlays\">21. Модальные окна</a>\n                <a href=\"#cookies\">22. Cookie consent</a>\n                <a href=\"#responsive-qa\">23. Адаптивность QA</a>\n            </nav>\n            <div style=\"margin-top: 40px;\">\n                <a href=\"index.html\" class=\"btn btn-primary\" style=\"width: 100%;\">На главную</a>\n            </div>\n        </aside>\n        \n        <main class=\"sg-main\">\n            <section id=\"overview\" class=\"sg-section\">\n                <h2>1. Обзор</h2>\n                <p>Дизайн-система для сайта «Зелёный Мастер». Визуальный язык основан на природных оттенках, контрастном акцентном цвете и чистых формах. Система предназначена для создания ощущения надежности, профессионализма и близости к природе.</p>\n            </section>\n\n            <section id=\"homepage\" class=\"sg-section\">\n                <h2>2. Главная страница</h2>\n                <p>Полноценная реализация главной страницы доступна по ссылке ниже.</p>\n                <a href=\"index.html\" class=\"btn btn-primary\" target=\"_blank\">Открыть главную страницу <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></a>\n            </section>\n\n            <section id=\"colors\" class=\"sg-section\">\n                <h2>3. Цвета и токены</h2>\n                <p>Ос"
+        },
+        {
+          "token": "consent",
+          "offset": 18641,
+          "context": "#a4e113; color: #1a1a1a; padding: 16px; border-radius: 8px;\">Черный на лаймовом</div>\n                </div>\n            </section>\n\n            <section id=\"overlays\" class=\"sg-section\">\n                <h2>21. Модальные окна</h2>\n                <p>Демонстрация работы модального окна.</p>\n                <button id=\"modal-trigger\" class=\"btn btn-primary\">Открыть модальное окно</button>\n            </section>\n\n            <section id=\"cookies\" class=\"sg-section\">\n                <h2>22. Cookie consent</h2>\n                <p>Баннер согласия на использование cookie реализован на главной странице.</p>\n            </section>\n\n            <section id=\"responsive-qa\" class=\"sg-section\">\n                <h2>23. Адаптивность QA</h2>\n                <p>Тестируйте сайт на разных ширинах экрана (320px, 768px, 1024px, 1440px). Горизонтальный скролл отсутствует.</p>\n            </section>\n        </main>\n    </div>\n\n    <div class=\"modal-overlay\" id=\"modal-overlay\">\n        <div class=\"modal\">\n            <button class=\"modal-close\" id=\"modal-close\">&times;</button>\n            <h3 style=\"margin-bottom: 16px; color: var(--color-primary);\">Пример модального окна</h3>\n            <p style=\"margin-bottom: 24px;\">Это демонстрация работы оверлеев. Нажмите Esc или кликните вне окна, чтобы закрыть.</p>\n            <button class=\"btn btn-primary\" id=\"modal-close-btn\" onclick=\"document.getElementById('modal-overlay').classList.remove('active')\">Понятно</button>\n        </div>\n    </div>\n\n    <script src=\"js/main.js\"></script>\n</body>\n</html>\n"
+        }
+      ]
+    }
+  ],
+  "read_errors": [],
+  "browser": {
+    "test_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/?leadblock-audit=20261206",
+    "desktop": {
+      "http": 200,
+      "title": "Топографическая съёмка участка: план и измерения | Строй Гарант",
+      "lead_blocks": 1,
+      "lead_metrics": [
+        {
+          "class": "sg-lead",
+          "width": 660,
+          "parentWidth": 822,
+          "left": 478,
+          "parentLeft": 478,
+          "display": "block",
+          "widthCSS": "660px",
+          "maxWidth": "660px",
+          "boxSizing": "border-box",
+          "margin": "0px 0px 22px"
+        }
+      ],
+      "forms": [
+        {
+          "id": "sg-callback-form",
+          "class": "sg-callback-form",
+          "action": "/form-handler.php",
+          "method": "post",
+          "enctype": null,
+          "submitter": "Отправить заявку",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "website",
+              "id": null,
+              "required": false,
+              "placeholder": null,
+              "label": "Оставьте поле пустым",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "name",
+              "id": null,
+              "required": true,
+              "placeholder": "Как к вам обращаться",
+              "label": "Ваше имя",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "tel",
+              "name": "phone",
+              "id": null,
+              "required": true,
+              "placeholder": "+7 (___) ___-__-__",
+              "label": "Телефон",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "checkbox",
+              "name": "personal_data_consent",
+              "id": null,
+              "required": true,
+              "placeholder": null,
+              "label": "Согласен на обработку персональных данных в соответствии с политикой конфиденциальности и согласием на обработку данных.",
+              "text": null
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": null,
+              "id": null,
+              "required": false,
+              "placeholder": null,
+              "label": null,
+              "text": "Отправить заявку"
+            }
+          ],
+          "consent": 1,
+          "dataAttrs": {
+            "data-sg-mail-form": ""
+          }
+        }
+      ],
+      "details": [
+        {
+          "text": "",
+          "html": "<span class=\"menu-burger\" aria-hidden=\"true\"><svg class=\"sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"></path><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"></path><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"></path></svg></span>",
+          "width": 46,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "",
+          "html": "Полный список услуг и вложенных подразделов",
+          "width": 378,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"+\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Ландшафтный дизайн",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Ландшафтные работы",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Инженерные коммуникации",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Озеленение",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Благоустройство",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Уборка и расчистка",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Снос и демонтаж",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Инженерный замер",
+          "width": 358,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "Ландшафтный дизайн",
+          "html": "<span>Ландшафтный дизайн</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Ландшафтные работы",
+          "html": "<span>Ландшафтные работы</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Инженерные коммуникации",
+          "html": "<span>Инженерные коммуникации</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Озеленение",
+          "html": "<span>Озеленение</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Благоустройство",
+          "html": "<span>Благоустройство</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Уборка и расчистка",
+          "html": "<span>Уборка и расчистка</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 248,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        }
+      ],
+      "sg_svg": [
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "ГЕОДЕЗИЧЕСКИЕ РАБОТЫ · ТОПОГРАФИЧЕСКАЯ СЪЁМКА",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H20v13H5.5A1.5 1.5 0 0 0 4 18.5z\"></path><path d=\"M4 18.5A1.5 1.5 0 0 1 5.5 17H20M8 8h8M8 11h5\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m12 3 9 5-9 5-9-5 9-5Z\"></path><path d=\"m3 12 9 5 9-5M3 16l9 5 9-5\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"></path><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z\"></path><path d=\"m8.5 12 2.2 2.2 4.8-4.8\"></path></svg>",
+          "parent": "Что важно для надёжного результата\n\nНадёжность зависит от правильной оценки исходных условий, выбора технологии и соблюдения последовательно",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Генеральный план",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Вертикальное проектирование",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Технический проект благоустройства участка",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"></path><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"></path></svg>",
+          "parent": "Связаться и обсудить объект",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(23, 60, 70)"
+        }
+      ],
+      "service_page_dom_markers": {
+        "sg_service_main": 1,
+        "sg_service_layout": 1,
+        "sg_service_page_intro": 0
+      },
+      "contact_links": [
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Связаться и обсудить объект",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        }
+      ]
+    },
+    "mobile": {
+      "http": 200,
+      "title": "Топографическая съёмка участка: план и измерения | Строй Гарант",
+      "lead_blocks": 1,
+      "lead_metrics": [
+        {
+          "class": "sg-lead",
+          "width": 358,
+          "parentWidth": 358,
+          "left": 16,
+          "parentLeft": 16,
+          "display": "block",
+          "widthCSS": "358px",
+          "maxWidth": "660px",
+          "boxSizing": "border-box",
+          "margin": "0px 0px 22px"
+        }
+      ],
+      "forms": [
+        {
+          "id": "sg-callback-form",
+          "class": "sg-callback-form",
+          "action": "/form-handler.php",
+          "method": "post",
+          "enctype": null,
+          "submitter": "Отправить заявку",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "website",
+              "id": null,
+              "required": false,
+              "placeholder": null,
+              "label": "Оставьте поле пустым",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "name",
+              "id": null,
+              "required": true,
+              "placeholder": "Как к вам обращаться",
+              "label": "Ваше имя",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "tel",
+              "name": "phone",
+              "id": null,
+              "required": true,
+              "placeholder": "+7 (___) ___-__-__",
+              "label": "Телефон",
+              "text": null
+            },
+            {
+              "tag": "input",
+              "type": "checkbox",
+              "name": "personal_data_consent",
+              "id": null,
+              "required": true,
+              "placeholder": null,
+              "label": "Согласен на обработку персональных данных в соответствии с политикой конфиденциальности и согласием на обработку данных.",
+              "text": null
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": null,
+              "id": null,
+              "required": false,
+              "placeholder": null,
+              "label": null,
+              "text": "Отправить заявку"
+            }
+          ],
+          "consent": 1,
+          "dataAttrs": {
+            "data-sg-mail-form": ""
+          }
+        }
+      ],
+      "details": [
+        {
+          "text": "",
+          "html": "<span class=\"menu-burger\" aria-hidden=\"true\"><svg class=\"sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"></path><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"></path><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"></path></svg></span>",
+          "width": 0,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "",
+          "html": "Полный список услуг и вложенных подразделов",
+          "width": 310,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"+\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Ландшафтный дизайн",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Ландшафтные работы",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Инженерные коммуникации",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Озеленение",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Благоустройство",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Уборка и расчистка",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Снос и демонтаж",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "",
+          "html": "Инженерный замер",
+          "width": 290,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "\"\"",
+            "background": "none"
+          },
+          "svgCount": 0
+        },
+        {
+          "text": "Ландшафтный дизайн",
+          "html": "<span>Ландшафтный дизайн</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Ландшафтные работы",
+          "html": "<span>Ландшафтные работы</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Инженерные коммуникации",
+          "html": "<span>Инженерные коммуникации</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Озеленение",
+          "html": "<span>Озеленение</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Благоустройство",
+          "html": "<span>Благоустройство</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        },
+        {
+          "text": "Уборка и расчистка",
+          "html": "<span>Уборка и расчистка</span><span class=\"sg-service-side-category__toggle\"><svg class=\"sg-svg-icon sg-toggle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"sg-toggle-icon__vertical\" d=\"M12 5v14\"></path><path d=\"M5 12h14\"></path></svg></span>",
+          "width": 330,
+          "font": "Inter, Manrope, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "before": {
+            "content": "none",
+            "background": "none"
+          },
+          "after": {
+            "content": "none",
+            "background": "none"
+          },
+          "svgCount": 1
+        }
+      ],
+      "sg_svg": [
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "ГЕОДЕЗИЧЕСКИЕ РАБОТЫ · ТОПОГРАФИЧЕСКАЯ СЪЁМКА",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H20v13H5.5A1.5 1.5 0 0 0 4 18.5z\"></path><path d=\"M4 18.5A1.5 1.5 0 0 1 5.5 17H20M8 8h8M8 11h5\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m12 3 9 5-9 5-9-5 9-5Z\"></path><path d=\"m3 12 9 5 9-5M3 16l9 5 9-5\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"></path><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"></path></svg>",
+          "parent": "",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z\"></path><path d=\"m8.5 12 2.2 2.2 4.8-4.8\"></path></svg>",
+          "parent": "Что важно для надёжного результата\n\nНадёжность зависит от правильной оценки исходных условий, выбора технологии и соблюдения последовательно",
+          "width": "26px",
+          "height": "26px",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Генеральный план",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Вертикальное проектирование",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"></circle><circle cx=\"18\" cy=\"19\" r=\"2\"></circle><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"></path></svg>",
+          "parent": "Технический проект благоустройства участка",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(20, 123, 114)"
+        },
+        {
+          "html": "<svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"></path><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"></path></svg>",
+          "parent": "Связаться и обсудить объект",
+          "width": "20px",
+          "height": "20px",
+          "color": "rgb(23, 60, 70)"
+        }
+      ],
+      "service_page_dom_markers": {
+        "sg_service_main": 1,
+        "sg_service_layout": 1,
+        "sg_service_page_intro": 0
+      },
+      "contact_links": [
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Связаться и обсудить объект",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        },
+        {
+          "text": "Контакты",
+          "href": "https://stroy-garant1.ru/kontakty/"
+        }
+      ],
+      "horizontal_overflow": false
+    }
+  },
+  "browser_js_errors": [],
+  "screenshots": [
+    "service-page-desktop-audit.png",
+    "service-page-mobile-audit.png"
+  ]
+}
