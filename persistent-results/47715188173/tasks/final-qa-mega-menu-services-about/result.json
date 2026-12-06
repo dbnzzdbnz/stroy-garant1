@@ -1,0 +1,28 @@
+{
+  "id": "final-qa-mega-menu-services-about",
+  "name": "Verify current deployed files, all mega menu and category images, 20 generated objects, and /o-kompanii/ on desktop/mobile",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 47.346,
+  "started_at_utc": "2026-12-06T23:16:54.690002+00:00",
+  "finished_at_utc": "2026-12-06T23:17:42.037009+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\final-qa-mega-menu-services-about\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-qa-mega-menu-services-about/workspace",
+  "stdout": "tasks/final-qa-mega-menu-services-about/stdout.log",
+  "stderr": "tasks/final-qa-mega-menu-services-about/stderr.log",
+  "artifacts": [
+    "tasks/final-qa-mega-menu-services-about/artifacts/about-final-desktop.png",
+    "tasks/final-qa-mega-menu-services-about/artifacts/about-final-mobile.png",
+    "tasks/final-qa-mega-menu-services-about/artifacts/final-services-about-mega-menu-qa.json",
+    "tasks/final-qa-mega-menu-services-about/artifacts/uslugi-final-desktop.png",
+    "tasks/final-qa-mega-menu-services-about/artifacts/uslugi-final-mobile.png"
+  ],
+  "error": "Task process exited with code 1."
+}

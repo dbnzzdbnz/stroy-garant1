@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "97385af0363ed2ca29f2fc62efda726815fd5e5a",
+  "run_id": "47715188173",
+  "manifests": [
+    {
+      "path": "inbox/20261207-final-qa-mega-menu-services-about.json",
+      "name": "Read-only final QA for mega menu, service catalog and company pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
