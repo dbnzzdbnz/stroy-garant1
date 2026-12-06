@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T17:37:06.241824+00:00",
+  "finished_at_utc": "2026-12-06T17:37:15.212695+00:00",
+  "total_duration_seconds": 8.969,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "bedroom-video-discovery-02",
+      "name": "Retry video download using urllib and Playwright; sample every 0.5 s",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 8.959,
+      "started_at_utc": "2026-12-06T17:37:06.251878+00:00",
+      "finished_at_utc": "2026-12-06T17:37:15.210686+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-video-discovery-02\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/bedroom-video-discovery-02/workspace",
+      "stdout": "tasks/bedroom-video-discovery-02/stdout.log",
+      "stderr": "tasks/bedroom-video-discovery-02/stderr.log",
+      "artifacts": [
+        "tasks/bedroom-video-discovery-02/artifacts/contact_sheet_6.jpg",
+        "tasks/bedroom-video-discovery-02/artifacts/discovery_report.json",
+        "tasks/bedroom-video-discovery-02/artifacts/discovery_report.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

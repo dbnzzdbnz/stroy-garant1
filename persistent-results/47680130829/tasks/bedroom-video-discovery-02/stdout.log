@@ -1,0 +1,14 @@
+Collecting Pillow
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 24.9 MB/s  0:00:00
+Installing collected packages: Pillow
+Successfully installed Pillow-13.0.0
+Collecting imageio-ffmpeg
+  Downloading imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl.metadata (1.5 kB)
+Downloading imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl (38.9 MB)
+   ---------------------------------------- 38.9/38.9 MB 45.8 MB/s  0:00:00
+Installing collected packages: imageio-ffmpeg
+Successfully installed imageio-ffmpeg-0.8.2
+TASK_FINISHED
+{"candidates_checked": 6, "videos_downloaded": 1, "frames_sampled": 30, "temporary_mp4_and_raw_frames_deleted": true}
