@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "5a53e013873890487ea01b275388bd73dd7859b9",
+  "run_id": "47633677877",
+  "manifests": [
+    {
+      "path": "inbox/publish-final-text-only-service-page-r156.json",
+      "name": "Publish final text-only engineering survey service page r156",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 48981,
+  "worker_exit_code": 0,
+  "finished": true
+}

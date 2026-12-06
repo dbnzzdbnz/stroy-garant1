@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T09:34:22.101346+00:00",
+  "finished_at_utc": "2026-12-06T09:35:12.888794+00:00",
+  "total_duration_seconds": 50.787,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "engineering-survey-r156",
+      "name": "Expand engineering survey service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 50.774,
+      "started_at_utc": "2026-12-06T09:34:22.112409+00:00",
+      "finished_at_utc": "2026-12-06T09:35:12.887281+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\engineering-survey-r156\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/engineering-survey-r156/workspace",
+      "stdout": "tasks/engineering-survey-r156/stdout.log",
+      "stderr": "tasks/engineering-survey-r156/stderr.log",
+      "artifacts": [
+        "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-deployment-report.json",
+        "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-desktop-qa.png",
+        "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-mobile-qa.png",
+        "tasks/engineering-survey-r156/artifacts/site-page-router-inzhenernyy-zamer-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

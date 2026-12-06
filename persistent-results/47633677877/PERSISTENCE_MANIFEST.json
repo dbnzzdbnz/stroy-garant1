@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47633677877",
+  "run_attempt": 1,
+  "source_commit": "5a53e013873890487ea01b275388bd73dd7859b9",
+  "results_branch": "sandbox-results/run-47633677877-attempt-1",
+  "published_at_utc": "2026-12-06T09:35:14.660802+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 9517384,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "0c01c5ed2b651a13ede9db25744a81b267e8d0032755042399f508fe4fe55f67"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1654,
+      "sha256": "9b1789109e1817cb72d976d20cdaaf9be80937183e2bf706bc80402d94d300c7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 984,
+      "sha256": "6ac86d66ca889ea681172a8eacc6793e5bc6c0369721c621961c13a5ea10d00f"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-deployment-report.json",
+      "size_bytes": 5632,
+      "sha256": "a458155733ae5de1974bff3c0867e8c9cc7b4fbc161c330b9477f53fcc786da6"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-desktop-qa.png",
+      "size_bytes": 2421733,
+      "sha256": "972b363087081e2b9a9c93ab56812c60116f20727632444f532d0c31278a94e4"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/artifacts/inzhenernyy-zamer-mobile-qa.png",
+      "size_bytes": 1287157,
+      "sha256": "da177c85b00a7989feff64a93f19ff525771d186e107d03bd55b5bd094bc2348"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/artifacts/site-page-router-inzhenernyy-zamer-candidate.php",
+      "size_bytes": 5748992,
+      "sha256": "9b655b62f7572a5269c595327adbd0cc79245eded7dee58abcba9a3e7da8612a"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/result.json",
+      "size_bytes": 1138,
+      "sha256": "d1d48af57f49930530822bbe720c0738c1be05f2ac710c9c350485adc93b9f54"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/stdout.log",
+      "size_bytes": 486,
+      "sha256": "83eac9d91ccf2d7e4624b5f3a42c9b1d352f7d1b8c84cdadf3b294d6fbd01039"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/workspace/page.json",
+      "size_bytes": 14121,
+      "sha256": "71e9cf41fa38024435bcca186bdb8a983d54c3ef3301fed770657ab5734bfe1d"
+    },
+    {
+      "path": "tasks/engineering-survey-r156/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47633677877"
+}
