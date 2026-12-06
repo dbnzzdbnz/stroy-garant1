@@ -1,0 +1,217 @@
+{
+  "site-header.php": {
+    "bytes": 221166,
+    "matches": [
+      {
+        "pattern": "service-pages\\.css",
+        "offset": 88763,
+        "context": "rl)): ?>\r\r\n<link rel=\"stylesheet\" href=\"<?= htmlspecialchars($pageStylesheetUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\r\r\n<?php endif; ?>\r\r\n<link rel=\"stylesheet\" href=\"/css/site-enhancements.css?v=20261130-4\">\r\n<link rel=\"stylesheet\" href=\"/css/service-pages.css?v=20261206-1\">\r\r\n</head>\r\r\n<body>\r\r\n  <a class=\"skip-link\" href=\"#main\">Перейти к содержанию</a>\r\r\n  <header class=\"site-header\">\r\r\n    <div class=\"wrap header-inner\">\r\r\n      <a class=\"brand\" href=\"/\" aria-label=\"Строй Гарант — земляные работы и благоустройство участков\">\r\r\n        <span class=\"brand-logo-frame\" aria-hidden=\"true\"><img class=\"brand-logo-image\" src=\"/assets/logo-excavator-symbol.png?v=20261129-3\" alt=\"\" width=\"1024\" height=\"1024"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 65780,
+        "context": "g:.17em; }\r\r\n.sg-contact-modal h2 { margin:12px 42px 8px 0; color:#12351f; font-size:clamp(24px,3.5vw,32px); line-height:1.08; letter-spacing:-.025em; }\r\r\n.sg-modal-description { margin:0 0 20px; color:#708073; font-size:13px; line-height:1.55; }\r\r\n.sg-callback-form { display:grid; gap:13px; }\r\r\n.sg-callback-form label { display:grid; gap:7px; color:#31523a; font-size:12px; font-weight:850; }\r\r\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-call"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 65828,
+        "context": "42px 8px 0; color:#12351f; font-size:clamp(24px,3.5vw,32px); line-height:1.08; letter-spacing:-.025em; }\r\r\n.sg-modal-description { margin:0 0 20px; color:#708073; font-size:13px; line-height:1.55; }\r\r\n.sg-callback-form { display:grid; gap:13px; }\r\r\n.sg-callback-form label { display:grid; gap:7px; color:#31523a; font-size:12px; font-weight:850; }\r\r\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-callback-form input:focus { border-color:#79ae3c; bo"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 65929,
+        "context": "; }\r\r\n.sg-modal-description { margin:0 0 20px; color:#708073; font-size:13px; line-height:1.55; }\r\r\n.sg-callback-form { display:grid; gap:13px; }\r\r\n.sg-callback-form label { display:grid; gap:7px; color:#31523a; font-size:12px; font-weight:850; }\r\r\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-callback-form input:focus { border-color:#79ae3c; box-shadow:0 0 0 3px rgba(121,174,60,.13); }\r\r\n.sg-consent { display:flex!important; grid-template-colu"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 65966,
+        "context": "0 0 20px; color:#708073; font-size:13px; line-height:1.55; }\r\r\n.sg-callback-form { display:grid; gap:13px; }\r\r\n.sg-callback-form label { display:grid; gap:7px; color:#31523a; font-size:12px; font-weight:850; }\r\r\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-callback-form input:focus { border-color:#79ae3c; box-shadow:0 0 0 3px rgba(121,174,60,.13); }\r\r\n.sg-consent { display:flex!important; grid-template-columns:18px 1fr; align-items:flex-start;"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 66239,
+        "context": "type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-callback-form input:focus { border-color:#79ae3c; box-shadow:0 0 0 3px rgba(121,174,60,.13); }\r\r\n.sg-consent { display:flex!important; grid-template-columns:18px 1fr; align-items:flex-start; gap:9px!important; color:#718073!important; font-size:10px!important; line-height:1.55; font-weight:600!important; }\r\r\n.sg-consent input { width:16px; height:16px; margin:1px 0 0; accent-color:#5b941f; flex:none; }\r\r\n.sg-consent a { color:#4e8522; text-decoration:underlin"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 200612,
+        "context": "odal-kicker\">СТРОЙ ГАРАНТ · ЗАЯВКА</span>\r\r\n        <h2 id=\"sg-modal-title\">Вызвать мастера</h2>\r\r\n        <p class=\"sg-modal-description\">Оставьте имя и телефон — мы свяжемся с вами, чтобы обсудить задачу и удобное время.</p>\r\r\n        <form class=\"sg-callback-form\" id=\"sg-callback-form\" action=\"/form-handler.php\" method=\"post\" data-sg-mail-form>\r\r\n          <input type=\"hidden\" name=\"form_name\" value=\"Вызвать мастера\">\r\r\n          <input type=\"hidden\" name=\"page_url\" value=\"\">\r\r\n          <div class=\"sg-form-honeypot\" aria-hidden=\"true\"><label>Оставьте поле пустым<input type=\"text\" name=\"website\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\r\r\n          <label>Ваше имя\r\r\n            <input type"
+      },
+      {
+        "pattern": "sg-callback-form",
+        "offset": 200634,
+        "context": "АНТ · ЗАЯВКА</span>\r\r\n        <h2 id=\"sg-modal-title\">Вызвать мастера</h2>\r\r\n        <p class=\"sg-modal-description\">Оставьте имя и телефон — мы свяжемся с вами, чтобы обсудить задачу и удобное время.</p>\r\r\n        <form class=\"sg-callback-form\" id=\"sg-callback-form\" action=\"/form-handler.php\" method=\"post\" data-sg-mail-form>\r\r\n          <input type=\"hidden\" name=\"form_name\" value=\"Вызвать мастера\">\r\r\n          <input type=\"hidden\" name=\"page_url\" value=\"\">\r\r\n          <div class=\"sg-form-honeypot\" aria-hidden=\"true\"><label>Оставьте поле пустым<input type=\"text\" name=\"website\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\r\r\n          <label>Ваше имя\r\r\n            <input type=\"text\" name=\"name\" au"
+      },
+      {
+        "pattern": "sg-modal-submit",
+        "offset": 66740,
+        "context": "x!important; line-height:1.55; font-weight:600!important; }\r\r\n.sg-consent input { width:16px; height:16px; margin:1px 0 0; accent-color:#5b941f; flex:none; }\r\r\n.sg-consent a { color:#4e8522; text-decoration:underline; text-underline-offset:2px; }\r\r\n.sg-modal-submit { width:100%; min-height:50px; border:0; border-radius:999px; background:linear-gradient(110deg,#d9f53c,#c5e82a); color:#193019; font:inherit; font-size:13px; font-weight:900; cursor:pointer; box-shadow:0 9px 22px rgba(174,209,38,.2); }\r\r\n.sg-modal-submit:disabled { opacity:.62; cursor:wait; }\r\r\n.sg-form-status { margin:0; padding:12px 14px; border:1px solid #e5e9d8; border-radius:12px; background:#f7faef; color:#536b50; font-size:12px; line-hei"
+      },
+      {
+        "pattern": "sg-modal-submit",
+        "offset": 66996,
+        "context": "al-submit { width:100%; min-height:50px; border:0; border-radius:999px; background:linear-gradient(110deg,#d9f53c,#c5e82a); color:#193019; font:inherit; font-size:13px; font-weight:900; cursor:pointer; box-shadow:0 9px 22px rgba(174,209,38,.2); }\r\r\n.sg-modal-submit:disabled { opacity:.62; cursor:wait; }\r\r\n.sg-form-status { margin:0; padding:12px 14px; border:1px solid #e5e9d8; border-radius:12px; background:#f7faef; color:#536b50; font-size:12px; line-height:1.5; }\r\r\n.sg-form-status[data-state=\"success\"] { border-color:#b9dca0; background:#eff8e9; color:#285f2a; }\r\r\n.sg-form-status[data-state=\"error\"] { border-color:#edc1b9; background:#fff3f0; color:#a13b2e; }\r\r\n.sg-form-honeypot { position:absolute!impor"
+      },
+      {
+        "pattern": "sg-modal-submit",
+        "offset": 201959,
+        "context": "licy/\" target=\"_blank\" rel=\"noopener noreferrer\">политикой конфиденциальности</a> и <a href=\"/personal-data-consent/\" target=\"_blank\" rel=\"noopener noreferrer\">согласием на обработку данных</a>.</span>\r\r\n          </label>\r\r\n          <button class=\"sg-modal-submit\" type=\"submit\"><span data-sg-submit-label>Отправить заявку</span></button>\r\r\n          <p class=\"sg-form-status\" id=\"sg-form-status\" data-state=\"\" role=\"status\" aria-live=\"polite\" hidden><span data-sg-status-message></span></p>\r\r\n        </form>\r\r\n      </div>\r\r\n    </div>\r\r\n  </dialog>\r\r\n\r\r\n  "
+      },
+      {
+        "pattern": "sg-callback-form\\s+label",
+        "offset": 65828,
+        "context": "42px 8px 0; color:#12351f; font-size:clamp(24px,3.5vw,32px); line-height:1.08; letter-spacing:-.025em; }\r\r\n.sg-modal-description { margin:0 0 20px; color:#708073; font-size:13px; line-height:1.55; }\r\r\n.sg-callback-form { display:grid; gap:13px; }\r\r\n.sg-callback-form label { display:grid; gap:7px; color:#31523a; font-size:12px; font-weight:850; }\r\r\n.sg-callback-form input[type=\"text\"],.sg-callback-form input[type=\"tel\"] {\r\r\n  width:100%; min-height:49px; padding:0 14px; border:1px solid #dce8d5; border-radius:12px; outline:none;\r\r\n  background:#fff; color:#193a25; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease;\r\r\n}\r\r\n.sg-callback-form input:focus { border-color:#79ae3c; box-shad"
+      },
+      {
+        "pattern": "sg-form-honeypot",
+        "offset": 67419,
+        "context": "or:#536b50; font-size:12px; line-height:1.5; }\r\r\n.sg-form-status[data-state=\"success\"] { border-color:#b9dca0; background:#eff8e9; color:#285f2a; }\r\r\n.sg-form-status[data-state=\"error\"] { border-color:#edc1b9; background:#fff3f0; color:#a13b2e; }\r\r\n.sg-form-honeypot { position:absolute!important; left:-10000px!important; top:auto!important; width:1px!important; height:1px!important; overflow:hidden!important; }\r\r\n@media (max-width:1180px) {\r\r\n  .header-action .sg-contact-trigger { display:flex!important; }\r\r\n}\r\r\n@media (max-width:1040px) {\r\r\n  .header-action > .btn { display:none; }\r\r\n  .header-action { gap:8px; }\r\r\n  .sg-contact-trigger .sg-contact-hint { display:none; }\r\r\n}\r\r\n@media (max-width:760px) {\r\r\n"
+      },
+      {
+        "pattern": "sg-form-honeypot",
+        "offset": 200870,
+        "context": "ack-form\" id=\"sg-callback-form\" action=\"/form-handler.php\" method=\"post\" data-sg-mail-form>\r\r\n          <input type=\"hidden\" name=\"form_name\" value=\"Вызвать мастера\">\r\r\n          <input type=\"hidden\" name=\"page_url\" value=\"\">\r\r\n          <div class=\"sg-form-honeypot\" aria-hidden=\"true\"><label>Оставьте поле пустым<input type=\"text\" name=\"website\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\r\r\n          <label>Ваше имя\r\r\n            <input type=\"text\" name=\"name\" autocomplete=\"name\" maxlength=\"100\" placeholder=\"Как к вам обращаться\" required>\r\r\n          </label>\r\r\n          <label>Телефон\r\r\n            <input type=\"tel\" name=\"phone\" inputmode=\"numeric\" autocomplete=\"tel\" placeholder=\"+7 (___) ___"
+      }
+    ]
+  },
+  "site-page-router.php": {
+    "bytes": 5748992,
+    "matches": [
+      {
+        "pattern": "pageBodyHtml",
+        "offset": 10060,
+        "context": "Image = '/assets/city-landscaping-hero.webp';\n\n\n\n\n\n$pageStylesheetUrl = '/css/internal-pages.css';\n\n\n\n\n\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';\n\n\n\n\n\n$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';\n\n\n\n\n\n$pageBodyHtml = '';\n\n\n\n\n\n$pageBreadcrumbs = [['label'=>'Главная','url'=>'/']];\n\n\n\n\n\nif ($section === 'services') {\n\n\n\n\n\n    $rawPath = isset($_GET['path']) && is_string($_GET['path']) ? trim($_GET['path'],'/') : '';\n\n\n\n\n\n    $parts = $rawPath === '' ? [] : explode('/',$rawPath);\n\n\n\n\n\n    if (count($parts)>3 || ($rawPath!=='' && preg_match('~^[a-z0-9-]+(?:/[a-z0-9-]+){0,2}$~',$rawPath)!==1)) { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\n    $"
+      },
+      {
+        "pattern": "pageBodyHtml",
+        "offset": 4004494,
+        "context": "\"/kontakty/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"/><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"/></svg><span>Связаться и обсудить объект</span></a></section>\n</div>\nSGTEXTONLYPAGE;\n    }\n\n    $pageBodyHtml = $category === null\n\n\n        ? '<div class=\"sg-service-layout sg-service-layout--catalog\"><div class=\"sg-service-main sg-service-main--full\">' . $main . '</div></div>'\n\n\n        : '<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n} elseif ($section==='info') {\n\n\n\n\n\n    $slug=isset($_GET['slug']) && is_string($_GET['slug']) ? $_GET['slug'] : '';\n\n\n\n\n\n    if (!isset($infoItems[$slug])) { h"
+      },
+      {
+        "pattern": "pageBodyHtml",
+        "offset": 4006689,
+        "context": "s=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+      },
+      {
+        "pattern": "pageStylesheetUrl",
+        "offset": 9862,
+        "context": "preg_replace('/[^A-Za-z0-9.:-]/', '', (string)$_SERVER['HTTP_HOST']) : 'stroy-garant1.ru';\n\n\n\n\n\n$host = $host !== '' ? $host : 'stroy-garant1.ru';\n\n\n\n\n\n$pageRobots = 'noindex,follow';\n\n\n\n\n\n$pageHeroImage = '/assets/city-landscaping-hero.webp';\n\n\n\n\n\n$pageStylesheetUrl = '/css/internal-pages.css';\n\n\n\n\n\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ';\n\n\n\n\n\n$pageHeroIntro = 'Страница создана и подготовлена для последующего наполнения.';\n\n\n\n\n\n$pageBodyHtml = '';\n\n\n\n\n\n$pageBreadcrumbs = [['label'=>'Главная','url'=>'/']];\n\n\n\n\n\nif ($section === 'services') {\n\n\n\n\n\n    $rawPath = isset($_GET['path']) && is_string($_GET['path']) ? trim($_GET['path'],'/') : '';\n\n\n\n\n\n    $parts = $rawPath === '' ? [] : explode('/',$"
+      }
+    ]
+  },
+  "js/contact-ui.js": {
+    "bytes": 16285,
+    "matches": [
+      {
+        "pattern": "PhoneMask",
+        "offset": 5177,
+        "context": "formatted.length, 4);\n    let seen = 0;\n    for (let i = 3; i < formatted.length; i += 1) {\n      if (/\\d/.test(formatted[i])) {\n        seen += 1;\n        if (seen >= count) return i + 1;\n      }\n    }\n    return formatted.length;\n  };\n  const applyPhoneMask = field => {\n    const before = field.value;\n    const caret = typeof field.selectionStart === 'number' ? field.selectionStart : before.length;\n    const rawBefore = before.slice(0, caret).replace(/\\D/g, '').length;\n    const rawAll = before.replace(/\\D/g, '');\n    const countryPrefix = rawAll[0] === '7' || rawAll[0] === '8' ? 1 : 0;\n    const nationalBefore = Math.max(0, Math.min(10, rawBefore - countryPrefix));\n    field.value = formatRussianP"
+      },
+      {
+        "pattern": "PhoneMask",
+        "offset": 6119,
+        "context": "n') {\n      const nextCaret = caretAfterNationalDigits(field.value, nationalBefore);\n      try { field.setSelectionRange(nextCaret, nextCaret); } catch (_) {}\n    }\n  };\n  phoneFields.forEach(field => {\n    field.addEventListener('input', () => applyPhoneMask(field));\n    field.addEventListener('blur', () => {\n      if (field.value === '+7' || field.value === '+7 (') field.value = '';\n      const valid = field.value === '' || russianPhonePattern.test(field.value);\n      field.setCustomValidity(valid ? '' : 'Введите номер в формате +7 (999) 999-99-99.');\n    });\n    if (field.value) applyPhoneMask(field);\n  });\n\n  const sgAttributionKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'u"
+      },
+      {
+        "pattern": "PhoneMask",
+        "offset": 6463,
+        "context": "| field.value === '+7 (') field.value = '';\n      const valid = field.value === '' || russianPhonePattern.test(field.value);\n      field.setCustomValidity(valid ? '' : 'Введите номер в формате +7 (999) 999-99-99.');\n    });\n    if (field.value) applyPhoneMask(field);\n  });\n\n  const sgAttributionKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'yclid'];\n  const sgAttributionStorageKey = 'sg-ad-attribution-v1';\n  let sgAttribution = {};\n  try {\n    const saved = window.sessionStorage.getItem(sgAttributionStorageKey);\n    if (saved) {\n      const parsed = JSON.parse(saved);\n      if (parsed && typeof parsed === 'object') sgAttribution = parsed;\n    }\n  } catch (_error) {}\n "
+      },
+      {
+        "pattern": "applyPhoneMask",
+        "offset": 5172,
+        "context": ".min(formatted.length, 4);\n    let seen = 0;\n    for (let i = 3; i < formatted.length; i += 1) {\n      if (/\\d/.test(formatted[i])) {\n        seen += 1;\n        if (seen >= count) return i + 1;\n      }\n    }\n    return formatted.length;\n  };\n  const applyPhoneMask = field => {\n    const before = field.value;\n    const caret = typeof field.selectionStart === 'number' ? field.selectionStart : before.length;\n    const rawBefore = before.slice(0, caret).replace(/\\D/g, '').length;\n    const rawAll = before.replace(/\\D/g, '');\n    const countryPrefix = rawAll[0] === '7' || rawAll[0] === '8' ? 1 : 0;\n    const nationalBefore = Math.max(0, Math.min(10, rawBefore - countryPrefix));\n    field.value = formatRussianP"
+      },
+      {
+        "pattern": "applyPhoneMask",
+        "offset": 6114,
+        "context": "nction') {\n      const nextCaret = caretAfterNationalDigits(field.value, nationalBefore);\n      try { field.setSelectionRange(nextCaret, nextCaret); } catch (_) {}\n    }\n  };\n  phoneFields.forEach(field => {\n    field.addEventListener('input', () => applyPhoneMask(field));\n    field.addEventListener('blur', () => {\n      if (field.value === '+7' || field.value === '+7 (') field.value = '';\n      const valid = field.value === '' || russianPhonePattern.test(field.value);\n      field.setCustomValidity(valid ? '' : 'Введите номер в формате +7 (999) 999-99-99.');\n    });\n    if (field.value) applyPhoneMask(field);\n  });\n\n  const sgAttributionKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'u"
+      },
+      {
+        "pattern": "applyPhoneMask",
+        "offset": 6458,
+        "context": "+7' || field.value === '+7 (') field.value = '';\n      const valid = field.value === '' || russianPhonePattern.test(field.value);\n      field.setCustomValidity(valid ? '' : 'Введите номер в формате +7 (999) 999-99-99.');\n    });\n    if (field.value) applyPhoneMask(field);\n  });\n\n  const sgAttributionKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'yclid'];\n  const sgAttributionStorageKey = 'sg-ad-attribution-v1';\n  let sgAttribution = {};\n  try {\n    const saved = window.sessionStorage.getItem(sgAttributionStorageKey);\n    if (saved) {\n      const parsed = JSON.parse(saved);\n      if (parsed && typeof parsed === 'object') sgAttribution = parsed;\n    }\n  } catch (_error) {}\n "
+      },
+      {
+        "pattern": "mailForms",
+        "offset": 7871,
+        "context": "  field.type = 'hidden';\n        field.name = key;\n        field.dataset.sgAttribution = 'true';\n        mailForm.appendChild(field);\n      }\n      field.value = typeof sgAttribution[key] === 'string' ? sgAttribution[key] : '';\n    });\n  };\n\n  const mailForms = [...document.querySelectorAll('form[data-sg-mail-form]')];\n  mailForms.forEach(mailForm => {\n    applySgAttribution(mailForm);\n    mailForm.addEventListener('submit', async event => {\n      event.preventDefault();\n      if (!mailForm.reportValidity() || mailForm.dataset.sending === 'true') return;\n      applySgAttribution(mailForm);\n      const button = mailForm.querySelector('button[type=\"submit\"]');\n      const label = mailForm.querySelector"
+      },
+      {
+        "pattern": "mailForms",
+        "offset": 7944,
+        "context": "sgAttribution = 'true';\n        mailForm.appendChild(field);\n      }\n      field.value = typeof sgAttribution[key] === 'string' ? sgAttribution[key] : '';\n    });\n  };\n\n  const mailForms = [...document.querySelectorAll('form[data-sg-mail-form]')];\n  mailForms.forEach(mailForm => {\n    applySgAttribution(mailForm);\n    mailForm.addEventListener('submit', async event => {\n      event.preventDefault();\n      if (!mailForm.reportValidity() || mailForm.dataset.sending === 'true') return;\n      applySgAttribution(mailForm);\n      const button = mailForm.querySelector('button[type=\"submit\"]');\n      const label = mailForm.querySelector('[data-sg-submit-label]');\n      const status = mailForm.querySelector('"
+      },
+      {
+        "pattern": "data-sg-mail-form",
+        "offset": 7919,
+        "context": "y;\n        field.dataset.sgAttribution = 'true';\n        mailForm.appendChild(field);\n      }\n      field.value = typeof sgAttribution[key] === 'string' ? sgAttribution[key] : '';\n    });\n  };\n\n  const mailForms = [...document.querySelectorAll('form[data-sg-mail-form]')];\n  mailForms.forEach(mailForm => {\n    applySgAttribution(mailForm);\n    mailForm.addEventListener('submit', async event => {\n      event.preventDefault();\n      if (!mailForm.reportValidity() || mailForm.dataset.sending === 'true') return;\n      applySgAttribution(mailForm);\n      const button = mailForm.querySelector('button[type=\"submit\"]');\n      const label = mailForm.querySelector('[data-sg-submit-label]');\n      const status = mailFor"
+      },
+      {
+        "pattern": "const form = document.getElementById",
+        "offset": 358,
+        "context": "entById('sg-contact-backdrop');\n  const drawerTrigger = document.getElementById('sg-contact-trigger');\n  const mobileDrawerTrigger = document.getElementById('sg-mobile-contact-trigger');\n  const modal = document.getElementById('sg-contact-modal');\n  const form = document.getElementById('sg-callback-form');\n  let lastDrawerTrigger = null;\n  let lastModalTrigger = null;\n\n  const loadDrawerMap = () => {\n    const frame = drawer?.querySelector('[data-sg-map-frame]');\n    if (!frame || frame.dataset.loaded === 'true') return;\n    const source = frame.dataset.mapSrc;\n    if (source) {\n      frame.src = source;\n      frame.dataset.loaded = 'true';\n    }\n  };\n\n  const openDrawer = trigger => {\n    if (!drawer || !backdrop) return;\n   "
+      }
+    ]
+  },
+  "css/service-pages.css": {
+    "bytes": 37726,
+    "matches": [
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 4495,
+        "context": "t:1.5}\r\r\n.sg-fillable-placeholder{min-height:56px;margin-top:12px;border-radius:8px;background:repeating-linear-gradient(135deg,#f7f9f5,#f7f9f5 8px,#f2f5ef 8px,#f2f5ef 16px)}\r\r\n.sg-fillable-slot--gallery .sg-fillable-placeholder{min-height:130px}\r\r\n.sg-service-page-cta{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:30px;padding:23px 24px;border-radius:14px;background:#183c27;color:#fff}\r\r\n.sg-service-page-cta>div{display:grid;gap:7px}\r\r\n.sg-service-page-cta .sg-eyebrow{margin:0;color:#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;fo"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 4673,
+        "context": "sg-fillable-slot--gallery .sg-fillable-placeholder{min-height:130px}\r\r\n.sg-service-page-cta{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:30px;padding:23px 24px;border-radius:14px;background:#183c27;color:#fff}\r\r\n.sg-service-page-cta>div{display:grid;gap:7px}\r\r\n.sg-service-page-cta .sg-eyebrow{margin:0;color:#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;font-size:11px;font-weight:850;text-decoration:none}\r\r\n.sg-service-page-cta>a:hover{background:#e8ff64}\r\r\n.mega-subgroup h4 a{color:inherit;text-decoration:none}\r\r\n.mega-subgroup h"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 4722,
+        "context": "r{min-height:130px}\r\r\n.sg-service-page-cta{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:30px;padding:23px 24px;border-radius:14px;background:#183c27;color:#fff}\r\r\n.sg-service-page-cta>div{display:grid;gap:7px}\r\r\n.sg-service-page-cta .sg-eyebrow{margin:0;color:#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;font-size:11px;font-weight:850;text-decoration:none}\r\r\n.sg-service-page-cta>a:hover{background:#e8ff64}\r\r\n.mega-subgroup h4 a{color:inherit;text-decoration:none}\r\r\n.mega-subgroup h4 a:hover{text-decoration:underline;text-underlin"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 4795,
+        "context": "r;justify-content:space-between;gap:22px;margin-top:30px;padding:23px 24px;border-radius:14px;background:#183c27;color:#fff}\r\r\n.sg-service-page-cta>div{display:grid;gap:7px}\r\r\n.sg-service-page-cta .sg-eyebrow{margin:0;color:#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;font-size:11px;font-weight:850;text-decoration:none}\r\r\n.sg-service-page-cta>a:hover{background:#e8ff64}\r\r\n.mega-subgroup h4 a{color:inherit;text-decoration:none}\r\r\n.mega-subgroup h4 a:hover{text-decoration:underline;text-underline-offset:3px}\r\r\n.sg-mobile-category-link{display:block;margin:7px 0 12px;"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 4857,
+        "context": "ng:23px 24px;border-radius:14px;background:#183c27;color:#fff}\r\r\n.sg-service-page-cta>div{display:grid;gap:7px}\r\r\n.sg-service-page-cta .sg-eyebrow{margin:0;color:#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;font-size:11px;font-weight:850;text-decoration:none}\r\r\n.sg-service-page-cta>a:hover{background:#e8ff64}\r\r\n.mega-subgroup h4 a{color:inherit;text-decoration:none}\r\r\n.mega-subgroup h4 a:hover{text-decoration:underline;text-underline-offset:3px}\r\r\n.sg-mobile-category-link{display:block;margin:7px 0 12px;padding:9px 12px;border:1px solid rgba(111,153,75,.3);border-r"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 5018,
+        "context": ":#c5d9b8;font-size:9px}\r\r\n.sg-service-page-cta strong{font-size:15px;line-height:1.4}\r\r\n.sg-service-page-cta>a{flex:0 0 auto;padding:12px 15px;border-radius:8px;background:#d9f53c;color:#173322;font-size:11px;font-weight:850;text-decoration:none}\r\r\n.sg-service-page-cta>a:hover{background:#e8ff64}\r\r\n.mega-subgroup h4 a{color:inherit;text-decoration:none}\r\r\n.mega-subgroup h4 a:hover{text-decoration:underline;text-underline-offset:3px}\r\r\n.sg-mobile-category-link{display:block;margin:7px 0 12px;padding:9px 12px;border:1px solid rgba(111,153,75,.3);border-radius:8px;color:#315b37;background:#f4f8ef;font-size:11px;font-weight:800;text-decoration:none}\r\r\n.sg-mobile-subcategory h3 a{color:inherit;text-decoration:none}"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 6253,
+        "context": "v{grid-template-columns:1fr}.sg-service-sidebar__extra{grid-template-columns:repeat(2,minmax(0,1fr))}.sg-service-card-grid{grid-template-columns:1fr;gap:9px}.sg-service-card{min-height:92px;padding:16px 42px 15px 15px}.sg-fillable-slot{padding:16px}.sg-service-page-cta{align-items:flex-start;flex-direction:column;padding:19px}.sg-service-page-cta>a{width:100%;text-align:center}}\r\r\n@media(prefers-reduced-motion:reduce){.sg-service-card{transition:none}.sg-service-card:hover{transform:none}}\r\r\n\r\n/* Reusable SVG glyphs for homepage, contact page and thank-you page actions. */\r\n.sg-inline-icon{display:inline-block;width:14px;height:14px;flex:0 0 auto;vertical-align:middle;fill:none;stroke:currentColor;stroke-width"
+      },
+      {
+        "pattern": "sg-service-page-cta",
+        "offset": 6332,
+        "context": "peat(2,minmax(0,1fr))}.sg-service-card-grid{grid-template-columns:1fr;gap:9px}.sg-service-card{min-height:92px;padding:16px 42px 15px 15px}.sg-fillable-slot{padding:16px}.sg-service-page-cta{align-items:flex-start;flex-direction:column;padding:19px}.sg-service-page-cta>a{width:100%;text-align:center}}\r\r\n@media(prefers-reduced-motion:reduce){.sg-service-card{transition:none}.sg-service-card:hover{transform:none}}\r\r\n\r\n/* Reusable SVG glyphs for homepage, contact page and thank-you page actions. */\r\n.sg-inline-icon{display:inline-block;width:14px;height:14px;flex:0 0 auto;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}\r\n.round-link .sg-inline-icon{w"
+      },
+      {
+        "pattern": "sg-service-main",
+        "offset": 2616,
+        "context": "-links a{color:#607064;font-size:11px;line-height:1.45;text-decoration:none}\r\r\n.sg-service-sidebar__extra a:hover,.sg-info-side-links a:hover{color:#315b37}\r\r\n.sg-info-side-links{display:grid;gap:10px;margin:0;padding:14px 0 16px;list-style:none}\r\r\n.sg-service-main{min-width:0}\r\r\n.sg-service-page-intro{margin:0 0 24px}\r\r\n.sg-service-page-intro .sg-eyebrow{margin:0 0 10px}\r\r\n.sg-service-page-intro h2{margin:0 0 12px;color:#22362a;font-size:clamp(26px,3vw,38px);line-height:1.14;letter-spacing:-.03em}\r\r\n.sg-service-page-intro>p:last-child{max-width:760px;margin:0;color:#718075;font-size:14px;line-height:1.75}\r\r\n.sg-service-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22"
+      },
+      {
+        "pattern": "sg-service-main",
+        "offset": 7285,
+        "context": ".sg-drawer-map-link .sg-inline-icon{margin-left:5px}\r\n\r\n\r\n/* 2026-11-30: fixed sizing for router-generated inline SVG icons */\r\n/* Keep sidebar toggles, placeholders and inline arrows at compact, explicit sizes. */\r\n.sg-service-sidebar .sg-svg-icon,.sg-service-main .sg-svg-icon{display:inline-block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px;vertical-align:middle}\r\n.sg-service-sidebar .sg-toggle-icon{margin-left:auto}\r\n.sg-service-sidebar .sg-external-icon{width:12px;height:12px;max-width:12px;max-height:12px;flex-basis:12px}\r\n.sg-service-side-category__groups>summary,.sg-service-side-group__services>summary{display:flex;align-items:center;gap:8px}\r\n.sg-fillable-slot__marker .sg-svg"
+      },
+      {
+        "pattern": "sg-service-main",
+        "offset": 7957,
+        "context": "gap:8px}\r\n.sg-fillable-slot__marker .sg-svg-icon{display:block;width:14px;height:14px;max-width:14px;max-height:14px;flex:0 0 14px}\r\n\r\n/* SG SERVICE NAVIGATION REFRESH 2026-11-30 */\r\n.sg-service-layout--catalog{grid-template-columns:minmax(0,1fr)}\r\n.sg-service-main--full{width:100%;min-width:0}\r\n.sg-service-catalog{display:grid;gap:20px;margin:24px 0 36px}\r\n.sg-service-catalog__category{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdf9 100%);box-shadow:0 9px 24px rgba(27,52,34,.045)}\r\n.sg-service-catalog__parent{display:flex;align-items:center;gap:14px;min-height:58px;color:#213b2a;text-decoration:none}\r\n.sg-service-catalog__parent strong"
+      }
+    ]
+  }
+}
