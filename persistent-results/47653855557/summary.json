@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:15:30.413451+00:00",
+  "finished_at_utc": "2026-12-06T13:15:33.815056+00:00",
+  "total_duration_seconds": 3.402,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-source-inventory",
+      "name": "Inventory public site files to identify homepage markup and styles",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 3.394,
+      "started_at_utc": "2026-12-06T13:15:30.419742+00:00",
+      "finished_at_utc": "2026-12-06T13:15:33.813039+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-source-inventory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-source-inventory/workspace",
+      "stdout": "tasks/homepage-source-inventory/stdout.log",
+      "stderr": "tasks/homepage-source-inventory/stderr.log",
+      "artifacts": [
+        "tasks/homepage-source-inventory/artifacts/site-root-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

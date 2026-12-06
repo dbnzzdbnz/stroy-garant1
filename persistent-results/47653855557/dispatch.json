@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "080b11cee720c9ca6022d7d448bae36b0cbe077b",
+  "run_id": "47653855557",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-service-grid-inventory-20261206.json",
+      "name": "Read-only homepage source inventory for mega-menu and service-grid design — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
