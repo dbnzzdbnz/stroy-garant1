@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only inventory of special files on stroy-garant1.ru host root",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "host-root-files",
+      "name": "Inventory public root files and verify common SEO/system files without modifying production",
+      "code": "from __future__ import annotations\nimport json, os\nfrom pathlib import Path\nimport sys\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi=SiteFilesApiClient.from_environment()\ninventory=api.walk_all(\"\",limit=500,max_depth=1,max_entries=50000,include_hidden=True)\nitems=inventory if isinstance(inventory,list) else inventory.get(\"items\",[])\nroot=[]\nfor x in items:\n    path=x.get(\"path\") or x.get(\"name\") or \"\"\n    if \"/\" not in path.strip(\"/\"):\n        root.append(x)\ncandidate_names=[\n \"robots.txt\",\"sitemap.xml\",\"sitemap_index.xml\",\"sitemap-index.xml\",\n \".htaccess\",\"404.html\",\"404.php\",\"403.html\",\"500.html\",\n \"favicon.ico\",\"favicon.svg\",\"site.webmanifest\",\"manifest.json\",\n \"browserconfig.xml\",\"humans.txt\",\"security.txt\",\"ads.txt\",\"llms.txt\",\n \"feed.xml\",\"rss.xml\",\"atom.xml\",\"crossdomain.xml\",\n \"index.html\",\"index.php\"\n]\nchecks={}\nfor name in candidate_names:\n    try:\n        s=api.stat(name)\n        checks[name]={\"exists\":True,\"type\":s.get(\"type\"),\"size\":s.get(\"size\"),\"modified_at\":s.get(\"modified_at\")}\n    except Exception as e:\n        msg=str(e)\n        if \"NOT_FOUND\" in msg or \"not found\" in msg.lower() or \"404\" in msg:\n            checks[name]={\"exists\":False}\n        else:\n            checks[name]={\"exists\":\"unknown\",\"error\":type(e).__name__+\":\"+msg[:160]}\nreport={\n \"status\":\"success\",\n \"mode\":\"read_only_host_root_inventory\",\n \"root_entries\":[{\"path\":x.get(\"path\") or x.get(\"name\"),\"type\":x.get(\"type\"),\"size\":x.get(\"size\")} for x in root if not any(k in (x.get(\"path\") or x.get(\"name\") or \"\").lower() for k in [\"config\",\"backup\",\"secret\",\"key\",\"credential\",\"db\"])][:300],\n \"special_file_checks\":checks,\n \"modified\":False,\"database_modified\":False\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);out.mkdir(parents=True,exist_ok=True)\n(out/\"host-root-special-files.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 900
+    }
+  ]
+}
