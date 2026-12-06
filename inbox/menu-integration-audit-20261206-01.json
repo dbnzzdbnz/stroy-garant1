@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect safe integration points for interactive mega menu — 2026-12-06",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "menu-integration-audit",
+      "name": "Read-only inspection of header styles, scripts and closing structure",
+      "code": "from __future__ import annotations\nimport os,json,re\nfrom pathlib import Path\nimport sys\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ns=api.read_bytes(\"site-header.php\").decode(\"utf-8-sig\")\ndef around(term,before=700,after=1200,occ=0):\n    hits=[m.start() for m in re.finditer(re.escape(term),s)]\n    if not hits:return None\n    p=hits[occ]\n    return {\"offset\":p,\"excerpt\":s[max(0,p-before):p+after]}\nstyles=[m.start() for m in re.finditer(r\"</style\\s*>\",s,re.I)]\nscripts=[m.start() for m in re.finditer(r\"<script\\b\",s,re.I)]\nscript_ends=[m.start() for m in re.finditer(r\"</script\\s*>\",s,re.I)]\nresult={\n \"size\":len(s),\"sha256\":api.hash(\"site-header.php\").get(\"sha256\"),\n \"style_close_count\":len(styles),\"style_closes\":[{\"offset\":p,\"excerpt\":s[max(0,p-450):p+80]} for p in styles[-5:]],\n \"script_open_count\":len(scripts),\"script_close_count\":len(script_ends),\n \"script_open_positions\":scripts[-15:],\"script_close_positions\":script_ends[-15:],\n \"last_5000\":s[-5000:],\n \"menu_start\":around('<div class=\"mega-menu\"',200,1300),\n \"menu_grid\":around('<div class=\"mega-menu__grid\">',300,1700),\n \"menu_bottom\":around('class=\"mega-menu__bottom\"',300,1600),\n \"services_nav\":around('class=\"nav-services\"',300,1300),\n \"old_menu_css\":around('.mega-menu__grid',800,1600,0),\n \"menu_marker\":around('modern, readable mega-menu',200,1500)\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);out.mkdir(parents=True,exist_ok=True)\n(out/\"integration-points.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps({k:v for k,v in result.items() if k not in {\"last_5000\",\"old_menu_css\",\"menu_start\",\"menu_grid\",\"menu_bottom\",\"services_nav\",\"menu_marker\"}},ensure_ascii=False,indent=2))\nfor k in [\"menu_start\",\"menu_grid\",\"menu_bottom\",\"services_nav\",\"old_menu_css\",\"menu_marker\"]:\n print(\"\\n---\"+k+\"---\")\n print(json.dumps(result[k],ensure_ascii=False))\nprint(\"\\n---last_5000---\\n\"+result[\"last_5000\"])\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
