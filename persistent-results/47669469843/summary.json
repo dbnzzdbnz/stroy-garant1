@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T15:52:20.641240+00:00",
+  "finished_at_utc": "2026-12-06T15:52:44.681805+00:00",
+  "total_duration_seconds": 24.04,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-sidebar-css",
+      "name": "Find exact stylesheet rules responsible for service sidebar indent and layout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 24.029,
+      "started_at_utc": "2026-12-06T15:52:20.649037+00:00",
+      "finished_at_utc": "2026-12-06T15:52:44.679632+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-sidebar-css\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-sidebar-css/workspace",
+      "stdout": "tasks/inspect-sidebar-css/stdout.log",
+      "stderr": "tasks/inspect-sidebar-css/stderr.log",
+      "artifacts": [
+        "tasks/inspect-sidebar-css/artifacts/sidebar-css-source-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
