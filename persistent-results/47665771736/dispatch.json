@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "3b10012d2c2a899a34763b4f7755cf835ae79505",
+  "run_id": "47665771736",
+  "manifests": [
+    {
+      "path": "inbox/desktop-menu-final-verification-20261206-01.json",
+      "name": "Final desktop browser verification of interactive two-column masonry mega menu — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

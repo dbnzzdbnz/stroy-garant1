@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47665771736",
+  "run_attempt": 1,
+  "source_commit": "3b10012d2c2a899a34763b4f7755cf835ae79505",
+  "results_branch": "sandbox-results/run-47665771736-attempt-1",
+  "published_at_utc": "2026-12-06T15:16:26.171833+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 721009,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 548,
+      "sha256": "5e4a857c69e964cce86377daf46f28b3cec67cf9899aaf38c7a84cc0f527fc44"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1595,
+      "sha256": "bd512d45e528fbff73953c688f915da6db60d1a079a22e590249aa80127e6a68"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 938,
+      "sha256": "a7a0152820352b05d9460ce7138f1bc16e67bd106b483e2657f79efa0d807255"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/artifacts/desktop-mega-menu-verification.json",
+      "size_bytes": 3589,
+      "sha256": "2b9ed3ec5459a81086b0e47375cce8aa2da2335dae19c9b1292ee0449654c6c4"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/artifacts/desktop-mega-menu-verified.png",
+      "size_bytes": 703821,
+      "sha256": "8cdb9d9321be9ea25b88ab99a6d4d43c56b54733ade88da5a7fa0f1850962400"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/result.json",
+      "size_bytes": 1087,
+      "sha256": "65bdcfc6bafddcf3ea9fc41d226606c962a71b10a19fb0ec7ea7d2e9583705ad"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/stdout.log",
+      "size_bytes": 3591,
+      "sha256": "a2ea7633fb082f8536e62e733b2a569d69ebda5addd8e3904199fd1a5e4b8f51"
+    },
+    {
+      "path": "tasks/verify-desktop-menu-final-success/workspace/_cloud_task.py",
+      "size_bytes": 5840,
+      "sha256": "8ecb5e7ae13d316d1ea4619eba2a264d399d5703e4b225d9e4b39c301d930840"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47665771736"
+}

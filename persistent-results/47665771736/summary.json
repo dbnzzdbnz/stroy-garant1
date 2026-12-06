@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T15:16:06.821107+00:00",
+  "finished_at_utc": "2026-12-06T15:16:24.464219+00:00",
+  "total_duration_seconds": 17.643,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-desktop-menu-final-success",
+      "name": "Verify all eight desktop hover switches, 25 masonry tiles, hover effects and all eight homepage images",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 17.632,
+      "started_at_utc": "2026-12-06T15:16:06.829143+00:00",
+      "finished_at_utc": "2026-12-06T15:16:24.462203+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-desktop-menu-final-success\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-desktop-menu-final-success/workspace",
+      "stdout": "tasks/verify-desktop-menu-final-success/stdout.log",
+      "stderr": "tasks/verify-desktop-menu-final-success/stderr.log",
+      "artifacts": [
+        "tasks/verify-desktop-menu-final-success/artifacts/desktop-mega-menu-verification.json",
+        "tasks/verify-desktop-menu-final-success/artifacts/desktop-mega-menu-verified.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
