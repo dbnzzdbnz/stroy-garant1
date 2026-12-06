@@ -1,0 +1,24 @@
+{
+  "id": "verify-mega-menu-after-cookie-choice",
+  "name": "Verify desktop hover and masonry tiles plus mobile chooser tap after dismissing the site's first-visit cookie banner",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 19.1,
+  "started_at_utc": "2026-12-06T15:10:14.636305+00:00",
+  "finished_at_utc": "2026-12-06T15:10:33.738336+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-mega-menu-after-cookie-choice\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-mega-menu-after-cookie-choice/workspace",
+  "stdout": "tasks/verify-mega-menu-after-cookie-choice/stdout.log",
+  "stderr": "tasks/verify-mega-menu-after-cookie-choice/stderr.log",
+  "artifacts": [
+    "tasks/verify-mega-menu-after-cookie-choice/artifacts/mega-menu-desktop-success.png"
+  ],
+  "error": "Task process exited with code 1."
+}

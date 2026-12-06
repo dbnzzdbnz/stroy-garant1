@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f602169f0d5f9df470fa7617ff756f1e87af8bfe",
+  "run_id": "47665180674",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-after-cookie-choice-verification-20261206-01.json",
+      "name": "Final browser run including first-visit cookie banner dismissal — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
