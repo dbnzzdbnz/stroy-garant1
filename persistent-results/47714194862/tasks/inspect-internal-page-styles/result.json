@@ -1,0 +1,24 @@
+{
+  "id": "inspect-internal-page-styles",
+  "name": "Read-only inspect CSS and verify target hashes for upcoming page edits",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 22.576,
+  "started_at_utc": "2026-12-06T23:07:37.425898+00:00",
+  "finished_at_utc": "2026-12-06T23:08:00.004099+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-internal-page-styles\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-internal-page-styles/workspace",
+  "stdout": "tasks/inspect-internal-page-styles/stdout.log",
+  "stderr": "tasks/inspect-internal-page-styles/stderr.log",
+  "artifacts": [
+    "tasks/inspect-internal-page-styles/artifacts/page-style-and-target-hash-audit.json"
+  ],
+  "error": null
+}
