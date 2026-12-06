@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T07:54:58.254618+00:00",
+  "finished_at_utc": "2026-12-06T07:56:50.496489+00:00",
+  "total_duration_seconds": 112.242,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "snow-yard-r150",
+      "name": "Expand snow clearing service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.469,
+      "started_at_utc": "2026-12-06T07:54:58.266450+00:00",
+      "finished_at_utc": "2026-12-06T07:55:41.737027+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\snow-yard-r150\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/snow-yard-r150/workspace",
+      "stdout": "tasks/snow-yard-r150/stdout.log",
+      "stderr": "tasks/snow-yard-r150/stderr.log",
+      "artifacts": [
+        "tasks/snow-yard-r150/artifacts/site-page-router-uborka-snega-na-uchastke-candidate.php",
+        "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+        "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-desktop-qa.png",
+        "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "roll-lawn-r150",
+      "name": "Expand roll lawn service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.48,
+      "started_at_utc": "2026-12-06T07:55:41.742720+00:00",
+      "finished_at_utc": "2026-12-06T07:56:15.223088+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\roll-lawn-r150\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/roll-lawn-r150/workspace",
+      "stdout": "tasks/roll-lawn-r150/stdout.log",
+      "stderr": "tasks/roll-lawn-r150/stderr.log",
+      "artifacts": [
+        "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-deployment-report.json",
+        "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-desktop-qa.png",
+        "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-mobile-qa.png",
+        "tasks/roll-lawn-r150/artifacts/site-page-router-rulonnyy-gazon-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "road-curb-r150",
+      "name": "Expand road curb laying service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.267,
+      "started_at_utc": "2026-12-06T07:56:15.227111+00:00",
+      "finished_at_utc": "2026-12-06T07:56:50.495228+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\road-curb-r150\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/road-curb-r150/workspace",
+      "stdout": "tasks/road-curb-r150/stdout.log",
+      "stderr": "tasks/road-curb-r150/stderr.log",
+      "artifacts": [
+        "tasks/road-curb-r150/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+        "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+        "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-desktop-qa.png",
+        "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

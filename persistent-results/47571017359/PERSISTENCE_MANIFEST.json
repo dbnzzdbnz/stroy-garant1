@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47571017359",
+  "run_attempt": 3,
+  "source_commit": "7ecaf31841f58010031ff0037a14b09c6ee0dcac",
+  "results_branch": "sandbox-results/run-47571017359-attempt-3",
+  "published_at_utc": "2026-12-06T07:56:52.251219+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28394125,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "fa346ce0557e73bc720bde38ab460a3e1b874d7751217346cf88f6b317ee00af"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4053,
+      "sha256": "898a5ee1568bda662a65d45615dd7679a07e91e10838e83d9af443f805f8983f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1970,
+      "sha256": "78f3d2782069c117312390c0cc311c2ee895aa8dd063a0e9abf507fb3dac426c"
+    },
+    {
+      "path": "tasks/road-curb-r150/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+      "size_bytes": 5685181,
+      "sha256": "652e34f89a5c338a463bc7eae74813646ff2ab3c51faba335d0ae0f078eeb8ac"
+    },
+    {
+      "path": "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+      "size_bytes": 5529,
+      "sha256": "d80b1f64980e7ac46c6ff7a7561d0302a2b86be5f346636843d238a72361ce44"
+    },
+    {
+      "path": "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-desktop-qa.png",
+      "size_bytes": 2518325,
+      "sha256": "fb5cb02d85f0ea6c1ad0c4835ac5d62edc5e622097bc8ce47aef9fe236d0ce00"
+    },
+    {
+      "path": "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-mobile-qa.png",
+      "size_bytes": 1300537,
+      "sha256": "6462197497b0ac47eb7ca44e5b3f92024f854695dcfe61bdcc98e4f25e639786"
+    },
+    {
+      "path": "tasks/road-curb-r150/result.json",
+      "size_bytes": 1095,
+      "sha256": "b5feb41f3274c8daaa2ffaca337871b6f9ff5fcbf22016118779e925ac5248b2"
+    },
+    {
+      "path": "tasks/road-curb-r150/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/road-curb-r150/stdout.log",
+      "size_bytes": 491,
+      "sha256": "780e1c7902521866c7fe24b0a73c7010253f3450a4b0217fc6ef39504c1bbca0"
+    },
+    {
+      "path": "tasks/road-curb-r150/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/road-curb-r150/workspace/page.json",
+      "size_bytes": 13728,
+      "sha256": "1f9bad4d88d14e87407f1291d23704110c4d8b4f1a388ec529af5165830c227c"
+    },
+    {
+      "path": "tasks/road-curb-r150/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-deployment-report.json",
+      "size_bytes": 5382,
+      "sha256": "8ccd988989c4e4cd38dd0699209948a8a63089d604cff41382a885d9826a99a7"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-desktop-qa.png",
+      "size_bytes": 2368033,
+      "sha256": "15b67ee63f7001ec042fd69e28b36db191a3977b5a4b08b7796c33780cc48a19"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/artifacts/rulonnyy-gazon-mobile-qa.png",
+      "size_bytes": 1267817,
+      "sha256": "45c2ca07ba13006f7b8147ad54ce18ca074f986953810ece557e3277aa69476e"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/artifacts/site-page-router-rulonnyy-gazon-candidate.php",
+      "size_bytes": 5684141,
+      "sha256": "dab9bb923aedb66c116bc872e79546d350c9a4a05a099c769897529a0d1f4320"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/result.json",
+      "size_bytes": 1035,
+      "sha256": "88ac339bad43bceae4e3d977285b114d787502c09f08586ec09ea89987f34e48"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/stdout.log",
+      "size_bytes": 492,
+      "sha256": "69eb178f90fb0f25f16bd3e793418ac2903b8ee4a480913960450905e9d66a01"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/workspace/page.json",
+      "size_bytes": 13866,
+      "sha256": "5bff8b045f015b3d2d10900313b8966fbd34cdd4ee24f11e6a456be82c5c166d"
+    },
+    {
+      "path": "tasks/roll-lawn-r150/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/snow-yard-r150/artifacts/site-page-router-uborka-snega-na-uchastke-candidate.php",
+      "size_bytes": 5682682,
+      "sha256": "a4036c9061ff182576d8b5193d301bd41ad644c963fd6ec2451c672a4816d5a6"
+    },
+    {
+      "path": "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-deployment-report.json",
+      "size_bytes": 5466,
+      "sha256": "ad25eb1e6ca903ddf3231e49e1a4063fecfc176bdfdd2fdedbaab6c1a77d234e"
+    },
+    {
+      "path": "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-desktop-qa.png",
+      "size_bytes": 2399803,
+      "sha256": "5883fc7b527d524d730bb17367ef432318f51e1a4202b6928c27bfce34382885"
+    },
+    {
+      "path": "tasks/snow-yard-r150/artifacts/uborka-snega-na-uchastke-mobile-qa.png",
+      "size_bytes": 1313459,
+      "sha256": "8445c9a2e31dcbebea42c4a830e98250ce187f6b7dd79eba78851635e63e3717"
+    },
+    {
+      "path": "tasks/snow-yard-r150/result.json",
+      "size_bytes": 1080,
+      "sha256": "ec7244673dd6675ec1dbebe64c697377533e25e197cd753373691d1d07ab169b"
+    },
+    {
+      "path": "tasks/snow-yard-r150/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/snow-yard-r150/stdout.log",
+      "size_bytes": 485,
+      "sha256": "c1e723261dc0458d2bd3fafae57e581ec4063b57591dc09c9d3704503c76fc33"
+    },
+    {
+      "path": "tasks/snow-yard-r150/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/snow-yard-r150/workspace/page.json",
+      "size_bytes": 14061,
+      "sha256": "ddc123dff5edad883cbcde9470abebce502826887242ff9b8ed98bb471ce1a38"
+    },
+    {
+      "path": "tasks/snow-yard-r150/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47571017359"
+}

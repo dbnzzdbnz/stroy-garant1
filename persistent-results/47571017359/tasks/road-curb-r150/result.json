@@ -1,0 +1,27 @@
+{
+  "id": "road-curb-r150",
+  "name": "Expand road curb laying service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 35.267,
+  "started_at_utc": "2026-12-06T07:56:15.227111+00:00",
+  "finished_at_utc": "2026-12-06T07:56:50.495228+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\road-curb-r150\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/road-curb-r150/workspace",
+  "stdout": "tasks/road-curb-r150/stdout.log",
+  "stderr": "tasks/road-curb-r150/stderr.log",
+  "artifacts": [
+    "tasks/road-curb-r150/artifacts/site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+    "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-deployment-report.json",
+    "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-desktop-qa.png",
+    "tasks/road-curb-r150/artifacts/ukladka-dorozhnogo-bordyura-mobile-qa.png"
+  ],
+  "error": null
+}

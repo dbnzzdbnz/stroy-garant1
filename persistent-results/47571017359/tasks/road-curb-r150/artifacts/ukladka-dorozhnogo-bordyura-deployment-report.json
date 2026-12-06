@@ -1,0 +1,134 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "page_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+  "slug": "ukladka-dorozhnogo-bordyura",
+  "mode": "text_and_inline_svg_only",
+  "images_generated": 0,
+  "images_uploaded": 0,
+  "crazyrouter_requests": 0,
+  "external_image_assets": 0,
+  "database_modified": false,
+  "sitemap_modified": false,
+  "robots_policy": "preserve_noindex_follow",
+  "site_files_modified": [
+    "site-page-router.php"
+  ],
+  "router_before_sha256": "dab9bb923aedb66c116bc872e79546d350c9a4a05a099c769897529a0d1f4320",
+  "router_after_sha256": "652e34f89a5c338a463bc7eae74813646ff2ab3c51faba335d0ae0f078eeb8ac",
+  "router_backup": "private-backups/site-page-router.20261206_105641.c890e379.php.bak",
+  "browser_qa": {
+    "http_status": 200,
+    "desktop": {
+      "title": "Укладка дорожного бордюра — установка и подготовка основания | Строй Гарант",
+      "description": "Укладка дорожного бордюра: разметка линии, подготовка траншеи и основания, установка элементов, фиксация, примыкания и организация водоотведения.",
+      "robots": "noindex,follow",
+      "canonical": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+      "h1": [
+        "Укладка дорожного бордюра"
+      ],
+      "h2": [
+        "Решение для участка с учётом реальных условий",
+        "Для чего нужен дорожный бордюр",
+        "Выбор типа и размера элементов",
+        "Разметка линии и проектные отметки",
+        "Подготовка траншеи",
+        "Основание и постель под бордюр",
+        "Установка и выверка элементов",
+        "Фиксация и боковое закрепление",
+        "Сопряжение с плиткой и другими покрытиями",
+        "Повороты, уклоны и водоотведение",
+        "Контроль качества и типичные ошибки",
+        "Что влияет на стоимость укладки бордюра",
+        "Как организуем работы",
+        "Что важно для надёжного результата",
+        "Смежные работы и решения",
+        "Частые вопросы",
+        "Нужен расчёт работ?"
+      ],
+      "faq_count": 10,
+      "main_words": 1047,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "svg_external_images": 0,
+      "photo_backgrounds": false,
+      "placeholder": false,
+      "has_cta": true,
+      "related_links": [
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/"
+      ],
+      "style_count": 4,
+      "service_wrapper": true,
+      "feature_grid_display": "grid",
+      "lead_border_radius": "22px",
+      "viewport_width": 1440,
+      "document_width": 1440
+    },
+    "qa_checks": {
+      "http_200": true,
+      "one_h1": true,
+      "enough_h2": true,
+      "enough_faq": true,
+      "enough_words": true,
+      "no_raster_media": true,
+      "inline_svg_icons": true,
+      "no_external_svg_images": true,
+      "no_css_photo_backgrounds": true,
+      "not_placeholder": true,
+      "has_cta": true,
+      "canonical_matches": true,
+      "robots_noindex_follow": true,
+      "style_block_present": true,
+      "service_wrapper_present": true,
+      "feature_grid_styled": true,
+      "lead_card_styled": true
+    },
+    "related_link_checks": [
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "status": 200
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/",
+        "status": 200
+      }
+    ],
+    "mobile": {
+      "viewport_width": 390,
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "main_image_count": 0,
+      "svg_count": 9,
+      "h1_count": 1
+    }
+  },
+  "rollback": null,
+  "site_handler": {
+    "reachable": true,
+    "resumable_upload": true,
+    "sha256": true,
+    "handler_version": "2.5.0"
+  },
+  "registry_title": "Укладка дорожного бордюра",
+  "route_match_count_before": 1,
+  "route_update_mode": "replace_existing",
+  "route_match_count_after": 1,
+  "php_lint": {
+    "exit_code": 0,
+    "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\road-curb-r150\\artifacts\\site-page-router-ukladka-dorozhnogo-bordyura-candidate.php",
+    "stderr": ""
+  },
+  "router_upload": {
+    "committed": true,
+    "bytes": 5685181,
+    "sha256": "652e34f89a5c338a463bc7eae74813646ff2ab3c51faba335d0ae0f078eeb8ac",
+    "backup_created": true
+  },
+  "robots_preserved": "noindex,follow"
+}
