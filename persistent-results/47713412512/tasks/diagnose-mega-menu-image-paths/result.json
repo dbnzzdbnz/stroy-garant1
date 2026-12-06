@@ -1,0 +1,24 @@
+{
+  "id": "diagnose-mega-menu-image-paths",
+  "name": "Check asset paths, HTTP status, hidden-state and interactive mega menu across routes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 38.022,
+  "started_at_utc": "2026-12-06T23:00:17.614215+00:00",
+  "finished_at_utc": "2026-12-06T23:00:55.635720+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\diagnose-mega-menu-image-paths\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/diagnose-mega-menu-image-paths/workspace",
+  "stdout": "tasks/diagnose-mega-menu-image-paths/stdout.log",
+  "stderr": "tasks/diagnose-mega-menu-image-paths/stderr.log",
+  "artifacts": [
+    "tasks/diagnose-mega-menu-image-paths/artifacts/mega-menu-path-diagnostic.json"
+  ],
+  "error": null
+}

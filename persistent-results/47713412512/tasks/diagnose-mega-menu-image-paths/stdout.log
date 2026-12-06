@@ -1,0 +1,1066 @@
+MEGA_MENU_DIAGNOSTIC=SUCCESS
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "site_files_modified": false,
+    "database_modified": false
+  },
+  "source": {
+    "mega_menu_image_tags": [
+      "<img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\">",
+      "<img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\">"
+    ],
+    "asset_paths": [
+      "assets/urban-service-parent-01-landscape-design-2026.png",
+      "assets/urban-service-parent-02-landscape-works-2026.png",
+      "assets/urban-service-parent-03-engineering-communications-2026.png",
+      "assets/urban-service-parent-04-greening-2026.png",
+      "assets/urban-service-parent-05-site-improvement-2026.png",
+      "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+      "assets/urban-service-parent-07-demolition-2026.png",
+      "assets/urban-service-parent-08-engineering-survey-2026.png"
+    ],
+    "asset_checks": [
+      {
+        "path": "assets/urban-service-parent-01-landscape-design-2026.png",
+        "exists": true,
+        "size": 3666250
+      },
+      {
+        "path": "assets/urban-service-parent-02-landscape-works-2026.png",
+        "exists": true,
+        "size": 2959087
+      },
+      {
+        "path": "assets/urban-service-parent-03-engineering-communications-2026.png",
+        "exists": true,
+        "size": 3306312
+      },
+      {
+        "path": "assets/urban-service-parent-04-greening-2026.png",
+        "exists": true,
+        "size": 3147765
+      },
+      {
+        "path": "assets/urban-service-parent-05-site-improvement-2026.png",
+        "exists": true,
+        "size": 2834962
+      },
+      {
+        "path": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "exists": true,
+        "size": 2955429
+      },
+      {
+        "path": "assets/urban-service-parent-07-demolition-2026.png",
+        "exists": true,
+        "size": 3197688
+      },
+      {
+        "path": "assets/urban-service-parent-08-engineering-survey-2026.png",
+        "exists": true,
+        "size": 2485267
+      }
+    ],
+    "header_snippets": [
+      "category-arrow,\n.mega-menu__subcategory-arrow {\n  display: grid;\n  place-items: center;\n  color: #7d9d6c;\n  transition: color .2s ease, transform .2s ease;\n}\n.mega-menu__arrow { width: 17px; height: 17px; }\n.mega-menu__category:hover .mega-menu__category-arrow,\n.mega-menu__category.is-active .mega-menu__category-arrow {\n  color: #397c23;\n  transform: translateX(3px);\n}\n.mega-menu__content { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n",
+      "ntent { min-width: 0; min-height: 355px; }\n.mega-menu__panel { display: none; min-width: 0; }\n.mega-menu__panel.is-active { display: block; animation: sgMegaPanelIn .22s ease both; }\n.mega-menu__panel:focus { outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  m",
+      " outline: none; }\n@keyframes sgMegaPanelIn {\n  from { opacity: 0; transform: translateY(5px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.mega-menu__showcase {\n  display: grid;\n  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  bor",
+      "grid-template-columns: minmax(220px, .78fr) minmax(0, 1.22fr);\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n",
+      "\n  align-items: stretch;\n  gap: 18px;\n  min-width: 0;\n}\n.mega-menu__photo-card {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: flex-end;\n  isolation: isolate;\n  min-width: 0;\n  min-height: 350px;\n  padding: 22px;\n  overflow: hidden;\n  border: 1px solid rgba(9,43,26,.1);\n  border-radius: 20px;\n  color: #fff;\n  background: #153a25;\n  box-shadow: 0 12px 30px rgba(8,39,25,.15);\n  text-decoration: none;\n}\n.mega-menu__photo-card::before {\n  position: absolute;\n  z-index: -1;\n  inset: 0;\n  content: \"\";\n  background: linear-gradient(180deg, rgba(7,28,17,.03) 15%, rgba(7,28,17,.12) 42%, rgba(5,27,17,.88) 100%);\n}\n.mega-menu__photo-card img {\n  position: absolute;\n  z-index: -2;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  transition: transform .45s cubic-bezier(.2,.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relati",
+      ",.7,.2,1);\n}\n.mega-menu__photo-card:hover img { transform: scale(1.055); }\n.mega-menu__photo-card:focus-visible {\n  outline: 3px solid #d9f53c;\n  outline-offset: 3px;\n}\n.mega-menu__photo-kicker {\n  margin-bottom: 10px;\n  color: #d9f53c;\n  font-size: 9px;\n  font-weight: 900;\n  letter-spacing: .16em;\n}\n.mega-menu__photo-title {\n  max-width: 330px;\n  color: #fff;\n  font-size: clamp(18px, 1.8vw, 25px);\n  font-weight: 900;\n  line-height: 1.12;\n  text-wrap: balance;\n}\n.mega-menu__photo-action {\n  display: inline-flex;\n  align-items: center;\n  gap: 9px;\n  width: fit-content;\n  margin-top: 16px;\n  padding: 10px 13px;\n  border: 1px solid rgba(255,255,255,.28);\n  border-radius: 999px;\n  color: #102b1c;\n  background: #d9f53c;\n  font-size: 10px;\n  font-weight: 900;\n  transition: gap .2s ease, background .2s ease, transform .2s ease;\n}\n.mega-menu__external { width: 14px; height: 14px; flex: none; }\n.mega-menu__photo-card:hover .mega-menu__photo-action {\n  gap: 13px;\n  background: #e8fb69;\n  transform: translateY(-2px);\n}\n.mega-menu__subcategory-area { min-width: 0; padding: 2px 2px 6px 0; }\n.mega-menu__subcategory-heading {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin: 0 0 13px;\n  padding: 3px 1px 11px;\n  border-bottom: 1px solid #e7eee2;\n  color: #173c26;\n  font-size: 13px;\n  font-weight: 900;\n}\n.mega-menu__subcategory-count {\n  flex: none;\n  padding: 5px 8px;\n  border-radius: 999px;\n  color: #4a762c;\n  background: #f0f6e8;\n  font-size: 9px;\n  font-weight: 850;\n  letter-spacing: .04em;\n}\n.mega-menu__subcategories {\n  columns: 2;\n  column-gap: 12px;\n  min-width: 0;\n}\n.mega-menu__subcategory {\n  position: relative;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  width: 100%;\n  min-height: 70px;\n  margin: 0 0 11px;\n  padding: 13px 13px 13px 15px;\n  break-inside: avoid;\n  border: 1px solid #e1eadb;\n  border-left: 4px solid #c8dcb9;\n  border-radius: 13px;\n  color: #264b30;\n  background: linear-gradient(135deg, #fff 0%, #f9fcf6 100%);\n  box-shadow: 0 5px 15px rgba(8,39,25,.045);\n  text-decoration: none;\n  font-size: 11px;\n  font-weight: 820;\n  line-height: 1.35;\n  transition: color .2s ease, border-color .2s ease, background .2s ease,\n              box-shadow .2s ease, transform .2s ease;\n}\n.mega-menu__subcategory:nth-child(4n+1) { min-height: 82px; }\n.mega-menu__subcategory:nth-child(4n+2) { min-height: 66px; }\n.mega-menu__subcategory:nth-child(4n+3) { min-height: 74px; }\n.mega-menu"
+    ],
+    "mega_card_count_in_header": 28
+  },
+  "root_listing": [
+    ".htaccess",
+    "001.png",
+    "1",
+    "README.md",
+    "assets",
+    "cloud-agent",
+    "company-information.html",
+    "config",
+    "css",
+    "favicon.ico",
+    "form-handler.php",
+    "index.html",
+    "index.php",
+    "js",
+    "kontakty.php",
+    "page-checklist-before-sitemap-fix-20261203.html",
+    "page-checklist.html",
+    "page-template.php",
+    "personal-data-consent.html",
+    "privacy-policy.html",
+    "private-backups",
+    "robots.txt",
+    "seo_standard_stroy_garant.md",
+    "service-pages.json",
+    "service-terms.html",
+    "site-footer.php",
+    "site-header.php",
+    "site-page-router.php",
+    "sitemap.xml",
+    "spasibo.php",
+    "styleguide.html",
+    "Логотип «Стройгарант» с экскаватором.png"
+  ],
+  "browser": {
+    "https://stroy-garant1.ru/": {
+      "url": "https://stroy-garant1.ru/",
+      "status": 200,
+      "mega_menus": [
+        {
+          "cls": "mega-menu__layout",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 1300,
+          "height": 549,
+          "parentCls": "mega-menu",
+          "parentDisplay": "block",
+          "activeTabs": 1,
+          "tabs": [
+            {
+              "text": "",
+              "id": "sg-mega-tab-1",
+              "attr": "1"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-2",
+              "attr": "2"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-3",
+              "attr": "3"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-4",
+              "attr": "4"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-5",
+              "attr": "5"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-6",
+              "attr": "6"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-7",
+              "attr": "7"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-8",
+              "attr": "8"
+            }
+          ],
+          "activePanels": 1
+        },
+        {
+          "cls": "mega-menu__layout sg-mobile-mega-layout",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 380,
+          "height": 409,
+          "parentCls": "sg-mobile-nav-catalog",
+          "parentDisplay": "block",
+          "activeTabs": 1,
+          "tabs": [
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-1",
+              "attr": "1"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-2",
+              "attr": "2"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-3",
+              "attr": "3"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-4",
+              "attr": "4"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-5",
+              "attr": "5"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-6",
+              "attr": "6"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-7",
+              "attr": "7"
+            },
+            {
+              "text": "",
+              "id": "sg-mobile-mega-tab-8",
+              "attr": "8"
+            }
+          ],
+          "activePanels": 1
+        }
+      ],
+      "cards": [
+        {
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 396,
+          "height": 330,
+          "img": {
+            "attr": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnye-raboty/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/ozelenenie/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-04-greening-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/blagoustroystvo/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/uborka-i-raschistka/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/snos-i-demontazh/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-07-demolition-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 230.03125,
+          "height": 112,
+          "img": {
+            "attr": "assets/urban-service-parent-01-landscape-design-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": true,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnye-raboty/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-02-landscape-works-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-03-engineering-communications-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/ozelenenie/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-04-greening-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/blagoustroystvo/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-05-site-improvement-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/uborka-i-raschistka/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/snos-i-demontazh/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-07-demolition-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "cardCls": "mega-menu__photo-card",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "attr": "assets/urban-service-parent-08-engineering-survey-2026.png",
+            "currentSrc": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "loading": "lazy",
+            "visibility": "hidden",
+            "display": "block",
+            "opacity": "1"
+          }
+        }
+      ],
+      "triggers": [
+        {
+          "tag": "A",
+          "text": "Строй Гарант\nЗемляные работы и благоустройство участков",
+          "cls": "brand",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category is-active",
+          "id": "sg-mega-tab-1",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-1",
+          "data": {
+            "data-mega-tab": "1"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-2",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-2",
+          "data": {
+            "data-mega-tab": "2"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-3",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-3",
+          "data": {
+            "data-mega-tab": "3"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-4",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-4",
+          "data": {
+            "data-mega-tab": "4"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-5",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-5",
+          "data": {
+            "data-mega-tab": "5"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-6",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-6",
+          "data": {
+            "data-mega-tab": "6"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-7",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-7",
+          "data": {
+            "data-mega-tab": "7"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "cls": "mega-menu__category",
+          "id": "sg-mega-tab-8",
+          "aria": null,
+          "expanded": null,
+          "controls": "sg-mega-panel-8",
+          "data": {
+            "data-mega-tab": "8"
+          },
+          "hasMenu": false
+        },
+        {
+          "tag": "A",
+          "text": "Главная",
+          "cls": "",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "A",
+          "text": "О компании",
+          "cls": "",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "A",
+          "text": "Примеры работ",
+          "cls": "",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "A",
+          "text": "Отзывы",
+          "cls": "",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "A",
+          "text": "Контакты",
+          "cls": "",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+7 (903) 725-20-15\nНажмите для контактов",
+          "cls": "contact-mini sg-contact-trigger",
+          "id": "sg-contact-trigger",
+          "aria": null,
+          "expanded": "false",
+          "controls": "sg-contact-drawer",
+          "data": {},
+          "hasMenu": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Вызвать мастера",
+          "cls": "btn",
+          "id": "",
+          "aria": null,
+          "expanded": null,
+          "controls": null,
+          "data": {
+            "data-modal-open": "callback"
+          },
+          "hasMenu": false
+        }
+      ],
+      "tab_clicks": [
+        {
+          "action": "click_first_tab",
+          "tab": ""
+        }
+      ],
+      "errors": [],
+      "cards_after_interaction": [
+        {
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 396,
+          "height": 330,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnye-raboty/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/ozelenenie/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/blagoustroystvo/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/uborka-i-raschistka/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/snos-i-demontazh/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnyy-dizayn/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 230.03125,
+          "height": 112,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": true,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/landshaftnye-raboty/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernye-kommunikatsii/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/ozelenenie/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/blagoustroystvo/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/uborka-i-raschistka/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/snos-i-demontazh/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        },
+        {
+          "href": "/uslugi/inzhenernyy-zamer/",
+          "visibility": "hidden",
+          "display": "flex",
+          "width": 0,
+          "height": 0,
+          "img": {
+            "src": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+            "naturalWidth": 1024,
+            "naturalHeight": 1536,
+            "complete": false,
+            "visibility": "hidden"
+          }
+        }
+      ],
+      "image_responses": {
+        "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png": {
+          "status": 200,
+          "ok": true
+        },
+        "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png": {
+          "status": 200,
+          "ok": true
+        }
+      }
+    },
+    "https://stroy-garant1.ru/uslugi/": {
+      "url": "https://stroy-garant1.ru/uslugi/",
+      "status": 200,
+      "mega_menus": [
+        {
+          "cls": "mega-menu__layout",
+          "display": "grid",
+          "visibility": "hidden",
+          "opacity": "1",
+          "width": 1300,
+          "height": 549,
+          "parentCls": "mega-menu",
+          "parentDisplay": "block",
+          "activeTabs": 1,
+          "tabs": [
+            {
+              "text": "",
+              "id": "sg-mega-tab-1",
+              "attr": "1"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-2",
+              "attr": "2"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-3",
+              "attr": "3"
+            },
+            {
+              "text": "",
+              "id": "sg-mega-tab-4",
+              "attr": "4"
+            },
+    
