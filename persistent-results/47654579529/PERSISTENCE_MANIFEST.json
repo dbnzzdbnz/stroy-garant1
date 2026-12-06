@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47654579529",
+  "run_attempt": 1,
+  "source_commit": "6f8959b4e740cb7166b3d25ceccecafe086053a3",
+  "results_branch": "sandbox-results/run-47654579529-attempt-1",
+  "published_at_utc": "2026-12-06T13:22:58.217411+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 19242,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "d5608d08a91680b6d8af11278d35b14cfafaf82c9ead6d56bc785c234a4e24f4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1355,
+      "sha256": "9d982901810a45acf46af807dfdd82dbf9d0244858c728452c4c1874dd8cb1de"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 726,
+      "sha256": "303279f763891adf101791bcbd94e54481d111bf2cfcfcade4911df2d14a4f8f"
+    },
+    {
+      "path": "tasks/mega-menu-detail/artifacts/mega-menu-detail.json",
+      "size_bytes": 11132,
+      "sha256": "201ff8f19195cb80c81523c4d3629ba3ae9802a69c87d0378458277282988f7b"
+    },
+    {
+      "path": "tasks/mega-menu-detail/result.json",
+      "size_bytes": 852,
+      "sha256": "e15b028b754509dc8f61dc741bfce84892df37d4f3942db0c9ac303d460503ac"
+    },
+    {
+      "path": "tasks/mega-menu-detail/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/mega-menu-detail/stdout.log",
+      "size_bytes": 28,
+      "sha256": "e01f8e36fd6cfc07fd5ffcc99cf36cd382ee712cc489f47b57bb5b25742fc2f4"
+    },
+    {
+      "path": "tasks/mega-menu-detail/workspace/_cloud_task.py",
+      "size_bytes": 4614,
+      "sha256": "d396a02930423966b4f556b2f35bcbdf44f0d438343f8a69677607d20cf4cfbb"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47654579529"
+}

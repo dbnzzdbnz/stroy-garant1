@@ -1,0 +1,267 @@
+{
+  "header_sha256": "dc2b3fe80d14694d0c87954e32ba651824214f072c9d2a1609a77ebbcc6536ed",
+  "index_sha256": "c53c0065c350975d543eb260884fca463a399defe512aae63221ac8aeff41d43",
+  "menu_link_count": 3,
+  "menu_heading_count": 2,
+  "menu_headings": [
+    "Ландшафтный дизайн",
+    "Проектирование ландшафта"
+  ],
+  "long_menu_links": [
+    {
+      "text": "Проектирование ландшафта",
+      "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "title": ""
+    }
+  ],
+  "all_menu_links": [
+    {
+      "text": "Все услуги",
+      "href": "/uslugi/",
+      "class": "mega-menu__all"
+    },
+    {
+      "text": "Ландшафтный дизайн",
+      "href": "/uslugi/landshaftnyy-dizayn/",
+      "class": ""
+    },
+    {
+      "text": "Проектирование ландшафта",
+      "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+      "class": ""
+    }
+  ],
+  "mega_css_rules": [
+    {
+      "selector": ".mega-menu",
+      "declarations": "position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px);"
+    },
+    {
+      "selector": ".nav-services[open] > .mega-menu",
+      "declarations": "opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0);"
+    },
+    {
+      "selector": ".mega-menu__top",
+      "declarations": "display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a);"
+    },
+    {
+      "selector": ".mega-menu__intro",
+      "declarations": "display: grid; gap: 5px;"
+    },
+    {
+      "selector": ".mega-menu__eyebrow",
+      "declarations": "color: var(--lime); font-size: 10px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase;"
+    },
+    {
+      "selector": ".mega-menu__intro strong",
+      "declarations": "color: #fff; font-size: 19px; line-height: 1.15; letter-spacing: -.3px;"
+    },
+    {
+      "selector": ".mega-menu__intro > span:last-child",
+      "declarations": "color: rgba(255,255,255,.7); font-size: 11px; line-height: 1.4;"
+    },
+    {
+      "selector": ".mega-menu__all",
+      "declarations": "flex: none; display: inline-flex; align-items: center; gap: 14px; padding: 12px 17px; border-radius: 999px; background: var(--lime); color: var(--forest); font-size: 11px; font-weight: 900; box-shadow: 0 8px 24px rgba(217,245,60,.16); transition: transform .2s ease, background .2s ease;"
+    },
+    {
+      "selector": ".mega-menu__all:hover",
+      "declarations": "transform: translateY(-2px); background: #e6fb58;"
+    },
+    {
+      "selector": ".mega-menu__all span",
+      "declarations": "font-size: 16px;"
+    },
+    {
+      "selector": ".mega-menu__grid",
+      "declarations": "display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; align-items: start;"
+    },
+    {
+      "selector": ".mega-menu__column",
+      "declarations": "min-width: 0; display: grid; gap: 22px;"
+    },
+    {
+      "selector": ".mega-category",
+      "declarations": "position: relative; min-width: 0; padding: 0 0 18px; border-bottom: 1px solid #e8efe4;"
+    },
+    {
+      "selector": ".mega-category:last-child",
+      "declarations": "border-bottom: 0;"
+    },
+    {
+      "selector": ".mega-category h3",
+      "declarations": "display: flex; align-items: flex-start; gap: 10px; margin: 0 0 13px; color: #102f1e; font-size: 14px; line-height: 1.3; font-weight: 900;"
+    },
+    {
+      "selector": ".mega-category h3::before",
+      "declarations": "content: \"\"; flex: none; width: 7px; height: 7px; margin-top: 5px; border-radius: 50%; background: var(--leaf); box-shadow: 0 0 0 4px #f0f7e9;"
+    },
+    {
+      "selector": ".mega-category h3 a:hover",
+      "declarations": "color: var(--leaf);"
+    },
+    {
+      "selector": ".mega-subgroup",
+      "declarations": "margin-top: 12px;"
+    },
+    {
+      "selector": ".mega-subgroup h4",
+      "declarations": "margin: 0 0 7px 17px; color: #7e8d81; font-size: 9px; line-height: 1.25; font-weight: 900; letter-spacing: .105em; text-transform: uppercase;"
+    },
+    {
+      "selector": ".mega-subgroup ul",
+      "declarations": "display: grid; gap: 3px; margin: 0; padding: 0 0 0 17px; list-style: none;"
+    },
+    {
+      "selector": ".mega-subgroup li a",
+      "declarations": "display: block; padding: 4px 7px; border-radius: 7px; color: #526457; font-size: 10px; line-height: 1.32; transition: color .16s ease, background .16s ease, transform .16s ease;"
+    },
+    {
+      "selector": ".mega-subgroup li a::after",
+      "declarations": "content: none;"
+    },
+    {
+      "selector": ".mega-subgroup li a:hover",
+      "declarations": "color: #245c23; background: #f3f8ec; transform: translateX(2px);"
+    },
+    {
+      "selector": ".mega-subgroup li a:hover::after",
+      "declarations": "opacity: 1; transform: translate(0, 0);"
+    },
+    {
+      "selector": ".mega-menu__bottom",
+      "declarations": "display: flex; align-items: center; gap: 10px; margin: 16px -6px 0; padding: 12px 14px; border: 1px solid #e7efdf; border-radius: 13px; background: linear-gradient(95deg, #f8fbf3, #fff); color: #6a796d; font-size: 10px;"
+    },
+    {
+      "selector": ".mega-menu__leaf",
+      "declarations": "display: grid; place-items: center; width: 25px; height: 25px; flex: none; border-radius: 50%; background: #eaf5dd; color: var(--leaf); font-size: 14px;"
+    },
+    {
+      "selector": ".mega-menu__bottom a",
+      "declarations": "display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: #2e741c; font-weight: 900; white-space: nowrap;"
+    },
+    {
+      "selector": ".mega-menu__bottom a:hover",
+      "declarations": "color: var(--forest);"
+    },
+    {
+      "selector": ".mega-menu",
+      "declarations": "width: min(1080px, calc(100vw - 40px));"
+    },
+    {
+      "selector": ".mega-menu__grid",
+      "declarations": "grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px;"
+    },
+    {
+      "selector": ".mega-menu",
+      "declarations": "position: absolute; top: calc(100% - 1px); left: 0; width: calc(100vw - 28px); max-height: 72vh; padding: 0 14px 14px; border-radius: 0 0 18px 18px; transform: translateY(8px);"
+    },
+    {
+      "selector": ".nav-services[open] > .mega-menu",
+      "declarations": "transform: translateY(0);"
+    },
+    {
+      "selector": ".mega-menu__top",
+      "declarations": "align-items: flex-start; flex-direction: column; gap: 12px; margin: 0 -14px 14px; padding: 18px 17px;"
+    },
+    {
+      "selector": ".mega-menu__intro strong",
+      "declarations": "font-size: 16px;"
+    },
+    {
+      "selector": ".mega-menu__grid",
+      "declarations": "grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 12px;"
+    },
+    {
+      "selector": ".mega-menu__column",
+      "declarations": "gap: 16px;"
+    },
+    {
+      "selector": ".mega-category h3",
+      "declarations": "font-size: 12px;"
+    },
+    {
+      "selector": ".mega-subgroup h4",
+      "declarations": "margin-left: 12px; font-size: 8px;"
+    },
+    {
+      "selector": ".mega-subgroup ul",
+      "declarations": "padding-left: 12px;"
+    },
+    {
+      "selector": ".mega-subgroup li a",
+      "declarations": "padding: 4px 5px; font-size: 9px;"
+    },
+    {
+      "selector": ".mega-menu__bottom",
+      "declarations": "align-items: flex-start; flex-wrap: wrap; margin-top: 12px;"
+    },
+    {
+      "selector": ".mega-menu__bottom a",
+      "declarations": "margin-left: 34px;"
+    },
+    {
+      "selector": ".mega-menu",
+      "declarations": "width: calc(100vw - 20px);"
+    },
+    {
+      "selector": ".mega-menu__grid",
+      "declarations": "grid-template-columns: 1fr;"
+    },
+    {
+      "selector": ".mega-menu__column",
+      "declarations": "gap: 14px;"
+    },
+    {
+      "selector": ".mega-menu__bottom",
+      "declarations": "font-size: 9px;"
+    },
+    {
+      "selector": ".mega-subgroup li a",
+      "declarations": "font-size:11px;line-height:1.5"
+    },
+    {
+      "selector": ".nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu",
+      "declarations": "opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)"
+    }
+  ],
+  "service_cards": [
+    {
+      "title": "Ландшафтный дизайн",
+      "href": "#contacts"
+    },
+    {
+      "title": "Ландшафтные работы",
+      "href": "#contacts"
+    },
+    {
+      "title": "Инженерные коммуникации",
+      "href": "#contacts"
+    },
+    {
+      "title": "Озеленение",
+      "href": "#contacts"
+    },
+    {
+      "title": "Благоустройство",
+      "href": "#contacts"
+    },
+    {
+      "title": "Уборка и расчистка",
+      "href": "#contacts"
+    },
+    {
+      "title": "Снос и демонтаж",
+      "href": "#contacts"
+    },
+    {
+      "title": "Инженерный замер",
+      "href": "#contacts"
+    }
+  ],
+  "service_grid_css": {},
+  "header_closings": {
+    "style_count": 3,
+    "header_end": "\" inputmode=\"numeric\" autocomplete=\"tel\" placeholder=\"+7 (___) ___-__-__\" maxlength=\"18\" pattern=\"\\+7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}\" title=\"Введите номер в формате +7 (999) 999-99-99\" required>\r\r\n          </label>\r\r\n          <label class=\"sg-consent\">\r\r\n            <input type=\"checkbox\" name=\"personal_data_consent\" value=\"yes\" required>\r\r\n            <span>Согласен на обработку персональных данных в соответствии с <a href=\"/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">политикой конфиденциальности</a> и <a href=\"/personal-data-consent/\" target=\"_blank\" rel=\"noopener noreferrer\">согласием на обработку данных</a>.</span>\r\r\n          </label>\r\r\n          <button class=\"sg-modal-submit\" type=\"submit\"><span data-sg-submit-label>Отправить заявку</span></button>\r\r\n          <p class=\"sg-form-status\" id=\"sg-form-status\" data-state=\"\" role=\"status\" aria-live=\"polite\" hidden><span data-sg-status-message></span></p>\r\r\n        </form>\r\r\n      </div>\r\r\n    </div>\r\r\n  </dialog>\r\r\n\r\r\n  "
+  }
+}

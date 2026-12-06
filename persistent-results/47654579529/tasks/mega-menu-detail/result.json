@@ -1,0 +1,24 @@
+{
+  "id": "mega-menu-detail",
+  "name": "Extract correct mega menu links, headings and inline CSS from active site",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 4.297,
+  "started_at_utc": "2026-12-06T13:22:52.712558+00:00",
+  "finished_at_utc": "2026-12-06T13:22:57.007723+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\mega-menu-detail\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/mega-menu-detail/workspace",
+  "stdout": "tasks/mega-menu-detail/stdout.log",
+  "stderr": "tasks/mega-menu-detail/stderr.log",
+  "artifacts": [
+    "tasks/mega-menu-detail/artifacts/mega-menu-detail.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "6f8959b4e740cb7166b3d25ceccecafe086053a3",
+  "run_id": "47654579529",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-service-grid-final-inspection-20261206.json",
+      "name": "Read active mega-menu structure for final layout adjustments — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
