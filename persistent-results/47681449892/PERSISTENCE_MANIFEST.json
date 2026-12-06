@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47681449892",
+  "run_attempt": 1,
+  "source_commit": "8ae76afd2fe23789bf0fef799f68d9d71732ca85",
+  "results_branch": "sandbox-results/run-47681449892-attempt-1",
+  "published_at_utc": "2026-12-06T17:50:28.282842+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 19853,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 478,
+      "sha256": "9db9504876ee302172c71745bf2c569f5b6642be94ca8f08e84d04f7f99fcddb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1461,
+      "sha256": "e36b702854fbf6f7c977b8eafbb76633faff3458b79f677cbd54d9f7afc62b8f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 814,
+      "sha256": "e7db817ff12ebc15bcd5eb44b829a525fe903acf5fa19234121543be73abe548"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/artifacts/pixabay_round_report.json",
+      "size_bytes": 4376,
+      "sha256": "03b8803cf4e7d1c838db808896341d8b27c1ea7f1a078098f776fd0d83f0fb52"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/artifacts/pixabay_round_report.md",
+      "size_bytes": 2653,
+      "sha256": "42011e59d88c34ec8314b13e866ebf4cc0e86d3e6dd6786b1cacb7d886be6092"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/result.json",
+      "size_bytes": 954,
+      "sha256": "180fd94f68bb302fd3e744d8f8067a40f53698ca60cbb29cbad000fa94d981c7"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/stdout.log",
+      "size_bytes": 752,
+      "sha256": "982c4908cee010a09be9bd07ed26ee33a9ef30eda036a6dee4b198a47c88311a"
+    },
+    {
+      "path": "tasks/bedroom-pixabay-scan-01/workspace/_cloud_task.py",
+      "size_bytes": 8365,
+      "sha256": "7c76a64740cdc0f263bae6fc7960e6c372a76d0a9d600efea920f16a0c3613ce"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47681449892"
+}

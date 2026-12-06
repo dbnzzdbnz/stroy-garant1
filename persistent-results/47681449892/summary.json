@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T17:50:18.354132+00:00",
+  "finished_at_utc": "2026-12-06T17:50:26.722969+00:00",
+  "total_duration_seconds": 8.368,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "bedroom-pixabay-scan-01",
+      "name": "Download and sample eight Pixabay bedroom/interior videos",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 8.358,
+      "started_at_utc": "2026-12-06T17:50:18.362188+00:00",
+      "finished_at_utc": "2026-12-06T17:50:26.720954+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-pixabay-scan-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/bedroom-pixabay-scan-01/workspace",
+      "stdout": "tasks/bedroom-pixabay-scan-01/stdout.log",
+      "stderr": "tasks/bedroom-pixabay-scan-01/stderr.log",
+      "artifacts": [
+        "tasks/bedroom-pixabay-scan-01/artifacts/pixabay_round_report.json",
+        "tasks/bedroom-pixabay-scan-01/artifacts/pixabay_round_report.md"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
