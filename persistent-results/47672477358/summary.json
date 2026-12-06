@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T16:21:37.091155+00:00",
+  "finished_at_utc": "2026-12-06T16:24:14.534462+00:00",
+  "total_duration_seconds": 157.44,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-service-template-cta-icon-accordion",
+      "name": "Read relevant source files and locate driveways accordion page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 157.432,
+      "started_at_utc": "2026-12-06T16:21:37.096621+00:00",
+      "finished_at_utc": "2026-12-06T16:24:14.533455+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-service-template-cta-icon-accordion\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-service-template-cta-icon-accordion/workspace",
+      "stdout": "tasks/inspect-service-template-cta-icon-accordion/stdout.log",
+      "stderr": "tasks/inspect-service-template-cta-icon-accordion/stderr.log",
+      "artifacts": [
+        "tasks/inspect-service-template-cta-icon-accordion/artifacts/detailed-service-template-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
