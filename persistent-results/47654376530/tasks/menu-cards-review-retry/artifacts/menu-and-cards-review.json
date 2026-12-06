@@ -1,0 +1,1922 @@
+{
+  "hashes": {
+    "site-header.php": "dc2b3fe80d14694d0c87954e32ba651824214f072c9d2a1609a77ebbcc6536ed",
+    "index.php": "c53c0065c350975d543eb260884fca463a399defe512aae63221ac8aeff41d43"
+  },
+  "header": {
+    "css_rules": {
+      ".mega-menu": ".mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255,.985); box-shadow: 0 28px 80px rgba(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }",
+      ".mega-menu__top": ".mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a); }",
+      ".mega-menu__grid": ".mega-menu__grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; align-items: start; }",
+      ".mega-menu__column": ".mega-menu__column { min-width: 0; display: grid; gap: 22px; }",
+      ".mega-category": ".mega-category { position: relative; min-width: 0; padding: 0 0 18px; border-bottom: 1px solid #e8efe4; }",
+      ".mega-category h3": ".mega-category h3 { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 13px; color: #102f1e; font-size: 14px; line-height: 1.3; font-weight: 900; }",
+      ".mega-menu__bottom": ".mega-menu__bottom { display: flex; align-items: center; gap: 10px; margin: 16px -6px 0; padding: 12px 14px; border: 1px solid #e7efdf; border-radius: 13px; background: linear-gradient(95deg, #f8fbf3, #fff); color: #6a796d; font-size: 10px; }"
+    },
+    "menu_links": [
+      {
+        "text": "Все услуги",
+        "href": "/uslugi/",
+        "title": "",
+        "aria": "",
+        "class": "mega-menu__all"
+      },
+      {
+        "text": "Ландшафтный дизайн",
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование ландшафта",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие услуги",
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ландшафтные работы",
+        "href": "/uslugi/landshaftnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка земли на дачном участке",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обустройство газона",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Земляные работы и планировка",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Инженерные коммуникации",
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дренажные системы",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Автоматический полив",
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ливневая канализация и водоотведение",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дополнительные работы",
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Озеленение",
+        "href": "/uslugi/ozelenenie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Посадка растений",
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Благоустройство",
+        "href": "/uslugi/blagoustroystvo/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Мощение и плитка",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг дома",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Парковки и заезды",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки и покрытия",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие работы",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка и расчистка",
+        "href": "/uslugi/uborka-i-raschistka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка деревьев и кустарников",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Корчёвка и удаление пней",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Удаление деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Расчистка территории",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос и демонтаж",
+        "href": "/uslugi/snos-i-demontazh/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж домов и сооружений",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж заборов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие демонтажные работы",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Инженерный замер",
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Геодезия и измерения",
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обсудить задачу",
+        "href": "/kontakty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Главная",
+        "href": "/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "О компании",
+        "href": "/o-kompanii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Примеры работ",
+        "href": "/raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отзывы",
+        "href": "/otzyvy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Контакты",
+        "href": "/kontakty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Главная",
+        "href": "/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-nav-link"
+      },
+      {
+        "text": "О компании",
+        "href": "/o-kompanii/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-nav-link"
+      },
+      {
+        "text": "Примеры работ",
+        "href": "/raboty/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-nav-link"
+      },
+      {
+        "text": "Отзывы",
+        "href": "/otzyvy/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-nav-link"
+      },
+      {
+        "text": "Контакты",
+        "href": "/kontakty/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-nav-link"
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Проектирование ландшафта",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вертикальное проектирование",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование автополива",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование лесных участков",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Эскизный проект",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Генеральный план",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование подпорных стенок",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ландшафтное освещение",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "План покрытий",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Топографическая съёмка",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ландшафтный архитектор",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование ливневой канализации",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дендроплан",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование малых архитектурных форм",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Геопластика",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "3D-визуализация",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Проектирование дренажных систем",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Технический проект благоустройства участка",
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие услуги",
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Цены на ландшафтный дизайн",
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ландшафтное освещение участка",
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/landshaftnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Вспашка земли на дачном участке",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка земли трактором",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка земли мини-трактором",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка участка под газон",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка под огород",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка с выравниванием земли",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Культивация земли",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вспашка земли мотоблоком",
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обустройство газона",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Устройство посевного газона",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка рулонного газона",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уход за газоном",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Газон под ключ",
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Земляные работы и планировка",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Поднятие земельного участка",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отсыпка участка грунтом",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Рулонный газон",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Выравнивание участка",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Выравнивание земли мотоблоком",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Выравнивание участка трактором",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Цены на выравнивание участка",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Копка траншеи",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Земляные работы вручную",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Подготовка почвы под газон",
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Дренажные системы",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Устройство дренажа",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дренаж вокруг дома",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Осушение участка",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дренаж фундамента",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Кольцевой дренаж вокруг дома",
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Автоматический полив",
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Монтаж системы автополива",
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Автополив газона",
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Ливневая канализация и водоотведение",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Монтаж ливневой канализации",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Монтаж водостоков",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Монтаж водоотводных лотков",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обустройство канавы",
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дополнительные работы",
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Новогоднее освещение загородного дома",
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/ozelenenie/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Посадка растений",
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Посадка деревьев",
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Посадка крупномеров",
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Посадка хвойных растений",
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/blagoustroystvo/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Мощение и плитка",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Мощение тротуарной плитки",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка тротуарной плитки на готовое основание",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Мощение дорожек с устройством песчаного основания",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка плитки с нежёстким основанием",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка тротуарной плитки на бетонное основание",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Мощение парковки с подготовкой капитального основания",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка бордюрного камня",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка дорожного бордюра",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Цена укладки тротуарной плитки за м²",
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг дома",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Щебень и гравий",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Бетонная отмостка",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Устройство утеплённой отмостки",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка из тротуарной плитки",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг ленточного фундамента",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг плиты фундамента",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг свайно-винтового фундамента",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Отмостка вокруг цокольного этажа",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Мягкая отмостка вокруг дома",
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Парковки и заезды",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Парковка под машину",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Парковка из б/у дорожных плит",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Стоянка из щебня",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Парковка из бетона",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Площадка под автомобиль из тротуарной плитки",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Экопарковка из газонной решётки",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Устройство заезда на участок",
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки и покрытия",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка дорожек на даче",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки из щебня",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки из спилов дерева",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки из бетона",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Дорожки из досок",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Садовые дорожки из брусчатки",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка дорожек из плитки",
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие работы",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Установка заборов под ключ",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Заборы из профнастила",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Кирпичные заборы",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Заборы из металлического штакетника",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка природного камня",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка плитняка",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка тротуарной брусчатки",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка гранитной брусчатки",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Устройство подпорных стенок",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Монолитный фундамент",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Фундаментная плита под гараж",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Утепление фундамента дома",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укладка георешётки",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Укрепление откосов",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Цены на благоустройство",
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/uborka-i-raschistka/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Обрезка деревьев и кустарников",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка плодовых деревьев",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка яблонь",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка груш",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка слив",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка ягодных кустарников",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Обрезка деревьев",
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Корчёвка и удаление пней",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Корчёвка пней экскаватором",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Удаление корней пней",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Удаление пней дроблением",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Химическое удаление пней",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Фрезерование пней",
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Удаление деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Спил деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Валка деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вывоз спиленных деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вырубка деревьев",
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Расчистка территории",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка и расчистка участка",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Цены на расчистку участка",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Покос травы",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Покос травы триммером",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Раскорчёвка участка",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вырубка кустарников",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Измельчение веток в щепу",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вывоз мусора с дачного участка",
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега на участке",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега вручную",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега в СНТ",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега трактором",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Уборка снега мотоблоком",
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/snos-i-demontazh/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Демонтаж домов и сооружений",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос старых домов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж щитовых домов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос частных домов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж кирпичных домов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж каркасных домов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос зданий и сооружений",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтажные работы зимой",
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazhnye-raboty-zimoy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Способы демонтажа фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж бетонного фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж ленточного фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж кирпичного фундамента",
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж заборов",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж забора из сетки рабицы",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж металлического штакетника",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж железобетонного забора",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж кирпичного забора",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж забора из профлиста",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж деревянного забора",
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Другие демонтажные работы",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос дачных домов",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Разбор деревянных домов",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Разбор сгоревших домов",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж бани",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Снос сараев",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж веранды",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Вывоз бетонных плит с участка",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж стяжки",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж тротуарной плитки",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Демонтаж отмостки",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Разбор печи в доме",
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Открыть направление",
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "title": "",
+        "aria": "",
+        "class": "sg-mobile-category-link"
+      },
+      {
+        "text": "Геодезия и измерения",
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Инженерный замер",
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "Основной телефон +7 (903) 725-20-15",
+        "href": "tel:+79037252015",
+        "title": "",
+        "aria": "",
+        "class": "sg-drawer-phone"
+      },
+      {
+        "text": "Дополнительный телефон +7 (495) 725-20-15",
+        "href": "tel:+74957252015",
+        "title": "",
+        "aria": "",
+        "class": "sg-drawer-phone"
+      },
+      {
+        "text": "Электронная почта ava-stroy-garant@yandex.ru",
+        "href": "mailto:ava-stroy-garant@yandex.ru",
+        "title": "",
+        "aria": "",
+        "class": "sg-drawer-email"
+      },
+      {
+        "text": "WhatsApp",
+        "href": "https://wa.me/79150887040",
+        "title": "",
+        "aria": "WhatsApp",
+        "class": "sg-drawer-social"
+      },
+      {
+        "text": "MAX",
+        "href": "https://max.ru/u/f9LHodD0cOK4omZ6rqSaYRT_SvM6MMbjWTgczc88l3mH_JtbC2G6n6eNlQs",
+        "title": "",
+        "aria": "MAX",
+        "class": "sg-drawer-social"
+      },
+      {
+        "text": "VK",
+        "href": "https://m.vk.ru/avastroygarant",
+        "title": "",
+        "aria": "VK",
+        "class": "sg-drawer-social"
+      },
+      {
+        "text": "Telegram",
+        "href": "https://t.me/u_darbina",
+        "title": "",
+        "aria": "Telegram",
+        "class": "sg-drawer-social"
+      },
+      {
+        "text": "Открыть адрес в Яндекс Картах",
+        "href": "https://yandex.ru/maps/?text=%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%BF%D0%BE%D1%81.%20%D0%A1%D0%BE%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%2C%20%D0%B1-%D1%80%20%D0%A1%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D0%B0%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%B4.%204%2C%20%D0%BA.%201%2C%20%D0%BA%D0%B2.%20150&z=16",
+        "title": "",
+        "aria": "",
+        "class": "sg-drawer-map-link"
+      },
+      {
+        "text": "политикой конфиденциальности",
+        "href": "/privacy-policy/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      },
+      {
+        "text": "согласием на обработку данных",
+        "href": "/personal-data-consent/",
+        "title": "",
+        "aria": "",
+        "class": ""
+      }
+    ],
+    "link_count": 247,
+    "menu_headings": [
+      "Ландшафтный дизайн",
+      "Проектирование ландшафта",
+      "Другие услуги",
+      "Ландшафтные работы",
+      "Вспашка земли на дачном участке",
+      "Обустройство газона",
+      "Земляные работы и планировка",
+      "Инженерные коммуникации",
+      "Дренажные системы",
+      "Автоматический полив",
+      "Ливневая канализация и водоотведение",
+      "Дополнительные работы",
+      "Озеленение",
+      "Посадка растений",
+      "Благоустройство",
+      "Мощение и плитка",
+      "Отмостка вокруг дома",
+      "Парковки и заезды",
+      "Дорожки и покрытия",
+      "Другие работы",
+      "Уборка и расчистка",
+      "Обрезка деревьев и кустарников",
+      "Корчёвка и удаление пней",
+      "Удаление деревьев",
+      "Расчистка территории",
+      "Уборка снега",
+      "Снос и демонтаж",
+      "Демонтаж домов и сооружений",
+      "Демонтаж фундамента",
+      "Демонтаж заборов",
+      "Другие демонтажные работы",
+      "Инженерный замер",
+      "Геодезия и измерения",
+      "Меню сайта",
+      "Проектирование ландшафта",
+      "Другие услуги",
+      "Вспашка земли на дачном участке",
+      "Обустройство газона",
+      "Земляные работы и планировка",
+      "Дренажные системы",
+      "Автоматический полив",
+      "Ливневая канализация и водоотведение",
+      "Дополнительные работы",
+      "Посадка растений",
+      "Мощение и плитка",
+      "Отмостка вокруг дома",
+      "Парковки и заезды",
+      "Дорожки и покрытия",
+      "Другие работы",
+      "Обрезка деревьев и кустарников",
+      "Корчёвка и удаление пней",
+      "Удаление деревьев",
+      "Расчистка территории",
+      "Уборка снега",
+      "Демонтаж домов и сооружений",
+      "Демонтаж фундамента",
+      "Демонтаж заборов",
+      "Другие демонтажные работы",
+      "Геодезия и измерения",
+      "Свяжитесь с нами",
+      "Вызвать мастера"
+    ],
+    "menu_start": "class=\"mega-menu\" aria-label=\"Каталог услуг\">\r\r\n          <div class=\"mega-menu__top\">\r\r\n            <div class=\"mega-menu__intro\">\r\r\n              <span class=\"mega-menu__eyebrow\">Каталог направлений</span>\r\r\n              <strong>Всё для вашего участка — в одном месте</strong>\r\r\n              <span>Выберите направление, подраздел или отдельную услугу — у каждого раздела есть своя страница.</span>\r\r\n            </div>\r\r\n            <a class=\"mega-menu__all\" href=\"/uslugi/\">Все услуги <svg class=\"sg-header-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a>\r\r\n          </div>\r\r\n          <div class=\"mega-menu__grid\">\r\r\n<div class=\"mega-menu__column\"><section class=\"mega-category\" aria-labelledby=\"mega-heading-1-1\"><h3 id=\"mega-heading-1-1\"><a href=\"/uslugi/landshaftnyy-dizayn/\">Ландшафтный дизайн</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\">Проектирование ландшафта</a></h4><ul><li><aВертикальное проектирование<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование автополива<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование лесных участков<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЭскизный проект<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aГенеральный план<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование подпорных стенок<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aЛандшафтное освещение<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПлан покрытий<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" "
+  },
+  "homepage": {
+    "service_grid_markup": "<div class=\"service-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Ландшафтный дизайн\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Ландшафтные работы\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">03</span><h3>Инженерные коммуникации</h3><p>Дренаж, автополив и решения для отвода дождевой воды.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Инженерные коммуникации\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">04</span><h3>Озеленение</h3><p>Посадка деревьев, кустарников и создание цветников.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Озеленение\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">05</span><h3>Благоустройство</h3><p>Мощение дорожек, устройство площадок, парковок и отмостки.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Благоустройство\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"/><path d=\"m14 4 2-2 4 4-2 2\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">06</span><h3>Уборка и расчистка</h3><p>Расчистка территории, покос, обрезка и уборка растительных отходов.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Уборка и расчистка\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Снос и демонтаж\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4M12 8v4l3 2\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения и подготовка данных для планирования.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Инженерный замер\"><span aria-hidden=\"true\"><svg class=\"sg-inline-icon sg-icon-external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></span></a></div></article>\r\r\r\n          </div>",
+    "cards": [
+      {
+        "title": "Ландшафтный дизайн",
+        "description": "Проектирование сада, рельефа и функциональных зон участка.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Ландшафтный дизайн",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Ландшафтные работы",
+        "description": "Планировка территории, подготовка грунта и устройство газона.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Ландшафтные работы",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Инженерные коммуникации",
+        "description": "Дренаж, автополив и решения для отвода дождевой воды.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Инженерные коммуникации",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Озеленение",
+        "description": "Посадка деревьев, кустарников и создание цветников.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Озеленение",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Благоустройство",
+        "description": "Мощение дорожек, устройство площадок, парковок и отмостки.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Благоустройство",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Уборка и расчистка",
+        "description": "Расчистка территории, покос, обрезка и уборка растительных отходов.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Уборка и расчистка",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Снос и демонтаж",
+        "description": "Демонтаж старых строений, фундаментов и ограждений.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Снос и демонтаж",
+            "title": null,
+            "text": ""
+          }
+        ]
+      },
+      {
+        "title": "Инженерный замер",
+        "description": "Геодезические измерения и подготовка данных для планирования.",
+        "links": [
+          {
+            "href": "#contacts",
+            "class": "round-link",
+            "aria": "Обсудить услугу: Инженерный замер",
+            "title": null,
+            "text": ""
+          }
+        ]
+      }
+    ]
+  }
+}

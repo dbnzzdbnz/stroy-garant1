@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:20:59.320948+00:00",
+  "finished_at_utc": "2026-12-06T13:21:05.611343+00:00",
+  "total_duration_seconds": 6.29,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "menu-cards-review-retry",
+      "name": "Extract active navigation menu structure and homepage service card actions",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 6.28,
+      "started_at_utc": "2026-12-06T13:20:59.330319+00:00",
+      "finished_at_utc": "2026-12-06T13:21:05.609814+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\menu-cards-review-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/menu-cards-review-retry/workspace",
+      "stdout": "tasks/menu-cards-review-retry/stdout.log",
+      "stderr": "tasks/menu-cards-review-retry/stderr.log",
+      "artifacts": [
+        "tasks/menu-cards-review-retry/artifacts/menu-and-cards-review.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "49843c9d66a1b382bc246c567ba0bb8a47c9c3a3",
+  "run_id": "47654376530",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-service-grid-detail-review-retry-20261206.json",
+      "name": "Inspect active mega-menu and service card labels, links and CSS — retry — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
