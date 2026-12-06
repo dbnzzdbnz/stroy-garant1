@@ -1,0 +1,50 @@
+{
+  "files": {
+    "css/homepage-system.css": {
+      "bytes": 15231,
+      "sha256": "d2ed0add7da2d5964aecf3b8abe9268da61b17d86f09a5b1f6251a8f0be2edd1",
+      "service_related_selectors": {
+        ".service-card__body": ".service-card__body {\r\n    display: grid;\r\n    grid-template-columns: minmax(0,1fr) 30px;\r\n    grid-template-areas:\r\n      \"number number\"\r\n      \"title link\"\r\n      \"copy link\";\r\n    align-content: start;\r\n    align-items: start;\r\n    column-gap: 8px;\r\n    row-gap: 6px;\r\n    min-height: 0 !important;\r\n    padding: 16px 12px 14px !important;\r\n  }",
+        ".service-card__number": ".service-card__number {\r\n    position: static;\r\n    grid-area: number;\r\n    justify-self: end;\r\n    margin: 0;\r\n  }",
+        ".round-link": ".round-link {\r\n    position: static;\r\n    grid-area: link;\r\n    align-self: center;\r\n    justify-self: end;\r\n    width: 28px;\r\n    height: 28px;\r\n    margin: 0;\r\n    right: auto;\r\n    bottom: auto;\r\n  }"
+      },
+      "service_tokens": 6
+    },
+    "css/style.css": {
+      "bytes": 13841,
+      "sha256": "f80c31ab264cbc3b2c6bd1907cc0e820cc57f20db4cb0e1d9f75004af4962efe",
+      "service_related_selectors": {},
+      "service_tokens": 0
+    },
+    "css/service-pages.css": {
+      "bytes": 29406,
+      "sha256": "d239e92fc3ac58c2f49fe375a8e3f1602df12100c726ada02f335d9aa4e46086",
+      "service_related_selectors": {},
+      "service_tokens": 11
+    },
+    "css/site-enhancements.css": {
+      "bytes": 10491,
+      "sha256": "28e99dcaa47e1339d6ce19b09610755a6ca199806e8f4b2865695bf1e1d42c54",
+      "service_related_selectors": {},
+      "service_tokens": 0
+    },
+    "css/site-floating-ui.css": {
+      "bytes": 6895,
+      "sha256": "87f4ea42eed1eca96a562c82f5fe2f8b8fd55d2470eb54f0338def325f593037",
+      "service_related_selectors": {},
+      "service_tokens": 0
+    },
+    "css/internal-pages.css": {
+      "bytes": 19666,
+      "sha256": "60e2b68d628054c352547c91370465b8d91ff493571ab9b87f896a75fc2e515f",
+      "service_related_selectors": {},
+      "service_tokens": 0
+    }
+  },
+  "index_php": {
+    "sha256": "c53c0065c350975d543eb260884fca463a399defe512aae63221ac8aeff41d43",
+    "stylesheets": [],
+    "style_tags": 0,
+    "service_grid_markup_pos": 4351
+  }
+}

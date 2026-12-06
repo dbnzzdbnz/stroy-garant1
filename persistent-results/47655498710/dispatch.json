@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "3e91d0c5d4080980ee3398d82affda59333e5e0a",
+  "run_id": "47655498710",
+  "manifests": [
+    {
+      "path": "inbox/service-grid-css-audit-20261206.json",
+      "name": "Locate the active homepage service-grid stylesheet — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
