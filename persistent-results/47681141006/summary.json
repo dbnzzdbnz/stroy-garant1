@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T17:47:21.363500+00:00",
+  "finished_at_utc": "2026-12-06T17:47:55.219596+00:00",
+  "total_duration_seconds": 33.856,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "bedroom-unique-check-4047",
+      "name": "Extract 2.0s from Mixkit room video and reverse-search exact JPEG",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 33.845,
+      "started_at_utc": "2026-12-06T17:47:21.373582+00:00",
+      "finished_at_utc": "2026-12-06T17:47:55.219596+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-unique-check-4047\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/bedroom-unique-check-4047/workspace",
+      "stdout": "tasks/bedroom-unique-check-4047/stdout.log",
+      "stderr": "tasks/bedroom-unique-check-4047/stderr.log",
+      "artifacts": [
+        "tasks/bedroom-unique-check-4047/artifacts/bedroom_unique_candidate_4047_2s.jpg",
+        "tasks/bedroom-unique-check-4047/artifacts/final_unique_report.json",
+        "tasks/bedroom-unique-check-4047/artifacts/final_unique_report.md",
+        "tasks/bedroom-unique-check-4047/artifacts/yandex_check_4047.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

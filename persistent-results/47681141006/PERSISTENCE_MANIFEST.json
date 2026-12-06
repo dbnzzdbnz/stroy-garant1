@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47681141006",
+  "run_attempt": 1,
+  "source_commit": "a82404944a1d748b17340fd84c01345db4e0204e",
+  "results_branch": "sandbox-results/run-47681141006-attempt-1",
+  "published_at_utc": "2026-12-06T17:47:56.765152+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 938003,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 498,
+      "sha256": "e9a8387eb65640cf19196ae853f22b215334e0ee115bece8858b39f05245580f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1650,
+      "sha256": "a116cf5bcf7543f265a30550a7312de765d3e997bf53d26e585ec09cd41b8cc3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 979,
+      "sha256": "22682dff9fa9aa7aca312f84796628e39569f9009d00657fa459a9952f3799a3"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/artifacts/bedroom_unique_candidate_4047_2s.jpg",
+      "size_bytes": 281351,
+      "sha256": "53c58495f6362477a67fd5ea2c3a27a3f25fb45092903e1f78e8c4aad06d9cb4"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/artifacts/final_unique_report.json",
+      "size_bytes": 3347,
+      "sha256": "15d48c667b87ba2ac0830ae9d1112bf338a5e9ef4e4a991eaf34c17bd08018b1"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/artifacts/final_unique_report.md",
+      "size_bytes": 2786,
+      "sha256": "d907c509726e6eb466c867557c5bcb1963d0da8be41c8549f250d5721dc4f84c"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/artifacts/yandex_check_4047.png",
+      "size_bytes": 637683,
+      "sha256": "9d535ce6be1dde3fe1c83d4a987802c3190a45db759a840c4b3628a2dcdcba7e"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/result.json",
+      "size_bytes": 1134,
+      "sha256": "e4097e05289427842484c25ebd436cf4aee7c709d3c412f22249c318767361d5"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/stdout.log",
+      "size_bytes": 832,
+      "sha256": "7f3f682e1bc55dfd83fd47ed9ed3faac3e0e7ef1974953d80b0aed73eaa3b068"
+    },
+    {
+      "path": "tasks/bedroom-unique-check-4047/workspace/_cloud_task.py",
+      "size_bytes": 7743,
+      "sha256": "48d1307aaba65e5a250849f0ade4cd5279470607ace119079182543b2009d985"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47681141006"
+}
