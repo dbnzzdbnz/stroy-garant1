@@ -351,3 +351,13 @@ Summary: 3 success, 0 failed, 0 timeout; workers=1, max simultaneous tasks=1. В
 
 Summary: 3 success, 0 failed, 0 timeout; workers=1. Все три deployment reports имеют `status: success`. Подтверждены HTTP 200, canonical, одна H1, 10 FAQ, 9 SVG, 0 изображений, мобильная ширина 390 px без overflow, три внутренние ссылки HTTP 200, PHP lint, резервная копия, robots `noindex,follow`; база данных и sitemap не менялись.
 
+
+
+## Текущая партия r154 — запущена
+
+[GitHub Actions №47631863712](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47631863712)
+
+- В манифесте три новых адреса: вертикальное проектирование, проектирование автополива, эскизный проект.
+- GitHub Actions создал job; runner приступил к выполнению, checkout находится в процессе.
+- Три задачи выполняются последовательно (workers=1). Deployment reports пока отсутствуют.
+- Уникальный прогресс: **152/159 (95,6%)**, остаток **7**.
