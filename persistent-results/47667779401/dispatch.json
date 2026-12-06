@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "875075c68a5ff2f4000adb852ef79068f3b58d14",
+  "run_id": "47667779401",
+  "manifests": [
+    {
+      "path": "inbox/desktop-mega-menu-photo-right-compact-20261206-03.json",
+      "name": "Desktop mega menu photo-right and compact submenu final verification",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
