@@ -1,0 +1,22 @@
+{
+  "id": "bedroom-video-discovery-01",
+  "name": "Download free bedroom stock videos, sample frames, delete temporary MP4",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 0.07,
+  "started_at_utc": "2026-12-06T17:35:12.218659+00:00",
+  "finished_at_utc": "2026-12-06T17:35:12.287351+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\bedroom-video-discovery-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/bedroom-video-discovery-01/workspace",
+  "stdout": "tasks/bedroom-video-discovery-01/stdout.log",
+  "stderr": "tasks/bedroom-video-discovery-01/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

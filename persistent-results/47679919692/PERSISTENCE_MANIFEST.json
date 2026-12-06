@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47679919692",
+  "run_attempt": 1,
+  "source_commit": "db26e5396632131b2bccf5543bb47a40681810e1",
+  "results_branch": "sandbox-results/run-47679919692-attempt-1",
+  "published_at_utc": "2026-12-06T17:35:14.015597+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 13355,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 483,
+      "sha256": "0025c024b478598ec76ec897bcd5105be89dd8dbf87d74ec2b50815c0cf2433d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1355,
+      "sha256": "11f811e57e547594ee187a289b3ccdeada8aaebc945469ebd415a47a76aebdd8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 735,
+      "sha256": "43d2c590c0839edb9d915f76be1b6515aaaf0f091d500a46eee656f29cf2a4b1"
+    },
+    {
+      "path": "tasks/bedroom-video-discovery-01/result.json",
+      "size_bytes": 862,
+      "sha256": "35787f586184518e3e472cd714553195a343f677fc8ce1fb047743a02b667752"
+    },
+    {
+      "path": "tasks/bedroom-video-discovery-01/stderr.log",
+      "size_bytes": 249,
+      "sha256": "cc564d056a3f55ac5af54937082ae21bccff1107183f0c773fdf24f01b58ff03"
+    },
+    {
+      "path": "tasks/bedroom-video-discovery-01/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/bedroom-video-discovery-01/workspace/_cloud_task.py",
+      "size_bytes": 9671,
+      "sha256": "812f449eaa336b4bc4b17ea96f1fce7201a8201a12f08b7c33420818d975110a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47679919692"
+}

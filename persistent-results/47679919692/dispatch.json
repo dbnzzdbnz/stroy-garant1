@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "db26e5396632131b2bccf5543bb47a40681810e1",
+  "run_id": "47679919692",
+  "manifests": [
+    {
+      "path": "inbox/bedroom-video-test-20261206-01.json",
+      "name": "Video extraction test — bedroom interior",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
