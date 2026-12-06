@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Publish three text-only service pages r155",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "gravel-parking-r155",
+      "name": "Expand gravel parking service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r155/stoyanka-iz-shchebnya.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "tree-removal-debris-haul-r155",
+      "name": "Expand felled tree debris removal service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r155/vyvoz-spilennykh-derevev.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "shrub-clearing-r155",
+      "name": "Expand shrub clearing service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r155/vyrubka-kustarnikov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
