@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T22:02:24.794170+00:00",
+  "finished_at_utc": "2026-12-06T22:05:07.650080+00:00",
+  "total_duration_seconds": 162.853,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix-service-request-content-and-galleries",
+      "name": "Relocate existing forms into content and style all service galleries (retry)",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 162.843,
+      "started_at_utc": "2026-12-06T22:02:24.803989+00:00",
+      "finished_at_utc": "2026-12-06T22:05:07.649321+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fix-service-request-content-and-galleries\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix-service-request-content-and-galleries/workspace",
+      "stdout": "tasks/fix-service-request-content-and-galleries/stdout.log",
+      "stderr": "tasks/fix-service-request-content-and-galleries/stderr.log",
+      "artifacts": [
+        "tasks/fix-service-request-content-and-galleries/artifacts/service-request-gallery-fix-report.json",
+        "tasks/fix-service-request-content-and-galleries/artifacts/ukladka-rulonnogo-gazona-after-desktop.png",
+        "tasks/fix-service-request-content-and-galleries/artifacts/ukladka-rulonnogo-gazona-after-mobile.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

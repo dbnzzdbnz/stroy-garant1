@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47707454766",
+  "run_attempt": 1,
+  "source_commit": "6a8ca5147a703eed167522e48df832cd59420066",
+  "results_branch": "sandbox-results/run-47707454766-attempt-1",
+  "published_at_utc": "2026-12-06T22:05:09.398517+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 5456626,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 556,
+      "sha256": "51bc13ffc38b3a2b5800d56f0fed713f9d54cb366170698296696a4a2e2b97a0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1755,
+      "sha256": "24c7d127a7adfd19c30c4348f66c4c000d0cd3dada2f626feb8d582ca5642711"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1079,
+      "sha256": "e0a7ea6630b3b704890f095cc376d9acee5c3b513a4b90d74fb2ab6c8f5b813d"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/artifacts/service-request-gallery-fix-report.json",
+      "size_bytes": 172816,
+      "sha256": "d70c89897eafdc00f46ea83e5f923ce718f3badeab37826b15655b31d7e11c2f"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/artifacts/ukladka-rulonnogo-gazona-after-desktop.png",
+      "size_bytes": 3696067,
+      "sha256": "0e46019822afdbc6d41146b96a67971d6cb81e617977b9504a605c9f6c4c1188"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/artifacts/ukladka-rulonnogo-gazona-after-mobile.png",
+      "size_bytes": 1538339,
+      "sha256": "9e4e7f85c89e1669efeb21d0a1f2c8fcf30925ee1e7b54f6ffe34be49d218cb4"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/result.json",
+      "size_bytes": 1242,
+      "sha256": "cbba26fd0976c2bc16df976759ec9486614cdd055f49d3709927fff486fd84fb"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/stderr.log",
+      "size_bytes": 400,
+      "sha256": "2e54c72dfb8ff2660588147acb5e35ea9f0a98b65a07594b4c8f4a42125aec4f"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/stdout.log",
+      "size_bytes": 1562,
+      "sha256": "ef3452fdafa5bda80ffc2086122e0279dce0126ccd9946758e807dcb02df45f7"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/workspace/_cloud_task.py",
+      "size_bytes": 42810,
+      "sha256": "bf1d6daaae0cf97b985455f00db1a7d13a63493697e1b5c9aad840ff71bf92cd"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47707454766"
+}

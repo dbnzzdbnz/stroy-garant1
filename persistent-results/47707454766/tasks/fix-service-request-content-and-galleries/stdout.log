@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "summary": {
+    "pages_checked_desktop": 159,
+    "request_inside_content_pages": 159,
+    "request_count_failures": 0,
+    "request_position_failures": 0,
+    "gallery_pages_checked_desktop": 23,
+    "gallery_pages_checked_mobile": 23,
+    "gallery_style_failures": 0,
+    "mobile_overflow_failures": 0,
+    "http_errors": 0,
+    "page_exceptions": 0,
+    "failed_pages": 0
+  },
+  "changed_files": [
+    {
+      "path": "site-header.php",
+      "sha256_after": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+      "backup": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak"
+    },
+    {
+      "path": "site-footer.php",
+      "sha256_after": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+      "backup": "private-backups/site-footer.php.20261206_220229.9d0bca2a49.bak"
+    },
+    {
+      "path": "css/service-pages.css",
+      "sha256_after": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+      "backup": "private-backups/css_service-pages.css.20261206_220229.b188ca877a.bak"
+    },
+    {
+      "path": "js/contact-ui.js",
+      "sha256_after": "6463d544754ccd01e4a0af676af7da987892d5fea2d1565eefb67af4e1b55ce3",
+      "backup": "private-backups/js_contact-ui.js.20261206_220229.31f560d0fb.bak"
+    }
+  ],
+  "screenshots": {
+    "desktop": "ukladka-rulonnogo-gazona-after-desktop.png",
+    "mobile": "ukladka-rulonnogo-gazona-after-mobile.png"
+  },
+  "database_modified": false,
+  "sitemap_modified": false
+}

@@ -1,0 +1,4286 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "registered_service_pages": 159,
+  "gallery_pages_expected": 23,
+  "changed_files": [
+    {
+      "path": "site-header.php",
+      "bytes_before": 221166,
+      "bytes_after": 221173,
+      "sha256_before": "15e9b89cce8da91db1f5c08fd6f0da50ecf6df4fd31bfe87bf96d3e9af877fd6",
+      "sha256_after": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+      "write_result": {
+        "path": "site-header.php",
+        "operation": "write",
+        "bytes": 221173,
+        "sha256": "7e76f19d49af4aeb020c43aabe83cafbd0ed1952fd299b6b2141da3f2efbaf64",
+        "backup": "private-backups/site-header.20261207_010237.ba6b98c9.php.bak"
+      }
+    },
+    {
+      "path": "site-footer.php",
+      "bytes_before": 14242,
+      "bytes_after": 14245,
+      "sha256_before": "9d0bca2a4970bf09d35f71225095e8cbd5ca4b3a33e8500cc8615b9d12b5365d",
+      "sha256_after": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+      "write_result": {
+        "path": "site-footer.php",
+        "operation": "write",
+        "bytes": 14245,
+        "sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+        "backup": "private-backups/site-footer.20261207_010239.e476c942.php.bak"
+      }
+    },
+    {
+      "path": "css/service-pages.css",
+      "bytes_before": 45449,
+      "bytes_after": 47784,
+      "sha256_before": "b188ca877acd5e218775bb5436b8dcd97fc32b87c3d35907612371e706b76c3f",
+      "sha256_after": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+      "write_result": {
+        "path": "css/service-pages.css",
+        "operation": "write",
+        "bytes": 47784,
+        "sha256": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+        "backup": "private-backups/css/service-pages.20261207_010241.f0b46f5f.css.bak"
+      }
+    },
+    {
+      "path": "js/contact-ui.js",
+      "bytes_before": 24077,
+      "bytes_after": 24963,
+      "sha256_before": "31f560d0fb83b37c073b3597eb69f5f686d595b5965f349c400a8e04b003a984",
+      "sha256_after": "6463d544754ccd01e4a0af676af7da987892d5fea2d1565eefb67af4e1b55ce3",
+      "write_result": {
+        "path": "js/contact-ui.js",
+        "operation": "write",
+        "bytes": 24963,
+        "sha256": "6463d544754ccd01e4a0af676af7da987892d5fea2d1565eefb67af4e1b55ce3",
+        "backup": "private-backups/js/contact-ui.20261207_010243.3790bd6d.js.bak"
+      }
+    }
+  ],
+  "backups": {
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak",
+      "copy_result": {
+        "path": "site-header.php",
+        "destination": "private-backups/site-header.php.20261206_220229.15e9b89cce.bak",
+        "operation": "copy"
+      }
+    },
+    "site-footer.php": {
+      "path": "private-backups/site-footer.php.20261206_220229.9d0bca2a49.bak",
+      "copy_result": {
+        "path": "site-footer.php",
+        "destination": "private-backups/site-footer.php.20261206_220229.9d0bca2a49.bak",
+        "operation": "copy"
+      }
+    },
+    "css/service-pages.css": {
+      "path": "private-backups/css_service-pages.css.20261206_220229.b188ca877a.bak",
+      "copy_result": {
+        "path": "css/service-pages.css",
+        "destination": "private-backups/css_service-pages.css.20261206_220229.b188ca877a.bak",
+        "operation": "copy"
+      }
+    },
+    "js/contact-ui.js": {
+      "path": "private-backups/js_contact-ui.js.20261206_220229.31f560d0fb.bak",
+      "copy_result": {
+        "path": "js/contact-ui.js",
+        "destination": "private-backups/js_contact-ui.js.20261206_220229.31f560d0fb.bak",
+        "operation": "copy"
+      }
+    }
+  },
+  "request_logic": "Reuse and move the existing request block into .sg-service-main after the page lead/intro; create only when no block exists; do not duplicate.",
+  "gallery_logic": "Two-column CSS grid with rounded image frames, styled captions and responsive two-column mobile layout.",
+  "database_modified": false,
+  "sitemap_modified": false,
+  "write_readback_verified": true,
+  "browser_desktop": {
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/",
+      "h1": "Вертикальное проектирование участка — высотный план и планировка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/",
+      "h1": "Проектирование автополива участка — схема зон и оборудования | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/",
+      "h1": "Проектирование лесных участков — планировка и сохранение насаждений",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/",
+      "h1": "Эскизный проект ландшафтного дизайна — планировка участка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+      "h1": "Генеральный план участка — расположение зон, дорожек и построек | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/",
+      "h1": "Проектирование подпорных стенок на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/",
+      "h1": "Проектирование ландшафтного освещения участка — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+      "h1": "План покрытий участка — дорожки, площадки и материалы мощения | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+      "h1": "Топографическая съёмка участка: план и измерения | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+      "h1": "Ландшафтный архитектор: проект участка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+      "h1": "Проектирование ливневой канализации участка — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+      "h1": "Дендроплан участка — размещение деревьев и кустарников | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+      "h1": "Проектирование малых архитектурных форм — беседки, перголы и навесы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/",
+      "h1": "Геопластика участка — проектирование рельефа и земляные работы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+      "h1": "3D-визуализация ландшафтного проекта — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/",
+      "h1": "Проектирование дренажных систем участка — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+      "h1": "Технический проект благоустройства участка — чертежи и инженерные решения | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+      "h1": "Цены на ландшафтный дизайн — состав проекта и факторы стоимости | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+      "h1": "Ландшафтное освещение участка — подсветка дорожек и зон отдыха | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+      "h1": "Вспашка земли трактором — обработка почвы на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "h1": "Вспашка мини-трактором — обработка земли на дачном участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+      "h1": "Вспашка участка под газон — подготовка грунта и планировка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+      "h1": "Вспашка под огород — обработка почвы и подготовка грядок | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+      "h1": "Вспашка и выравнивание земли на участке — подготовка почвы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+      "h1": "Культивация земли на участке — рыхление и подготовка почвы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+      "h1": "Вспашка земли мотоблоком на участке — подготовка почвы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "h1": "Устройство посевного газона — подготовка почвы и посев травы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "h1": "Укладка рулонного газона — подготовка основания и монтаж дернины | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "h1": "Уход за газоном — стрижка, восстановление и сезонное обслуживание | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+      "h1": "Газон под ключ — подготовка участка, посев или рулонное покрытие | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+      "h1": "Поднятие земельного участка — отсыпка и изменение отметок | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+      "h1": "Отсыпка участка грунтом — доставка, распределение и планировка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+      "h1": "Рулонный газон — подготовка основания и укладка под ключ | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+      "h1": "Выравнивание участка — планировка рельефа и подготовка поверхности | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/",
+      "h1": "Выравнивание земли мотоблоком на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+      "h1": "Выравнивание участка трактором — планировка территории | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/",
+      "h1": "Цены на выравнивание участка — расчёт земляных работ",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+      "h1": "Копка траншеи на участке — земляные работы под коммуникации и дренаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/",
+      "h1": "Земляные работы вручную на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+      "h1": "Подготовка почвы под газон на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+      "h1": "Устройство дренажа участка — проектирование и монтаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+      "h1": "Дренаж вокруг дома — защита фундамента и отвод грунтовой воды | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+      "h1": "Осушение участка — водоотвод и защита территории | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+      "h1": "Дренаж фундамента — защита основания от грунтовой воды | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+      "h1": "Кольцевой дренаж вокруг дома — проектирование и устройство | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "h1": "Монтаж системы автополива на участке — установка и настройка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+      "h1": "Автополив газона — установка дождевателей и настройка зон | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+      "h1": "Монтаж ливневой канализации на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+      "h1": "Монтаж водостоков на крыше дома — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+      "h1": "Монтаж водоотводных лотков на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+      "h1": "Обустройство водоотводной канавы — уклоны, укрепление и водосброс | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/",
+      "h1": "Новогоднее освещение загородного дома | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+      "h1": "Посадка деревьев на участке — подбор места и уход | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/": {
+      "url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+      "h1": "Посадка крупномеров на участке — доставка и приживаемость деревьев",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/": {
+      "url": "https://stroy-garant1.ru/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+      "h1": "Посадка хвойных растений на участке — выбор и уход | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+      "h1": "Мощение тротуарной плитки на участке — подготовка основания и укладка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+      "h1": "Укладка тротуарной плитки на готовое основание | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+      "h1": "Мощение дорожек с песчаным основанием — подготовка и укладка плитки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+      "h1": "Укладка плитки с нежёстким основанием — технология мощения | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+      "h1": "Укладка тротуарной плитки на бетонное основание — подготовка и монтаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/",
+      "h1": "Мощение парковки с капитальным основанием — устройство покрытия | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+      "h1": "Укладка бордюрного камня — установка бордюров на участке",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+      "h1": "Укладка дорожного бордюра — установка и подготовка основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/",
+      "h1": "Цена укладки тротуарной плитки за м² — расчёт работ",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+      "h1": "Щебень и гравий для отмостки дома — подбор и устройство",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+      "h1": "Бетонная отмостка вокруг дома — устройство под ключ",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+      "h1": "Устройство утеплённой отмостки вокруг дома — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+      "h1": "Отмостка из тротуарной плитки вокруг дома — устройство | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+      "h1": "Отмостка вокруг ленточного фундамента — устройство и водоотвод | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 624,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+      "h1": "Отмостка вокруг плитного фундамента — примыкание и водоотвод | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+      "h1": "Отмостка вокруг свайно-винтового фундамента — устройство и водоотвод | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+      "h1": "Отмостка вокруг цокольного этажа — водоотвод и примыкания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+      "h1": "Мягкая отмостка вокруг дома — устройство и водоотведение",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 475,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+      "h1": "Парковка под машину на участке — основание, покрытие и въезд | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+      "h1": "Парковка из б/у дорожных плит — подготовка основания и укладка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+      "h1": "Щебёночная стоянка на участке — подготовка и устройство основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+      "h1": "Бетонная парковка: устройство на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+      "h1": "Площадка под автомобиль из тротуарной плитки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+      "h1": "Экопарковка из газонной решётки — основание и устройство стоянки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+      "h1": "Устройство заезда на участок под автомобиль | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/",
+      "h1": "Укладка дорожек на даче — подготовка основания и выбор покрытия | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+      "h1": "Дорожки из щебня — устройство основания, бордюров и насыпного покрытия | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/",
+      "h1": "Дорожки из спилов дерева на участке — устройство под ключ | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+      "h1": "Бетонные дорожки на участке — подготовка и устройство | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/",
+      "h1": "Дорожки из досок на участке — деревянный настил и основание | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/",
+      "h1": "Садовые дорожки из брусчатки — мощение участка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/",
+      "h1": "Укладка плитки для садовых дорожек — подготовка и мощение | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/",
+      "h1": "Установка забора под ключ на участке — монтаж и основание | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/",
+      "h1": "Забор из профнастила на участке: монтаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/",
+      "h1": "Кирпичные заборы под ключ — основание, кладка и монтаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/",
+      "h1": "Заборы из металлического штакетника — монтаж и устройство | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/",
+      "h1": "Укладка природного камня на участке — дорожки и площадки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/",
+      "h1": "Укладка плитняка на участке — мощение природным камнем | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/",
+      "h1": "Укладка тротуарной брусчатки на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/",
+      "h1": "Укладка гранитной брусчатки на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+      "h1": "Устройство подпорных стенок на участке — основание, дренаж и монтаж | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+      "h1": "Монолитный фундамент — обследование грунта, армирование и бетонирование | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+      "h1": "Фундаментная плита под гараж — основание, подготовка грунта и бетонирование | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+      "h1": "Утепление фундамента дома — теплоизоляция и защита основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+      "h1": "Укладка георешётки — укрепление грунта, откосов и оснований | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+      "h1": "Укрепление откосов на участке — методы и этапы | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/",
+      "h1": "Цены на благоустройство участка — состав сметы и расчёт работ | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+      "h1": "Обрезка плодовых деревьев — санитарный уход и формирование кроны | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+      "h1": "Обрезка яблонь — формирование кроны и уход за садом | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+      "h1": "Обрезка грушевых деревьев — формирование кроны и уход | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+      "h1": "Обрезка сливовых деревьев — формирование кроны и уход | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/",
+      "h1": "Обрезка ягодных кустарников — уход за смородиной, крыжовником и другими культурами",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/",
+      "h1": "Обрезка деревьев на участке — санитарный и формирующий уход | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+      "h1": "Корчёвка пней экскаватором на участке — удаление корней и расчистка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/",
+      "h1": "Удаление корней пней — расчистка грунта и подготовка участка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+      "h1": "Удаление пней дроблением — фрезерование и подготовка участка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/",
+      "h1": "Химическое удаление пней — оценка метода и безопасность | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/",
+      "h1": "Фрезерование пней на участке — удаление ниже уровня земли | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+      "h1": "Спил деревьев на участке — оценка и безопасное удаление | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+      "h1": "Валка деревьев на участке — безопасное удаление и уборка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+      "h1": "Вывоз спиленных деревьев с участка — погрузка и расчистка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+      "h1": "Вырубка деревьев на участке — оценка, удаление и вывоз | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+      "h1": "Уборка и расчистка участка — подготовка территории | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/",
+      "h1": "Цены на расчистку участка — от чего зависит стоимость | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+      "h1": "Покос травы на участке — уход и расчистка территории | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/",
+      "h1": "Покос травы триммером на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+      "h1": "Раскорчёвка участка — удаление пней и корней | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+      "h1": "Вырубка кустарников на участке — расчистка и уборка поросли | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+      "h1": "Измельчение веток в щепу на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+      "h1": "Вывоз мусора с дачного участка — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 505,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+      "h1": "Уборка снега на участке — расчистка дорожек, въезда и площадок | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+      "h1": "Уборка снега вручную на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+      "h1": "Уборка снега в СНТ — дороги, проезды и общие территории | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+      "h1": "Уборка снега трактором — расчистка дорог, проездов и площадок | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+      "h1": "Уборка снега мотоблоком на участке | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+      "h1": "Снос старых домов на участке — Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 535,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+      "h1": "Демонтаж щитового дома: разборка конструкций | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+      "h1": "Снос частных домов — разборка строения и вывоз материалов | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+      "h1": "Демонтаж кирпичных домов — разборка стен, перекрытий и фундамента | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+      "h1": "Демонтаж каркасного дома — разборка конструкций и вывоз отходов | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/",
+      "h1": "Снос зданий и сооружений: этапы демонтажа | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazhnye-raboty-zimoy/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazhnye-raboty-zimoy/",
+      "h1": "Демонтажные работы зимой — подготовка площадки и безопасная разборка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "h1": "Способы демонтажа фундамента: выбор технологии | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+      "h1": "Демонтаж бетонного фундамента — разборка основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "h1": "Демонтаж ленточного фундамента — разборка основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "h1": "Демонтаж кирпичного фундамента — разборка кладки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+      "h1": "Демонтаж забора из сетки рабицы — снятие полотна и опор | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+      "h1": "Демонтаж металлического штакетника — снятие планок и опор | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "h1": "Демонтаж железобетонного забора — панели, стойки и основание | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+      "h1": "Демонтаж кирпичного забора — разборка кладки и вывоз обломков | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+      "h1": "Демонтаж забора из профлиста — разборка секций и опор | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+      "h1": "Демонтаж деревянного забора — разборка досок и опор | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 565,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "h1": "Снос дачного дома — разборка и вывоз материалов | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "h1": "Разбор деревянного дома — демонтаж с сортировкой материалов | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "h1": "Разбор сгоревшего дома — демонтаж повреждённых конструкций | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "h1": "Демонтаж бани — разборка строения и вывоз материалов | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "h1": "Снос сарая — демонтаж хозяйственной постройки и вывоз | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "h1": "Демонтаж веранды — разборка пристройки к дому | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 172,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+      "h1": "Вывоз бетонных плит с участка — погрузка и транспортировка | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/",
+      "h1": "Демонтаж стяжки пола — разборка основания и вывоз строительного мусора | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+      "h1": "Демонтаж тротуарной плитки — снятие покрытия и подготовка основания | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+      "h1": "Демонтаж отмостки вокруг дома — удаление старого покрытия | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+      "h1": "Разбор печи в доме — демонтаж кирпичной печи и дымохода | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 151,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "columnTemplate": "402px 402px",
+          "cardCount": 4,
+          "cards": [
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 17,
+              "overflow": "hidden",
+              "imageRadius": 16,
+              "captionPadding": "12px 14px 13px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+      "h1": "Инженерный замер участка — исходные размеры и отметки | Строй Гарант",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 594,
+      "galleryCount": 0,
+      "galleries": [],
+      "horizontalOverflow": false,
+      "pageErrors": [],
+      "issues": []
+    }
+  },
+  "browser_mobile": {
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 271,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 250,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 334,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 334,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 313,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    },
+    "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+      "http": 200,
+      "requestCount": 1,
+      "requestInsideMain": true,
+      "requestRelativeTop": 292,
+      "galleryCount": 1,
+      "galleries": [
+        {
+          "display": "grid",
+          "columns": 2,
+          "cards": [
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            },
+            {
+              "radius": 13,
+              "overflow": "hidden",
+              "imageRadius": 12,
+              "captionPadding": "10px 10px 11px",
+              "captionBackground": "rgb(245, 248, 242)",
+              "captionWeight": 700
+            }
+          ]
+        }
+      ],
+      "horizontalOverflow": false,
+      "issues": []
+    }
+  },
+  "browser_errors": [],
+  "failures": [],
+  "screenshots": {
+    "desktop": "ukladka-rulonnogo-gazona-after-desktop.png",
+    "mobile": "ukladka-rulonnogo-gazona-after-mobile.png"
+  },
+  "summary": {
+    "pages_checked_desktop": 159,
+    "request_inside_content_pages": 159,
+    "request_count_failures": 0,
+    "request_position_failures": 0,
+    "gallery_pages_checked_desktop": 23,
+    "gallery_pages_checked_mobile": 23,
+    "gallery_style_failures": 0,
+    "mobile_overflow_failures": 0,
+    "http_errors": 0,
+    "page_exceptions": 0,
+    "failed_pages": 0
+  }
+}
