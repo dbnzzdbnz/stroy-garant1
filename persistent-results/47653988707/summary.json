@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:17:01.947417+00:00",
+  "finished_at_utc": "2026-12-06T13:17:16.716076+00:00",
+  "total_duration_seconds": 14.769,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-source-review",
+      "name": "Identify active homepage, mega-menu and service-grid source code",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 14.759,
+      "started_at_utc": "2026-12-06T13:17:01.955463+00:00",
+      "finished_at_utc": "2026-12-06T13:17:16.714061+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-source-review\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-source-review/workspace",
+      "stdout": "tasks/homepage-source-review/stdout.log",
+      "stderr": "tasks/homepage-source-review/stderr.log",
+      "artifacts": [
+        "tasks/homepage-source-review/artifacts/homepage-source-review.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

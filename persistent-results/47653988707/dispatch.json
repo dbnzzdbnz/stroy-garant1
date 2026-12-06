@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "7a52622035c04b4fbdb79d809197317409497062",
+  "run_id": "47653988707",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-service-grid-source-review-20261206.json",
+      "name": "Read homepage templates, shared header and frontend styles — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
