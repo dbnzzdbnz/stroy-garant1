@@ -1,0 +1,302 @@
+{
+  "root_items": [
+    {
+      "name": ".htaccess",
+      "path": ".htaccess",
+      "type": "file",
+      "size": 2023
+    },
+    {
+      "name": "001.png",
+      "path": "001.png",
+      "type": "file",
+      "size": 2473566
+    },
+    {
+      "name": "1",
+      "path": "1",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "size": 157
+    },
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "company-information.html",
+      "path": "company-information.html",
+      "type": "file",
+      "size": 9325
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "css",
+      "path": "css",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "favicon.ico",
+      "path": "favicon.ico",
+      "type": "file",
+      "size": 123058
+    },
+    {
+      "name": "form-handler.php",
+      "path": "form-handler.php",
+      "type": "file",
+      "size": 9126
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file",
+      "size": 171504
+    },
+    {
+      "name": "index.php",
+      "path": "index.php",
+      "type": "file",
+      "size": 45015
+    },
+    {
+      "name": "js",
+      "path": "js",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "kontakty.php",
+      "path": "kontakty.php",
+      "type": "file",
+      "size": 20447
+    },
+    {
+      "name": "page-checklist-before-sitemap-fix-20261203.html",
+      "path": "page-checklist-before-sitemap-fix-20261203.html",
+      "type": "file",
+      "size": 95224
+    },
+    {
+      "name": "page-checklist.html",
+      "path": "page-checklist.html",
+      "type": "file",
+      "size": 95086
+    },
+    {
+      "name": "page-template.php",
+      "path": "page-template.php",
+      "type": "file",
+      "size": 4933
+    },
+    {
+      "name": "personal-data-consent.html",
+      "path": "personal-data-consent.html",
+      "type": "file",
+      "size": 10813
+    },
+    {
+      "name": "privacy-policy.html",
+      "path": "privacy-policy.html",
+      "type": "file",
+      "size": 15031
+    },
+    {
+      "name": "robots.txt",
+      "path": "robots.txt",
+      "type": "file",
+      "size": 113
+    },
+    {
+      "name": "seo_standard_stroy_garant.md",
+      "path": "seo_standard_stroy_garant.md",
+      "type": "file",
+      "size": 78270
+    },
+    {
+      "name": "service-pages.json",
+      "path": "service-pages.json",
+      "type": "file",
+      "size": 47433
+    },
+    {
+      "name": "service-terms.html",
+      "path": "service-terms.html",
+      "type": "file",
+      "size": 9827
+    },
+    {
+      "name": "site-footer.php",
+      "path": "site-footer.php",
+      "type": "file",
+      "size": 14234
+    },
+    {
+      "name": "site-header.php",
+      "path": "site-header.php",
+      "type": "file",
+      "size": 193753
+    },
+    {
+      "name": "site-page-router.php",
+      "path": "site-page-router.php",
+      "type": "file",
+      "size": 5748992
+    },
+    {
+      "name": "sitemap.xml",
+      "path": "sitemap.xml",
+      "type": "file",
+      "size": 19653
+    },
+    {
+      "name": "spasibo.php",
+      "path": "spasibo.php",
+      "type": "file",
+      "size": 2681
+    },
+    {
+      "name": "styleguide.html",
+      "path": "styleguide.html",
+      "type": "file",
+      "size": 22507
+    },
+    {
+      "name": "Логотип «Стройгарант» с экскаватором.png",
+      "path": "Логотип «Стройгарант» с экскаватором.png",
+      "type": "file",
+      "size": 1709982
+    }
+  ],
+  "index_include_statements": [
+    "require __DIR__ . '/site-header.php'",
+    "require __DIR__ . '/site-footer.php'"
+  ],
+  "index_matches": {
+    "пространство для жизни": [],
+    "создаём пространство": [
+      "\"intro-head\">\r\r\r\n          <div class=\"section-title\">\r\r\r\n            <span class=\"section-leaf\" aria-hidden=\"true\"><svg viewBox=\"0 0 42 42\"><path d=\"M7 35C14 17 24 8 37 6c0 16-8 28-23 30-3 0-5 0-7-1Z\"/><path d=\"M7 36 31 11M18 24l-1-7M25 17l7 1\"/></svg></span>\r\r\r\n            <h2 id=\"services-title\">Создаём пространство <span>для жизни</span></h2>\r\r\r\n          </div>\r\r\r\n          <div class=\"intro-copy\">Продумываем территорию как единое пространство: рельеф, водоотведение, покрытия, газон и растения. Каждый этап работает на общий результат.</div>\r\r\r\n          <div class=\"benefits\" aria-label=\"Принципы работы\">\r\r\r\n            <div class=\"benefit\"><span class=\"benefit-icon\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span><span>Комплексный<br>подход</span></div>\r\r\r\n            <div class=\"benefit\"><span class=\"benefit-icon\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3 20 6v6c0 5-3 8-8 10-5-2-8-5-8-10V6l8-3Z\"/><path ",
+      "le>\r\r\r\n          <article class=\"process-card\"><span class=\"process-no\">02</span><h3>Продумываем план</h3><p>Определяем состав работ и последовательность: от подготовки основания до финального озеленения.</p></article>\r\r\r\n          <article class=\"process-card\"><span class=\"process-no\">03</span><h3>Создаём пространство</h3><p>Объединяем инженерные решения, покрытия и растения в цельный и удобный участок.</p></article>\r\r\r\n        </div>\r\r\r\n      </div>\r\r\r\n    </section>\r\r\r\n\r\r\r\n    <section class=\"section\" id=\"projects\" aria-labelledby=\"projects-title\">\r\r\r\n      <div class=\"wrap\">\r\r\r\n        <div class=\"feature-band\">\r\r\r\n          <img class=\"feature-band__photo\" src=\"assets/urban-feature-hardscaping-2026.png\" alt=\"Укладка городской тротуарной плитки и бордюров на общественной пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"1672\" height=\"941\">\r\r\r\n          <div>\r\r\r\n            <div class=\"section-kicker\" style=\"color:var(--lime)\">Целостный результат</div>\r\r\r\n            <h2"
+    ],
+    "создаем пространство": [],
+    "urban-service-parent": [
+      "vg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg></span><span>Внимание<br>к деталям</span></div>\r\r\r\n          </div>\r\r\r\n        </div>\r\r\r\n        <div class=\"service-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробне",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnye-raboty/\" aria-label=\"Подробнее: Ландшафтные работы\" title=\"Открыть раздел: Ландшафтные работы\"><span>Подробнее<",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">03</span><h3>Инженерные коммуникации</h3><p>Дренаж, автополив и решения для отвода дождевой воды.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernye-kommunikatsii/\" aria-label=\"Подробнее: Инженерные коммуникации\" title=\"Открыть раздел: Инженерные коммуникации\"><span>Подробнее",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">04</span><h3>Озеленение</h3><p>Посадка деревьев, кустарников и создание цветников.</p><a class=\"service-card__more\" href=\"/uslugi/ozelenenie/\" aria-label=\"Подробнее: Озеленение\" title=\"Открыть раздел: Озеленение\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">05</span><h3>Благоустройство</h3><p>Мощение дорожек, устройство площадок, парковок и отмостки.</p><a class=\"service-card__more\" href=\"/uslugi/blagoustroystvo/\" aria-label=\"Подробнее: Благоустройство\" title=\"Открыть раздел: Благоустройство\"><span>Подробнее</span><span class=\"service-card__",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"/><path d=\"m14 4 2-2 4 4-2 2\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">06</span><h3>Уборка и расчистка</h3><p>Расчистка территории, покос, обрезка и уборка растительных отходов.</p><a class=\"service-card__more\" href=\"/uslugi/uborka-i-raschistka/\" aria-label=\"Подробнее: Уборка и расчистка\" title=\"Открыть раздел: Уборка и расчистка\"><span>Подробнее</span><span clas",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"service-card__more\" href=\"/uslugi/snos-i-demontazh/\" aria-label=\"Подробнее: Снос и демонтаж\" title=\"Открыть раздел: Снос и демонтаж\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidd",
+      "0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4M12 8v4l3 2\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения и подготовка данных для планирования.</p><a class=\"service-card__more\" href=\"/uslugi/inzhenernyy-zamer/\" aria-label=\"Подробнее: Инженерный замер\" title=\"Открыть раздел: Инженерный замер\"><span>Подробнее</span><span c"
+    ],
+    "service-grid": [
+      "><span>Планирование<br>этапов</span></div>\r\r\r\n            <div class=\"benefit\"><span class=\"benefit-icon\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg></span><span>Внимание<br>к деталям</span></div>\r\r\r\n          </div>\r\r\r\n        </div>\r\r\r\n        <div class=\"service-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-d"
+    ],
+    "service-card": [
+      "\r\n            <div class=\"benefit\"><span class=\"benefit-icon\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg></span><span>Внимание<br>к деталям</span></div>\r\r\r\n          </div>\r\r\r\n        </div>\r\r\r\n        <div class=\"service-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный д",
+      "benefit\"><span class=\"benefit-icon\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg></span><span>Внимание<br>к деталям</span></div>\r\r\r\n          </div>\r\r\r\n        </div>\r\r\r\n        <div class=\"service-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть разд",
+      "ervice-grid\">\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ari",
+      "ественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"asse",
+      "ыми домами\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landsc",
+      "=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"a",
+      "rd__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Подробнее: Ландшафтный дизайн\" title=\"Открыть раздел: Ландшафтный дизайн\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"",
+      "ss=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"service-card__more\" href=\"/uslugi/landshaftnye-raboty/\" aria-label=\"Подробнее: Ландшафтные раб"
+    ],
+    "homepage": [],
+    "hero": [
+      "escription = 'Ландшафтный дизайн, земляные работы, дренаж, инженерные коммуникации, озеленение и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->\r\r\n<main id=\"main\">\r\r\r\n    <section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n       ",
+      ", земляные работы, дренаж, инженерные коммуникации, озеленение и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->\r\r\n<main id=\"main\">\r\r\r\n    <section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные",
+      "ные коммуникации, озеленение и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->\r\r\n<main id=\"main\">\r\r\r\n    <section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройс",
+      "и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->\r\r\n<main id=\"main\">\r\r\r\n    <section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовк",
+      "-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.</p>\r\r\r\n          <div class=\"hero-actions\">\r\r\r\n            <button class=\"btn btn--hero\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none",
+      "img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.</p>\r\r\r\n          <div class=\"hero-actions\">\r\r\r\n            <button class=\"btn btn--hero\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width",
+      "\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.</p>\r\r\r\n          <div class=\"hero-actions\">\r\r\r\n            <button class=\"btn btn--hero\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\r\n            <a class=\"text-link\" href=\"#services\">Смотреть услуги <svg class=\"sg-inline-icon sg-icon-down\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round",
+      "стки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.</p>\r\r\r\n          <div class=\"hero-actions\">\r\r\r\n            <button class=\"btn btn--hero\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\r\n            <a class=\"text-link\" href=\"#services\">Смотреть услуги <svg class=\"sg-inline-icon sg-icon-down\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></a"
+    ]
+  },
+  "expected_parent_images": [
+    {
+      "path": "assets/urban-service-parent-01-landscape-design-2026.png",
+      "exists": true,
+      "size": 3666250,
+      "sha256": "8fc9c9ae6979fa69dbdd9feb11c9702adc650b045fd69d7e3aeb88530559eba2"
+    },
+    {
+      "path": "assets/urban-service-parent-02-landscape-works-2026.png",
+      "exists": true,
+      "size": 2959087,
+      "sha256": "2a2a6e99abcb0cc46108d02dcf9dbea1fe4a5a0401a09f91e251165120c5ba81"
+    },
+    {
+      "path": "assets/urban-service-parent-03-engineering-communications-2026.png",
+      "exists": true,
+      "size": 3306312,
+      "sha256": "29429668db9e2abb1ef75a283c991c74fb769090607e34d84c66afded5b77d45"
+    },
+    {
+      "path": "assets/urban-service-parent-04-greening-2026.png",
+      "exists": true,
+      "size": 3147765,
+      "sha256": "199893cc78d95edc1f12df0d2bb346680df09ff4543f44a50c347806ade89c27"
+    },
+    {
+      "path": "assets/urban-service-parent-05-site-improvement-2026.png",
+      "exists": true,
+      "size": 2834962,
+      "sha256": "74f316beb765b09a9309f41de322f9010515b93d4c0b6816897b0722ad71480b"
+    },
+    {
+      "path": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+      "exists": true,
+      "size": 2955429,
+      "sha256": "6736de177057e9e5389382988e536308dd571dab61b59dfa404e0d8ea4cc6664"
+    },
+    {
+      "path": "assets/urban-service-parent-07-demolition-2026.png",
+      "exists": true,
+      "size": 3197688,
+      "sha256": "68b57b5216fa461557e8709c3d09c4f7f5c4a43b80d8cc3a2dee017f32b3c33f"
+    },
+    {
+      "path": "assets/urban-service-parent-08-engineering-survey-2026.png",
+      "exists": true,
+      "size": 2485267,
+      "sha256": "aba86f07633a25becc430072570e8af6ad8e97874af3bdaa2b87f4ca5ca24e53"
+    }
+  ],
+  "assets_listing_error": null,
+  "header_child_source_contexts": {
+    "Вертикальное проектирование": "\"/uslugi/landshaftnyy-dizayn/\">Ландшафтный дизайн</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\" title=\"Проектирование ландшафта\" aria-label=\"Проектирование ландшафта\">Проект ландшафта</a></h4><ul><li><aВертикальное проектирование<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПроектирование автополива<svg class=\"sg-menu-link-icon\" view",
+    "Устройство дренажа": "/uslugi/inzhenernye-kommunikatsii/\" title=\"Инженерные коммуникации\" aria-label=\"Инженерные коммуникации\">Инженерные сети</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/\">Дренажные системы</a></h4><ul><li><aУстройство дренажа<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aДренаж вокруг дома<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" ",
+    "Посадка деревьев": "ction><section class=\"mega-category\" aria-labelledby=\"mega-heading-2-2\"><h3 id=\"mega-heading-2-2\"><a href=\"/uslugi/ozelenenie/\">Озеленение</a></h3><div class=\"mega-subgroup\"><h4><a href=\"/uslugi/ozelenenie/posadka-rasteniy/\">Посадка растений</a></h4><ul><li><aПосадка деревьев<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"/><path d=\"m19 5-9 9\"/></svg></a></li><li><aПосадка крупномеров<svg class=\"sg-menu-link-icon\" viewBox=\"0 0 24 24\" f"
+  },
+  "root_php_candidates": [
+    "form-handler.php",
+    "index.php",
+    "kontakty.php",
+    "page-template.php",
+    "site-footer.php",
+    "site-header.php",
+    "site-page-router.php",
+    "spasibo.php"
+  ]
+}

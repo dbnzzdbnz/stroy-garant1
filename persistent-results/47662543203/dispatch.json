@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "4582333da39779d83f081bc6acc0301134ad9afc",
+  "run_id": "47662543203",
+  "manifests": [
+    {
+      "path": "inbox/homepage-image-audit-20261206-01.json",
+      "name": "Locate homepage parent-category image sources and PHP includes — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

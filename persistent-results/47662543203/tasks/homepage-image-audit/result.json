@@ -1,0 +1,24 @@
+{
+  "id": "homepage-image-audit",
+  "name": "Verify existing parent category image assets and find homepage section source",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 16.705,
+  "started_at_utc": "2026-12-06T14:44:20.852502+00:00",
+  "finished_at_utc": "2026-12-06T14:44:37.557945+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-image-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-image-audit/workspace",
+  "stdout": "tasks/homepage-image-audit/stdout.log",
+  "stderr": "tasks/homepage-image-audit/stderr.log",
+  "artifacts": [
+    "tasks/homepage-image-audit/artifacts/homepage-images-and-includes.json"
+  ],
+  "error": null
+}
