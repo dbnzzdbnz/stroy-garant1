@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a5cbb17e4c74fdc3cde65df17ead7cdf04f6a4e7",
+  "run_id": "47674376255",
+  "manifests": [
+    {
+      "path": "inbox/reposition-service-request-cta-20261206-01.json",
+      "name": "Move shared request block above service columns for early visibility",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "reposition-service-request-cta",
+  "name": "Place shared CTA as full-width row ahead of service navigation and retest desktop/mobile",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 4.785,
+  "started_at_utc": "2026-12-06T16:40:56.243706+00:00",
+  "finished_at_utc": "2026-12-06T16:41:01.028261+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reposition-service-request-cta\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reposition-service-request-cta/workspace",
+  "stdout": "tasks/reposition-service-request-cta/stdout.log",
+  "stderr": "tasks/reposition-service-request-cta/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
