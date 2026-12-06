@@ -1,0 +1,165 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47713751113",
+  "run_attempt": 1,
+  "source_commit": "523d3c437e07f32c64e176f09b1e063ec2689821",
+  "results_branch": "sandbox-results/run-47713751113-attempt-1",
+  "published_at_utc": "2026-12-06T23:05:54.692138+00:00",
+  "persisted_file_count": 29,
+  "persisted_bytes": 5057365,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 522,
+      "sha256": "5a92f115091dc34d1bb17b4708bcc59f9f93afc2f0f93c45fb14224e43dd751b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 3696,
+      "sha256": "07b86b3a3218d1799a0fec766ab79b0f2a06979199e7b50b99703624e00c173c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2821,
+      "sha256": "45e1f15a074e2826855ad26688e34dd4e375f79d6cf454da35e69fa2e0c5b953"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/illustrative-object-image-generation-report.json",
+      "size_bytes": 13329,
+      "sha256": "1a885d1e7601b6494508c0f510bbcff94b702604cc13c49f7c575547976deb24"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/illustrative-objects-contact-sheet.png",
+      "size_bytes": 2696696,
+      "sha256": "a1bc8ecfb8a9adda03220e96df129144b0744c5fbbcac425e51002c9f41f0408"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-01-landscape-garden.png",
+      "size_bytes": 112491,
+      "sha256": "a3c7244d917df35a88520f8e40f6746f9a8e81fb602eb3aed8500757e81a5dee"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-02-earthworks-excavator.png",
+      "size_bytes": 111079,
+      "sha256": "8598402a4d06488c7882e8ed4bf155863d4b9f2c51925920d731e4ad4938bec8"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-03-drainage-trench.png",
+      "size_bytes": 129778,
+      "sha256": "b71d31d95967262646b7bb349a50cb7df830ca3a687c6242c11e0f21151f7775"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-04-automatic-irrigation.png",
+      "size_bytes": 116549,
+      "sha256": "799417c242b4f403f70769f2613ba8632d38deca2230648109598ec4d4dff7fd"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-05-rolled-turf.png",
+      "size_bytes": 105236,
+      "sha256": "18816d8db01747d582745fe4b352bf9e94cf961d44b1f96405087cf3123ebd0b"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-06-paving-path.png",
+      "size_bytes": 120092,
+      "sha256": "778ea9fea230639d53e8e48c4eb6f6dfc5f56f0a164bbca7da46011cea0aa50d"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-07-tree-planting.png",
+      "size_bytes": 121990,
+      "sha256": "ccbeddf72ba036bcdf787f9457e2fe245bd465bb535ff41e14d662cc1e0da75d"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-08-gravel-parking.png",
+      "size_bytes": 117827,
+      "sha256": "d994a1f46d41078804bb25620cdf1008d74ee35953d43b47cff9ff0d7bbc206a"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-09-stone-retaining-wall.png",
+      "size_bytes": 120027,
+      "sha256": "7c7b1d5d6f79890ba48a8dea92d8ecd4e0b7d4168cb6522e5486e3ffd2654e40"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-10-garden-terrace.png",
+      "size_bytes": 122438,
+      "sha256": "54e728c5cf2803d006b97c9174a0b9f1a1158bd52ceabc933bb0e97ab9bec953"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-11-site-clearing.png",
+      "size_bytes": 116100,
+      "sha256": "365627aef1626d2a27fde29da956ac876e45f13abcd966375fb2fcf0b18214dd"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-12-mini-tractor.png",
+      "size_bytes": 118605,
+      "sha256": "2327a70b6c695f83d88cc7dd165d118c5c760a7120f19791cb07deeb6251d778"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-13-stormwater-channel.png",
+      "size_bytes": 116299,
+      "sha256": "76a5503163089f3d3a248cb6cd28dc27a9a976e6a4675d1e2e8f910e6fa7c39c"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-14-geodetic-survey.png",
+      "size_bytes": 108552,
+      "sha256": "c88009ec393d9ccda7ea59fb2f1c17bd2bf36831e97b80e08ebe6d0b2f6d959d"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-15-garden-fence.png",
+      "size_bytes": 107583,
+      "sha256": "cc6729aa9bbaf3a1db7ed882cb78522a21812fcd0bdaa075b210d27dee26914c"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-16-stone-patio.png",
+      "size_bytes": 107242,
+      "sha256": "4e108e0e092c1f5e7b718d59b05f4cf0209175dc94246977b3de71b983df6e6f"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-17-lawn-edging.png",
+      "size_bytes": 125006,
+      "sha256": "a6306fc11e55f3c8bb9067eed56bca7a1d006f98734f7c14f92f16444034555d"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-18-foundation-excavation.png",
+      "size_bytes": 117096,
+      "sha256": "01aaf264be6961e1f42d9106d8cb38d401709b04122770a352e5574501635349"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-19-conifer-planting.png",
+      "size_bytes": 122211,
+      "sha256": "9165a53b0b7f87bd905bf243ee8999f1eb054c6369e2f36868b26de1178b806e"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-20-complete-garden.png",
+      "size_bytes": 107770,
+      "sha256": "1dd848dbb21aa709f1df684c83843f9f9e342e84c0665a96d8e5c0e2f0772ca1"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/result.json",
+      "size_bytes": 3107,
+      "sha256": "d59f8bc9f40533c0577f00425b188cd87b3915e6acb4541c1c8df70b3871f270"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/stdout.log",
+      "size_bytes": 4460,
+      "sha256": "817a96fd91eb32eba181abfa0965e14606ce31936783b666e0f928f1b91a7cc4"
+    },
+    {
+      "path": "tasks/generate-20-object-illustrations/workspace/_cloud_task.py",
+      "size_bytes": 8763,
+      "sha256": "c8bd9f6ed5456bf276bcd9cbd057979ed1b5f8df750055be4b03e412bde5dc88"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47713751113"
+}

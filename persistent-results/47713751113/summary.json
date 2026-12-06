@@ -1,0 +1,63 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T23:03:51.730750+00:00",
+  "finished_at_utc": "2026-12-06T23:05:52.825522+00:00",
+  "total_duration_seconds": 121.095,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "generate-20-object-illustrations",
+      "name": "Generate one 4x5 contact sheet through Crazyrouter, slice into 20 PNG tiles, upload with SHA-256 verification",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 121.082,
+      "started_at_utc": "2026-12-06T23:03:51.738813+00:00",
+      "finished_at_utc": "2026-12-06T23:05:52.824700+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\generate-20-object-illustrations\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/generate-20-object-illustrations/workspace",
+      "stdout": "tasks/generate-20-object-illustrations/stdout.log",
+      "stderr": "tasks/generate-20-object-illustrations/stderr.log",
+      "artifacts": [
+        "tasks/generate-20-object-illustrations/artifacts/illustrative-object-image-generation-report.json",
+        "tasks/generate-20-object-illustrations/artifacts/illustrative-objects-contact-sheet.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-01-landscape-garden.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-02-earthworks-excavator.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-03-drainage-trench.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-04-automatic-irrigation.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-05-rolled-turf.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-06-paving-path.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-07-tree-planting.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-08-gravel-parking.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-09-stone-retaining-wall.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-10-garden-terrace.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-11-site-clearing.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-12-mini-tractor.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-13-stormwater-channel.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-14-geodetic-survey.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-15-garden-fence.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-16-stone-patio.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-17-lawn-edging.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-18-foundation-excavation.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-19-conifer-planting.png",
+        "tasks/generate-20-object-illustrations/artifacts/uslugi-illustration-20-complete-garden.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
