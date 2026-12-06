@@ -1,0 +1,28 @@
+{
+  "id": "final-qa-mega-menu-services-about-corrected",
+  "name": "Verify current deployed files, all mega menu and category images, 20 generated objects, and /o-kompanii/ on desktop/mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 39.224,
+  "started_at_utc": "2026-12-06T23:17:35.477409+00:00",
+  "finished_at_utc": "2026-12-06T23:18:14.701534+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\final-qa-mega-menu-services-about-corrected\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-qa-mega-menu-services-about-corrected/workspace",
+  "stdout": "tasks/final-qa-mega-menu-services-about-corrected/stdout.log",
+  "stderr": "tasks/final-qa-mega-menu-services-about-corrected/stderr.log",
+  "artifacts": [
+    "tasks/final-qa-mega-menu-services-about-corrected/artifacts/about-final-desktop.png",
+    "tasks/final-qa-mega-menu-services-about-corrected/artifacts/about-final-mobile.png",
+    "tasks/final-qa-mega-menu-services-about-corrected/artifacts/final-services-about-mega-menu-qa.json",
+    "tasks/final-qa-mega-menu-services-about-corrected/artifacts/uslugi-final-desktop.png",
+    "tasks/final-qa-mega-menu-services-about-corrected/artifacts/uslugi-final-mobile.png"
+  ],
+  "error": null
+}

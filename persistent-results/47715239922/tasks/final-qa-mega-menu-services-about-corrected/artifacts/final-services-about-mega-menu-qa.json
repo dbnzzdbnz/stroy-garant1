@@ -1,0 +1,163 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "database_modified": false
+  },
+  "file_hashes": {
+    "site-header.php": {
+      "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "matches_expected": true
+    },
+    "site-page-router.php": {
+      "sha256": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898",
+      "matches_expected": true
+    },
+    "css/internal-pages.css": {
+      "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+      "matches_expected": true
+    }
+  },
+  "mega_menu": {
+    "images_per_page": 16,
+    "root_relative_src_count": 16,
+    "unique_image_files": 8,
+    "desktop_mobile_asset_http_checks": 32,
+    "desktop_mobile_asset_http_passed": true
+  },
+  "services": {
+    "category_cards": 8,
+    "illustrative_object_rows": 20,
+    "authentic_review_texts_fabricated": false,
+    "real_customer_reviews": "awaiting verified customer text and permission"
+  },
+  "about": {
+    "benefit_cards": 4,
+    "process_steps": 4,
+    "placeholder_sections": 0
+  },
+  "browser": {
+    "desktop": {
+      "home": {
+        "url": "https://stroy-garant1.ru/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": null,
+        "horizontal_overflow": false
+      },
+      "services": {
+        "url": "https://stroy-garant1.ru/uslugi/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-service-company-visuals1",
+        "service_grid_count": 1,
+        "service_card_count": 8,
+        "styled_round_link_count": 8,
+        "unmatched_card_cta_count": 0,
+        "object_row_count": 20,
+        "review_note_count": 1,
+        "placeholder_count": 0,
+        "grid_columns": "276.5px 276.5px 276.5px 276.5px",
+        "object_image_count": 20,
+        "category_image_count": 8,
+        "horizontal_overflow": false
+      },
+      "about": {
+        "url": "https://stroy-garant1.ru/o-kompanii/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-service-company-visuals1",
+        "about_root_count": 1,
+        "about_heading_count": 6,
+        "about_benefits_count": 4,
+        "about_steps_count": 4,
+        "about_placeholder_count": 0,
+        "horizontal_overflow": false
+      },
+      "nested": {
+        "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css",
+        "mega_menu_unique_asset_count": 8,
+        "horizontal_overflow": false
+      }
+    },
+    "mobile": {
+      "home": {
+        "url": "https://stroy-garant1.ru/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": null,
+        "horizontal_overflow": false
+      },
+      "services": {
+        "url": "https://stroy-garant1.ru/uslugi/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-service-company-visuals1",
+        "service_grid_count": 1,
+        "service_card_count": 8,
+        "styled_round_link_count": 8,
+        "unmatched_card_cta_count": 0,
+        "object_row_count": 20,
+        "review_note_count": 1,
+        "placeholder_count": 0,
+        "grid_columns": "358px",
+        "object_image_count": 20,
+        "category_image_count": 8,
+        "horizontal_overflow": false
+      },
+      "about": {
+        "url": "https://stroy-garant1.ru/o-kompanii/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-service-company-visuals1",
+        "about_root_count": 1,
+        "about_heading_count": 6,
+        "about_benefits_count": 4,
+        "about_steps_count": 4,
+        "about_placeholder_count": 0,
+        "horizontal_overflow": false
+      },
+      "nested": {
+        "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "internal_stylesheet": "https://stroy-garant1.ru/css/internal-pages.css",
+        "mega_menu_unique_asset_count": 8,
+        "horizontal_overflow": false
+      }
+    }
+  },
+  "asset_http_checks": 72,
+  "expected_asset_http_checks": 72,
+  "asset_http_failures": [],
+  "page_errors": [],
+  "failures": [],
+  "database_modified": false
+}

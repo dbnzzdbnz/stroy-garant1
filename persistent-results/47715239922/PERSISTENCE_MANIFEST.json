@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47715239922",
+  "run_attempt": 1,
+  "source_commit": "c719b07d5144f6bd008e00b52385dcaeb7789a1d",
+  "results_branch": "sandbox-results/run-47715239922-attempt-1",
+  "published_at_utc": "2026-12-06T23:18:16.243135+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 4073069,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 541,
+      "sha256": "d91d3128bfb1a49e95bf23c9e8182d3a914918d34f6e76fd9e1e10a83537030c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1969,
+      "sha256": "9d3dc9aed2673a41615fa8382f0f3536511c365ba32300bb36bba106aa67cc4e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1269,
+      "sha256": "70031f093991c0416b1e5fbb07dd7b8e8bf433580ebcc7ccd489b54620524ca1"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/artifacts/about-final-desktop.png",
+      "size_bytes": 1928507,
+      "sha256": "d88d799f440fb9a3a81d9b963179ab8b938912c705195743e8cc4332c334386f"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/artifacts/about-final-mobile.png",
+      "size_bytes": 235013,
+      "sha256": "80977d32d2d4107c7ca18468a94df01136d687adcbcda97773f0a548361a214d"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/artifacts/final-services-about-mega-menu-qa.json",
+      "size_bytes": 5491,
+      "sha256": "8877636b283e73ae123525a702ecbab3556430ae8c40a0e3c6b541e24ae49d41"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/artifacts/uslugi-final-desktop.png",
+      "size_bytes": 1607634,
+      "sha256": "25d4e1c6dcd9a8a630cfeaf138e7de70459290fc17ade9ba58dcb2cc25ccc8cd"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/artifacts/uslugi-final-mobile.png",
+      "size_bytes": 276606,
+      "sha256": "6e4eae23c7cb665de5d239c0ba81441546d3c17ee91636c0e7a1cf6627d21082"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/result.json",
+      "size_bytes": 1449,
+      "sha256": "be406593b63547a936034cb5c5f1ed23674eb0f2f5ac1c677e5ed41d460d8d9a"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/stdout.log",
+      "size_bytes": 5516,
+      "sha256": "a3d2b7a06eec7a88a7b33241977bb02717fe7abc8d1fbc77a8b7d62fa58c198a"
+    },
+    {
+      "path": "tasks/final-qa-mega-menu-services-about-corrected/workspace/_cloud_task.py",
+      "size_bytes": 9074,
+      "sha256": "ac92c5b764d40fe9000f54c2d947191e324cd21c8dab52cf992503691eb025d4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47715239922"
+}
