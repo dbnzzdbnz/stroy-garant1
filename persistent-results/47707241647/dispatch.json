@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "174edf12ba245a2552bffdc15bcb2f27b62c072c",
+  "run_id": "47707241647",
+  "manifests": [
+    {
+      "path": "inbox/fix-service-request-and-gallery-layouts-20261207.json",
+      "name": "Move service request forms into content and redesign all service photo galleries",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

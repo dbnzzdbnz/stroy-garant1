@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47707241647",
+  "run_attempt": 1,
+  "source_commit": "174edf12ba245a2552bffdc15bcb2f27b62c072c",
+  "results_branch": "sandbox-results/run-47707241647-attempt-1",
+  "published_at_utc": "2026-12-06T22:00:18.317451+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 46381,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 539,
+      "sha256": "cda63c7eb486e0cf8bddc0d62afc774a39b476306c7901c3a4019d4bc45292a8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1449,
+      "sha256": "d6004429c3d11903af5288db8510c2ffad6ac27eed527d9ba4328830b99f382a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 814,
+      "sha256": "d5c62806aff4f6039642dc296d677a98622b6788384413349d1c4b8879ac47b9"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/result.json",
+      "size_bytes": 955,
+      "sha256": "198fc2f6ce3ab4d1d950de651f8efb1dd02f54dab9a15e4f96421066592e19ad"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/stderr.log",
+      "size_bytes": 358,
+      "sha256": "a195c21044e4f88f2c5b9862169ea1b656c5c63f8140aed4b7fb59bec7b51bb5"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fix-service-request-content-and-galleries/workspace/_cloud_task.py",
+      "size_bytes": 42266,
+      "sha256": "25fea8fcc5b12ace8ff78a59a4268d8b9d567b7234bd90c774d90dd369e0a53b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47707241647"
+}

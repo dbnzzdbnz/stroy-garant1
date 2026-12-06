@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\fix-service-request-content-and-galleries\workspace\_cloud_task.py", line 111, in <module>
+    raise RuntimeError("The audited CTA insertion logic was not found exactly once.")
+RuntimeError: The audited CTA insertion logic was not found exactly once.

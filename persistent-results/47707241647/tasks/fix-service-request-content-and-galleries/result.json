@@ -1,0 +1,22 @@
+{
+  "id": "fix-service-request-content-and-galleries",
+  "name": "Relocate all existing service request forms and apply two-column rounded gallery styling",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 4.361,
+  "started_at_utc": "2026-12-06T22:00:12.234657+00:00",
+  "finished_at_utc": "2026-12-06T22:00:16.597534+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\fix-service-request-content-and-galleries\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/fix-service-request-content-and-galleries/workspace",
+  "stdout": "tasks/fix-service-request-content-and-galleries/stdout.log",
+  "stderr": "tasks/fix-service-request-content-and-galleries/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
