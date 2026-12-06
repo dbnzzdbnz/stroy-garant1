@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect script placement before service request form integration",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "audit-service-js-placement",
+      "name": "Verify contact UI script execution order and existing form styling",
+      "code": "from __future__ import annotations\nimport os,sys,json,re\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\nchecks={\n \"site-header.php\":[r\"contact-ui\\.js\",r\"service-pages\\.css\",r\"internal-pages\\.css\",r\"</body>\",r\"sg-callback-form\",r\"sg-modal-submit\",r\"sg-callback-form\\s+label\",r\"sg-form-honeypot\"],\n \"site-page-router.php\":[r\"pageBodyHtml\",r\"echo\\s+\\$pageBodyHtml\",r\"require.*site-header\",r\"contact-ui\\.js\",r\"pageStylesheetUrl\"],\n \"js/contact-ui.js\":[r\"input\\[type.?tel\",r\"PhoneMask\",r\"applyPhoneMask\",r\"mailForms\",r\"data-sg-mail-form\",r\"const form = document.getElementById\"],\n \"css/service-pages.css\":[r\"sg-service-page-cta\",r\"sg-service-main\",r\"sg-text-service\"]\n}\nfor path,patterns in checks.items():\n try:\n  raw=api.read_bytes(path);txt=raw.decode(\"utf-8-sig\",errors=\"replace\")\n  found=[]\n  for pat in patterns:\n   for m in list(re.finditer(pat,txt,re.I))[:8]:\n    a=max(0,m.start()-250);b=min(len(txt),m.end()+450)\n    found.append({\"pattern\":pat,\"offset\":m.start(),\"context\":txt[a:b]})\n  result[path]={\"bytes\":len(raw),\"matches\":found}\n except Exception as e:result[path]={\"error\":repr(e)[:250]}\np=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);p.mkdir(parents=True,exist_ok=True)\n(p/\"script-placement-audit.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
