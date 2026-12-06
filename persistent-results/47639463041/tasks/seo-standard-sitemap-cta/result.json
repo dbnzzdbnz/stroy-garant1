@@ -1,0 +1,24 @@
+{
+  "id": "seo-standard-sitemap-cta",
+  "name": "Compare all registry URLs with sitemap and inspect CTA links on representative pages",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 30.754,
+  "started_at_utc": "2026-12-06T10:38:31.372235+00:00",
+  "finished_at_utc": "2026-12-06T10:39:02.127292+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\seo-standard-sitemap-cta\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/seo-standard-sitemap-cta/workspace",
+  "stdout": "tasks/seo-standard-sitemap-cta/stdout.log",
+  "stderr": "tasks/seo-standard-sitemap-cta/stderr.log",
+  "artifacts": [
+    "tasks/seo-standard-sitemap-cta/artifacts/seo-standard-sitemap-cta-audit.json"
+  ],
+  "error": null
+}
