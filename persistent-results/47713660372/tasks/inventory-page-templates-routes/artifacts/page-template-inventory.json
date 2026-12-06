@@ -1,0 +1,331 @@
+{
+  "status": "success",
+  "total_inventory": 897,
+  "php_html_files": [
+    {
+      "path": "cloud-agent/updater.php",
+      "size": 53165
+    },
+    {
+      "path": "company-information.html",
+      "size": 9325
+    },
+    {
+      "path": "form-handler.php",
+      "size": 9126
+    },
+    {
+      "path": "index.html",
+      "size": 171504
+    },
+    {
+      "path": "index.php",
+      "size": 45015
+    },
+    {
+      "path": "kontakty.php",
+      "size": 20447
+    },
+    {
+      "path": "page-checklist-before-sitemap-fix-20261203.html",
+      "size": 95224
+    },
+    {
+      "path": "page-checklist.html",
+      "size": 95086
+    },
+    {
+      "path": "page-template.php",
+      "size": 4933
+    },
+    {
+      "path": "personal-data-consent.html",
+      "size": 10813
+    },
+    {
+      "path": "privacy-policy.html",
+      "size": 15031
+    },
+    {
+      "path": "service-pages.json",
+      "size": 47433
+    },
+    {
+      "path": "service-terms.html",
+      "size": 9827
+    },
+    {
+      "path": "site-footer.php",
+      "size": 14245
+    },
+    {
+      "path": "site-header.php",
+      "size": 221187
+    },
+    {
+      "path": "site-page-router.php",
+      "size": 5748992
+    },
+    {
+      "path": "spasibo.php",
+      "size": 2681
+    },
+    {
+      "path": "styleguide.html",
+      "size": 22507
+    }
+  ],
+  "selected_files": [
+    {
+      "path": "company-information.html",
+      "size": 9325,
+      "matches": [
+        "<h1"
+      ],
+      "beginning": "<!doctype html>\n<html lang=\"ru\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"robots\" content=\"noindex,follow\">\n<title>Сведения об исполнителе — Строй Гарант</title>\n<meta name=\"description\" content=\"Юридическая информация сайта Строй Гарант. Проект документа для заполнения и проверки оператором.\">\n<style>\n:root{color-scheme:light;--ink:#17231b;--muted:#65736a;--green:#204d31;--lime:#a8d85c;--line:#e4eae3}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 8% 12%,rgba(168,216,92,.18),transparent 30%),radial-gradient(circle at 92% 8%,rgba(51,111,75,.14),transparent 28%),#f4f7f2;line-height:1.65}\na{color:#245b37;text-decoration-thickness:1px;text-underline-offset:3px}\na:hover{color:#5d8c29}\n.legal-header{background:linear-gradient(115deg,#07180f,#123a25 58%,#1d4d2e);color:#fff;padding:18px 0;box-shadow:0 12px 35px rgba(8,28,16,.14)}\n.legal-wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}\n.legal-header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}\n.legal-brand{display:flex;align-items:center;gap:11px;text-decoration:none}\n.legal-logo-frame{width:50px;height:52px;flex:0 0 50px;overflow:hidden;display:block}\n.legal-logo-frame img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:left center}\n.legal-wordmark{font-weight:900;font-size:clamp(20px,2.4vw,27px);letter-spacing:-.04em;line-height:1;background:linear-gradient(95deg,#fff 0%,#e0efbd 65%,#a7d95a 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;text-shadow:none;white-space:nowrap}\n.legal-home{color:#f4f8ef;text-decoration:none;font-size:13px;font-weight:700;padding:10px 16px;border:1px solid rgba(255,255,255,.25);border-radius:999px}\n.legal-hero{padding:54px 0 32px;color:#fff;background:linear-gradient(130deg,#0d2417,#1b5633 62%,#274f2a)}\n.legal-eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:#d4e6b4;font-weight:800}\n.legal-hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:12px 0}\n.legal-hero p{max-width:760px;margin:0;color:rgba(255,255,255,.82);font-size:15px}\n.legal-main{padding:34px 0 72px}\n.legal-card{background:#fff;border:1px solid rgba(27,65,39,.1);border-radius:24px;padding:clamp(22px,4vw,46px);box-shadow:0 22px 65px rgba(19,54,30,.09)}\n.legal",
+      "tail": "placeholder\">[дни и часы]</strong>.</p>\n<h2>3. Основные направления услуг</h2>\n<ul><li>Ландшафтное проектирование и планировка территории.</li><li>Земляные и подготовительные работы.</li><li>Дренаж и инженерные коммуникации.</li><li>Озеленение, посадки и газоны.</li><li>Мощение, дорожки, бордюры и благоустройство.</li><li>Расчистка территории и демонтаж.</li></ul>\n<p>Фактически оказываемые услуги, ограничения, наличие обязательных разрешений или лицензий (если применимо) и информация о цене должны быть проверены исполнителем: <strong class=\"placeholder\">[уточнить состав услуг, цены/способ расчёта и специальные требования]</strong>.</p>\n<h2>4. Информация для потребителей</h2>\n<p>Перед публикацией укажите точные сведения об исполнителе и достоверную информацию об услугах, их основных свойствах, цене или способе её определения, сроках, условиях и порядке заключения договора. Если отдельные сведения применимы только к конкретному виду работ, не указывайте их без проверки.</p>\n<div class=\"legal-sources\"><strong>Нормативная основа:</strong> <a href=\"https://www.consultant.ru/document/cons_doc_LAW_305/\" target=\"_blank\" rel=\"noopener noreferrer\">Закон РФ № 2300-1 «О защите прав потребителей»</a>, в том числе статьи 8 и 10 об информации об исполнителе и услугах.</div>\n<p class=\"small-note\">Реквизиты и контакты оставлены незаполненными, так как они не подтверждены содержимым текущей главной страницы.</p>\n</article></div></main>\n<footer class=\"legal-footer\"><div class=\"legal-wrap legal-footer-inner\"><span>© 2026 Строй Гарант</span><span><a href=\"/company-information.html\">Сведения об исполнителе</a><a href=\"/privacy-policy.html\">Политика ПДн</a><a href=\"/personal-data-consent.html\">Согласие ПДн</a><a href=\"/service-terms.html\">Условия услуг</a></span></div></footer>\n</body></html>"
+    },
+    {
+      "path": "index.php",
+      "size": 45015,
+      "matches": [
+        "/uslugi/",
+        "service-grid",
+        "О компании",
+        "<h1"
+      ],
+      "beginning": "<?php\r\r\n// Главная страница Строй Гарант.\r\r\n// Новые PHP-страницы используют тот же site-header.php и site-footer.php.\r\r\ndefine('SG_SITE_BOOTSTRAPPED', true);\r\r\n$pageTitle = 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$pageDescription = 'Ландшафтный дизайн, земляные работы, дренаж, инженерные коммуникации, озеленение и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->\r\r\n<main id=\"main\">\r\r\r\n    <section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\r\r\r\n      <img class=\"hero-photo\" src=\"assets/home-hero-city-improvement-2026.webp\" alt=\"Земляные работы и благоустройство городского двора с мини-экскаватором и многоэтажными домами\" width=\"1672\" height=\"941\" fetchpriority=\"high\" decoding=\"async\">\r\r\r\n      <div class=\"wrap hero-inner\">\r\r\r\n        <div class=\"hero-copy\">\r\r\r\n          <div class=\"eyebrow\">Красивые участки начинаются с правильной основы <svg viewBox=\"0 0 32 32\"><path d=\"M5 26C11 13 18 7 28 5c0 12-6 21-16 22-3 0-5 0-7-1Z\"/><path d=\"M6 27 24 8M15 18l-1-6M20 13l5 1\"/></svg></div>\r\r\r\n          <h1 id=\"hero-title\">Участок мечты —<br>от земли до идеального <span>сада</span></h1>\r\r\r\n          <p class=\"hero-lead\">Земляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.</p>\r\r\r\n          <div class=\"hero-actions\">\r\r\r\n            <button class=\"btn btn--hero\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\r\n            <a class=\"text-link\" href=\"#services\">Смотреть услуги <svg class=\"sg-inline-icon sg-icon-down\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></a>\r\r\r\n          </div>\r\r\r\n          <div class=\"hero-tags\" aria-label=\"Основные направления\">\r\r\r\n            <span class=\"hero-tag\"><span class=\"hero-tag-icon\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4M16 8l-1-3 3-1 2 4\"/><circle cx=\"8\" cy=\"20\" r=\"1.5\"/><circle cx=\"18\" cy=\"20\" r=\"1.5\"/></svg></span>Планировка<br>участка</span>\r\r\r\n            <span class=\"hero-tag\"><span class=\"hero-tag-icon\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V8M12 15C7 14 5 10 5 6c4 0 7 3 7 9ZM12 12c0-5 3-8",
+      "tail": " stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><span>Дренаж и инженерные коммуникации</span></div><div><span class=\"company-point-icon\"><svg class=\"sg-inline-icon sg-icon-check\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><span>Мощение и благоустройство</span></div><div><span class=\"company-point-icon\"><svg class=\"sg-inline-icon sg-icon-check\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><span>Озеленение и посадки</span></div></div>\r\r\r\n<a class=\"btn btn--shine\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>    <section class=\"contact-section\" id=\"contacts\" aria-labelledby=\"contacts-title\">\r\r\r\n      <div class=\"wrap\">\r\r\r\n        <div class=\"contact-panel\">\r\r\r\n          <div>\r\r\r\n            <h2 id=\"contacts-title\">Поговорим о вашем участке?</h2>\r\r\r\n            <p>Расскажите, каким вы хотите видеть пространство. Вместе определим, с чего начать и какие работы помогут прийти к нужному результату.</p>\r\r\r\n            <div class=\"contact-note\">Оставьте заявку — обсудим вашу задачу, этапы работ и удобное время для связи.</div>\r\r\r\n          </div>\r\r\r\n          <button class=\"btn\" type=\"button\" data-modal-open=\"callback\">Вызвать мастера <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\r\n        </div>\r\r\r\n      </div>\r\r\r\n    </section>\r\r\r\n  </main>\r\r\n<?php\r\r\nrequire __DIR__ . '/site-footer.php';\r\r\n?>\r\r\n",
+      "route_refs": [
+        "require __DIR__ . '/site-header.php'",
+        "require __DIR__ . '/site-footer.php'"
+      ]
+    },
+    {
+      "path": "page-checklist-before-sitemap-fix-20261203.html",
+      "size": 95224,
+      "matches": [
+        "/uslugi/",
+        "<h1"
+      ],
+      "beginning": "<!doctype html>\n<html lang=\"ru\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Реестр страниц — Строй Гарант</title>\n<meta name=\"description\" content=\"Рабочий HTML-чек-лист существующих, созданных и запланированных страниц сайта Строй Гарант.\">\n<style>\n:root{color-scheme:light;--bg:#f4f6f3;--card:#fff;--ink:#1d2922;--muted:#66736b;--line:#dfe6df;--green:#246b45;--green2:#e8f3eb;--amber:#9a6518;--amber2:#fff4df;--red:#a23a35;--red2:#fff0ee;--shadow:0 10px 32px rgba(27,48,35,.07)}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}\nheader{background:#183c2b;color:white;padding:34px max(22px,calc((100vw - 1380px)/2)) 30px}\nheader .eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;opacity:.72;font-weight:700}\nh1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:9px 0 8px}header p{max-width:780px;color:#dce9df;margin:0}\nmain{max-width:1380px;margin:24px auto;padding:0 20px 60px}\n.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}\n.stat,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}\n.stat{padding:16px 18px}.stat b{display:block;font-size:27px;line-height:1.1}.stat span{color:var(--muted);font-size:13px}\n.panel{padding:16px;margin-bottom:16px}.progress{height:9px;border-radius:20px;background:#e8ede8;overflow:hidden;margin-top:12px}.progress>i{display:block;height:100%;width:0;background:#39865a;transition:width .2s}\n.controls{display:grid;grid-template-columns:minmax(220px,1fr) 220px 220px auto;gap:10px;align-items:center}\ninput,select,button{font:inherit;border:1px solid #cfd9d0;border-radius:9px;padding:10px 12px;background:white;color:var(--ink);min-height:42px}\nbutton{cursor:pointer;font-weight:650}button:hover{background:#f0f5f0}.hint{font-size:12px;color:var(--muted);margin:10px 0 0}\n.group{margin:18px 0 8px;font-size:16px;font-weight:750}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}\ntable{width:100%;border-collapse:collapse;min-width:880px}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid #edf1ed;vertical-align:middle}\nth{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f9fbf9;position:sticky;top:0;z-index:1}\ntd a{color:#215e3e;text-decoration:none;font-weigh",
+      "tail": "alue;\n const shown=pages.filter(p=>(f==='all'||status(p)===f)&&(k==='all'||p.kind===k)&&(!q||(p.title+' '+p.url+' '+p.category+' '+p.group).toLowerCase().includes(q)));\n const groups=new Map();\n shown.forEach(p=>{const g=p.category+' / '+p.group;if(!groups.has(g))groups.set(g,[]);groups.get(g).push(p)});\n let out='';\n for(const [g,arr] of groups){\n  out+='<h2 class=\"group\">'+esc(g)+' <small>'+arr.length+' страниц</small></h2><div class=\"table-wrap\"><table><thead><tr><th>Страница</th><th>Тип</th><th>HTTP</th><th>Sitemap</th><th>Статус</th></tr></thead><tbody>';\n  for(const p of arr){\n   const s=status(p), code=p.http===null?'—':p.http;\n   out+='<tr><td><a href=\"'+esc(p.final_url||('https://stroy-garant1.ru'+p.url))+'\" target=\"_blank\" rel=\"noopener\">'+esc(p.title)+'</a><small>'+esc(p.url)+'</small></td><td>'+esc(p.kind)+'</td><td class=\"code\">'+esc(code)+(p.probe_error?' <small title=\"'+esc(p.probe_error)+'\">ошибка проверки</small>':'')+'</td><td><span class=\"badge\">'+(p.in_sitemap?'В sitemap':'Нет в sitemap')+'</span></td><td><select class=\"status '+s+'\" data-url=\"'+esc(p.url)+'\">'+Object.entries(labels).map(([v,l])=>'<option value=\"'+v+'\" '+(v===s?'selected':'')+'>'+l+'</option>').join('')+'</select></td></tr>';\n  }\n  out+='</tbody></table></div>';\n }\n $('listing').innerHTML=out||'<div class=\"panel\">По заданным условиям страницы не найдены.</div>';\n document.querySelectorAll('select[data-url]').forEach(el=>el.addEventListener('change',()=>{saved[el.dataset.url]=el.value;save()}));\n}\n['search','filter','kind'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));\n$('reset').addEventListener('click',()=>{if(confirm('Удалить все сохранённые отметки в этом браузере?')){saved={};localStorage.removeItem(key);render()}});\nrender();\n</script></body></html>"
+    },
+    {
+      "path": "page-checklist.html",
+      "size": 95086,
+      "matches": [
+        "/uslugi/",
+        "<h1"
+      ],
+      "beginning": "<!doctype html>\n<html lang=\"ru\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Реестр страниц — Строй Гарант</title>\n<meta name=\"description\" content=\"Рабочий HTML-чек-лист существующих, созданных и запланированных страниц сайта Строй Гарант.\">\n<style>\n:root{color-scheme:light;--bg:#f4f6f3;--card:#fff;--ink:#1d2922;--muted:#66736b;--line:#dfe6df;--green:#246b45;--green2:#e8f3eb;--amber:#9a6518;--amber2:#fff4df;--red:#a23a35;--red2:#fff0ee;--shadow:0 10px 32px rgba(27,48,35,.07)}\n*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}\nheader{background:#183c2b;color:white;padding:34px max(22px,calc((100vw - 1380px)/2)) 30px}\nheader .eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;opacity:.72;font-weight:700}\nh1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:9px 0 8px}header p{max-width:780px;color:#dce9df;margin:0}\nmain{max-width:1380px;margin:24px auto;padding:0 20px 60px}\n.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}\n.stat,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}\n.stat{padding:16px 18px}.stat b{display:block;font-size:27px;line-height:1.1}.stat span{color:var(--muted);font-size:13px}\n.panel{padding:16px;margin-bottom:16px}.progress{height:9px;border-radius:20px;background:#e8ede8;overflow:hidden;margin-top:12px}.progress>i{display:block;height:100%;width:0;background:#39865a;transition:width .2s}\n.controls{display:grid;grid-template-columns:minmax(220px,1fr) 220px 220px auto;gap:10px;align-items:center}\ninput,select,button{font:inherit;border:1px solid #cfd9d0;border-radius:9px;padding:10px 12px;background:white;color:var(--ink);min-height:42px}\nbutton{cursor:pointer;font-weight:650}button:hover{background:#f0f5f0}.hint{font-size:12px;color:var(--muted);margin:10px 0 0}\n.group{margin:18px 0 8px;font-size:16px;font-weight:750}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}\ntable{width:100%;border-collapse:collapse;min-width:880px}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid #edf1ed;vertical-align:middle}\nth{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f9fbf9;position:sticky;top:0;z-index:1}\ntd a{color:#215e3e;text-decoration:none;font-weigh",
+      "tail": "alue;\n const shown=pages.filter(p=>(f==='all'||status(p)===f)&&(k==='all'||p.kind===k)&&(!q||(p.title+' '+p.url+' '+p.category+' '+p.group).toLowerCase().includes(q)));\n const groups=new Map();\n shown.forEach(p=>{const g=p.category+' / '+p.group;if(!groups.has(g))groups.set(g,[]);groups.get(g).push(p)});\n let out='';\n for(const [g,arr] of groups){\n  out+='<h2 class=\"group\">'+esc(g)+' <small>'+arr.length+' страниц</small></h2><div class=\"table-wrap\"><table><thead><tr><th>Страница</th><th>Тип</th><th>HTTP</th><th>Sitemap</th><th>Статус</th></tr></thead><tbody>';\n  for(const p of arr){\n   const s=status(p), code=p.http===null?'—':p.http;\n   out+='<tr><td><a href=\"'+esc(p.final_url||('https://stroy-garant1.ru'+p.url))+'\" target=\"_blank\" rel=\"noopener\">'+esc(p.title)+'</a><small>'+esc(p.url)+'</small></td><td>'+esc(p.kind)+'</td><td class=\"code\">'+esc(code)+(p.probe_error?' <small title=\"'+esc(p.probe_error)+'\">ошибка проверки</small>':'')+'</td><td><span class=\"badge\">'+(p.in_sitemap?'В sitemap':'Нет в sitemap')+'</span></td><td><select class=\"status '+s+'\" data-url=\"'+esc(p.url)+'\">'+Object.entries(labels).map(([v,l])=>'<option value=\"'+v+'\" '+(v===s?'selected':'')+'>'+l+'</option>').join('')+'</select></td></tr>';\n  }\n  out+='</tbody></table></div>';\n }\n $('listing').innerHTML=out||'<div class=\"panel\">По заданным условиям страницы не найдены.</div>';\n document.querySelectorAll('select[data-url]').forEach(el=>el.addEventListener('change',()=>{saved[el.dataset.url]=el.value;save()}));\n}\n['search','filter','kind'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));\n$('reset').addEventListener('click',()=>{if(confirm('Удалить все сохранённые отметки в этом браузере?')){saved={};localStorage.removeItem(key);render()}});\nrender();\n</script></body></html>"
+    },
+    {
+      "path": "page-template.php",
+      "size": 4933,
+      "matches": [
+        "<h1"
+      ],
+      "beginning": "<?php\n// Общий шаблон внутренних страниц.\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\n    http_response_code(404);\n    exit;\n}\n$pageTitle = (isset($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';\n$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;\n$sgHeroIntro = (isset($pageHeroIntro) && is_string($pageHeroIntro)) ? $pageHeroIntro : '';\n$sgHeroEyebrow = (isset($pageHeroEyebrow) && is_string($pageHeroEyebrow)) ? $pageHeroEyebrow : 'СТРОЙ ГАРАНТ';\n$sgHeroImage = (isset($pageHeroImage) && is_string($pageHeroImage) && preg_match('~^/assets/[A-Za-z0-9._/-]+$~', $pageHeroImage)) ? $pageHeroImage : '/assets/city-landscaping-hero.webp';\n$sgBreadcrumbs = (isset($pageBreadcrumbs) && is_array($pageBreadcrumbs)) ? $pageBreadcrumbs : [];\n$sgBodyHtml = (isset($pageBodyHtml) && is_string($pageBodyHtml)) ? $pageBodyHtml : '';\nrequire __DIR__ . '/site-header.php';\n\n$sgBreadcrumbSchemaItems = [];\nif (!empty($sgBreadcrumbs) && is_array($sgBreadcrumbs)) {\n    foreach (array_values($sgBreadcrumbs) as $crumb) {\n        if (!is_array($crumb) || !isset($crumb['label']) || !is_string($crumb['label']) || $crumb['label'] === '') continue;\n        $itemUrl = isset($crumb['url']) && is_string($crumb['url']) && $crumb['url'] !== ''\n            ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))\n            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');\n        $sgBreadcrumbSchemaItems[] = [\n            '@type' => 'ListItem',\n            'position' => count($sgBreadcrumbSchemaItems) + 1,\n            'name' => $crumb['label'],\n            'item' => $itemUrl\n        ];\n    }\n}\nif (count($sgBreadcrumbSchemaItems) >= 2) {\n    $sgBreadcrumbSchema = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $sgBreadcrumbSchemaItems];\n    echo \"\\n<script type=\\\"appl",
+      "tail": "ection class=\"sg-interior-hero\" style=\"--sg-interior-hero-image: url('<?= htmlspecialchars($sgHeroImage, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>')\" aria-labelledby=\"sg-interior-title\">\n    <div class=\"sg-container sg-interior-hero__inner\">\n      <div class=\"sg-interior-hero__copy\">\n        <p class=\"sg-eyebrow\"><?= htmlspecialchars($sgHeroEyebrow, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>\n        <h1 id=\"sg-interior-title\"><?= htmlspecialchars($sgHeroTitle, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h1>\n        <?php if ($sgHeroIntro !== ''): ?>\n          <p class=\"sg-interior-hero__lead\"><?= htmlspecialchars($sgHeroIntro, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>\n        <?php endif; ?>\n      </div>\n    </div>\n  </section>\n  <?php if ($sgBreadcrumbs): ?>\n    <nav class=\"sg-breadcrumbs sg-container\" aria-label=\"Хлебные крошки\">\n      <ol>\n        <?php foreach ($sgBreadcrumbs as $index => $crumb):\n          if (!is_array($crumb) || !isset($crumb['label'])) continue;\n          $label = is_string($crumb['label']) ? $crumb['label'] : '';\n          $url = isset($crumb['url']) && is_string($crumb['url']) ? $crumb['url'] : '';\n        ?>\n          <li>\n            <?php if ($url !== '' && $index < count($sgBreadcrumbs) - 1): ?>\n              <a href=\"<?= htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></a>\n            <?php else: ?>\n              <span aria-current=\"page\"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>\n            <?php endif; ?>\n          </li>\n        <?php endforeach; ?>\n      </ol>\n    </nav>\n  <?php endif; ?>\n  <div class=\"sg-container sg-internal-content\"><?= $sgBodyHtml ?></div>\n</main>\n<?php require __DIR__ . '/site-footer.php'; ?>\n",
+      "route_refs": [
+        "require __DIR__ . '/site-header.php'",
+        "require __DIR__ . '/site-footer.php'"
+      ]
+    },
+    {
+      "path": "service-pages.json",
+      "size": 47433,
+      "matches": [
+        "/uslugi/"
+      ],
+      "beginning": "{\n  \"schema\": \"stroy-garant-service-pages/v1\",\n  \"categories\": [\n    {\n      \"title\": \"Ландшафтный дизайн\",\n      \"slug\": \"landshaftnyy-dizayn\",\n      \"groups\": [\n        {\n          \"title\": \"Проектирование ландшафта\",\n          \"slug\": \"proektirovanie-landshafta\",\n          \"services\": [\n            {\n              \"title\": \"Вертикальное проектирование\",\n              \"slug\": \"vertikalnoe-proektirovanie\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/\"\n            },\n            {\n              \"title\": \"Проектирование автополива\",\n              \"slug\": \"proektirovanie-avtopoliva\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/\"\n            },\n            {\n              \"title\": \"Проектирование лесных участков\",\n              \"slug\": \"proektirovanie-lesnykh-uchastkov\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/\"\n            },\n            {\n              \"title\": \"Эскизный проект\",\n              \"slug\": \"eskiznyy-proekt\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/\"\n            },\n            {\n              \"title\": \"Генеральный план\",\n              \"slug\": \"generalnyy-plan\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/\"\n            },\n            {\n              \"title\": \"Проектирование подпорных стенок\",\n              \"slug\": \"proektirovanie-podpornykh-stenok\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/\"\n            },\n            {\n              \"title\": \"Ландшафтное освещение\",\n              \"slug\": \"landshaftnoe-osveshchenie\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/\"\n            },\n            {\n              \"title\": \"План покрытий\",\n              \"slug\": \"plan-pokrytiy\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/\"\n            },\n            {\n              \"title\": \"Топографическая съёмка\",\n              \"slug\": \"topograficheskaya-syomka\",\n              \"url\": \"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/\"\n            },\n            {\n              \"title\": \"Ландшафтный архитектор\",\n              \"slug\": \"landshaftnyy-arkhitektor\",\n              \"url\": \"/uslugi/lan",
+      "tail": "           \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/\"\n            },\n            {\n              \"title\": \"Демонтаж стяжки\",\n              \"slug\": \"demontazh-styazhki\",\n              \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/\"\n            },\n            {\n              \"title\": \"Демонтаж тротуарной плитки\",\n              \"slug\": \"demontazh-trotuarnoy-plitki\",\n              \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/\"\n            },\n            {\n              \"title\": \"Демонтаж отмостки\",\n              \"slug\": \"demontazh-otmostki\",\n              \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/\"\n            },\n            {\n              \"title\": \"Разбор печи в доме\",\n              \"slug\": \"razbor-pechi-v-dome\",\n              \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/\"\n            }\n          ],\n          \"url\": \"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\"\n        }\n      ],\n      \"url\": \"/uslugi/snos-i-demontazh/\"\n    },\n    {\n      \"title\": \"Инженерный замер\",\n      \"slug\": \"inzhenernyy-zamer\",\n      \"groups\": [\n        {\n          \"title\": \"Геодезия и измерения\",\n          \"slug\": \"geodeziya-i-izmereniya\",\n          \"services\": [\n            {\n              \"title\": \"Инженерный замер\",\n              \"slug\": \"inzhenernyy-zamer\",\n              \"url\": \"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/\"\n            }\n          ],\n          \"url\": \"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/\"\n        }\n      ],\n      \"url\": \"/uslugi/inzhenernyy-zamer/\"\n    }\n  ],\n  \"counts\": {\n    \"categories\": 8,\n    \"groups\": 25,\n    \"services\": 159\n  }\n}\n"
+    },
+    {
+      "path": "site-header.php",
+      "size": 221187,
+      "matches": [
+        "/uslugi/",
+        "/o-kompanii/",
+        "service-grid",
+        "Каталог услуг",
+        "О компании"
+      ],
+      "beginning": "<?php\r\r\n// Общая шапка. Страница должна определить SG_SITE_BOOTSTRAPPED и SEO-переменные до подключения.\r\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\r\n    http_response_code(404);\r\r\n    exit;\r\r\n}\r\r\n$sgPageTitle = (isset($pageTitle) && is_string($pageTitle))\r\r\n    ? $pageTitle\r\r\n    : 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$sgPageDescription = (isset($pageDescription) && is_string($pageDescription))\r\r\n    ? $pageDescription\r\r\n    : 'Земляные работы, ландшафтный дизайн, инженерные коммуникации и благоустройство участков под ключ.';\r\r\n$sgCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl))\r\r\n    ? $pageCanonicalUrl\r\r\n    : 'https://stroy-garant1.ru/';\r\r\n?>\r\r\n<!doctype html>\r\r\n<html lang=\"ru\">\r\r\n<head>\r\r\n  <meta charset=\"utf-8\">\r\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\r\n  <meta name=\"theme-color\" content=\"#082719\">\r\r\n  <meta name=\"description\" content=\"<?= htmlspecialchars($sgPageDescription, ENT_QUOTES | ENT_SUBSTITUTE, \"UTF-8\") ?>\">\r\r\n  <meta name=\"robots\" content=\"<?= htmlspecialchars((isset($pageRobots) && is_string($pageRobots)) ? $pageRobots : 'index,follow,max-image-preview:large', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\r\r\n  <link rel=\"canonical\" href=\"<?= htmlspecialchars($sgCanonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, \"UTF-8\") ?>\">\r\r\n  <?php if (isset($pageHeroImage) && is_string($pageHeroImage) && preg_match('~^/assets/[A-Za-z0-9._/-]+$~', $pageHeroImage)): ?>\n  <link rel=\"preload\" as=\"image\" href=\"<?= htmlspecialchars($pageHeroImage, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\" fetchpriority=\"high\">\n  <?php endif; ?>\n  <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"any\">\r\r\n  <link rel=\"icon\" type=\"image/png\" sizes=\"256x256\" href=\"/assets/favicon-256.png\">\r\r\n  <link rel=\"apple-touch-icon\" sizes=\"256x256\" href=\"/assets/favicon-256.png\">\r\r\n  <meta property=\"og:type\" content=\"website\">\r\r\n  <meta property=\"og:locale\" content=\"ru_RU\">\r\r\n  <meta property=\"og:site_name\" content=\"Строй Гарант\">\r\r\n  <meta property=\"og:title\" content=\"<?= htmlspecialchars($sgPageTitle, ENT_QUOTES | ENT_SUBSTITUTE, \"UTF-8\") ?>\">\r\r\n  <meta property=\"og:description\" content=\"<?= htmlspecialchars($sgPageDescription, ENT_QUOTES | ENT_SUBSTITUTE, \"UTF-8\") ?>\">\r  <?php if (isset($pageSocialImage) && is_string($pageSocialImage) && preg_match('~^/assets/[A-Za-z0-9._/-]+$~', $pageSocialImage)): ?>\n  <meta property=\"og:image\" content=\"https://stroy-garant1.ru<?= htmlspecialcha",
+      "tail": "p class=\"sg-modal-description\">Оставьте имя и телефон — мы свяжемся с вами, чтобы обсудить задачу и удобное время.</p>\r\r\n        <form class=\"sg-callback-form\" id=\"sg-callback-form\" action=\"/form-handler.php\" method=\"post\" data-sg-mail-form>\r\r\n          <input type=\"hidden\" name=\"form_name\" value=\"Вызвать мастера\">\r\r\n          <input type=\"hidden\" name=\"page_url\" value=\"\">\r\r\n          <div class=\"sg-form-honeypot\" aria-hidden=\"true\"><label>Оставьте поле пустым<input type=\"text\" name=\"website\" value=\"\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\r\r\n          <label>Ваше имя\r\r\n            <input type=\"text\" name=\"name\" autocomplete=\"name\" maxlength=\"100\" placeholder=\"Как к вам обращаться\" required>\r\r\n          </label>\r\r\n          <label>Телефон\r\r\n            <input type=\"tel\" name=\"phone\" inputmode=\"numeric\" autocomplete=\"tel\" placeholder=\"+7 (___) ___-__-__\" maxlength=\"18\" pattern=\"\\+7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}\" title=\"Введите номер в формате +7 (999) 999-99-99\" required>\r\r\n          </label>\r\r\n          <label class=\"sg-consent\">\r\r\n            <input type=\"checkbox\" name=\"personal_data_consent\" value=\"yes\" required>\r\r\n            <span>Согласен на обработку персональных данных в соответствии с <a href=\"/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">политикой конфиденциальности</a> и <a href=\"/personal-data-consent/\" target=\"_blank\" rel=\"noopener noreferrer\">согласием на обработку данных</a>.</span>\r\r\n          </label>\r\r\n          <button class=\"sg-modal-submit\" type=\"submit\"><span data-sg-submit-label>Отправить заявку</span></button>\r\r\n          <p class=\"sg-form-status\" id=\"sg-form-status\" data-state=\"\" role=\"status\" aria-live=\"polite\" hidden><span data-sg-status-message></span></p>\r\r\n        </form>\r\r\n      </div>\r\r\n    </div>\r\r\n  </dialog>\r\r\n\r\r\n  ",
+      "route_refs": [
+        "required>\r\r",
+        "required>\r\r",
+        "required>\r\r"
+      ]
+    },
+    {
+      "path": "site-page-router.php",
+      "size": 5748992
+    }
+  ],
+  "root": [
+    {
+      "name": ".htaccess",
+      "type": "file",
+      "size": 2023
+    },
+    {
+      "name": "001.png",
+      "type": "file",
+      "size": 2473566
+    },
+    {
+      "name": "1",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size": 157
+    },
+    {
+      "name": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "company-information.html",
+      "type": "file",
+      "size": 9325
+    },
+    {
+      "name": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "css",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "favicon.ico",
+      "type": "file",
+      "size": 123058
+    },
+    {
+      "name": "form-handler.php",
+      "type": "file",
+      "size": 9126
+    },
+    {
+      "name": "index.html",
+      "type": "file",
+      "size": 171504
+    },
+    {
+      "name": "index.php",
+      "type": "file",
+      "size": 45015
+    },
+    {
+      "name": "js",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "kontakty.php",
+      "type": "file",
+      "size": 20447
+    },
+    {
+      "name": "page-checklist-before-sitemap-fix-20261203.html",
+      "type": "file",
+      "size": 95224
+    },
+    {
+      "name": "page-checklist.html",
+      "type": "file",
+      "size": 95086
+    },
+    {
+      "name": "page-template.php",
+      "type": "file",
+      "size": 4933
+    },
+    {
+      "name": "personal-data-consent.html",
+      "type": "file",
+      "size": 10813
+    },
+    {
+      "name": "privacy-policy.html",
+      "type": "file",
+      "size": 15031
+    },
+    {
+      "name": "private-backups",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "robots.txt",
+      "type": "file",
+      "size": 113
+    },
+    {
+      "name": "seo_standard_stroy_garant.md",
+      "type": "file",
+      "size": 78270
+    },
+    {
+      "name": "service-pages.json",
+      "type": "file",
+      "size": 47433
+    },
+    {
+      "name": "service-terms.html",
+      "type": "file",
+      "size": 9827
+    },
+    {
+      "name": "site-footer.php",
+      "type": "file",
+      "size": 14245
+    },
+    {
+      "name": "site-header.php",
+      "type": "file",
+      "size": 221187
+    },
+    {
+      "name": "site-page-router.php",
+      "type": "file",
+      "size": 5748992
+    },
+    {
+      "name": "sitemap.xml",
+      "type": "file",
+      "size": 19653
+    },
+    {
+      "name": "spasibo.php",
+      "type": "file",
+      "size": 2681
+    },
+    {
+      "name": "styleguide.html",
+      "type": "file",
+      "size": 22507
+    },
+    {
+      "name": "Логотип «Стройгарант» с экскаватором.png",
+      "type": "file",
+      "size": 1709982
+    }
+  ]
+}

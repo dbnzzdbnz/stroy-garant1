@@ -1,0 +1,24 @@
+{
+  "id": "inventory-page-templates-routes",
+  "name": "Locate the file-backed /uslugi and /o-kompanii page templates",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 11.974,
+  "started_at_utc": "2026-12-06T23:02:36.786715+00:00",
+  "finished_at_utc": "2026-12-06T23:02:48.760532+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inventory-page-templates-routes\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inventory-page-templates-routes/workspace",
+  "stdout": "tasks/inventory-page-templates-routes/stdout.log",
+  "stderr": "tasks/inventory-page-templates-routes/stderr.log",
+  "artifacts": [
+    "tasks/inventory-page-templates-routes/artifacts/page-template-inventory.json"
+  ],
+  "error": null
+}
