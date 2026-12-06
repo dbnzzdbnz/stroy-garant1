@@ -1,0 +1,27 @@
+{
+  "id": "brick-fences-r149",
+  "name": "Expand brick fence service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 46.866,
+  "started_at_utc": "2026-12-06T07:34:37.242164+00:00",
+  "finished_at_utc": "2026-12-06T07:35:24.110445+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fences-r149\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/brick-fences-r149/workspace",
+  "stdout": "tasks/brick-fences-r149/stdout.log",
+  "stderr": "tasks/brick-fences-r149/stderr.log",
+  "artifacts": [
+    "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-deployment-report.json",
+    "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-desktop-qa.png",
+    "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-mobile-qa.png",
+    "tasks/brick-fences-r149/artifacts/site-page-router-kirpichnye-zabory-candidate.php"
+  ],
+  "error": null
+}

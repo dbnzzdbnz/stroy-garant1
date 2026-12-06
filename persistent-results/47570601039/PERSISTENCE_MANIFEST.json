@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47570601039",
+  "run_attempt": 6,
+  "source_commit": "d0a3a8ce3c2909e590c722587c8bf0987105e1c1",
+  "results_branch": "sandbox-results/run-47570601039-attempt-6",
+  "published_at_utc": "2026-12-06T07:36:55.876291+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28542940,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "1131d1694d9c32e0987742adf551c2706458e7353836ec7f8fe222811eb2f44a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4168,
+      "sha256": "2f43321ce319274415ba4aeef09f21a0e46cd8045f72696711da3ad1099430aa"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2071,
+      "sha256": "d5d8153336817ccc7f7a4198e4b69fcb783b3a81bfacdc4b9bc573a144d6b7d8"
+    },
+    {
+      "path": "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-deployment-report.json",
+      "size_bytes": 5376,
+      "sha256": "c22b6d44b6fb1a9ff7fa1c93a28227e907a71cd4aa2bc0cf1ae534347c088738"
+    },
+    {
+      "path": "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-desktop-qa.png",
+      "size_bytes": 2411017,
+      "sha256": "f52aceff7f01247cbe25148bf7b5ae24617b0d62bebc4008ea0310b2aa86ddf8"
+    },
+    {
+      "path": "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-mobile-qa.png",
+      "size_bytes": 1318122,
+      "sha256": "57cc6322b2f27c9ea0cf60bf8948bd1519a55730ac54e79c92980096eea4132c"
+    },
+    {
+      "path": "tasks/brick-fences-r149/artifacts/site-page-router-kirpichnye-zabory-candidate.php",
+      "size_bytes": 5675363,
+      "sha256": "fbeefa7ca16de3dc822fa9cbc3a643520227563a2b43952c19454249fd3c7f96"
+    },
+    {
+      "path": "tasks/brick-fences-r149/result.json",
+      "size_bytes": 1077,
+      "sha256": "ab7ead9857b74c8f248430e9ef9811438aaf6dd7f9ab9c12a372555e7e0fc7a7"
+    },
+    {
+      "path": "tasks/brick-fences-r149/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/brick-fences-r149/stdout.log",
+      "size_bytes": 475,
+      "sha256": "f16fcdfafb0288a890344bc4051269d425c69a947aad774d155daa69133fc0bd"
+    },
+    {
+      "path": "tasks/brick-fences-r149/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/brick-fences-r149/workspace/page.json",
+      "size_bytes": 15281,
+      "sha256": "a0e28f3fe51b3c55a774d9a138a406d5c23e5001b31441e08bbd7f122eed4010"
+    },
+    {
+      "path": "tasks/brick-fences-r149/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/geoplastika-r149/artifacts/geoplastika-deployment-report.json",
+      "size_bytes": 5545,
+      "sha256": "876d855232c46290428f2f8ac5b66ae9fbcf86c36b564a71fc9f703faf06718e"
+    },
+    {
+      "path": "tasks/geoplastika-r149/artifacts/geoplastika-desktop-qa.png",
+      "size_bytes": 2417192,
+      "sha256": "6c9b0db158818637ebeb4cb42218d665cbc70486c6e0c2c202073787c817618b"
+    },
+    {
+      "path": "tasks/geoplastika-r149/artifacts/geoplastika-mobile-qa.png",
+      "size_bytes": 1331647,
+      "sha256": "0351c12ffd1ad32f62e34de68a9e944870beb49f518602635761416305dbe429"
+    },
+    {
+      "path": "tasks/geoplastika-r149/artifacts/site-page-router-geoplastika-candidate.php",
+      "size_bytes": 5680496,
+      "sha256": "5e2457fa1518f55e428816d31bba0e82ab2a1f3861034f8cea90f92fce5d947e"
+    },
+    {
+      "path": "tasks/geoplastika-r149/result.json",
+      "size_bytes": 1060,
+      "sha256": "81f921811f8d02e1983d29f21002e2812e0618183136d637ac3f8c196e79c1be"
+    },
+    {
+      "path": "tasks/geoplastika-r149/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geoplastika-r149/stdout.log",
+      "size_bytes": 485,
+      "sha256": "d26bfe593961ceb72f776059c15c0413b8e77b1c51bf91a17fe43987d9af0f04"
+    },
+    {
+      "path": "tasks/geoplastika-r149/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/geoplastika-r149/workspace/page.json",
+      "size_bytes": 15472,
+      "sha256": "e824e9a076d63a54d1026508f701876dd0a5c7fe551278054d2b905358db57a3"
+    },
+    {
+      "path": "tasks/geoplastika-r149/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/artifacts/site-page-router-tseny-na-blagoustroystvo-candidate.php",
+      "size_bytes": 5677730,
+      "sha256": "9774e5e613b767ef1958c80f04a015adbbf38a5420ede5e7fc6e9cd20f663655"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-deployment-report.json",
+      "size_bytes": 5556,
+      "sha256": "9b901f59a7b1433662a23d48bdb4aa84cfb99b6b005add70566da9c374e4ff24"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-desktop-qa.png",
+      "size_bytes": 2533393,
+      "sha256": "28983ca8caa302319bb804c3370c3a8bbfbd92fdea41b125a5b565b027d5562a"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-mobile-qa.png",
+      "size_bytes": 1319635,
+      "sha256": "6cac5e71fed68a89a08925b5e962ccc9ed0caf268d8d8edf645cb6a2502a77e5"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/result.json",
+      "size_bytes": 1188,
+      "sha256": "0a294a561bfd2274a169d5a293eb3c681d487ef43d7075f9abdf48b13122e34e"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/stdout.log",
+      "size_bytes": 482,
+      "sha256": "9c29fc4e23cf9dba3b69a55ec0d238bb1df57756936e3adb84bd7f44e16f2e02"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/workspace/page.json",
+      "size_bytes": 14695,
+      "sha256": "f3e02ea096f0c41b0c3c4a2072e164278a200d458eaa9014e85e260b8d107892"
+    },
+    {
+      "path": "tasks/landscaping-prices-r149/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47570601039"
+}

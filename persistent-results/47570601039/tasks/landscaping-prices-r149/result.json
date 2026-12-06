@@ -1,0 +1,27 @@
+{
+  "id": "landscaping-prices-r149",
+  "name": "Expand landscaping prices page without invented price claims",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 46.444,
+  "started_at_utc": "2026-12-06T07:35:24.114984+00:00",
+  "finished_at_utc": "2026-12-06T07:36:10.560211+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscaping-prices-r149\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscaping-prices-r149/workspace",
+  "stdout": "tasks/landscaping-prices-r149/stdout.log",
+  "stderr": "tasks/landscaping-prices-r149/stderr.log",
+  "artifacts": [
+    "tasks/landscaping-prices-r149/artifacts/site-page-router-tseny-na-blagoustroystvo-candidate.php",
+    "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-deployment-report.json",
+    "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-desktop-qa.png",
+    "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-mobile-qa.png"
+  ],
+  "error": null
+}

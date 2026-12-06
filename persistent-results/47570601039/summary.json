@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T07:34:37.233640+00:00",
+  "finished_at_utc": "2026-12-06T07:36:54.403320+00:00",
+  "total_duration_seconds": 137.167,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "brick-fences-r149",
+      "name": "Expand brick fence service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 46.866,
+      "started_at_utc": "2026-12-06T07:34:37.242164+00:00",
+      "finished_at_utc": "2026-12-06T07:35:24.110445+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\brick-fences-r149\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/brick-fences-r149/workspace",
+      "stdout": "tasks/brick-fences-r149/stdout.log",
+      "stderr": "tasks/brick-fences-r149/stderr.log",
+      "artifacts": [
+        "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-deployment-report.json",
+        "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-desktop-qa.png",
+        "tasks/brick-fences-r149/artifacts/kirpichnye-zabory-mobile-qa.png",
+        "tasks/brick-fences-r149/artifacts/site-page-router-kirpichnye-zabory-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landscaping-prices-r149",
+      "name": "Expand landscaping prices page without invented price claims",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 46.444,
+      "started_at_utc": "2026-12-06T07:35:24.114984+00:00",
+      "finished_at_utc": "2026-12-06T07:36:10.560211+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscaping-prices-r149\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landscaping-prices-r149/workspace",
+      "stdout": "tasks/landscaping-prices-r149/stdout.log",
+      "stderr": "tasks/landscaping-prices-r149/stderr.log",
+      "artifacts": [
+        "tasks/landscaping-prices-r149/artifacts/site-page-router-tseny-na-blagoustroystvo-candidate.php",
+        "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-deployment-report.json",
+        "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-desktop-qa.png",
+        "tasks/landscaping-prices-r149/artifacts/tseny-na-blagoustroystvo-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "geoplastika-r149",
+      "name": "Expand geoplastic landscape design service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 43.837,
+      "started_at_utc": "2026-12-06T07:36:10.563976+00:00",
+      "finished_at_utc": "2026-12-06T07:36:54.403320+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\geoplastika-r149\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geoplastika-r149/workspace",
+      "stdout": "tasks/geoplastika-r149/stdout.log",
+      "stderr": "tasks/geoplastika-r149/stderr.log",
+      "artifacts": [
+        "tasks/geoplastika-r149/artifacts/geoplastika-deployment-report.json",
+        "tasks/geoplastika-r149/artifacts/geoplastika-desktop-qa.png",
+        "tasks/geoplastika-r149/artifacts/geoplastika-mobile-qa.png",
+        "tasks/geoplastika-r149/artifacts/site-page-router-geoplastika-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
