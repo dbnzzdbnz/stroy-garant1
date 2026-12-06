@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only homepage source inventory for mega-menu and service-grid design — 2026-12-06",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "homepage-source-inventory",
+      "name": "Inventory public site files to identify homepage markup and styles",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir('', limit=500)\nwalk = api.walk_all('', limit=500, max_depth=4, max_entries=30000, include_hidden=False)\nresult = {'root': root, 'walk_count': len(walk), 'walk_sample': walk[:1000]}\nout = Path(os.environ['CLOUD_TASK_ARTIFACTS'])\nout.mkdir(parents=True, exist_ok=True)\n(out / 'site-root-inventory.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')\nprint('SITE_ROOT_INVENTORY_COMPLETE', len(walk))",
+      "timeout_seconds": 300
+    }
+  ]
+}
