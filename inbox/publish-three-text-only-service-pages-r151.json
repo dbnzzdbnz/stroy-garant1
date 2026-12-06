@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Publish three next text-only service pages r151",
+  "workers": 1,
+  "timeout_seconds": 1800,
+  "tasks": [
+    {
+      "id": "metal-picket-fence-r151",
+      "name": "Expand metal picket fence service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r151/zabory-iz-metallicheskogo-shtaketnika.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "frame-house-demolition-r151",
+      "name": "Expand frame house demolition service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r151/demontazh-karkasnykh-domov.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    },
+    {
+      "id": "retaining-walls-r151",
+      "name": "Expand retaining walls service page",
+      "timeout_seconds": 1800,
+      "max_retries": 0,
+      "code": "from pathlib import Path\nexec(compile(Path('worker.py').read_text(encoding='utf-8'), 'worker.py', 'exec'))\n",
+      "files": {
+        "page.json": {
+          "repository_path": "uploads/text-only-service-pages-quality-r151/ustroystvo-podpornykh-stenok.json"
+        },
+        "worker.py": {
+          "repository_path": "uploads/text-only-service-pages-quality-r112/shared_worker.py"
+        }
+      }
+    }
+  ]
+}
