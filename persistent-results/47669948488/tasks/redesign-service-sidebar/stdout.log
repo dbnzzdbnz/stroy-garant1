@@ -1,0 +1,407 @@
+{
+  "status": "success",
+  "css_path": "css/service-pages.css",
+  "css_old_sha256": "d239e92fc3ac58c2f49fe375a8e3f1602df12100c726ada02f335d9aa4e46086",
+  "css_new_sha256": "145e38e81a5297da877f160ed35e6056243dbf20652a33055fe8a600530cac44",
+  "cache_bust_updates": [
+    {
+      "path": "site-header.php",
+      "old_refs": [
+        "service-pages.css?v=20261130-6"
+      ],
+      "replacement_count": 1,
+      "old_sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+      "new_sha256": "02c8e61096c1bf84f2f35577103e3f1cb159b7495b5939b308afc0f9d12d42e3"
+    }
+  ],
+  "database_modified": false,
+  "other_site_files_modified": false,
+  "css_write": {
+    "path": "css/service-pages.css",
+    "operation": "write",
+    "bytes": 37726,
+    "sha256": "145e38e81a5297da877f160ed35e6056243dbf20652a33055fe8a600530cac44",
+    "backup": "private-backups/css/service-pages.20261206_185733.f055f2e3.css.bak"
+  },
+  "cache_bust_write_results": [
+    {
+      "path": "site-header.php",
+      "operation": "write",
+      "bytes": 221166,
+      "sha256": "02c8e61096c1bf84f2f35577103e3f1cb159b7495b5939b308afc0f9d12d42e3",
+      "backup": "private-backups/site-header.20261206_185737.8621f0db.php.bak"
+    }
+  ],
+  "backup_checks": [
+    {
+      "path": "css/service-pages.css",
+      "matches": [
+        {
+          "backup_id": "private-backups/css/service-pages.20261206_185733.f055f2e3.css.bak",
+          "original_path": "css/service-pages.css",
+          "sha256": "d239e92fc3ac58c2f49fe375a8e3f1602df12100c726ada02f335d9aa4e46086",
+          "created_at": 1796572653
+        }
+      ],
+      "write_backup_id": "private-backups/css/service-pages.20261206_185733.f055f2e3.css.bak"
+    },
+    {
+      "path": "site-header.php",
+      "matches": [
+        {
+          "backup_id": "private-backups/site-header.20261206_185737.8621f0db.php.bak",
+          "original_path": "site-header.php",
+          "sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+          "created_at": 1796572657
+        },
+        {
+          "backup_id": "private-backups/site-header.20261206_183628.f68199d6.php.bak",
+          "original_path": "site-header.php",
+          "sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+          "created_at": 1796571388
+        },
+        {
+          "backup_id": "private-backups/site-header.20261206_183349.b856c8b3.php.bak",
+          "original_path": "site-header.php",
+          "sha256": "3e628109115e2c6accb55e6c3edba0409c19aac1402d8a2334ae228dfe301c61",
+          "created_at": 1796571229
+        }
+      ],
+      "write_backup_id": "private-backups/site-header.20261206_185737.8621f0db.php.bak"
+    }
+  ],
+  "final_css_sha256": "145e38e81a5297da877f160ed35e6056243dbf20652a33055fe8a600530cac44",
+  "browser": {
+    "desktop": {
+      "http": 200,
+      "metrics": {
+        "root": {
+          "x": 140,
+          "width": 290,
+          "height": 1052,
+          "margin": "0px",
+          "padding": "18px 14px",
+          "display": "block",
+          "grid": "none",
+          "gap": "normal",
+          "border": "1px solid rgb(223, 232, 220)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "categoryCount": 8,
+        "groupCount": 25,
+        "currentGroupCount": 1,
+        "serviceListCount": 1,
+        "activeServiceCount": 1,
+        "firstGroup": {
+          "x": 163,
+          "width": 234,
+          "height": 41,
+          "margin": "0px",
+          "padding": "7px 9px",
+          "display": "flex",
+          "grid": "none",
+          "gap": "8px",
+          "border": "1px solid rgb(215, 229, 207)",
+          "bg": "rgb(234, 243, 230)"
+        },
+        "firstServiceList": {
+          "x": 171,
+          "width": 226,
+          "height": 758.109375,
+          "margin": "2px 0px 6px 8px",
+          "padding": "7px 0px 7px 9px",
+          "display": "grid",
+          "grid": "215px",
+          "gap": "4px",
+          "border": "",
+          "bg": "rgb(247, 250, 245)"
+        },
+        "firstServiceLinks": [
+          {
+            "text": "\u0412\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0430\u0432\u0442\u043e\u043f\u043e\u043b\u0438\u0432\u0430",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043b\u0435\u0441\u043d\u044b\u0445 \u0443\u0447\u0430\u0441\u0442\u043a\u043e\u0432",
+            "x": 182,
+            "width": 215,
+            "height": 49.03125,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u042d\u0441\u043a\u0438\u0437\u043d\u044b\u0439 \u043f\u0440\u043e\u0435\u043a\u0442",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u0413\u0435\u043d\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u043b\u0430\u043d",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u043e\u0434\u043f\u043e\u0440\u043d\u044b\u0445 \u0441\u0442\u0435\u043d\u043e\u043a",
+            "x": 182,
+            "width": 215,
+            "height": 49.03125,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041b\u0430\u043d\u0434\u0448\u0430\u0444\u0442\u043d\u043e\u0435 \u043e\u0441\u0432\u0435\u0449\u0435\u043d\u0438\u0435",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u043b\u0430\u043d \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0439",
+            "x": 182,
+            "width": 215,
+            "height": 33.515625,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          }
+        ],
+        "serviceListTitle": "\"\u0423\u0441\u043b\u0443\u0433\u0438 \u0432 \u0440\u0430\u0437\u0434\u0435\u043b\u0435\""
+      },
+      "horizontal_overflow": false,
+      "screenshot": "service-sidebar-desktop-after.png"
+    },
+    "mobile": {
+      "http": 200,
+      "metrics": {
+        "root": {
+          "x": 16,
+          "width": 358,
+          "height": 1424.609375,
+          "margin": "0px",
+          "padding": "15px 12px",
+          "display": "block",
+          "grid": "none",
+          "gap": "normal",
+          "border": "1px solid rgb(223, 232, 220)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "categoryCount": 8,
+        "groupCount": 25,
+        "currentGroupCount": 1,
+        "serviceListCount": 1,
+        "activeServiceCount": 1,
+        "firstGroup": {
+          "x": 36,
+          "width": 318,
+          "height": 42,
+          "margin": "0px",
+          "padding": "7px 9px",
+          "display": "flex",
+          "grid": "none",
+          "gap": "8px",
+          "border": "1px solid rgb(215, 229, 207)",
+          "bg": "rgb(234, 243, 230)"
+        },
+        "firstServiceList": {
+          "x": 41,
+          "width": 313,
+          "height": 676.4375,
+          "margin": "2px 0px 6px 5px",
+          "padding": "7px 0px 7px 8px",
+          "display": "grid",
+          "grid": "303px",
+          "gap": "4px",
+          "border": "",
+          "bg": "rgb(247, 250, 245)"
+        },
+        "firstServiceLinks": [
+          {
+            "text": "\u0412\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u0430\u0432\u0442\u043e\u043f\u043e\u043b\u0438\u0432\u0430",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043b\u0435\u0441\u043d\u044b\u0445 \u0443\u0447\u0430\u0441\u0442\u043a\u043e\u0432",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u042d\u0441\u043a\u0438\u0437\u043d\u044b\u0439 \u043f\u0440\u043e\u0435\u043a\u0442",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u0413\u0435\u043d\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u043b\u0430\u043d",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u0440\u043e\u0435\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u043e\u0434\u043f\u043e\u0440\u043d\u044b\u0445 \u0441\u0442\u0435\u043d\u043e\u043a",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041b\u0430\u043d\u0434\u0448\u0430\u0444\u0442\u043d\u043e\u0435 \u043e\u0441\u0432\u0435\u0449\u0435\u043d\u0438\u0435",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          },
+          {
+            "text": "\u041f\u043b\u0430\u043d \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0439",
+            "x": 51,
+            "width": 303,
+            "height": 34.1875,
+            "margin": "0px",
+            "padding": "8px 9px",
+            "display": "flex",
+            "grid": "none",
+            "gap": "8px",
+            "border": "1px solid rgb(231, 238, 227)",
+            "bg": "rgba(255, 255, 255, 0.86)",
+            "current": null
+          }
+        ],
+        "serviceListTitle": "\"\u0423\u0441\u043b\u0443\u0433\u0438 \u0432 \u0440\u0430\u0437\u0434\u0435\u043b\u0435\""
+      },
+      "horizontal_overflow": false,
+      "screenshot": "service-sidebar-mobile-after.png"
+    }
+  },
+  "browser_js_errors": [],
+  "changed_files": [
+    "css/service-pages.css",
+    "site-header.php"
+  ]
+}

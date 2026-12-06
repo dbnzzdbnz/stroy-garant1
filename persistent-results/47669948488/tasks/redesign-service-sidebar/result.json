@@ -1,0 +1,27 @@
+{
+  "id": "redesign-service-sidebar",
+  "name": "Improve service sidebar hierarchy, widen nested service links, update styles and verify desktop mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 56.697,
+  "started_at_utc": "2026-12-06T15:56:56.873681+00:00",
+  "finished_at_utc": "2026-12-06T15:57:53.571364+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\redesign-service-sidebar\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/redesign-service-sidebar/workspace",
+  "stdout": "tasks/redesign-service-sidebar/stdout.log",
+  "stderr": "tasks/redesign-service-sidebar/stderr.log",
+  "artifacts": [
+    "tasks/redesign-service-sidebar/artifacts/cache-bust-site-header.php",
+    "tasks/redesign-service-sidebar/artifacts/service-sidebar-desktop-after.png",
+    "tasks/redesign-service-sidebar/artifacts/service-sidebar-mobile-after.png",
+    "tasks/redesign-service-sidebar/artifacts/service-sidebar-redesign.json"
+  ],
+  "error": null
+}
