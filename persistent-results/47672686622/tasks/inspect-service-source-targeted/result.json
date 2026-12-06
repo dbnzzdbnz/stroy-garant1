@@ -1,0 +1,24 @@
+{
+  "id": "inspect-service-source-targeted",
+  "name": "Find exact accordion markup, SVG icon render, service template insertion point and native lead form",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 14.997,
+  "started_at_utc": "2026-12-06T16:23:42.823268+00:00",
+  "finished_at_utc": "2026-12-06T16:23:57.821755+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-service-source-targeted\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-service-source-targeted/workspace",
+  "stdout": "tasks/inspect-service-source-targeted/stdout.log",
+  "stderr": "tasks/inspect-service-source-targeted/stderr.log",
+  "artifacts": [
+    "tasks/inspect-service-source-targeted/artifacts/targeted-service-source-audit.json"
+  ],
+  "error": null
+}
