@@ -2,17 +2,17 @@
 
 ## Общий прогресс
 
-**146 из 159 уникальных страниц услуг имеют подтверждённый deployment report — 91,8%.**
+**149 из 159 уникальных страниц услуг имеют подтверждённый deployment report — 93,7%.**
 
-`[██████████████████▍░] 91,8%`
+`[███████████████████░] 93,7%`
 
-- Обработано уникальных страниц услуг: **146**
-- Осталось уникальных страниц услуг: **13**
+- Обработано уникальных страниц услуг: **149**
+- Осталось уникальных страниц услуг: **10**
 - Всего URL в реестре: **192** (8 категорий, 25 подразделов, 159 страниц услуг)
 - Все 192 URL отвечали HTTP 200 в полном DOM-аудите после r147; вероятных заглушек — 0, ошибок загрузки — 0.
 - 33 URL категорий и подразделов также содержат контент; это не страницы услуг, ожидающие расширения.
 
-Для общей доли контентного покрытия можно ориентироваться на **179 из 192 URL (93,2%)**: 146 обработанных страниц услуг и 33 страницы категорий/подразделов с содержимым. Остаток из 13 относится к страницам услуг, требующим дополнительного расширения.
+Для общей доли контентного покрытия можно ориентироваться на **182 из 192 URL (94,8%)**: 149 обработанных страниц услуг и 33 страницы категорий/подразделов с содержимым. Остаток из 10 относится к страницам услуг, требующим дополнительного расширения.
 
 ## Последние завершённые публикации
 
@@ -207,9 +207,9 @@
 
 ## Актуальное состояние на 6 декабря 2026 г. — контрольная запись
 
-- Последняя подтверждённая партия: r151, **3/3**; r152 выполняется.
-- Уникальных страниц услуг с успешным deployment report: **146/159 (91,8%)**.
-- Осталось уникальных страниц услуг: **13**.
+- Последняя подтверждённая партия: r152, **3/3 новых уникальных страниц**.
+- Уникальных страниц услуг с успешным deployment report: **149/159 (93,7%)**.
+- Осталось уникальных страниц услуг: **10**.
 - r150: повторный запуск №3 завершён успешно, 3/3 страниц повторно переведены в текстовый формат.
 - r151: завершён успешно, 3/3 страниц повторно переведены в текстовый формат.
 - r152: run №47631082226; среда подготовлена, шаг `Execute manifests submitted through inbox` находится в `in_progress`.
@@ -240,20 +240,17 @@
 
 Пересчитаны успешные deployment reports из истории GitHub Actions по уникальным URL реестра (159 страниц услуг). Исторические повторы не увеличивают счётчик. Результат: **146 уникальных страниц с подтверждённой публикацией; 13 адресов без найденного успешного deployment report**.
 
-### 13 оставшихся страниц
+### 10 оставшихся уникальных страниц
 1. [Вертикальное проектирование](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/)
 2. [Проектирование автополива](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/)
 3. [Эскизный проект](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/)
-4. [Отмостка вокруг ленточного фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/)
-5. [Отмостка вокруг плиты фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/)
-6. [Отмостка вокруг свайно-винтового фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/)
-7. [Отмостка вокруг цокольного этажа](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/)
-8. [Парковка под машину](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/)
-9. [Парковка из б/у дорожных плит](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/)
-10. [Стоянка из щебня](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/)
-11. [Вывоз спиленных деревьев](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/)
-12. [Вырубка кустарников](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/)
-13. [Инженерный замер](https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/)
+4. [Отмостка вокруг цокольного этажа](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/)
+5. [Парковка под машину](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/)
+6. [Парковка из б/у дорожных плит](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/)
+7. [Стоянка из щебня](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/)
+8. [Вывоз спиленных деревьев](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/)
+9. [Вырубка кустарников](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/)
+10. [Инженерный замер](https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/)
 
 На старых страницах из этого списка встречается исходный контент и изображения; для оставшейся работы действует актуальное ТЗ: текстовые блоки и встроенные SVG без фотографий. Счётчик будет изменяться после новых успешных deployment reports по этим URL.
 
@@ -266,7 +263,7 @@
 - Для каждой подготовлено 11 тематических разделов, 10 FAQ и по 3 связанные услуги, проверенные по реестру; в JSON отсутствуют поля изображений.
 - Манифест создан в `inbox/publish-three-text-only-blind-area-service-pages-r152.json`, workers=1.
 - GitHub Actions назначил runner; checkout, Python, Playwright/Chrome и валидация runtime завершились успешно.
-- На последней проверке шаг `Execute manifests submitted through inbox` всё ещё выполнялся; подготовительные шаги успешны, deployment reports и Actions artifacts ещё не появились.
+- Завершено успешно; три deployment reports проверены, все три страницы включены в уникальный счётчик.
 - Уникальный прогресс остаётся **146/159 (91,8%)**, остаток **13** — до подтверждения публикаций.
 
 
@@ -278,3 +275,31 @@
 3. Парковка из б/у дорожных плит — `parkovka-iz-bu-dorozhnykh-plit.json`.
 
 Для каждой страницы подготовлены 11 тематических разделов, 10 FAQ и три связанные услуги из реестра. Материалы не содержат полей изображений. Манифест будет отправлен только после завершения r152, чтобы запись в `site-page-router.php` оставалась последовательной.
+
+
+## r152 — 3 из 3 новых уникальных страниц опубликованы
+
+[GitHub Actions №47631082226](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47631082226)
+
+- [Отмостка вокруг ленточного фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/)
+- [Отмостка вокруг плиты фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/)
+- [Отмостка вокруг свайно-винтового фундамента](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/)
+
+Summary: 3 success, 0 failed, 0 timeout; workers=1, max simultaneous tasks=1. Все три deployment reports имеют `status: success`. Подтверждены HTTP 200, одна H1, canonical, 10 FAQ, 9 SVG, 0 изображений, мобильная ширина без overflow, PHP lint, резервная копия, robots `noindex,follow`; база данных и sitemap не изменялись.
+
+## Подготовленные следующие партии
+
+### r153 — материалы готовы, манифест ожидает завершения/отправки
+- Отмостка вокруг цокольного этажа
+- Парковка под машину
+- Парковка из б/у дорожных плит
+
+Каталог: `uploads/text-only-service-pages-quality-r153/`. Для каждой страницы 11 разделов, 10 FAQ, по 3 проверенные связанные услуги; image-полей нет.
+
+### r154 — материалы готовы, манифест пока не отправлен
+- Вертикальное проектирование
+- Проектирование автополива
+- Эскизный проект
+
+Каталог: `uploads/text-only-service-pages-quality-r154/`. Для каждой страницы 11 тематических разделов, 10 FAQ, по 3 связанные услуги из реестра; image-полей нет.
+
