@@ -1,0 +1,353 @@
+{
+  "source_nav_controls": [
+    {
+      "tag": "button",
+      "class": "sg-mobile-menu-toggle",
+      "id": "sg-mobile-nav-toggle",
+      "aria_controls": "sg-mobile-nav",
+      "aria_expanded": "false",
+      "text": "",
+      "parent_class": "sg-mobile-header-tools"
+    },
+    {
+      "tag": "nav",
+      "class": "main-nav",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Каталог направлений Всё для вашего участка — в одном месте Наведите на направление слева — справа появятся фотография и ",
+      "parent_class": "wrap header-inner"
+    },
+    {
+      "tag": "details",
+      "class": "nav-services",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Каталог направлений Всё для вашего участка — в одном месте Наведите на направление слева — справа появятся фотография и ",
+      "parent_class": "main-nav"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category is-active",
+      "id": "sg-mega-tab-1",
+      "aria_controls": "sg-mega-panel-1",
+      "aria_expanded": null,
+      "text": "Ландшафтный дизайн",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-2",
+      "aria_controls": "sg-mega-panel-2",
+      "aria_expanded": null,
+      "text": "Ландшафтные работы",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-3",
+      "aria_controls": "sg-mega-panel-3",
+      "aria_expanded": null,
+      "text": "Инженерные коммуникации",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-4",
+      "aria_controls": "sg-mega-panel-4",
+      "aria_expanded": null,
+      "text": "Озеленение",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-5",
+      "aria_controls": "sg-mega-panel-5",
+      "aria_expanded": null,
+      "text": "Благоустройство",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-6",
+      "aria_controls": "sg-mega-panel-6",
+      "aria_expanded": null,
+      "text": "Уборка и расчистка",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-7",
+      "aria_controls": "sg-mega-panel-7",
+      "aria_expanded": null,
+      "text": "Снос и демонтаж",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-8",
+      "aria_controls": "sg-mega-panel-8",
+      "aria_expanded": null,
+      "text": "Инженерный замер",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "sg-mobile-nav-close",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "",
+      "parent_class": "sg-mobile-nav-header"
+    },
+    {
+      "tag": "nav",
+      "class": "sg-mobile-nav-primary",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Главная О компании Примеры работ Отзывы Контакты",
+      "parent_class": "sg-mobile-nav"
+    }
+  ],
+  "source_contexts": {
+    ".main-nav": [
+      "; font-weight: 850; letter-spacing: -.8px; }\r\r\n    .brand-note { display: block; margin-top: 5px; color: #65756a; font-size: 11px; line-height: 1.2; letter-spacing: .01em; }\r\r\n    .main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.2vw, 36px); flex: 1; }\r\r\n    .main-nav a { color: #1d3428; font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inlin",
+      "ze: 11px; line-height: 1.2; letter-spacing: .01em; }\r\r\n    .main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.2vw, 36px); flex: 1; }\r\r\n    .main-nav a { color: #1d3428; font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: po",
+      ": center; gap: clamp(18px, 2.2vw, 36px); flex: 1; }\r\r\n    .main-nav a { color: #1d3428; font-size: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: no",
+      "-size: 10px; }\r\r\n    @media (max-width: 1180px) {\r\r\n      :root { --wrap: min(100% - 48px, 1120px); }\r\r\n      .brand { min-width: 190px; } .brand-name { font-size: 20px; }\r\r\n      .main-nav { gap: 17px; } .main-nav a { font-size: 12px; }\r\r\n      .contact-mini { display: none; }\r\r\n      .intro-head { grid-template-columns: 1fr 1fr; } .benefits { grid-column: 1 / -1; justify-content: flex-start; }\r\r\n      .service-grid { grid-template-columns: repeat(3,1fr); }\r\r\n      .service-card__image { height: 230px; }\r\r\n    }\r\r\n    @media (max-width: 760px) {\r\r\n      :root { --wrap: calc(100% - 36px); }\r\r\n",
+      "ia (max-width: 1180px) {\r\r\n      :root { --wrap: min(100% - 48px, 1120px); }\r\r\n      .brand { min-width: 190px; } .brand-name { font-size: 20px; }\r\r\n      .main-nav { gap: 17px; } .main-nav a { font-size: 12px; }\r\r\n      .contact-mini { display: none; }\r\r\n      .intro-head { grid-template-columns: 1fr 1fr; } .benefits { grid-column: 1 / -1; justify-content: flex-start; }\r\r\n      .service-grid { grid-template-columns: repeat(3,1fr); }\r\r\n      .service-card__image { height: 230px; }\r\r\n    }\r\r\n    @media (max-width: 760px) {\r\r\n      :root { --wrap: calc(100% - 36px); }\r\r\n      .header-inner { min",
+      " 39px; height: 39px; } .brand-name { font-size: 18px; } .brand-note { font-size: 9px; }\r\r\n      .header-action .btn { min-height: 42px; padding: 0 16px; font-size: 11px; }\r\r\n      .main-nav { order: 3; width: 100%; justify-content: flex-start; gap: 22px; overflow-x: auto; padding: 6px 0 2px; scrollbar-width: none; } .main-nav::-webkit-scrollbar { display:none; } .main-nav a { font-size: 11px; }\r\r\n      .hero { min-height: 590px; } .hero-inner { min-height: 590px; align-items: flex-start; padding: 56px 0 46px; }\r\r\n      .hero-photo { object-position: 58% center; } .hero::before { background: li",
+      "dding: 0 16px; font-size: 11px; }\r\r\n      .main-nav { order: 3; width: 100%; justify-content: flex-start; gap: 22px; overflow-x: auto; padding: 6px 0 2px; scrollbar-width: none; } .main-nav::-webkit-scrollbar { display:none; } .main-nav a { font-size: 11px; }\r\r\n      .hero { min-height: 590px; } .hero-inner { min-height: 590px; align-items: flex-start; padding: 56px 0 46px; }\r\r\n      .hero-photo { object-position: 58% center; } .hero::before { background: linear-gradient(90deg,rgba(3,27,15,.92),rgba(3,27,15,.68) 65%,rgba(3,27,15,.23)),linear-gradient(0deg,rgba(3,27,15,.45),transparent 60%); }\r",
+      "-nav { order: 3; width: 100%; justify-content: flex-start; gap: 22px; overflow-x: auto; padding: 6px 0 2px; scrollbar-width: none; } .main-nav::-webkit-scrollbar { display:none; } .main-nav a { font-size: 11px; }\r\r\n      .hero { min-height: 590px; } .hero-inner { min-height: 590px; align-items: flex-start; padding: 56px 0 46px; }\r\r\n      .hero-photo { object-position: 58% center; } .hero::before { background: linear-gradient(90deg,rgba(3,27,15,.92),rgba(3,27,15,.68) 65%,rgba(3,27,15,.23)),linear-gradient(0deg,rgba(3,27,15,.45),transparent 60%); }\r\r\n      .hero-copy { width: 100%; padding-left:",
+      "idth: min(1080px, calc(100vw - 40px)); }\r\r\n      .mega-menu__grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }\r\r\n    }\r\r\n    @media (max-width: 760px) {\r\r\n      .main-nav { overflow: visible; flex-wrap: wrap; align-items: center; gap: 15px 20px; }\r\r\n      .nav-services > summary { font-size: 11px; }\r\r\n      .mega-menu { position: absolute; top: calc(100% - 1px); left: 0; width: calc(100vw - 28px); max-height: 72vh; padding: 0 14px 14px; border-radius: 0 0 18px 18px; transform: translateY(8px); }\r\r\n      .nav-services[open] > .mega-menu { transform: translateY(0); }\r\r\n      .",
+      "th:50px;height:50px;flex-basis:50px}\r\r\n  .brand-copy{flex:1;min-width:0}\r\r\n  .brand-wordmark{font-size:18px}\r\r\n  .brand-subtitle{max-width:130px;font-size:8px;line-height:1.2}\r\r\n  .main-nav{min-width:0;flex:1 1 auto;gap:9px}\r\r\n  .main-nav a{font-size:10px}\r\r\n  .nav-services>summary{width:42px;height:42px;min-width:42px}\r\r\n  .header-action{flex:0 0 auto;gap:0}\r\r\n  .header-action .btn{min-height:44px;padding:0 11px;font-size:10px;gap:8px}\r\r\n}\r\r\n\r\r\n/* sg-footer-carousel-restoration */\r\r\n\r\r\n/* Restored footer layout for the current footer markup */\r\r\n.site-footer {\r\r\n  padding: 46px 0 24px;\r\r\n  ba",
+      "opy{flex:1;min-width:0}\r\r\n  .brand-wordmark{font-size:18px}\r\r\n  .brand-subtitle{max-width:130px;font-size:8px;line-height:1.2}\r\r\n  .main-nav{min-width:0;flex:1 1 auto;gap:9px}\r\r\n  .main-nav a{font-size:10px}\r\r\n  .nav-services>summary{width:42px;height:42px;min-width:42px}\r\r\n  .header-action{flex:0 0 auto;gap:0}\r\r\n  .header-action .btn{min-height:44px;padding:0 11px;font-size:10px;gap:8px}\r\r\n}\r\r\n\r\r\n/* sg-footer-carousel-restoration */\r\r\n\r\r\n/* Restored footer layout for the current footer markup */\r\r\n.site-footer {\r\r\n  padding: 46px 0 24px;\r\r\n  background: linear-gradient(135deg, #061f14 0%, #0b"
+    ],
+    "nav.main-nav": [],
+    ".nav-services": [
+      "ze: 13px; font-weight: 700; white-space: nowrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hove",
+      "owrap; transition: color .2s ease; }\r\r\n    .main-nav a:hover { color: var(--leaf); }\r\r\n\r\r\n    .header-inner { position: relative; }\r\r\n    .nav-services { position: static; }\r\r\n    .nav-services > summary { display: inline-flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: ",
+      "flex; align-items: center; gap: 7px; color: #1d3428; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; to",
+      "t-weight: 800; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); m",
+      "st-style: none; transition: color .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll",
+      "or .2s ease; }\r\r\n    .nav-services > summary::-webkit-details-marker { display: none; }\r\r\n    .nav-services > summary::marker { content: \"\"; }\r\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: ",
+      "\r\n    .nav-services > summary:hover, .nav-services[open] > summary { color: var(--leaf); }\r\r\n    .nav-chevron { width: 14px; height: 14px; transition: transform .22s ease; }\r\r\n    .nav-services[open] .nav-chevron { transform: rotate(180deg); }\r\r\n    .mega-menu { position: absolute; z-index: 30; top: calc(100% - 1px); left: 50%; width: min(1320px, calc(100vw - 48px)); max-height: min(78vh, 760px); overflow: auto; overscroll-behavior: contain; transform: translate(-50%, 10px); padding: 0 26px 18px; border: 1px solid rgba(12, 57, 30, .1); border-radius: 0 0 24px 24px; background: rgba(255,255,255",
+      "a(5, 33, 18, .2); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(18px); }\r\r\n    .nav-services[open] > .mega-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }\r\r\n    .mega-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 0 -26px 20px; padding: 22px 28px; color: #fff; background: radial-gradient(circle at 88% 12%, rgba(217,245,60,.23), transparent 25%), linear-gradient(110deg, #082719, #174b2a); }\r\r\n    .",
+      "at(3, minmax(0,1fr)); gap: 18px; }\r\r\n    }\r\r\n    @media (max-width: 760px) {\r\r\n      .main-nav { overflow: visible; flex-wrap: wrap; align-items: center; gap: 15px 20px; }\r\r\n      .nav-services > summary { font-size: 11px; }\r\r\n      .mega-menu { position: absolute; top: calc(100% - 1px); left: 0; width: calc(100vw - 28px); max-height: 72vh; padding: 0 14px 14px; border-radius: 0 0 18px 18px; transform: translateY(8px); }\r\r\n      .nav-services[open] > .mega-menu { transform: translateY(0); }\r\r\n      .mega-menu__top { align-items: flex-start; flex-direction: column; gap: 12px; margin: 0 -14px 14",
+      "n: absolute; top: calc(100% - 1px); left: 0; width: calc(100vw - 28px); max-height: 72vh; padding: 0 14px 14px; border-radius: 0 0 18px 18px; transform: translateY(8px); }\r\r\n      .nav-services[open] > .mega-menu { transform: translateY(0); }\r\r\n      .mega-menu__top { align-items: flex-start; flex-direction: column; gap: 12px; margin: 0 -14px 14px; padding: 18px 17px; }\r\r\n      .mega-menu__intro strong { font-size: 16px; }\r\r\n      .mega-menu__grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 12px; }\r\r\n      .mega-menu__column { gap: 16px; }\r\r\n      .mega-category h3 { font-size",
+      "21px;width:21px;height:21px;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--leaf);font-size:12px;font-weight:900}.company-copy .btn{margin-top:2px}\r\r\n.nav-services>summary{user-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size",
+      "d;place-items:center;border-radius:50%;color:#fff;background:var(--leaf);font-size:12px;font-weight:900}.company-copy .btn{margin-top:2px}\r\r\n.nav-services>summary{user-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section",
+      "ius:50%;color:#fff;background:var(--leaf);font-size:12px;font-weight:900}.company-copy .btn{margin-top:2px}\r\r\n.nav-services>summary{user-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:5",
+      "io-card:hover,.portfolio-card:focus-within,.review-card,.review-card:hover,.review-card:focus-within{box-shadow:none!important}\r\r\n.portfolio-card{transition:transform .25s ease}\r\r\n.nav-services>summary{width:46px;height:46px;min-width:46px;display:grid;place-items:center;padding:0;border:1px solid #dfe9d9;border-radius:13px;background:linear-gradient(145deg,#fff,#f8fbf4);color:var(--forest);cursor:pointer;list-style:none;box-shadow:0 5px 16px rgba(8,39,25,.07);transition:transform .2s ease,border-color .2s ease,background .2s ease}\r\r\n.nav-services>summary::-webkit-details-marker{display:none}\r",
+      "#fff,#f8fbf4);color:var(--forest);cursor:pointer;list-style:none;box-shadow:0 5px 16px rgba(8,39,25,.07);transition:transform .2s ease,border-color .2s ease,background .2s ease}\r\r\n.nav-services>summary::-webkit-details-marker{display:none}\r\r\n.nav-services>summary::marker{content:\"\"}\r\r\n.nav-services>summary:hover,.nav-services[open]>summary{transform:translateY(-1px);border-color:#b4cf9c;background:#f4f9eb;color:var(--forest)}\r\r\n.menu-burger{width:22px;display:grid;gap:5px}\r\r\n.menu-burger span{display:block;width:22px;height:2px;border-radius:2px;background:#153b23;transition:transform .22s eas",
+      "ne;box-shadow:0 5px 16px rgba(8,39,25,.07);transition:transform .2s ease,border-color .2s ease,background .2s ease}\r\r\n.nav-services>summary::-webkit-details-marker{display:none}\r\r\n.nav-services>summary::marker{content:\"\"}\r\r\n.nav-services>summary:hover,.nav-services[open]>summary{transform:translateY(-1px);border-color:#b4cf9c;background:#f4f9eb;color:var(--forest)}\r\r\n.menu-burger{width:22px;display:grid;gap:5px}\r\r\n.menu-burger span{display:block;width:22px;height:2px;border-radius:2px;background:#153b23;transition:transform .22s ease,opacity .18s ease}\r\r\n.nav-services[open] .menu-burger span:n",
+      "ransition:transform .2s ease,border-color .2s ease,background .2s ease}\r\r\n.nav-services>summary::-webkit-details-marker{display:none}\r\r\n.nav-services>summary::marker{content:\"\"}\r\r\n.nav-services>summary:hover,.nav-services[open]>summary{transform:translateY(-1px);border-color:#b4cf9c;background:#f4f9eb;color:var(--forest)}\r\r\n.menu-burger{width:22px;display:grid;gap:5px}\r\r\n.menu-burger span{display:block;width:22px;height:2px;border-radius:2px;background:#153b23;transition:transform .22s ease,opacity .18s ease}\r\r\n.nav-services[open] .menu-burger span:nth-child(1){transform:translateY(7px) rotate",
+      ",border-color .2s ease,background .2s ease}\r\r\n.nav-services>summary::-webkit-details-marker{display:none}\r\r\n.nav-services>summary::marker{content:\"\"}\r\r\n.nav-services>summary:hover,.nav-services[open]>summary{transform:translateY(-1px);border-color:#b4cf9c;background:#f4f9eb;color:var(--forest)}\r\r\n.menu-burger{width:22px;display:grid;gap:5px}\r\r\n.menu-burger span{display:block;width:22px;height:2px;border-radius:2px;background:#153b23;transition:transform .22s ease,opacity .18s ease}\r\r\n.nav-services[open] .menu-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}\r\r\n.nav-services[ope"
+    ],
+    "menu-open": [],
+    "mobile-menu": [
+      "т</span><span class=\"brand-subtitle\">Земляные работы и благоустройство участков</span></span>\r\r\n      </a>\r\r\n      <div class=\"sg-mobile-header-tools\">\r\r\n        <button class=\"sg-mobile-menu-toggle\" id=\"sg-mobile-nav-toggle\" type=\"button\" aria-controls=\"sg-mobile-nav\" aria-expanded=\"false\" aria-label=\"Открыть меню сайта\">\r\r\n          <svg class=\"sg-mobile-burger sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class"
+    ],
+    "mobile-nav": [
+      "subtitle\">Земляные работы и благоустройство участков</span></span>\r\r\n      </a>\r\r\n      <div class=\"sg-mobile-header-tools\">\r\r\n        <button class=\"sg-mobile-menu-toggle\" id=\"sg-mobile-nav-toggle\" type=\"button\" aria-controls=\"sg-mobile-nav\" aria-expanded=\"false\" aria-label=\"Открыть меню сайта\">\r\r\n          <svg class=\"sg-mobile-burger sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"",
+      "в</span></span>\r\r\n      </a>\r\r\n      <div class=\"sg-mobile-header-tools\">\r\r\n        <button class=\"sg-mobile-menu-toggle\" id=\"sg-mobile-nav-toggle\" type=\"button\" aria-controls=\"sg-mobile-nav\" aria-expanded=\"false\" aria-label=\"Открыть меню сайта\">\r\r\n          <svg class=\"sg-mobile-burger sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"/></svg>\r\r\n        </button>\r\r\n        <bu",
+      " viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-cl",
+      "one\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-labe",
+      "l7 7-7 7\"/></svg></button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" ari",
+      "button>\r\r\n      </div>\r\r\n    </div>\r\r\n  </header>\r\r\n<div class=\"sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><pa",
+      "sg-mobile-nav-backdrop\" id=\"sg-mobile-nav-backdrop\" aria-hidden=\"true\"></div>\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobi",
+      ">\r\r\n<aside class=\"sg-mobile-nav\" id=\"sg-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление ",
+      "-mobile-nav\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-m",
+      "\"true\" aria-labelledby=\"sg-mobile-nav-title\" aria-hidden=\"true\" tabindex=\"-1\" inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основны",
+      " inert>\r\r\n <div class=\"sg-mobile-nav-header\">\r\r\n  <div class=\"sg-mobile-nav-brandline\"><span class=\"sg-mobile-nav-dot\"></span> СТРОЙ ГАРАНТ · НАВИГАЦИЯ</div>\r\r\n  <button class=\"sg-mobile-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"",
+      "-nav-close\" type=\"button\" aria-label=\"Закрыть меню\" data-sg-mobile-close><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-",
+      "path d=\"m6 6 12 12M18 6 6 18\"/></svg></button>\r\r\n  <h2 id=\"sg-mobile-nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-ki",
+      "nav-title\">Меню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><",
+      "раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mob",
+      "ile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><a class=\"sg",
+      "sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/landshaftnyy-dizayn/\">Откр",
+      "ile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><a class=\"sg-mobile-category-link\" href=\"/uslugi/landshaftnyy-dizayn/\">Открыть направление <svg class=\"sg-mobile-link-icon\" viewBox"
+    ],
+    "nav-toggle": [
+      "e\">Земляные работы и благоустройство участков</span></span>\r\r\n      </a>\r\r\n      <div class=\"sg-mobile-header-tools\">\r\r\n        <button class=\"sg-mobile-menu-toggle\" id=\"sg-mobile-nav-toggle\" type=\"button\" aria-controls=\"sg-mobile-nav\" aria-expanded=\"false\" aria-label=\"Открыть меню сайта\">\r\r\n          <svg class=\"sg-mobile-burger sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"M4 17h1"
+    ],
+    "aria-expanded": [
+      "an>\r\r\n      </a>\r\r\n      <div class=\"sg-mobile-header-tools\">\r\r\n        <button class=\"sg-mobile-menu-toggle\" id=\"sg-mobile-nav-toggle\" type=\"button\" aria-controls=\"sg-mobile-nav\" aria-expanded=\"false\" aria-label=\"Открыть меню сайта\">\r\r\n          <svg class=\"sg-mobile-burger sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"/></svg>\r\r\n        </button>\r\r\n        <button class=\"",
+      "svg__line--3\" d=\"M4 17h16\"/></svg>\r\r\n        </button>\r\r\n        <button class=\"sg-mobile-call-link\" id=\"sg-mobile-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n        </button>\r\r\n      </div>\r\r\n      <nav class=\"main-nav\" aria-label=\"Основная навигация\">\r\r\n\r\r\n      <details class=\"nav-services\">\r\r\n        <summary aria-expanded=\"false\" aria-label=\"Открыть ме",
+      "-1 1-2 3-2Z\"/></svg>\r\r\n        </button>\r\r\n      </div>\r\r\n      <nav class=\"main-nav\" aria-label=\"Основная навигация\">\r\r\n\r\r\n      <details class=\"nav-services\">\r\r\n        <summary aria-expanded=\"false\" aria-label=\"Открыть меню услуг\" title=\"Меню\"><span class=\"menu-burger\" aria-hidden=\"true\"><svg class=\"sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"/><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"/><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"/></svg></span></summary>\r",
+      "\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3h3l2 5-2 2c1 2 3 4 5 5l2-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 5c0-1 1-2 3-2Z\"/></svg>\r\r\n          <div><strong>+7 (903) 725-20-15</strong><span class=\"sg-contact-hint\">Нажмите для контактов"
+    ]
+  },
+  "javascript_files": [
+    {
+      "path": "js/contact-ui.js",
+      "size": 16092,
+      "matches": {
+        "aria-expanded": [
+          "awer.setAttribute('aria-hidden', 'false');\n    backdrop.classList.add('is-visible');\n    backdrop.setAttribute('aria-hidden', 'false');\n    document.body.classList.add('sg-drawer-open');\n    drawerTrigger?.setAttribute('aria-expanded', 'true');\n    mobileDrawerTrigger?.setAttribute('aria-expanded', 'true');\n    window.setTimeout(() => drawer.querySelector('[data-sg-drawer-close]')?.focus(), 80);\n  };\n  const closeDrawer = (restoreFocus = true) => {\n    if (!drawer?.classList.contains('is-open')) return;\n    drawer.classList.remove('is-open');\n    drawer.setAttribute('aria-hidden', 'true');\n    backdrop?.classList.remove('is-visible'",
+          "t.add('is-visible');\n    backdrop.setAttribute('aria-hidden', 'false');\n    document.body.classList.add('sg-drawer-open');\n    drawerTrigger?.setAttribute('aria-expanded', 'true');\n    mobileDrawerTrigger?.setAttribute('aria-expanded', 'true');\n    window.setTimeout(() => drawer.querySelector('[data-sg-drawer-close]')?.focus(), 80);\n  };\n  const closeDrawer = (restoreFocus = true) => {\n    if (!drawer?.classList.contains('is-open')) return;\n    drawer.classList.remove('is-open');\n    drawer.setAttribute('aria-hidden', 'true');\n    backdrop?.classList.remove('is-visible');\n    backdrop?.setAttribute('aria-hidden', 'true');\n    docume",
+          "etAttribute('aria-hidden', 'true');\n    backdrop?.classList.remove('is-visible');\n    backdrop?.setAttribute('aria-hidden', 'true');\n    document.body.classList.remove('sg-drawer-open');\n    drawerTrigger?.setAttribute('aria-expanded', 'false');\n    mobileDrawerTrigger?.setAttribute('aria-expanded', 'false');\n    if (restoreFocus && lastDrawerTrigger?.isConnected) lastDrawerTrigger.focus();\n    lastDrawerTrigger = null;\n  };\n\n  const handleDrawerTrigger = trigger => {\n    if (drawer?.classList.contains('is-open')) closeDrawer();\n    else openDrawer(trigger);\n  };\n  drawerTrigger?.addEventListener('click', () => handleDrawerTrigger(d",
+          "e('is-visible');\n    backdrop?.setAttribute('aria-hidden', 'true');\n    document.body.classList.remove('sg-drawer-open');\n    drawerTrigger?.setAttribute('aria-expanded', 'false');\n    mobileDrawerTrigger?.setAttribute('aria-expanded', 'false');\n    if (restoreFocus && lastDrawerTrigger?.isConnected) lastDrawerTrigger.focus();\n    lastDrawerTrigger = null;\n  };\n\n  const handleDrawerTrigger = trigger => {\n    if (drawer?.classList.contains('is-open')) closeDrawer();\n    else openDrawer(trigger);\n  };\n  drawerTrigger?.addEventListener('click', () => handleDrawerTrigger(drawerTrigger));\n  mobileDrawerTrigger?.addEventListener('click', ",
+          "ngMenu = (restoreFocus = false) => {\n    if (!floatingMenu || !floatingToggle) return;\n    floatingMenu.classList.remove('is-open');\n    floatingMenu.setAttribute('aria-hidden', 'true');\n    floatingToggle.setAttribute('aria-expanded', 'false');\n    if (restoreFocus && floatingToggle.isConnected) floatingToggle.focus();\n  };\n  const openFloatingMenu = () => {\n    if (!floatingMenu || !floatingToggle) return;\n    floatingMenu.classList.add('is-open');\n    floatingMenu.setAttribute('aria-hidden', 'false');\n    floatingToggle.setAttribute('aria-expanded', 'true');\n    floatingMenu.querySelector('a[href],button:not([disabled])')?.focus(",
+          " };\n  const openFloatingMenu = () => {\n    if (!floatingMenu || !floatingToggle) return;\n    floatingMenu.classList.add('is-open');\n    floatingMenu.setAttribute('aria-hidden', 'false');\n    floatingToggle.setAttribute('aria-expanded', 'true');\n    floatingMenu.querySelector('a[href],button:not([disabled])')?.focus();\n  };\n  floatingToggle?.addEventListener('click', () => {\n    if (floatingMenu?.classList.contains('is-open')) closeFloatingMenu(true);\n    else openFloatingMenu();\n  });\n  floatingMenu?.addEventListener('click', event => {\n    const link = event.target.closest('a[href]');\n    if (link) closeFloatingMenu(false);\n  });\n "
+        ]
+      }
+    },
+    {
+      "path": "js/main.js",
+      "size": 2318,
+      "matches": {}
+    },
+    {
+      "path": "js/mobile-navigation.js",
+      "size": 4507,
+      "matches": {
+        "aria-expanded": [
+          "el.inert = false;\n    panel.classList.add('is-open');\n    panel.setAttribute('aria-hidden', 'false');\n    backdrop.classList.add('is-visible');\n    backdrop.setAttribute('aria-hidden', 'false');\n    toggle.setAttribute('aria-expanded', 'true');\n    document.body.classList.add('sg-mobile-nav-open');\n    window.requestAnimationFrame(() => closeButton.focus());\n  };\n  const closeMenu = (restoreFocus = true) => {\n    if (!panel.classList.contains('is-open')) return;\n    panel.classList.remove('is-open');\n    panel.setAttribute('aria-hidden', 'true');\n    panel.inert = true;\n    backdrop.classList.remove('is-visible');\n    backdrop.setAt",
+          "classList.remove('is-open');\n    panel.setAttribute('aria-hidden', 'true');\n    panel.inert = true;\n    backdrop.classList.remove('is-visible');\n    backdrop.setAttribute('aria-hidden', 'true');\n    toggle.setAttribute('aria-expanded', 'false');\n    document.body.classList.remove('sg-mobile-nav-open');\n    if (restoreFocus && toggle.isConnected) toggle.focus();\n  };\n\n  toggle.addEventListener('click', () => panel.classList.contains('is-open') ? closeMenu() : openMenu());\n  closeButton.addEventListener('click', () => closeMenu());\n  backdrop.addEventListener('click', () => closeMenu());\n  panel.querySelectorAll('a[href]').forEach(lin"
+        ],
+        "nav-toggle": [
+          "/* Строй Гарант — мобильная боковая навигация */\n(() => {\n  const toggle = document.getElementById('sg-mobile-nav-toggle');\n  const panel = document.getElementById('sg-mobile-nav');\n  const backdrop = document.getElementById('sg-mobile-nav-backdrop');\n  const closeButton = panel?.querySelector('[data-sg-mobile-close]');\n  if (!toggle || !panel || !backdrop || !closeButton) return;\n\n  const openMenu = () => {\n    panel.inert = false;\n    panel.classList.add('is-open');\n    panel.setAttribute('aria-hidden', 'false');\n    backd"
+        ]
+      }
+    }
+  ],
+  "live_status": 200,
+  "live_nav_controls": [
+    {
+      "tag": "button",
+      "class": "sg-mobile-menu-toggle",
+      "id": "sg-mobile-nav-toggle",
+      "aria_controls": "sg-mobile-nav",
+      "aria_expanded": "false",
+      "text": "",
+      "parent_class": "sg-mobile-header-tools"
+    },
+    {
+      "tag": "nav",
+      "class": "main-nav",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Каталог направлений Всё для вашего участка — в одном месте Наведите на направление слева — справа появятся фотография и ",
+      "parent_class": "wrap header-inner"
+    },
+    {
+      "tag": "details",
+      "class": "nav-services",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Каталог направлений Всё для вашего участка — в одном месте Наведите на направление слева — справа появятся фотография и ",
+      "parent_class": "main-nav"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category is-active",
+      "id": "sg-mega-tab-1",
+      "aria_controls": "sg-mega-panel-1",
+      "aria_expanded": null,
+      "text": "Ландшафтный дизайн",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-2",
+      "aria_controls": "sg-mega-panel-2",
+      "aria_expanded": null,
+      "text": "Ландшафтные работы",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-3",
+      "aria_controls": "sg-mega-panel-3",
+      "aria_expanded": null,
+      "text": "Инженерные коммуникации",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-4",
+      "aria_controls": "sg-mega-panel-4",
+      "aria_expanded": null,
+      "text": "Озеленение",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-5",
+      "aria_controls": "sg-mega-panel-5",
+      "aria_expanded": null,
+      "text": "Благоустройство",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-6",
+      "aria_controls": "sg-mega-panel-6",
+      "aria_expanded": null,
+      "text": "Уборка и расчистка",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-7",
+      "aria_controls": "sg-mega-panel-7",
+      "aria_expanded": null,
+      "text": "Снос и демонтаж",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "mega-menu__category",
+      "id": "sg-mega-tab-8",
+      "aria_controls": "sg-mega-panel-8",
+      "aria_expanded": null,
+      "text": "Инженерный замер",
+      "parent_class": "mega-menu__sidebar"
+    },
+    {
+      "tag": "button",
+      "class": "sg-mobile-nav-close",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "",
+      "parent_class": "sg-mobile-nav-header"
+    },
+    {
+      "tag": "nav",
+      "class": "sg-mobile-nav-primary",
+      "id": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "text": "Главная О компании Примеры работ Отзывы Контакты",
+      "parent_class": "sg-mobile-nav"
+    },
+    {
+      "tag": "button",
+      "class": "sg-floating-phone-button",
+      "id": "sg-floating-phone-toggle",
+      "aria_controls": "sg-floating-social-menu",
+      "aria_expanded": "false",
+      "text": "",
+      "parent_class": "sg-floating-contact-stack"
+    }
+  ]
+}
