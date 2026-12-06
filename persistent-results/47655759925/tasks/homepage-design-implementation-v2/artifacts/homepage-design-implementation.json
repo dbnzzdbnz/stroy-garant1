@@ -1,0 +1,242 @@
+{
+  "status": "written_but_public_verification_incomplete",
+  "files": {
+    "site-header.php": {
+      "old_sha256": "dc2b3fe80d14694d0c87954e32ba651824214f072c9d2a1609a77ebbcc6536ed",
+      "new_sha256": "246a3648787596137bb0b1dcb11a73c8ae10ee4807783a6c3969c9ea7b088df1",
+      "bytes_before": 179221,
+      "bytes_after": 193753,
+      "backup_and_write_result": {
+        "path": "site-header.php",
+        "operation": "write",
+        "bytes": 193753,
+        "sha256": "246a3648787596137bb0b1dcb11a73c8ae10ee4807783a6c3969c9ea7b088df1",
+        "backup": "private-backups/site-header.20261206_163524.2982f7de.php.bak"
+      }
+    },
+    "index.php": {
+      "old_sha256": "c53c0065c350975d543eb260884fca463a399defe512aae63221ac8aeff41d43",
+      "new_sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "bytes_before": 44129,
+      "bytes_after": 45015,
+      "backup_and_write_result": {
+        "path": "index.php",
+        "operation": "write",
+        "bytes": 45015,
+        "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+        "backup": "private-backups/index.20261206_163525.531aef89.php.bak"
+      }
+    },
+    "css/homepage-system.css": {
+      "old_sha256": "d2ed0add7da2d5964aecf3b8abe9268da61b17d86f09a5b1f6251a8f0be2edd1",
+      "new_sha256": "dd767f1d28cdd220f5a268f858459fdc052bde8772a319f13d9eb1cc8d8d86f1",
+      "bytes_before": 15231,
+      "bytes_after": 16846,
+      "backup_and_write_result": {
+        "path": "css/homepage-system.css",
+        "operation": "write",
+        "bytes": 16846,
+        "sha256": "dd767f1d28cdd220f5a268f858459fdc052bde8772a319f13d9eb1cc8d8d86f1",
+        "backup": "private-backups/css/homepage-system.20261206_163527.1df713bd.css.bak"
+      }
+    }
+  },
+  "menu_labels": {
+    "mapped_distinct_labels": 79,
+    "updated_link_instances": 87,
+    "updated_distinct_labels": 79,
+    "full_labels_preserved_in_title_and_aria": true,
+    "counts_by_original_label": {
+      "Проектирование ландшафта": 2,
+      "Вспашка земли на дачном участке": 2,
+      "Земляные работы и планировка": 2,
+      "Инженерные коммуникации": 1,
+      "Ливневая канализация и водоотведение": 2,
+      "Обрезка деревьев и кустарников": 2,
+      "Корчёвка и удаление пней": 2,
+      "Демонтаж домов и сооружений": 2,
+      "Другие демонтажные работы": 2,
+      "Вертикальное проектирование": 1,
+      "Проектирование автополива": 1,
+      "Проектирование лесных участков": 1,
+      "Проектирование подпорных стенок": 1,
+      "Проектирование ливневой канализации": 1,
+      "Проектирование малых архитектурных форм": 1,
+      "Проектирование дренажных систем": 1,
+      "Технический проект благоустройства участка": 1,
+      "Цены на ландшафтный дизайн": 1,
+      "Ландшафтное освещение участка": 1,
+      "Вспашка земли мини-трактором": 1,
+      "Вспашка участка под газон": 1,
+      "Вспашка с выравниванием земли": 1,
+      "Устройство посевного газона": 1,
+      "Поднятие земельного участка": 1,
+      "Выравнивание земли мотоблоком": 1,
+      "Выравнивание участка трактором": 1,
+      "Цены на выравнивание участка": 1,
+      "Подготовка почвы под газон": 1,
+      "Кольцевой дренаж вокруг дома": 1,
+      "Монтаж системы автополива": 1,
+      "Монтаж ливневой канализации": 1,
+      "Монтаж водоотводных лотков": 1,
+      "Новогоднее освещение загородного дома": 1,
+      "Мощение тротуарной плитки": 1,
+      "Укладка тротуарной плитки на готовое основание": 1,
+      "Мощение дорожек с устройством песчаного основания": 1,
+      "Укладка плитки с нежёстким основанием": 1,
+      "Укладка тротуарной плитки на бетонное основание": 1,
+      "Мощение парковки с подготовкой капитального основания": 1,
+      "Укладка дорожного бордюра": 1,
+      "Цена укладки тротуарной плитки за м²": 1,
+      "Устройство утеплённой отмостки": 1,
+      "Отмостка из тротуарной плитки": 1,
+      "Отмостка вокруг ленточного фундамента": 1,
+      "Отмостка вокруг плиты фундамента": 1,
+      "Отмостка вокруг свайно-винтового фундамента": 1,
+      "Отмостка вокруг цокольного этажа": 1,
+      "Мягкая отмостка вокруг дома": 1,
+      "Парковка из б/у дорожных плит": 1,
+      "Площадка под автомобиль из тротуарной плитки": 1,
+      "Экопарковка из газонной решётки": 1,
+      "Устройство заезда на участок": 1,
+      "Садовые дорожки из брусчатки": 1,
+      "Укладка дорожек из плитки": 1,
+      "Установка заборов под ключ": 1,
+      "Заборы из металлического штакетника": 1,
+      "Укладка тротуарной брусчатки": 1,
+      "Укладка гранитной брусчатки": 1,
+      "Устройство подпорных стенок": 1,
+      "Фундаментная плита под гараж": 1,
+      "Утепление фундамента дома": 1,
+      "Обрезка плодовых деревьев": 1,
+      "Обрезка ягодных кустарников": 1,
+      "Корчёвка пней экскаватором": 1,
+      "Уборка и расчистка участка": 1,
+      "Цены на расчистку участка": 1,
+      "Вывоз мусора с дачного участка": 1,
+      "Способы демонтажа фундамента": 1,
+      "Демонтаж бетонного фундамента": 1,
+      "Демонтаж ленточного фундамента": 1,
+      "Демонтаж кирпичного фундамента": 1,
+      "Демонтаж забора из сетки рабицы": 1,
+      "Демонтаж металлического штакетника": 1,
+      "Демонтаж железобетонного забора": 1,
+      "Демонтаж кирпичного забора": 1,
+      "Демонтаж забора из профлиста": 1,
+      "Демонтаж деревянного забора": 1,
+      "Вывоз бетонных плит с участка": 1,
+      "Демонтаж тротуарной плитки": 1
+    }
+  },
+  "card_links": [
+    {
+      "title": "Ландшафтный дизайн",
+      "href": "/uslugi/landshaftnyy-dizayn/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Ландшафтные работы",
+      "href": "/uslugi/landshaftnye-raboty/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Инженерные коммуникации",
+      "href": "/uslugi/inzhenernye-kommunikatsii/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Озеленение",
+      "href": "/uslugi/ozelenenie/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Благоустройство",
+      "href": "/uslugi/blagoustroystvo/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Уборка и расчистка",
+      "href": "/uslugi/uborka-i-raschistka/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Снос и демонтаж",
+      "href": "/uslugi/snos-i-demontazh/",
+      "button_text": "Подробнее"
+    },
+    {
+      "title": "Инженерный замер",
+      "href": "/uslugi/inzhenernyy-zamer/",
+      "button_text": "Подробнее"
+    }
+  ],
+  "route_checks": {
+    "Ландшафтный дизайн": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/"
+    },
+    "Ландшафтные работы": {
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/"
+    },
+    "Инженерные коммуникации": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/"
+    },
+    "Озеленение": {
+      "url": "https://stroy-garant1.ru/uslugi/ozelenenie/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/ozelenenie/"
+    },
+    "Благоустройство": {
+      "url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/blagoustroystvo/"
+    },
+    "Уборка и расчистка": {
+      "url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/uborka-i-raschistka/"
+    },
+    "Снос и демонтаж": {
+      "url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/snos-i-demontazh/"
+    },
+    "Инженерный замер": {
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/",
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/"
+    }
+  },
+  "public_verification": {
+    "homepage": {
+      "status": 200,
+      "final_url": "https://stroy-garant1.ru/?design-check=20261206",
+      "more_button_count": 8,
+      "old_round_link_count": 0,
+      "menu_style_marker": true,
+      "service_routes_found": 8,
+      "verified": true
+    },
+    "stylesheet": {
+      "status": 200,
+      "url": "https://stroy-garant1.ru/css/homepage-system.css?v=20261206-1",
+      "cta_style_marker": true,
+      "button_selector_present": true,
+      "verified": true
+    },
+    "short_label_sample": {
+      "old_label_absent": false,
+      "short_label_present": true
+    }
+  },
+  "database_operations": 0,
+  "browser_visual_check": "not_run: Cloud Sandbox Windows Runner has no installed Playwright Chromium binary",
+  "menu_css_added": true,
+  "cta_css_added": true,
+  "cache_bust_replacements": 1
+}

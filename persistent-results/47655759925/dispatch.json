@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4976c5868fdaabf920e2b3a4822190be9daf5233",
+  "run_id": "47655759925",
+  "manifests": [
+    {
+      "path": "inbox/mega-menu-service-grid-implementation-v2-20261206.json",
+      "name": "Implement redesigned mega menu and real service buttons — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

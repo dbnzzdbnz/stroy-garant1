@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\homepage-design-implementation-v2\workspace\_cloud_task.py", line 590, in <module>
+    raise RuntimeError("Файлы записаны, но публичная проверка не подтвердила все изменения. См. артефакт.")
+RuntimeError: Файлы записаны, но публичная проверка не подтвердила все изменения. См. артефакт.

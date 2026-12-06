@@ -1,0 +1,24 @@
+{
+  "id": "homepage-design-implementation-v2",
+  "name": "Safely update shared mega-menu, homepage service buttons and active stylesheet",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 22.108,
+  "started_at_utc": "2026-12-06T13:35:12.617483+00:00",
+  "finished_at_utc": "2026-12-06T13:35:34.726333+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-design-implementation-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-design-implementation-v2/workspace",
+  "stdout": "tasks/homepage-design-implementation-v2/stdout.log",
+  "stderr": "tasks/homepage-design-implementation-v2/stderr.log",
+  "artifacts": [
+    "tasks/homepage-design-implementation-v2/artifacts/homepage-design-implementation.json"
+  ],
+  "error": "Task process exited with code 1."
+}
