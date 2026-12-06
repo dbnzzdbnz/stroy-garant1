@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ab1ebd713c172ba4506454736277cd2fcdb94faa",
+  "run_id": "47706751195",
+  "manifests": [
+    {
+      "path": "inbox/all-service-request-gallery-audit-20261207.json",
+      "name": "Complete 159-service-page audit for request block position and image gallery layout",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

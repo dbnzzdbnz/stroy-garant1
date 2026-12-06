@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47706751195",
+  "run_attempt": 1,
+  "source_commit": "ab1ebd713c172ba4506454736277cd2fcdb94faa",
+  "results_branch": "sandbox-results/run-47706751195-attempt-1",
+  "published_at_utc": "2026-12-06T21:57:03.283132+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 3086824,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 537,
+      "sha256": "7bfc171fdb399ce9265ad54b66fd5a5d2183d818e981c19666c6b122faeed7d8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1766,
+      "sha256": "8f4d004b30d1dd4c15b9af5cb0cfed942483af470594d74988202185ccfddd59"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1090,
+      "sha256": "e43df92dd8a49e981e16e1352c17fe5bfefd89d13f224774e0037c8cbd25d084"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/artifacts/all-service-request-gallery-audit.json",
+      "size_bytes": 336888,
+      "sha256": "3b13b5472d703f32e06cbc9e03287ecf8f04b729682ecb665118efdc77b2ca84"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/artifacts/ukladka-rulonnogo-gazona-before-desktop.png",
+      "size_bytes": 1592494,
+      "sha256": "fca879527f12bf208692aebee952ecd988f1f80c1d7abead81c7dbd53c3e2a98"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/artifacts/ukladka-rulonnogo-gazona-before-mobile.png",
+      "size_bytes": 1066090,
+      "sha256": "ec8632d1a6a357d8ba4fc54f838400fd710f940819f820a8d488f473aa406d65"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/result.json",
+      "size_bytes": 1253,
+      "sha256": "b7ed3cdc49a3bdbc82a62dd76184f7fa2ea4f69a181847cc1edb5e9775928e1b"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/stdout.log",
+      "size_bytes": 62201,
+      "sha256": "c9b089a72e6ca16a4ebbc0cbcab250eb6e8c8a868c5518a3cba29702c17fc544"
+    },
+    {
+      "path": "tasks/audit-all-service-request-gallery-layouts/workspace/_cloud_task.py",
+      "size_bytes": 24505,
+      "sha256": "c89e07ea2fe1dfa4ff8ca1036665d76828cde738490eafe06bb3d15f087b1efa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47706751195"
+}
