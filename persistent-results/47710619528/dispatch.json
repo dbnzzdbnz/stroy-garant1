@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ced0c17a4e0967089abda522def718d1a902cf2a",
+  "run_id": "47710619528",
+  "manifests": [
+    {
+      "path": "inbox/20261207-audit-request-copy-global.json",
+      "name": "Read-only audit of request-panel paragraph contrast across all site files",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

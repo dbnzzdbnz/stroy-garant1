@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T22:32:27.360049+00:00",
+  "finished_at_utc": "2026-12-06T22:32:27.474568+00:00",
+  "total_duration_seconds": 0.115,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-request-copy-global",
+      "name": "Preflight and find every source occurrence of request text",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 0.105,
+      "started_at_utc": "2026-12-06T22:32:27.368519+00:00",
+      "finished_at_utc": "2026-12-06T22:32:27.474081+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-request-copy-global\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-request-copy-global/workspace",
+      "stdout": "tasks/audit-request-copy-global/stdout.log",
+      "stderr": "tasks/audit-request-copy-global/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
