@@ -1,0 +1,26 @@
+{
+  "id": "site-links-empty-audit",
+  "name": "Read-only audit of all registry pages and HTTP links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 53.698,
+  "started_at_utc": "2026-12-06T10:25:44.294895+00:00",
+  "finished_at_utc": "2026-12-06T10:26:37.994952+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\site-links-empty-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-links-empty-audit/workspace",
+  "stdout": "tasks/site-links-empty-audit/stdout.log",
+  "stderr": "tasks/site-links-empty-audit/stderr.log",
+  "artifacts": [
+    "tasks/site-links-empty-audit/artifacts/site-link-and-empty-page-audit.json",
+    "tasks/site-links-empty-audit/artifacts/site-link-and-empty-page-summary.json",
+    "tasks/site-links-empty-audit/artifacts/site-link-and-empty-page-summary.md"
+  ],
+  "error": null
+}
