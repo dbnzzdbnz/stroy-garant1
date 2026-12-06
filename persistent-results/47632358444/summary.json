@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T09:18:43.044294+00:00",
+  "finished_at_utc": "2026-12-06T09:21:52.203198+00:00",
+  "total_duration_seconds": 189.16,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gravel-parking-r155",
+      "name": "Expand gravel parking service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 65.574,
+      "started_at_utc": "2026-12-06T09:18:43.056592+00:00",
+      "finished_at_utc": "2026-12-06T09:19:48.629843+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gravel-parking-r155\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gravel-parking-r155/workspace",
+      "stdout": "tasks/gravel-parking-r155/stdout.log",
+      "stderr": "tasks/gravel-parking-r155/stderr.log",
+      "artifacts": [
+        "tasks/gravel-parking-r155/artifacts/site-page-router-stoyanka-iz-shchebnya-candidate.php",
+        "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-deployment-report.json",
+        "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-desktop-qa.png",
+        "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "tree-removal-debris-haul-r155",
+      "name": "Expand felled tree debris removal service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 61.455,
+      "started_at_utc": "2026-12-06T09:19:48.635884+00:00",
+      "finished_at_utc": "2026-12-06T09:20:50.089829+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tree-removal-debris-haul-r155\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/tree-removal-debris-haul-r155/workspace",
+      "stdout": "tasks/tree-removal-debris-haul-r155/stdout.log",
+      "stderr": "tasks/tree-removal-debris-haul-r155/stderr.log",
+      "artifacts": [
+        "tasks/tree-removal-debris-haul-r155/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+        "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+        "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-desktop-qa.png",
+        "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "shrub-clearing-r155",
+      "name": "Expand shrub clearing service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 62.106,
+      "started_at_utc": "2026-12-06T09:20:50.095901+00:00",
+      "finished_at_utc": "2026-12-06T09:21:52.201184+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\shrub-clearing-r155\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/shrub-clearing-r155/workspace",
+      "stdout": "tasks/shrub-clearing-r155/stdout.log",
+      "stderr": "tasks/shrub-clearing-r155/stderr.log",
+      "artifacts": [
+        "tasks/shrub-clearing-r155/artifacts/site-page-router-vyrubka-kustarnikov-candidate.php",
+        "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-deployment-report.json",
+        "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-desktop-qa.png",
+        "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

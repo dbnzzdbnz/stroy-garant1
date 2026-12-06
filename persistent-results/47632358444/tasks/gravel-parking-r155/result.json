@@ -1,0 +1,27 @@
+{
+  "id": "gravel-parking-r155",
+  "name": "Expand gravel parking service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 65.574,
+  "started_at_utc": "2026-12-06T09:18:43.056592+00:00",
+  "finished_at_utc": "2026-12-06T09:19:48.629843+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\gravel-parking-r155\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/gravel-parking-r155/workspace",
+  "stdout": "tasks/gravel-parking-r155/stdout.log",
+  "stderr": "tasks/gravel-parking-r155/stderr.log",
+  "artifacts": [
+    "tasks/gravel-parking-r155/artifacts/site-page-router-stoyanka-iz-shchebnya-candidate.php",
+    "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-deployment-report.json",
+    "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-desktop-qa.png",
+    "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-mobile-qa.png"
+  ],
+  "error": null
+}

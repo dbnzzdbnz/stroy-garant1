@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47632358444",
+  "run_attempt": 1,
+  "source_commit": "0674889dd7bfbb5e273a12dc9b9be198958cb230",
+  "results_branch": "sandbox-results/run-47632358444-attempt-1",
+  "published_at_utc": "2026-12-06T09:21:54.040471+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28549074,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "9c06f418e6410abfa4cd9fe903969d9cd798d7fb1433227ff30d1a5741dfe8fc"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4290,
+      "sha256": "f6bf513b5e29943eb978127f50e5d95e053a1ada7cf7b6db320b3fd8849af346"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2182,
+      "sha256": "e84bce92f63254f7d454759df3e40fbd0d6b22f415110c729bd1a3ec90e6565f"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/artifacts/site-page-router-stoyanka-iz-shchebnya-candidate.php",
+      "size_bytes": 5742077,
+      "sha256": "0eea42f353ac208b970263ff32f62b5c78e38864ee1cc73fe5284ff32619cf0c"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-deployment-report.json",
+      "size_bytes": 5470,
+      "sha256": "b18a7e07bcec95836a4d83873a4481dec41623816174a4942816b6e4db7700ab"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-desktop-qa.png",
+      "size_bytes": 2390817,
+      "sha256": "f7014ed80ff8b0d61b2f14015fa72c3b46e49006febc00205da7d29be4f3be56"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/artifacts/stoyanka-iz-shchebnya-mobile-qa.png",
+      "size_bytes": 1282244,
+      "sha256": "8c6cf69709241395dff34470e4eb6be00e4cc291c17f41e7e467f459b584d954"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/result.json",
+      "size_bytes": 1114,
+      "sha256": "bacc25b18d82ee5071ef4aa8608ead970f23d4695ffd4aa5a0224fa3cf947c90"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/stdout.log",
+      "size_bytes": 482,
+      "sha256": "43a93eff1ca9c16e0c86eff5f0f0e0709f5142b24ea71e183e77954844371d56"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/workspace/page.json",
+      "size_bytes": 13425,
+      "sha256": "c018b52ea2c59d5fc5cde3a4543585be4b46c9dac6108d9f2c36e652cc1065b5"
+    },
+    {
+      "path": "tasks/gravel-parking-r155/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/artifacts/site-page-router-vyrubka-kustarnikov-candidate.php",
+      "size_bytes": 5739642,
+      "sha256": "40f6ccd8f3262122e7f4d36e4b842c0f9dc862bc222359a5886b55b3d5e5f359"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-deployment-report.json",
+      "size_bytes": 5520,
+      "sha256": "5e7ab2f477a7e75ff2f0f9f1e08d1db4b33f7161e0023f0411a774b93d1c0899"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-desktop-qa.png",
+      "size_bytes": 2390266,
+      "sha256": "69ad67c67a647394e18979abb25a93a48330c66a8f076830405de3c5e39ea6a1"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-mobile-qa.png",
+      "size_bytes": 1298618,
+      "sha256": "d14040dfa298e8ef55d8bbce529b56061a53e81ff77a5439f5c8989f17de8b0b"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/result.json",
+      "size_bytes": 1106,
+      "sha256": "6921a941619da0099305109286905194392405219f2e082cc932adf3458b5d0f"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/stdout.log",
+      "size_bytes": 489,
+      "sha256": "c67919931d7b70fb426885b073475f2f4afc4792b1c76d39f823a5bfb438db55"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/workspace/page.json",
+      "size_bytes": 13493,
+      "sha256": "b16b16f274ad9c1a91af36087f4b49b382fdad0d2ce43b320132a3c3fdf97a83"
+    },
+    {
+      "path": "tasks/shrub-clearing-r155/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+      "size_bytes": 5741102,
+      "sha256": "9a131036ceb322b0637c2df9e95469920f16587445e7ba27abf726cb3db63781"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+      "size_bytes": 5566,
+      "sha256": "978e768f1e0d0efecf7af70a8c55aef0c18a54bcb3a07db08aa81cdcea9d2198"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-desktop-qa.png",
+      "size_bytes": 2514638,
+      "sha256": "7f4755163419f54e047dc332048b3107c79fbbd22d10c936f9b0b663a40eb529"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-mobile-qa.png",
+      "size_bytes": 1276107,
+      "sha256": "e52209cc4f1cc359b247aa494ba15c1a1f4240e123b606e9ec52735a2190d3e4"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/result.json",
+      "size_bytes": 1228,
+      "sha256": "6853314279bffc4e6a9dcfbbd07662357a714857ccdce54845899edc139135d4"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/stdout.log",
+      "size_bytes": 489,
+      "sha256": "9d750b2203adf6313a78c1187baac2faf89351fd2853fac26e63757d05c6cdaf"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/workspace/page.json",
+      "size_bytes": 13300,
+      "sha256": "a4a8d806ab083daba20efa423e7eb49bd8d8475f4134dbd10137832eeaac3e1d"
+    },
+    {
+      "path": "tasks/tree-removal-debris-haul-r155/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47632358444"
+}

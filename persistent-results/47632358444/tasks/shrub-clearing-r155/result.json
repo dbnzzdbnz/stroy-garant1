@@ -1,0 +1,27 @@
+{
+  "id": "shrub-clearing-r155",
+  "name": "Expand shrub clearing service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 62.106,
+  "started_at_utc": "2026-12-06T09:20:50.095901+00:00",
+  "finished_at_utc": "2026-12-06T09:21:52.201184+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\shrub-clearing-r155\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/shrub-clearing-r155/workspace",
+  "stdout": "tasks/shrub-clearing-r155/stdout.log",
+  "stderr": "tasks/shrub-clearing-r155/stderr.log",
+  "artifacts": [
+    "tasks/shrub-clearing-r155/artifacts/site-page-router-vyrubka-kustarnikov-candidate.php",
+    "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-deployment-report.json",
+    "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-desktop-qa.png",
+    "tasks/shrub-clearing-r155/artifacts/vyrubka-kustarnikov-mobile-qa.png"
+  ],
+  "error": null
+}

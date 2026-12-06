@@ -1,0 +1,27 @@
+{
+  "id": "tree-removal-debris-haul-r155",
+  "name": "Expand felled tree debris removal service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 61.455,
+  "started_at_utc": "2026-12-06T09:19:48.635884+00:00",
+  "finished_at_utc": "2026-12-06T09:20:50.089829+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\tree-removal-debris-haul-r155\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/tree-removal-debris-haul-r155/workspace",
+  "stdout": "tasks/tree-removal-debris-haul-r155/stdout.log",
+  "stderr": "tasks/tree-removal-debris-haul-r155/stderr.log",
+  "artifacts": [
+    "tasks/tree-removal-debris-haul-r155/artifacts/site-page-router-vyvoz-spilennykh-derevev-candidate.php",
+    "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-deployment-report.json",
+    "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-desktop-qa.png",
+    "tasks/tree-removal-debris-haul-r155/artifacts/vyvoz-spilennykh-derevev-mobile-qa.png"
+  ],
+  "error": null
+}
