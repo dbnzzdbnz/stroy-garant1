@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\homepage-design-implementation\workspace\_cloud_task.py", line 482, in <module>
+    home_new, home_css_added = inject_css(home_new, HOME_CSS, "2026-12-06: clear service-card CTA buttons linked to the matching sections")
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\homepage-design-implementation\workspace\_cloud_task.py", line 366, in inject_css
+    raise RuntimeError("В файле не найден закрывающий тег style: CSS некуда безопасно добавить.")
+RuntimeError: В файле не найден закрывающий тег style: CSS некуда безопасно добавить.

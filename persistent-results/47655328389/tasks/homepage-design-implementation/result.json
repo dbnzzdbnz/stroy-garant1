@@ -1,0 +1,22 @@
+{
+  "id": "homepage-design-implementation",
+  "name": "Back up and update shared mega-menu plus homepage service-card CTAs",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 8.939,
+  "started_at_utc": "2026-12-06T13:30:49.671162+00:00",
+  "finished_at_utc": "2026-12-06T13:30:58.611242+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-design-implementation\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-design-implementation/workspace",
+  "stdout": "tasks/homepage-design-implementation/stdout.log",
+  "stderr": "tasks/homepage-design-implementation/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
