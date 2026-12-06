@@ -1,0 +1,30 @@
+{
+  "id": "deploy-service-ui-request-block",
+  "name": "Update shared service page UI and verify responsive request form",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 45.922,
+  "started_at_utc": "2026-12-06T16:36:47.781631+00:00",
+  "finished_at_utc": "2026-12-06T16:37:33.704295+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-service-ui-request-block\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-service-ui-request-block/workspace",
+  "stdout": "tasks/deploy-service-ui-request-block/stdout.log",
+  "stderr": "tasks/deploy-service-ui-request-block/stderr.log",
+  "artifacts": [
+    "tasks/deploy-service-ui-request-block/artifacts/driveways_group-desktop.png",
+    "tasks/deploy-service-ui-request-block/artifacts/driveways_group-mobile.png",
+    "tasks/deploy-service-ui-request-block/artifacts/gravel_service-desktop.png",
+    "tasks/deploy-service-ui-request-block/artifacts/gravel_service-mobile.png",
+    "tasks/deploy-service-ui-request-block/artifacts/service-ui-deployment-report.json",
+    "tasks/deploy-service-ui-request-block/artifacts/topographic_service-desktop.png",
+    "tasks/deploy-service-ui-request-block/artifacts/topographic_service-mobile.png"
+  ],
+  "error": null
+}

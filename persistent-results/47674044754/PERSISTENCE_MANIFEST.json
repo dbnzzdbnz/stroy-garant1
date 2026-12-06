@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47674044754",
+  "run_attempt": 1,
+  "source_commit": "f9bed23878004cb09e1842ca6d0e7842c50683e0",
+  "results_branch": "sandbox-results/run-47674044754-attempt-1",
+  "published_at_utc": "2026-12-06T16:37:34.941189+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 4742308,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 533,
+      "sha256": "f6164d1458c71b73be1c3eb1c974115020992cbd86c0fbc8fe40d9494e3e1252"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1981,
+      "sha256": "43de84903951bf7d1cab0c24ffeec8180624b7d33b3ca41e85a366795a1d6695"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1271,
+      "sha256": "a5f48da3de2fcc3d2c69893f982b5efcafadeb9ee49cb3211a127fc07731166d"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/driveways_group-desktop.png",
+      "size_bytes": 1268526,
+      "sha256": "60305caeed2bf88eda38c78ed9c3bc19d2ab5ffa9de01cea8a56533bd5d1ed8a"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/driveways_group-mobile.png",
+      "size_bytes": 305508,
+      "sha256": "9b8b18140a8313f11dce1d31bd2d338904aa124cc39fa4b838e0e1c5b78aa6ad"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/gravel_service-desktop.png",
+      "size_bytes": 1270228,
+      "sha256": "0dc4458f21149810da30889fba88d2cdb326fc28c8ba23b1b70da4d5048848f8"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/gravel_service-mobile.png",
+      "size_bytes": 138445,
+      "sha256": "74952673abd53b74dee641418911f6fce3e9d894e42e7f15779c5a000a6b9e55"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/service-ui-deployment-report.json",
+      "size_bytes": 18679,
+      "sha256": "e3cbad0a5c10f2c35065dc099c20aa5bbd1826cb5eda9fa2fbfb67a607b644b4"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/topographic_service-desktop.png",
+      "size_bytes": 1369033,
+      "sha256": "2ec54d9c8f75f7351cf9dc03d25d4e86be0137a5f4c892b6bcd0aab03258a928"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/artifacts/topographic_service-mobile.png",
+      "size_bytes": 318446,
+      "sha256": "7c68e3c81ebba6402ab62baaac739266c8af40299802ca336e897be7b1125f05"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/result.json",
+      "size_bytes": 1453,
+      "sha256": "8ecedaf9f9734c176487ea465f20cb60403900c3b7c4a0fde4d176b207612636"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/stderr.log",
+      "size_bytes": 389,
+      "sha256": "8607d91149780ab89c78cf5203da5f416b061fc5361d4daa6fd4856c54da84ab"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/stdout.log",
+      "size_bytes": 18681,
+      "sha256": "064e310dbf1675f068b8e70aa1ae1b2274434cdf565ea378457cdd84053a47cd"
+    },
+    {
+      "path": "tasks/deploy-service-ui-request-block/workspace/_cloud_task.py",
+      "size_bytes": 29135,
+      "sha256": "b863b6d971ad272ad1d2ef0c1eb4bb6a1066373af8a31cf3373245d0cfe7d095"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47674044754"
+}
