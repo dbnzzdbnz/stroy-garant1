@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T13:25:04.133868+00:00",
+  "finished_at_utc": "2026-12-06T13:25:04.758195+00:00",
+  "total_duration_seconds": 0.625,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-live-layout",
+      "name": "Measure menu text, overflow and service-card links in Chromium",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 0.615,
+      "started_at_utc": "2026-12-06T13:25:04.142912+00:00",
+      "finished_at_utc": "2026-12-06T13:25:04.758195+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-live-layout\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-live-layout/workspace",
+      "stdout": "tasks/homepage-live-layout/stdout.log",
+      "stderr": "tasks/homepage-live-layout/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "eec506fc73191a38a2f5f0a7e1fa0e9b0af90491",
+  "run_id": "47654787444",
+  "manifests": [
+    {
+      "path": "inbox/homepage-live-layout-check-20261206.json",
+      "name": "Inspect live mega-menu and service card layout at desktop and mobile widths — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
