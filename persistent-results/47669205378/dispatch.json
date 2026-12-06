@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "9c34faa18135fa65e7c46474c72b66cd23dd246d",
+  "run_id": "47669205378",
+  "manifests": [
+    {
+      "path": "inbox/audit-sg-service-sidebar-20261206-01.json",
+      "name": "Read-only audit of sg-service-sidebar layout, styles and page source",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

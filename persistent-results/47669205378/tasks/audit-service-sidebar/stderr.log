@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\audit-service-sidebar\workspace\_cloud_task.py", line 119, in <module>
+    if not any(x.get("sidebar_found") for x in browser_report.values()):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\audit-service-sidebar\workspace\_cloud_task.py", line 119, in <genexpr>
+    if not any(x.get("sidebar_found") for x in browser_report.values()):
+               ^^^^^
+AttributeError: 'str' object has no attribute 'get'

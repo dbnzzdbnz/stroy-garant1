@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T15:50:03.196074+00:00",
+  "finished_at_utc": "2026-12-06T15:50:36.201623+00:00",
+  "total_duration_seconds": 33.005,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-service-sidebar",
+      "name": "Audit service sidebar source and desktop mobile appearance without changing the website",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 32.995,
+      "started_at_utc": "2026-12-06T15:50:03.205695+00:00",
+      "finished_at_utc": "2026-12-06T15:50:36.201623+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-service-sidebar\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-service-sidebar/workspace",
+      "stdout": "tasks/audit-service-sidebar/stdout.log",
+      "stderr": "tasks/audit-service-sidebar/stderr.log",
+      "artifacts": [
+        "tasks/audit-service-sidebar/artifacts/service-sidebar-audit.json",
+        "tasks/audit-service-sidebar/artifacts/sidebar-desktop-before.png",
+        "tasks/audit-service-sidebar/artifacts/sidebar-mobile-before.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
