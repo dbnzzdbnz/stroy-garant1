@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "204d73146a05299f78f790c728b09ceb3d1b4392",
+  "run_id": "47631863712",
+  "manifests": [
+    {
+      "path": "inbox/publish-three-text-only-service-pages-r154.json",
+      "name": "Publish three text-only landscape design service pages r154",
+      "task_count": 3
+    }
+  ],
+  "task_count": 3,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 145689,
+  "worker_exit_code": 0,
+  "finished": true
+}

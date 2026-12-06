@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T09:13:17.179497+00:00",
+  "finished_at_utc": "2026-12-06T09:15:06.648968+00:00",
+  "total_duration_seconds": 109.471,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "vertical-planning-r154",
+      "name": "Expand vertical site planning service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 45.863,
+      "started_at_utc": "2026-12-06T09:13:17.190523+00:00",
+      "finished_at_utc": "2026-12-06T09:14:03.052733+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vertical-planning-r154\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/vertical-planning-r154/workspace",
+      "stdout": "tasks/vertical-planning-r154/stdout.log",
+      "stderr": "tasks/vertical-planning-r154/stderr.log",
+      "artifacts": [
+        "tasks/vertical-planning-r154/artifacts/site-page-router-vertikalnoe-proektirovanie-candidate.php",
+        "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-deployment-report.json",
+        "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-desktop-qa.png",
+        "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-mobile-qa.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "irrigation-design-r154",
+      "name": "Expand automatic irrigation design service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 35.22,
+      "started_at_utc": "2026-12-06T09:14:03.058540+00:00",
+      "finished_at_utc": "2026-12-06T09:14:38.279179+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\irrigation-design-r154\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/irrigation-design-r154/workspace",
+      "stdout": "tasks/irrigation-design-r154/stdout.log",
+      "stderr": "tasks/irrigation-design-r154/stderr.log",
+      "artifacts": [
+        "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-deployment-report.json",
+        "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-desktop-qa.png",
+        "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-mobile-qa.png",
+        "tasks/irrigation-design-r154/artifacts/site-page-router-proektirovanie-avtopoliva-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "landscape-sketch-project-r154",
+      "name": "Expand landscape sketch project service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 28.364,
+      "started_at_utc": "2026-12-06T09:14:38.283113+00:00",
+      "finished_at_utc": "2026-12-06T09:15:06.648968+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscape-sketch-project-r154\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/landscape-sketch-project-r154/workspace",
+      "stdout": "tasks/landscape-sketch-project-r154/stdout.log",
+      "stderr": "tasks/landscape-sketch-project-r154/stderr.log",
+      "artifacts": [
+        "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-deployment-report.json",
+        "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-desktop-qa.png",
+        "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-mobile-qa.png",
+        "tasks/landscape-sketch-project-r154/artifacts/site-page-router-eskiznyy-proekt-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

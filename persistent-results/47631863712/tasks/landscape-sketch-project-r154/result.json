@@ -1,0 +1,27 @@
+{
+  "id": "landscape-sketch-project-r154",
+  "name": "Expand landscape sketch project service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 28.364,
+  "started_at_utc": "2026-12-06T09:14:38.283113+00:00",
+  "finished_at_utc": "2026-12-06T09:15:06.648968+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\landscape-sketch-project-r154\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/landscape-sketch-project-r154/workspace",
+  "stdout": "tasks/landscape-sketch-project-r154/stdout.log",
+  "stderr": "tasks/landscape-sketch-project-r154/stderr.log",
+  "artifacts": [
+    "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-deployment-report.json",
+    "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-desktop-qa.png",
+    "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-mobile-qa.png",
+    "tasks/landscape-sketch-project-r154/artifacts/site-page-router-eskiznyy-proekt-candidate.php"
+  ],
+  "error": null
+}

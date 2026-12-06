@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47631863712",
+  "run_attempt": 1,
+  "source_commit": "204d73146a05299f78f790c728b09ceb3d1b4392",
+  "results_branch": "sandbox-results/run-47631863712-attempt-1",
+  "published_at_utc": "2026-12-06T09:15:08.394514+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 28730594,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "512eaaf46ae7bf3373ee5896327bee48512ce715c24ea89eea0b4951a750943f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4371,
+      "sha256": "9f2cc69398475f392bb970c562c347b4c8633aed83dd7aed42f4469ca2af3ae3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2257,
+      "sha256": "a1b12abc4ba03d18b9364e6f4c83fc2252bfde8338c6fbe70b9c750e4e72e619"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-deployment-report.json",
+      "size_bytes": 5656,
+      "sha256": "292044eccc64a4ba7dcaf4f3aec0797d51eb6d0240110b0330e761375ceb0546"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-desktop-qa.png",
+      "size_bytes": 2537069,
+      "sha256": "93a841dc5b906eb6d16c81c3b34d62c703e8e791119da1be34b67a7a25dbf796"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/artifacts/proektirovanie-avtopoliva-mobile-qa.png",
+      "size_bytes": 1320784,
+      "sha256": "95b2159c19779ffc3d173a70ffe520c8a52182e60efa2a7ee30440559dd1a398"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/artifacts/site-page-router-proektirovanie-avtopoliva-candidate.php",
+      "size_bytes": 5702913,
+      "sha256": "094a0b6f3092b5e61df4313f4b0f7bd42b5f26c080fe2e60aa2f3f01ddaf5496"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/result.json",
+      "size_bytes": 1169,
+      "sha256": "00767a1b856e5dc156ccd5a340f353d4b8bb75743682d691993c35360f4eedb4"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/stdout.log",
+      "size_bytes": 499,
+      "sha256": "ba7f6d304e4428f9013ff0aec6b91c672723dfd53627723cdb1846bee35e8440"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/workspace/page.json",
+      "size_bytes": 13535,
+      "sha256": "26b2554254ebde9d1c6d755e1c2dacc640cca5b17b9edea56aa514239b61357e"
+    },
+    {
+      "path": "tasks/irrigation-design-r154/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-deployment-report.json",
+      "size_bytes": 5524,
+      "sha256": "dc96e1f1ce06ae2eed50a88c6b43a2be8c30f9b3e75f2bfbc257fb6786c4ec4b"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-desktop-qa.png",
+      "size_bytes": 2399126,
+      "sha256": "193995a0941168c571c07d5b26082303e843c66b407bbecf792a45ea862e3f0b"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/artifacts/eskiznyy-proekt-mobile-qa.png",
+      "size_bytes": 1303891,
+      "sha256": "80f7399b4b6c0013c8602068dc4992412fe9b298139450e8f9a2178d65982e0a"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/artifacts/site-page-router-eskiznyy-proekt-candidate.php",
+      "size_bytes": 5732058,
+      "sha256": "d23ecd7d283f330b68dc90fff707a4722db5273dae929fec0d9a0f24cf6a90e9"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/result.json",
+      "size_bytes": 1190,
+      "sha256": "a2b7883a387e36a5d8a641409983e703e78dc3def9380d080b39b2f24689dacf"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/stdout.log",
+      "size_bytes": 488,
+      "sha256": "fcb6af5c7497b642643806dd6ea656ca0f3d13f0e07d9c973d45c934e5befd9f"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/workspace/page.json",
+      "size_bytes": 13531,
+      "sha256": "a5032da34e85482011dcea3ec887d5faa978231b184f429d113e9fd3d47fae91"
+    },
+    {
+      "path": "tasks/landscape-sketch-project-r154/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/artifacts/site-page-router-vertikalnoe-proektirovanie-candidate.php",
+      "size_bytes": 5673713,
+      "sha256": "553b9ee960df79ebc97096275d472ab21437efe9f56735cb2b6e350ddfd46918"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-deployment-report.json",
+      "size_bytes": 5604,
+      "sha256": "63554dd38f5637f73fc837220c3d238107788f5253b8e6391fd65043d6b13dc0"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-desktop-qa.png",
+      "size_bytes": 2544781,
+      "sha256": "13e15d409557c85abdf6ff9d6ad548306fcce56b87dc06b82805fcd5011e8854"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-mobile-qa.png",
+      "size_bytes": 1341297,
+      "sha256": "6fc8b5ac72699bfb090143b7b8d34ca43668b4044ccbd678a00077d8a519d0c2"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/result.json",
+      "size_bytes": 1169,
+      "sha256": "dcebd29ddd32103cb714c8a1ce2b747e4232b52c35cad407504537502e68a4a8"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/stdout.log",
+      "size_bytes": 500,
+      "sha256": "a07a098206f54c6287bba53565721b5f257adf953be40096da0b43990c22bf0e"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/workspace/page.json",
+      "size_bytes": 14043,
+      "sha256": "92ef40a5125bf6f4c7724ca29ea0320b58fcb69b5ea4cdca58e49a2f5d615214"
+    },
+    {
+      "path": "tasks/vertical-planning-r154/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47631863712"
+}

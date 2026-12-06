@@ -1,0 +1,27 @@
+{
+  "id": "vertical-planning-r154",
+  "name": "Expand vertical site planning service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 45.863,
+  "started_at_utc": "2026-12-06T09:13:17.190523+00:00",
+  "finished_at_utc": "2026-12-06T09:14:03.052733+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\vertical-planning-r154\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/vertical-planning-r154/workspace",
+  "stdout": "tasks/vertical-planning-r154/stdout.log",
+  "stderr": "tasks/vertical-planning-r154/stderr.log",
+  "artifacts": [
+    "tasks/vertical-planning-r154/artifacts/site-page-router-vertikalnoe-proektirovanie-candidate.php",
+    "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-deployment-report.json",
+    "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-desktop-qa.png",
+    "tasks/vertical-planning-r154/artifacts/vertikalnoe-proektirovanie-mobile-qa.png"
+  ],
+  "error": null
+}
