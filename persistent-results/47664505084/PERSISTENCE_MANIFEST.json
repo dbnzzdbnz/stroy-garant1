@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47664505084",
+  "run_attempt": 1,
+  "source_commit": "2b85d9ddc61ba3bc7971c12726002a799671de59",
+  "results_branch": "sandbox-results/run-47664505084-attempt-1",
+  "published_at_utc": "2026-12-06T15:04:01.225665+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 62839,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 551,
+      "sha256": "02bf4d85b40e6e7083a9cf03e68394200a03a871242f90a35e2d24f7256939bb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1592,
+      "sha256": "d988a1818b7400cd14a02b631643a16ddcf3ebe82eb15a37f338c260d9247a7d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 936,
+      "sha256": "375c03f9c8dc62fdabf27e4e001aff9febf1f5fee866132f6ff44eb5e7804442"
+    },
+    {
+      "path": "tasks/implement-mobile-two-column-service-chooser/artifacts/mobile-mega-menu-implementation.json",
+      "size_bytes": 18541,
+      "sha256": "f37bdafd0ff10fcc5b43dd7fd28a557c1267fb723b4fe4dd873b15c2e9b753c4"
+    },
+    {
+      "path": "tasks/implement-mobile-two-column-service-chooser/result.json",
+      "size_bytes": 1089,
+      "sha256": "2e34051284d1b85b0d59f91b32a29bad2e47b9f8eb0c52089f666e401e7cc46f"
+    },
+    {
+      "path": "tasks/implement-mobile-two-column-service-chooser/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/implement-mobile-two-column-service-chooser/stdout.log",
+      "size_bytes": 18543,
+      "sha256": "9d9483176462fc36a9637724ebd12ad96814b8e3a8fd0c21f5f806ac1a00c942"
+    },
+    {
+      "path": "tasks/implement-mobile-two-column-service-chooser/workspace/_cloud_task.py",
+      "size_bytes": 21587,
+      "sha256": "5ee1b95887972fe58cfb8dec4e79a57d3dc87d1ab34203482b1fe632fa7c9383"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47664505084"
+}
