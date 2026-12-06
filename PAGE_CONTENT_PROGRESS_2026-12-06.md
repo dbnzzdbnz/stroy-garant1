@@ -2,17 +2,17 @@
 
 ## Общий прогресс
 
-**149 из 159 уникальных страниц услуг имеют подтверждённый deployment report — 93,7%.**
+**152 из 159 уникальных страниц услуг имеют подтверждённый deployment report — 95,6%.**
 
-`[███████████████████░] 93,7%`
+`[███████████████████▏] 95,6%`
 
-- Обработано уникальных страниц услуг: **149**
-- Осталось уникальных страниц услуг: **10**
+- Обработано уникальных страниц услуг: **152**
+- Осталось уникальных страниц услуг: **7**
 - Всего URL в реестре: **192** (8 категорий, 25 подразделов, 159 страниц услуг)
 - Все 192 URL отвечали HTTP 200 в полном DOM-аудите после r147; вероятных заглушек — 0, ошибок загрузки — 0.
 - 33 URL категорий и подразделов также содержат контент; это не страницы услуг, ожидающие расширения.
 
-Для общей доли контентного покрытия можно ориентироваться на **182 из 192 URL (94,8%)**: 149 обработанных страниц услуг и 33 страницы категорий/подразделов с содержимым. Остаток из 10 относится к страницам услуг, требующим дополнительного расширения.
+Для общей доли контентного покрытия можно ориентироваться на **185 из 192 URL (96,4%)**: 152 обработанные страницы услуг и 33 страницы категорий/подразделов с содержимым. Остаток из 7 относится к страницам услуг, требующим дополнительного расширения.
 
 ## Последние завершённые публикации
 
@@ -207,9 +207,9 @@
 
 ## Актуальное состояние на 6 декабря 2026 г. — контрольная запись
 
-- Последняя подтверждённая партия: r152, **3/3 новых уникальных страниц**.
-- Уникальных страниц услуг с успешным deployment report: **149/159 (93,7%)**.
-- Осталось уникальных страниц услуг: **10**.
+- Последняя подтверждённая партия: r153, **3/3 новых уникальных страниц**.
+- Уникальных страниц услуг с успешным deployment report: **152/159 (95,6%)**.
+- Осталось уникальных страниц услуг: **7**.
 - r150: повторный запуск №3 завершён успешно, 3/3 страниц повторно переведены в текстовый формат.
 - r151: завершён успешно, 3/3 страниц повторно переведены в текстовый формат.
 - r152: run №47631082226; среда подготовлена, шаг `Execute manifests submitted through inbox` находится в `in_progress`.
@@ -240,17 +240,14 @@
 
 Пересчитаны успешные deployment reports из истории GitHub Actions по уникальным URL реестра (159 страниц услуг). Исторические повторы не увеличивают счётчик. Результат: **146 уникальных страниц с подтверждённой публикацией; 13 адресов без найденного успешного deployment report**.
 
-### 10 оставшихся уникальных страниц
+### 7 оставшихся уникальных страниц
 1. [Вертикальное проектирование](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/)
 2. [Проектирование автополива](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/)
 3. [Эскизный проект](https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/)
-4. [Отмостка вокруг цокольного этажа](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/)
-5. [Парковка под машину](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/)
-6. [Парковка из б/у дорожных плит](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/)
-7. [Стоянка из щебня](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/)
-8. [Вывоз спиленных деревьев](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/)
-9. [Вырубка кустарников](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/)
-10. [Инженерный замер](https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/)
+4. [Стоянка из щебня](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/)
+5. [Вывоз спиленных деревьев](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/)
+6. [Вырубка кустарников](https://stroy-garant1.ru/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/)
+7. [Инженерный замер](https://stroy-garant1.ru/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/)
 
 На старых страницах из этого списка встречается исходный контент и изображения; для оставшейся работы действует актуальное ТЗ: текстовые блоки и встроенные SVG без фотографий. Счётчик будет изменяться после новых успешных deployment reports по этим URL.
 
@@ -342,3 +339,15 @@ Summary: 3 success, 0 failed, 0 timeout; workers=1, max simultaneous tasks=1. В
 - Подготовлены 11 тематических разделов, 10 FAQ и три связанные страницы из registry: топографическая съёмка, вертикальное проектирование, генеральный план.
 - Проверка подтвердила наличие всех трёх related slugs и отсутствие полей изображений.
 - Публикационный манифест r156 будет отправлен после последовательного завершения r153–r155.
+
+
+## r153 — 3 из 3 новых уникальных страниц опубликованы
+
+[GitHub Actions №47631567816](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47631567816)
+
+- [Отмостка вокруг цокольного этажа](https://stroy-garant1.ru/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/)
+- [Парковка под машину](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/)
+- [Парковка из б/у дорожных плит](https://stroy-garant1.ru/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/)
+
+Summary: 3 success, 0 failed, 0 timeout; workers=1. Все три deployment reports имеют `status: success`. Подтверждены HTTP 200, canonical, одна H1, 10 FAQ, 9 SVG, 0 изображений, мобильная ширина 390 px без overflow, три внутренние ссылки HTTP 200, PHP lint, резервная копия, robots `noindex,follow`; база данных и sitemap не менялись.
+
