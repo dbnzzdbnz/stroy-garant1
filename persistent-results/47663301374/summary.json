@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T14:51:34.285175+00:00",
+  "finished_at_utc": "2026-12-06T14:51:41.113372+00:00",
+  "total_duration_seconds": 6.828,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "implement-two-column-masonry-mega-menu",
+      "name": "Rebuild service mega menu using verified homepage images, direct subcategory links, hover and touch switching",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 6.821,
+      "started_at_utc": "2026-12-06T14:51:34.291205+00:00",
+      "finished_at_utc": "2026-12-06T14:51:41.111359+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\implement-two-column-masonry-mega-menu\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/implement-two-column-masonry-mega-menu/workspace",
+      "stdout": "tasks/implement-two-column-masonry-mega-menu/stdout.log",
+      "stderr": "tasks/implement-two-column-masonry-mega-menu/stderr.log",
+      "artifacts": [
+        "tasks/implement-two-column-masonry-mega-menu/artifacts/mega-menu-implementation.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
