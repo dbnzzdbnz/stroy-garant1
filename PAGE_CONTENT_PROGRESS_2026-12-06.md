@@ -358,6 +358,6 @@ Summary: 3 success, 0 failed, 0 timeout; workers=1. Все три deployment rep
 [GitHub Actions №47631863712](https://github.com/dbnzzdbnz/stroy-garant1/actions/runs/47631863712)
 
 - В манифесте три новых адреса: вертикальное проектирование, проектирование автополива, эскизный проект.
-- GitHub Actions создал job; runner приступил к выполнению, checkout находится в процессе.
+- GitHub Actions выделил runner `1000000451`; checkout, Python, Playwright/Chrome и runtime-check завершены успешно; сейчас выполняется шаг `Execute manifests submitted through inbox`.
 - Три задачи выполняются последовательно (workers=1). Deployment reports пока отсутствуют.
 - Уникальный прогресс: **152/159 (95,6%)**, остаток **7**.
