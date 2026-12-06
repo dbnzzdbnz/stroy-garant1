@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47714855991",
+  "run_attempt": 1,
+  "source_commit": "eecfee5d89e3f0d4d2f580496494fab26b17174f",
+  "results_branch": "sandbox-results/run-47714855991-attempt-1",
+  "published_at_utc": "2026-12-06T23:15:33.542971+00:00",
+  "persisted_file_count": 18,
+  "persisted_bytes": 16139270,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 547,
+      "sha256": "8f6a93421eccdd773379bb57e1ae81f58701ee328942fa11b07c723b09919db2"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2644,
+      "sha256": "638a1e31b4c05203e1a55aa9e3358735d4d91cf42d4641189bef951276cb1cce"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1888,
+      "sha256": "087c296d2c229fb93181852f62074e3375876519bac90a037e93f9579c2141e3"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/about-after-desktop.png",
+      "size_bytes": 1928552,
+      "sha256": "3a4ac2037d5ce66a5c47c289d4a945aa5eecc837db38876ad613af980143efdf"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/about-after-mobile.png",
+      "size_bytes": 235086,
+      "sha256": "60a2f2907176ac5c3850e50bcb4053b641fd4deac5120615c8ee3ab573ebeaff"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/css_internal-pages.css.new",
+      "size_bytes": 27799,
+      "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/css_internal-pages.css.original",
+      "size_bytes": 19666,
+      "sha256": "60e2b68d628054c352547c91370465b8d91ff493571ab9b87f896a75fc2e515f"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/site-catalog-about-mega-menu-update-report.json",
+      "size_bytes": 8759,
+      "sha256": "ac674606e484c31a4e747c59b4d4e34000c84c279d852e16fc32b23cfa298d94"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/site-header.php.new",
+      "size_bytes": 221203,
+      "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/site-header.php.original",
+      "size_bytes": 221187,
+      "sha256": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/site-page-router.php.new",
+      "size_bytes": 5773100,
+      "sha256": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/site-page-router.php.original",
+      "size_bytes": 5748992,
+      "sha256": "9b655b62f7572a5269c595327adbd0cc79245eded7dee58abcba9a3e7da8612a"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/uslugi-after-desktop.png",
+      "size_bytes": 1608984,
+      "sha256": "51441ed7f5232e66df46ef685fc59b1f3c53ee243f0b2454a8f0a888a164ec98"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/artifacts/uslugi-after-mobile.png",
+      "size_bytes": 277503,
+      "sha256": "87a5d6d649c06dce1de81b843876761cdad74c4e86bfc35be7f9d0e769091cba"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/result.json",
+      "size_bytes": 2102,
+      "sha256": "a8b81a7c10993730321abbdb25ca069f9c07d8fe8011013b2e7a66dda434222d"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/stderr.log",
+      "size_bytes": 347,
+      "sha256": "77ad15d77a2d2bf501617580af1e223c7570f2384127ff964fde65634b1e7e80"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/stdout.log",
+      "size_bytes": 8806,
+      "sha256": "d21642f781d89fef0a25bad9bb8f17ff94241f95685627858bb29ecb3bc76e77"
+    },
+    {
+      "path": "tasks/update-mega-menu-services-company-content-retry/workspace/_cloud_task.py",
+      "size_bytes": 52105,
+      "sha256": "5c31742fa5558837bd9ce5f18429b6c668ecba90ec469d72c9a8663c23781e80"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47714855991"
+}

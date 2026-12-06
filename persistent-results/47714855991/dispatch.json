@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "eecfee5d89e3f0d4d2f580496494fab26b17174f",
+  "run_id": "47714855991",
+  "manifests": [
+    {
+      "path": "inbox/20261207-update-mega-menu-services-company-content-retry.json",
+      "name": "Retry mega-menu and page updates after correcting the read-only duplicate guard",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

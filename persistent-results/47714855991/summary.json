@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T23:13:52.816070+00:00",
+  "finished_at_utc": "2026-12-06T23:15:31.796313+00:00",
+  "total_duration_seconds": 98.98,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "update-mega-menu-services-company-content-retry",
+      "name": "Fix mega menu paths, add the category service-grid, 20 illustrative object rows and populate company page",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1500,
+      "duration_seconds": 98.968,
+      "started_at_utc": "2026-12-06T23:13:52.823701+00:00",
+      "finished_at_utc": "2026-12-06T23:15:31.796313+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\update-mega-menu-services-company-content-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/update-mega-menu-services-company-content-retry/workspace",
+      "stdout": "tasks/update-mega-menu-services-company-content-retry/stdout.log",
+      "stderr": "tasks/update-mega-menu-services-company-content-retry/stderr.log",
+      "artifacts": [
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/about-after-desktop.png",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/about-after-mobile.png",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/css_internal-pages.css.new",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/css_internal-pages.css.original",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/site-catalog-about-mega-menu-update-report.json",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/site-header.php.new",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/site-header.php.original",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/site-page-router.php.new",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/site-page-router.php.original",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/uslugi-after-desktop.png",
+        "tasks/update-mega-menu-services-company-content-retry/artifacts/uslugi-after-mobile.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

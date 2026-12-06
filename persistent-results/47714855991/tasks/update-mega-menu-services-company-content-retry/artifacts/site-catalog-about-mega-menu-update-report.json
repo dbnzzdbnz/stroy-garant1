@@ -1,0 +1,251 @@
+{
+  "status": "validation_failed",
+  "site": "https://stroy-garant1.ru",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "database_modified": false
+  },
+  "changes": {
+    "site-page-router.php": {
+      "bytes_before": 5748992,
+      "bytes_after": 5773100,
+      "sha256_before": "9b655b62f7572a5269c595327adbd0cc79245eded7dee58abcba9a3e7da8612a",
+      "sha256_after": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898",
+      "upload": {
+        "upload_id": "c2b745844e8588e4a1702c517cf10e8c",
+        "path": "site-page-router.php",
+        "bytes": 5773100,
+        "sha256": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898",
+        "backup": "private-backups/site-page-router.20261207_021447.f9b093aa.php.bak",
+        "committed": true
+      }
+    },
+    "css/internal-pages.css": {
+      "bytes_before": 19666,
+      "bytes_after": 27799,
+      "sha256_before": "60e2b68d628054c352547c91370465b8d91ff493571ab9b87f896a75fc2e515f",
+      "sha256_after": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+      "upload": {
+        "upload_id": "5e04b53c16b29ec52252f82d0219a550",
+        "path": "css/internal-pages.css",
+        "bytes": 27799,
+        "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+        "backup": "private-backups/css/internal-pages.20261207_021450.e1f398a6.css.bak",
+        "committed": true
+      }
+    },
+    "site-header.php": {
+      "bytes_before": 221187,
+      "bytes_after": 221203,
+      "sha256_before": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023",
+      "sha256_after": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "upload": {
+        "upload_id": "591d5d9d2c757e3b9407c89c670c302f",
+        "path": "site-header.php",
+        "bytes": 221203,
+        "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+        "backup": "private-backups/site-header.20261207_021454.6743bfed.php.bak",
+        "committed": true
+      }
+    }
+  },
+  "backups": {
+    "site-header.php": {
+      "path": "private-backups/site-header.php.20261206_231431.598ce1cfad.bak",
+      "sha256_verified": "598ce1cfadd5da652558390685a3946f140a5fad3faca6b872c160cf7c78a023"
+    },
+    "site-page-router.php": {
+      "path": "private-backups/site-page-router.php.20261206_231431.9b655b62f7.bak",
+      "sha256_verified": "9b655b62f7572a5269c595327adbd0cc79245eded7dee58abcba9a3e7da8612a"
+    },
+    "css/internal-pages.css": {
+      "path": "private-backups/css_internal-pages.css.20261206_231431.60e2b68d62.bak",
+      "sha256_verified": "60e2b68d628054c352547c91370465b8d91ff493571ab9b87f896a75fc2e515f"
+    }
+  },
+  "mega_menu": {
+    "relative_sources_before": 16,
+    "root_relative_sources_after": 16,
+    "asset_http_checks": [
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-01-landscape-design-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-02-landscape-works-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-03-engineering-communications-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-04-greening-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-05-site-improvement-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-07-demolition-2026.png",
+        "status": 200
+      },
+      {
+        "url": "https://stroy-garant1.ru/assets/urban-service-parent-08-engineering-survey-2026.png",
+        "status": 200
+      }
+    ]
+  },
+  "services_page": {
+    "category_cards": 8,
+    "detailed_catalog_preserved": true,
+    "illustrative_object_rows": 20,
+    "review_note": "Authentic reviews and star ratings are not fabricated; genuine text and permissions are needed before publication."
+  },
+  "about_page": {
+    "placeholder_sections_removed": true,
+    "benefit_cards": 4,
+    "process_steps": 4
+  },
+  "browser": {
+    "desktop": {
+      "home": {
+        "url": "https://stroy-garant1.ru/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "horizontal_overflow": false
+      },
+      "services": {
+        "url": "https://stroy-garant1.ru/uslugi/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "service_grid_count": 1,
+        "service_card_count": 8,
+        "object_row_count": 20,
+        "review_note_count": 1,
+        "placeholder_count": 0,
+        "service_grid_columns": "276.5px 276.5px 276.5px 276.5px",
+        "object_image_count": 20,
+        "horizontal_overflow": false
+      },
+      "about": {
+        "url": "https://stroy-garant1.ru/o-kompanii/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "about_root_count": 1,
+        "about_h2_count": 6,
+        "about_placeholder_count": 0,
+        "about_benefits_count": 4,
+        "about_steps_count": 4,
+        "horizontal_overflow": false
+      },
+      "nested": {
+        "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "horizontal_overflow": false
+      }
+    },
+    "mobile": {
+      "home": {
+        "url": "https://stroy-garant1.ru/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "horizontal_overflow": false
+      },
+      "services": {
+        "url": "https://stroy-garant1.ru/uslugi/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "service_grid_count": 1,
+        "service_card_count": 8,
+        "object_row_count": 20,
+        "review_note_count": 1,
+        "placeholder_count": 0,
+        "service_grid_columns": "358px",
+        "object_image_count": 20,
+        "horizontal_overflow": false
+      },
+      "about": {
+        "url": "https://stroy-garant1.ru/o-kompanii/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "about_root_count": 1,
+        "about_h2_count": 6,
+        "about_placeholder_count": 0,
+        "about_benefits_count": 4,
+        "about_steps_count": 4,
+        "horizontal_overflow": false
+      },
+      "nested": {
+        "url": "https://stroy-garant1.ru/uslugi/landshaftnyy-dizayn/",
+        "http": 200,
+        "issue": null,
+        "mega_menu_image_count": 16,
+        "mega_menu_root_relative_count": 16,
+        "horizontal_overflow": false
+      }
+    }
+  },
+  "page_errors": [],
+  "failures": [],
+  "database_modified": false
+}
