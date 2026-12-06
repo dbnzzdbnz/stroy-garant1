@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T10:35:13.548452+00:00",
+  "finished_at_utc": "2026-12-06T10:36:15.879401+00:00",
+  "total_duration_seconds": 62.33,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "full-seo-audit",
+      "name": "Audit SEO directives, metadata, content, mobile, structured data and landing pages across entire page registry",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 62.319,
+      "started_at_utc": "2026-12-06T10:35:13.558523+00:00",
+      "finished_at_utc": "2026-12-06T10:36:15.877392+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\full-seo-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/full-seo-audit/workspace",
+      "stdout": "tasks/full-seo-audit/stdout.log",
+      "stderr": "tasks/full-seo-audit/stderr.log",
+      "artifacts": [
+        "tasks/full-seo-audit/artifacts/full-seo-audit-summary.json",
+        "tasks/full-seo-audit/artifacts/full-seo-audit-summary.md",
+        "tasks/full-seo-audit/artifacts/full-seo-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
