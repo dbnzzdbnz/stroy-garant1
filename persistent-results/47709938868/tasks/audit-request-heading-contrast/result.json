@@ -1,0 +1,26 @@
+{
+  "id": "audit-request-heading-contrast",
+  "name": "Preflight site connection and inspect shared request heading styles on desktop/mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 22.381,
+  "started_at_utc": "2026-12-06T22:25:38.109350+00:00",
+  "finished_at_utc": "2026-12-06T22:26:00.492050+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-request-heading-contrast\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit-request-heading-contrast/workspace",
+  "stdout": "tasks/audit-request-heading-contrast/stdout.log",
+  "stderr": "tasks/audit-request-heading-contrast/stderr.log",
+  "artifacts": [
+    "tasks/audit-request-heading-contrast/artifacts/request-heading-contrast-audit.json",
+    "tasks/audit-request-heading-contrast/artifacts/target_desktop.png",
+    "tasks/audit-request-heading-contrast/artifacts/target_mobile.png"
+  ],
+  "error": null
+}

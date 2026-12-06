@@ -1,0 +1,339 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "css": {
+    "path": "css/service-pages.css",
+    "bytes": 47784,
+    "sha256": "0c032d8dfd20c060dabbdf5117ad4d40202ff636eab6d9268c6d50e6e6ebec34",
+    "matching_rules": [
+      {
+        "selector": ".sg-service-request__visual-copy h2",
+        "declarations": "margin: 0 0 12px;\n  color: #fff;\n  font-size: clamp(25px, 2.5vw, 34px);\n  font-weight: 850;\n  line-height: 1.12;\n  letter-spacing: -.025em;"
+      },
+      {
+        "selector": ".sg-service-request__content h2",
+        "declarations": "margin: 8px 0 9px;\n  color: #1a3326;\n  font-size: clamp(24px, 2.25vw, 31px);\n  font-weight: 850;\n  line-height: 1.14;\n  letter-spacing: -.025em;"
+      },
+      {
+        "selector": ".sg-service-request__visual-copy h2",
+        "declarations": "font-size: 25px;"
+      },
+      {
+        "selector": ".sg-service-request__visual-copy h2",
+        "declarations": "margin: 0 0 12px;\n  color: #fff;\n  font-size: clamp(25px, 2.5vw, 34px);\n  font-weight: 850;\n  line-height: 1.12;\n  letter-spacing: -.025em;"
+      },
+      {
+        "selector": ".sg-service-request__visual-copy p",
+        "declarations": "max-width: 430px;\n  margin: 0;\n  color: rgba(255,255,255,.9);\n  font-size: 14px;\n  line-height: 1.65;"
+      },
+      {
+        "selector": ".sg-service-request__visual-copy h2",
+        "declarations": "font-size: 25px;"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "name": "target_desktop",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "request": {
+          "x": 478,
+          "y": 1198,
+          "width": 822,
+          "height": 534
+        },
+        "heading": {
+          "x": 517,
+          "y": 1435,
+          "width": 309,
+          "height": 73
+        },
+        "headingStyle": {
+          "color": "rgb(23, 43, 58)",
+          "textShadow": "none",
+          "fontSize": "30px",
+          "fontWeight": "850",
+          "lineHeight": "36.6px",
+          "opacity": "1",
+          "webkitTextFillColor": "rgb(23, 43, 58)"
+        },
+        "headingParent": {
+          "className": "sg-service-request__visual-copy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        "visualPanel": {
+          "className": "sg-service-request__visual",
+          "backgroundColor": "rgb(23, 60, 48)",
+          "backgroundImage": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+        },
+        "matchingRules": [
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__visual-copy h2",
+            "cssText": "margin: 0px 0px 12px; color: rgb(255, 255, 255); font-size: clamp(25px, 2.5vw, 34px); font-weight: 850; line-height: 1.12; letter-spacing: -0.025em;"
+          },
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__content h2",
+            "cssText": "margin: 8px 0px 9px; color: rgb(26, 51, 38); font-size: clamp(24px, 2.25vw, 31px); font-weight: 850; line-height: 1.14; letter-spacing: -0.025em;"
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "screenshot": "target_desktop.png"
+    },
+    {
+      "name": "target_mobile",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "request": {
+          "x": 16,
+          "y": 2414,
+          "width": 358,
+          "height": 806
+        },
+        "heading": {
+          "x": 39,
+          "y": 2452,
+          "width": 312,
+          "height": 54
+        },
+        "headingStyle": {
+          "color": "rgb(23, 43, 58)",
+          "textShadow": "none",
+          "fontSize": "22px",
+          "fontWeight": "850",
+          "lineHeight": "26.84px",
+          "opacity": "1",
+          "webkitTextFillColor": "rgb(23, 43, 58)"
+        },
+        "headingParent": {
+          "className": "sg-service-request__visual-copy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        "visualPanel": {
+          "className": "sg-service-request__visual",
+          "backgroundColor": "rgb(23, 60, 48)",
+          "backgroundImage": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+        },
+        "matchingRules": [
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__visual-copy h2",
+            "cssText": "margin: 0px 0px 12px; color: rgb(255, 255, 255); font-size: clamp(25px, 2.5vw, 34px); font-weight: 850; line-height: 1.12; letter-spacing: -0.025em;"
+          },
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__content h2",
+            "cssText": "margin: 8px 0px 9px; color: rgb(26, 51, 38); font-size: clamp(24px, 2.25vw, 31px); font-weight: 850; line-height: 1.14; letter-spacing: -0.025em;"
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "screenshot": "target_mobile.png"
+    },
+    {
+      "name": "roll_lawn",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "request": {
+          "x": 478,
+          "y": 848,
+          "width": 822,
+          "height": 513
+        },
+        "heading": {
+          "x": 517,
+          "y": 1024,
+          "width": 309,
+          "height": 114
+        },
+        "headingStyle": {
+          "color": "rgb(255, 255, 255)",
+          "textShadow": "none",
+          "fontSize": "34px",
+          "fontWeight": "850",
+          "lineHeight": "38.08px",
+          "opacity": "1",
+          "webkitTextFillColor": "rgb(255, 255, 255)"
+        },
+        "headingParent": {
+          "className": "sg-service-request__visual-copy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        "visualPanel": {
+          "className": "sg-service-request__visual",
+          "backgroundColor": "rgb(23, 60, 48)",
+          "backgroundImage": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+        },
+        "matchingRules": [
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__visual-copy h2",
+            "cssText": "margin: 0px 0px 12px; color: rgb(255, 255, 255); font-size: clamp(25px, 2.5vw, 34px); font-weight: 850; line-height: 1.12; letter-spacing: -0.025em;"
+          },
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__content h2",
+            "cssText": "margin: 8px 0px 9px; color: rgb(26, 51, 38); font-size: clamp(24px, 2.25vw, 31px); font-weight: 850; line-height: 1.14; letter-spacing: -0.025em;"
+          }
+        ],
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "name": "mini_tractor",
+      "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "request": {
+          "x": 478,
+          "y": 848,
+          "width": 822,
+          "height": 513
+        },
+        "heading": {
+          "x": 517,
+          "y": 1024,
+          "width": 309,
+          "height": 114
+        },
+        "headingStyle": {
+          "color": "rgb(255, 255, 255)",
+          "textShadow": "none",
+          "fontSize": "34px",
+          "fontWeight": "850",
+          "lineHeight": "38.08px",
+          "opacity": "1",
+          "webkitTextFillColor": "rgb(255, 255, 255)"
+        },
+        "headingParent": {
+          "className": "sg-service-request__visual-copy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        "visualPanel": {
+          "className": "sg-service-request__visual",
+          "backgroundColor": "rgb(23, 60, 48)",
+          "backgroundImage": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+        },
+        "matchingRules": [
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__visual-copy h2",
+            "cssText": "margin: 0px 0px 12px; color: rgb(255, 255, 255); font-size: clamp(25px, 2.5vw, 34px); font-weight: 850; line-height: 1.12; letter-spacing: -0.025em;"
+          },
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__content h2",
+            "cssText": "margin: 8px 0px 9px; color: rgb(26, 51, 38); font-size: clamp(24px, 2.25vw, 31px); font-weight: 850; line-height: 1.14; letter-spacing: -0.025em;"
+          }
+        ],
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "name": "auto_irrigation",
+      "url": "https://stroy-garant1.ru/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+      "http": 200,
+      "metrics": {
+        "exists": true,
+        "text": "Подберём решение для вашего участка",
+        "requestCount": 1,
+        "request": {
+          "x": 478,
+          "y": 869,
+          "width": 822,
+          "height": 513
+        },
+        "heading": {
+          "x": 517,
+          "y": 1045,
+          "width": 309,
+          "height": 114
+        },
+        "headingStyle": {
+          "color": "rgb(255, 255, 255)",
+          "textShadow": "none",
+          "fontSize": "34px",
+          "fontWeight": "850",
+          "lineHeight": "38.08px",
+          "opacity": "1",
+          "webkitTextFillColor": "rgb(255, 255, 255)"
+        },
+        "headingParent": {
+          "className": "sg-service-request__visual-copy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        "visualPanel": {
+          "className": "sg-service-request__visual",
+          "backgroundColor": "rgb(23, 60, 48)",
+          "backgroundImage": "linear-gradient(rgba(10, 31, 24, 0.24) 0%, rgba(10, 31, 24, 0.85) 100%), url(\"https://stroy-garant1.ru/assets/callback-city-landscape.webp\")"
+        },
+        "matchingRules": [
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__visual-copy h2",
+            "cssText": "margin: 0px 0px 12px; color: rgb(255, 255, 255); font-size: clamp(25px, 2.5vw, 34px); font-weight: 850; line-height: 1.12; letter-spacing: -0.025em;"
+          },
+          {
+            "sheet": "https://stroy-garant1.ru/css/service-pages.css?v=20261207-gallery1",
+            "selector": ".sg-service-request__content h2",
+            "cssText": "margin: 8px 0px 9px; color: rgb(26, 51, 38); font-size: clamp(24px, 2.25vw, 31px); font-weight: 850; line-height: 1.14; letter-spacing: -0.025em;"
+          }
+        ],
+        "horizontalOverflow": false
+      }
+    }
+  ],
+  "errors": []
+}
