@@ -1,0 +1,102 @@
+REQUEST_COPY_AUDIT=SUCCESS
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "database_modified": false,
+    "site_files_modified": false,
+    "available_features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "inventory": {
+    "total_items": 895,
+    "sample_item": {
+      "name": "001.png",
+      "path": "001.png",
+      "type": "file",
+      "size": 2473566,
+      "modified": 1795862802,
+      "depth": 1
+    },
+    "text_files_discovered": 25,
+    "read_errors_count": 0,
+    "read_errors": [],
+    "scan_error": null
+  },
+  "phrase": "Обсудим задачу, условия объекта и подходящий состав работ — без лишних операций в смете.",
+  "source_matches": [
+    {
+      "path": "js/contact-ui.js",
+      "size": 24963,
+      "context": "te('viewBox', '0 0 24 24');\n        icon.innerHTML = '<path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path>';\n      });\n    }\n\n    let requestBlock = document.querySelector('[data-sg-service-request], .sg-service-request');\n    if (!requestBlock) {\n      const template = document.createElement('template');\n    template.innerHTML = \"<section class=\\\"sg-service-request\\\" data-sg-service-request aria-labelledby=\\\"sg-service-request-title\\\">\\n  <div class=\\\"sg-service-request__visual\\\">\\n    <span class=\\\"sg-service-request__visual-kicker\\\">СТРОЙ ГАРАНТ · БЛАГОУСТРОЙСТВО</span>\\n    <div class=\\\"sg-service-request__visual-copy\\\">\\n      <h2>Подберём решение для вашего участка</h2>\\n      <p>Обсудим задачу, условия объекта и подходящий состав работ — без лишних операций в смете.</p>\\n      <ul class=\\\"sg-service-request__benefits\\\">\\n        <li><svg viewBox=\\\"0 0 24 24\\\" aria-hidden=\\\"true\\\" focusable=\\\"false\\\"><path d=\\\"m5 12 4 4L19 6\\\"></path></svg><span>Консультация по вашей задаче</span></li>\\n        <li><svg viewBox=\\\"0 0 24 24\\\" aria-hidden=\\\"true\\\" focusable=\\\"false\\\"><path d=\\\"m5 12 4 4L19 6\\\"></path></svg><span>Подбор технологии и объёма работ</span></li>\\n   "
+    }
+  ],
+  "source_match_count": 1,
+  "css_files": [
+    {
+      "path": "css/service-pages.css",
+      "size": 48120,
+      "selectors": [
+        "\n\n/* Reusable two-column request panel shared by service pages. */\n.sg-service-request {\n  display: grid;\n  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);\n  width: 100%;\n  min-width: 0;\n  margin: 30px 0 36px;\n  overflow: hidden;\n  border: 1px solid #dce7dc;\n  border-radius: 22px;\n  background: #fff;\n  box-shadow: 0 12px 32px rgba(27, 56, 38, .09);\n  color: #1d3528;\n}",
+        "\n.sg-service-request__visual {\n  position: relative;\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  min-width: 0;\n  min-height: 470px;\n  padding: clamp(24px, 3vw, 38px);\n  overflow: hidden;\n  color: #fff;\n  background-color: #173c30;\n  background-image:\n    linear-gradient(180deg, rgba(10, 31, 24, .24) 0%, rgba(10, 31, 24, .85) 100%),\n    url('/assets/callback-city-landscape.webp');\n  background-size: cover;\n  background-position: center center;\n}",
+        "\n.sg-service-request__visual-kicker,\n.sg-service-request__eyebrow {\n  display: inline-flex;\n  align-items: center;\n  color: #6d923e;\n  font-size: 10px;\n  font-weight: 900;\n  letter-spacing: .13em;\n  line-height: 1.5;\n  text-transform: uppercase;\n}",
+        "\n.sg-service-request__visual-kicker {\n  color: #e2efc9;\n}",
+        "\n.sg-service-request__visual-copy h2 {\n  margin: 0 0 12px;\n  color: #fff;\n  font-size: clamp(25px, 2.5vw, 34px);\n  font-weight: 850;\n  line-height: 1.12;\n  letter-spacing: -.025em;\n}",
+        "\n.sg-service-request__visual-copy p {\n  max-width: 430px;\n  margin: 0;\n  color: rgba(255,255,255,.9);\n  font-size: 14px;\n  line-height: 1.65;\n}",
+        "\n.sg-service-request__benefits {\n  display: grid;\n  gap: 10px;\n  margin: 22px 0 0;\n  padding: 0;\n  list-style: none;\n}",
+        "\n.sg-service-request__benefits li {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  color: rgba(255,255,255,.96);\n  font-size: 12px;\n  font-weight: 700;\n  line-height: 1.45;\n}",
+        "\n.sg-service-request__benefits svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  padding: 3px;\n  border: 1px solid rgba(226,239,201,.65);\n  border-radius: 50%;\n  fill: none;\n  stroke: #e2efc9;\n  stroke-width: 2;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}",
+        "\n.sg-service-request__content {\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  min-width: 0;\n  padding: clamp(24px, 3vw, 40px);\n}",
+        "\n.sg-service-request__content h2 {\n  margin: 8px 0 9px;\n  color: #1a3326;\n  font-size: clamp(24px, 2.25vw, 31px);\n  font-weight: 850;\n  line-height: 1.14;\n  letter-spacing: -.025em;\n}",
+        "\n.sg-service-request__description {\n  margin: 0;\n  color: #637368;\n  font-size: 13px;\n  line-height: 1.6;\n}",
+        "\n.sg-service-request__form {\n  display: grid;\n  gap: 12px;\n  margin-top: 20px;\n}",
+        "\n.sg-service-request__form .sg-service-request__field {\n  display: grid;\n  gap: 7px;\n  margin: 0;\n  color: #31523a;\n  font-size: 12px;\n  font-weight: 850;\n}",
+        "\n.sg-service-request__form input[type=\"text\"],\n.sg-service-request__form input[type=\"tel\"] {\n  width: 100%;\n  min-height: 48px;\n  padding: 0 14px;\n  border: 1px solid #dce8d5;\n  border-radius: 11px;\n  outline: none;\n  background: #fff;\n  color: #193a25;\n  font: inherit;\n  font-size: 14px;\n  box-sizing: border-box;\n}",
+        "\n.sg-service-request__form input[type=\"text\"]:focus,\n.sg-service-request__form input[type=\"tel\"]:focus {\n  border-color: #79ae3c;\n  box-shadow: 0 0 0 3px rgba(121,174,60,.13);\n}",
+        "\n.sg-service-request__form .sg-service-request__consent {\n  display: flex !important;\n  align-items: flex-start;\n  gap: 9px !important;\n  margin: 2px 0 0;\n  color: #718073 !important;\n  font-size: 10px !important;\n  font-weight: 600 !important;\n  line-height: 1.55;\n}",
+        "\n.sg-service-request__consent input {\n  flex: 0 0 16px;\n  width: 16px;\n  height: 16px;\n  margin: 1px 0 0;\n  accent-color: #5b941f;\n}",
+        "\n.sg-service-request__consent a {\n  color: #4e8522;\n  text-decoration: underline;\n  text-underline-offset: 2px;\n}",
+        "\n.sg-service-request__submit {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 10px;\n  min-height: 50px;\n  width: 100%;\n  margin-top: 1px;\n  padding: 0 20px;\n  border: 0;\n  border-radius: 999px;\n  background: linear-gradient(110deg, #d9f53c, #c5e82a);\n  color: #193019;\n  font: inherit;\n  font-size: 13px;\n  font-weight: 900;\n  cursor: pointer;\n  box-shadow: 0 9px 22px rgba(174,209,38,.2);\n  transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;\n}",
+        "\n.sg-service-request__submit:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 12px 25px rgba(174,209,38,.28);\n}",
+        "\n.sg-service-request__submit:disabled {\n  opacity: .62;\n  cursor: wait;\n  transform: none;\n}",
+        "\n.sg-service-request__submit svg {\n  display: block;\n  width: 18px;\n  height: 18px;\n  fill: none;\n  stroke: currentColor;\n  stroke-width: 1.9;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}",
+        "\n.sg-service-request__status {\n  margin: 0;\n  padding: 11px 13px;\n  border: 1px solid #e5e9d8;\n  border-radius: 11px;\n  background: #f7faef;\n  color: #536b50;\n  font-size: 12px;\n  line-height: 1.5;\n}",
+        "\n.sg-service-request__status[data-state=\"success\"] {\n  border-color: #b9dca0;\n  background: #eff8e9;\n  color: #285f2a;\n}",
+        "\n.sg-service-request__status[data-state=\"error\"] {\n  border-color: #edc1b9;\n  background: #fff3f0;\n  color: #a13b2e;\n}",
+        "\n.sg-service-request__privacy-note {\n  margin: 10px 0 0;\n  color: #89958a;\n  font-size: 10px;\n  line-height: 1.5;\n}",
+        "\n  .sg-service-request {\n    grid-template-columns: minmax(0, 1fr);\n  }",
+        "\n  .sg-service-request__visual {\n    min-height: 310px;\n  }",
+        "\n  .sg-service-request__content {\n    padding: 27px clamp(22px, 5vw, 36px) 30px;\n  }"
+      ]
+    }
+  ],
+  "css_file_count": 1,
+  "target_page": {
+    "url": "https://stroy-garant1.ru/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+    "status": 200,
+    "phrase_present": false,
+    "block_context": ""
+  }
+}

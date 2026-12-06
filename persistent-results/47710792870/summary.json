@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T22:34:18.534354+00:00",
+  "finished_at_utc": "2026-12-06T22:34:47.875801+00:00",
+  "total_duration_seconds": 29.341,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-request-copy-global-retry",
+      "name": "Corrected Site Handler preflight and global paragraph source search",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 29.33,
+      "started_at_utc": "2026-12-06T22:34:18.542409+00:00",
+      "finished_at_utc": "2026-12-06T22:34:47.874566+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-request-copy-global-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-request-copy-global-retry/workspace",
+      "stdout": "tasks/audit-request-copy-global-retry/stdout.log",
+      "stderr": "tasks/audit-request-copy-global-retry/stderr.log",
+      "artifacts": [
+        "tasks/audit-request-copy-global-retry/artifacts/request-copy-global-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
