@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T15:12:09.356767+00:00",
+  "finished_at_utc": "2026-12-06T15:12:49.312041+00:00",
+  "total_duration_seconds": 39.956,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-mobile-drawer-final",
+      "name": "Verify real mobile drawer tap selection, masonry layout and preservation of all 192 original service links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 39.946,
+      "started_at_utc": "2026-12-06T15:12:09.364367+00:00",
+      "finished_at_utc": "2026-12-06T15:12:49.311500+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\verify-mobile-drawer-final\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-mobile-drawer-final/workspace",
+      "stdout": "tasks/verify-mobile-drawer-final/stdout.log",
+      "stderr": "tasks/verify-mobile-drawer-final/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "06eb1c78f4c542d085ed5e8f789f2b614748dadc",
+  "run_id": "47665369869",
+  "manifests": [
+    {
+      "path": "inbox/mobile-drawer-final-verification-20261206-01.json",
+      "name": "Final mobile drawer verification with scoped archive disclosure selector — 2026-12-06",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
