@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T09:04:11.773494+00:00",
+  "finished_at_utc": "2026-12-06T09:07:54.049023+00:00",
+  "total_duration_seconds": 222.272,
+  "task_count": 3,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 3,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "strip-footing-blind-area-r152",
+      "name": "Expand blind area around strip foundation service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 133.02,
+      "started_at_utc": "2026-12-06T09:04:11.783039+00:00",
+      "finished_at_utc": "2026-12-06T09:06:24.807152+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\strip-footing-blind-area-r152\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/strip-footing-blind-area-r152/workspace",
+      "stdout": "tasks/strip-footing-blind-area-r152/stdout.log",
+      "stderr": "tasks/strip-footing-blind-area-r152/stderr.log",
+      "artifacts": [
+        "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json",
+        "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-desktop-qa.png",
+        "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-mobile-qa.png",
+        "tasks/strip-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-lentochnogo-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "slab-footing-blind-area-r152",
+      "name": "Expand blind area around slab foundation service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 56.199,
+      "started_at_utc": "2026-12-06T09:06:24.810730+00:00",
+      "finished_at_utc": "2026-12-06T09:07:21.010487+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\slab-footing-blind-area-r152\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/slab-footing-blind-area-r152/workspace",
+      "stdout": "tasks/slab-footing-blind-area-r152/stdout.log",
+      "stderr": "tasks/slab-footing-blind-area-r152/stderr.log",
+      "artifacts": [
+        "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json",
+        "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-desktop-qa.png",
+        "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-mobile-qa.png",
+        "tasks/slab-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-plity-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "screw-pile-blind-area-r152",
+      "name": "Expand blind area around screw pile foundation service page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 33.034,
+      "started_at_utc": "2026-12-06T09:07:21.012494+00:00",
+      "finished_at_utc": "2026-12-06T09:07:54.049023+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\screw-pile-blind-area-r152\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/screw-pile-blind-area-r152/workspace",
+      "stdout": "tasks/screw-pile-blind-area-r152/stdout.log",
+      "stderr": "tasks/screw-pile-blind-area-r152/stderr.log",
+      "artifacts": [
+        "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+        "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop-qa.png",
+        "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile-qa.png",
+        "tasks/screw-pile-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "screw-pile-blind-area-r152",
+  "name": "Expand blind area around screw pile foundation service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 33.034,
+  "started_at_utc": "2026-12-06T09:07:21.012494+00:00",
+  "finished_at_utc": "2026-12-06T09:07:54.049023+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\screw-pile-blind-area-r152\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/screw-pile-blind-area-r152/workspace",
+  "stdout": "tasks/screw-pile-blind-area-r152/stdout.log",
+  "stderr": "tasks/screw-pile-blind-area-r152/stderr.log",
+  "artifacts": [
+    "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+    "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop-qa.png",
+    "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile-qa.png",
+    "tasks/screw-pile-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2e4d93673c683d917e65701f6f8aeb843f57ea94",
+  "run_id": "47631082226",
+  "manifests": [
+    {
+      "path": "inbox/publish-three-text-only-service-pages-r152.json",
+      "name": "Publish three text-only blind area service pages r152",
+      "task_count": 3
+    }
+  ],
+  "task_count": 3,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 148105,
+  "worker_exit_code": 0,
+  "finished": true
+}

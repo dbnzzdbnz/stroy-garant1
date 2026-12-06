@@ -1,0 +1,27 @@
+{
+  "id": "strip-footing-blind-area-r152",
+  "name": "Expand blind area around strip foundation service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 133.02,
+  "started_at_utc": "2026-12-06T09:04:11.783039+00:00",
+  "finished_at_utc": "2026-12-06T09:06:24.807152+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\strip-footing-blind-area-r152\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/strip-footing-blind-area-r152/workspace",
+  "stdout": "tasks/strip-footing-blind-area-r152/stdout.log",
+  "stderr": "tasks/strip-footing-blind-area-r152/stderr.log",
+  "artifacts": [
+    "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json",
+    "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-desktop-qa.png",
+    "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-mobile-qa.png",
+    "tasks/strip-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-lentochnogo-fundamenta-candidate.php"
+  ],
+  "error": null
+}

@@ -1,0 +1,185 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47631082226",
+  "run_attempt": 1,
+  "source_commit": "2e4d93673c683d917e65701f6f8aeb843f57ea94",
+  "results_branch": "sandbox-results/run-47631082226-attempt-1",
+  "published_at_utc": "2026-12-06T09:07:55.456791+00:00",
+  "persisted_file_count": 33,
+  "persisted_bytes": 29307016,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "a21b3f500a97393672088b3d59c1553ffeaa896b1445819cd72e8fd4bd5b3c3b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4683,
+      "sha256": "a49ed2a373218d7153985db8c9ab17be109f080de3899d722b12f4b636ca0406"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2559,
+      "sha256": "5b7043a84b221ccbc11119f051b328eb2f4f4aa6ed7b6a3a407329a86f9acc75"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-deployment-report.json",
+      "size_bytes": 5861,
+      "sha256": "c61296b6b73f7e2c37d9342cb87e86d545764596f6262e4507b3123ca1382519"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-desktop-qa.png",
+      "size_bytes": 2703108,
+      "sha256": "6a1b14c4272386004632a534e2fbfbaf55943f815bf303027e38eeec1d84b2b3"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/artifacts/otmostka-vokrug-svayno-vintovogo-fundamenta-mobile-qa.png",
+      "size_bytes": 1337959,
+      "sha256": "6dc780588683b088c7d12a583038b111bf6801b179ee2755c27ce2d5e77d2a8c"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-svayno-vintovogo-fundamenta-candidate.php",
+      "size_bytes": 5723072,
+      "sha256": "86ef8b1a0d1ab8ed5f1c4e06bd4d7c2e1af8928c3dc4f5a8764fa06462b79d5e"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/result.json",
+      "size_bytes": 1290,
+      "sha256": "6da16209fe8d39e0fca5c385e11e05afe7754a06a70bd06d30988af8a8a65b56"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/stdout.log",
+      "size_bytes": 508,
+      "sha256": "6973b9260815c84351fa283badab2ea618f279767b4f55fc93ba3a376075bbbf"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/workspace/page.json",
+      "size_bytes": 14162,
+      "sha256": "22c4e8c659ddfc0ddb5da50884cbbd6cba971154da566d6d3130ce514a71466b"
+    },
+    {
+      "path": "tasks/screw-pile-blind-area-r152/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json",
+      "size_bytes": 5597,
+      "sha256": "a7c8ed4f72688a433943f35a84a637aa6cb8a54074bd79a70d68663d35b6beb1"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-desktop-qa.png",
+      "size_bytes": 2528364,
+      "sha256": "f44818e022d1b36ac726a21c03b16ebdd04aeb1e61793f70fcde2a238249902c"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-mobile-qa.png",
+      "size_bytes": 1313268,
+      "sha256": "b2afe27c74c79efcdd7b0898a32b46d204e5723d5c193ae10e195fbeaedae9f5"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-plity-fundamenta-candidate.php",
+      "size_bytes": 5713274,
+      "sha256": "ead4bf334e86b5fe32cf9441ff4060731459ca63bdff1a40f15eecdbcbad1fd9"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/result.json",
+      "size_bytes": 1258,
+      "sha256": "3201fa4033542aeaf0cfc0066a09cda883c054969f2fcb5f0a0e2256800bed7f"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/stdout.log",
+      "size_bytes": 497,
+      "sha256": "8a9cdff53d27b3d4965d41b61c8daf13000516d6e3df4d540905d5d2e508f997"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/workspace/page.json",
+      "size_bytes": 13979,
+      "sha256": "de511d52386ff56b5dadc14d3d2f11c257a4cb459ca033a99d36cd822ac678ec"
+    },
+    {
+      "path": "tasks/slab-footing-blind-area-r152/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-deployment-report.json",
+      "size_bytes": 5745,
+      "sha256": "5a78f616ebfdde5219c0c8d7ec6897b4d5f2b6c7e2d65c62f5b113a12c50078d"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-desktop-qa.png",
+      "size_bytes": 2735806,
+      "sha256": "33a26d1f08616addcdb3d125ecfc05fae3a645412863c41d6334939a2300bdd7"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/artifacts/otmostka-vokrug-lentochnogo-fundamenta-mobile-qa.png",
+      "size_bytes": 1369919,
+      "sha256": "84d600259d6bc4a18ea567cf2648ff5f3c4d6bbd05d88b255850ce77e69704b7"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-lentochnogo-fundamenta-candidate.php",
+      "size_bytes": 5703508,
+      "sha256": "80f3b177ea4a1140a67368fcf3178b2b13181c2db4ac8e297a9ac6f6c5dba5d1"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/result.json",
+      "size_bytes": 1292,
+      "sha256": "bc11fa7c40af7a3a9ecd3935bdaa7de65bcedeee6ead957073971e2c4ec2c452"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/stdout.log",
+      "size_bytes": 503,
+      "sha256": "88ce21bc7ddd19cb4e8c7e50dc41126a399b0e2d97bc19e5c090d6e4475ba218"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/workspace/_cloud_task.py",
+      "size_bytes": 109,
+      "sha256": "ec9aec763f94e4e0deef5092c505a62997c7a5c94e5fd9856550dd1a7c48d79f"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/workspace/page.json",
+      "size_bytes": 15384,
+      "sha256": "9bc7a4424937b1a624f23c465bdeded42cb4b6aef0d4029006d0bdd796469b30"
+    },
+    {
+      "path": "tasks/strip-footing-blind-area-r152/workspace/worker.py",
+      "size_bytes": 34860,
+      "sha256": "b4afc1e1d1a98adae6f1ab42d26da309cfc42c4eea194812a70ee91257a6ad09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47631082226"
+}

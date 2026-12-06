@@ -1,0 +1,27 @@
+{
+  "id": "slab-footing-blind-area-r152",
+  "name": "Expand blind area around slab foundation service page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 56.199,
+  "started_at_utc": "2026-12-06T09:06:24.810730+00:00",
+  "finished_at_utc": "2026-12-06T09:07:21.010487+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\slab-footing-blind-area-r152\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/slab-footing-blind-area-r152/workspace",
+  "stdout": "tasks/slab-footing-blind-area-r152/stdout.log",
+  "stderr": "tasks/slab-footing-blind-area-r152/stderr.log",
+  "artifacts": [
+    "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-deployment-report.json",
+    "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-desktop-qa.png",
+    "tasks/slab-footing-blind-area-r152/artifacts/otmostka-vokrug-plity-fundamenta-mobile-qa.png",
+    "tasks/slab-footing-blind-area-r152/artifacts/site-page-router-otmostka-vokrug-plity-fundamenta-candidate.php"
+  ],
+  "error": null
+}
