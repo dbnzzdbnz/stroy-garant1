@@ -1,0 +1,24 @@
+{
+  "id": "post-cleanup-live-site-qa",
+  "name": "Verify every sitemap page and key routes on desktop/mobile after publication",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 57.423,
+  "started_at_utc": "2026-12-07T14:25:03.741441+00:00",
+  "finished_at_utc": "2026-12-07T14:26:01.163103+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\post-cleanup-live-site-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/post-cleanup-live-site-qa/workspace",
+  "stdout": "tasks/post-cleanup-live-site-qa/stdout.log",
+  "stderr": "tasks/post-cleanup-live-site-qa/stderr.log",
+  "artifacts": [
+    "tasks/post-cleanup-live-site-qa/artifacts/post-cleanup-browser-qa.json"
+  ],
+  "error": null
+}

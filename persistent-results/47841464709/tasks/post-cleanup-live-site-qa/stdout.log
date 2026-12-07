@@ -1,0 +1,213 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "pages": {},
+  "sitemap_pages": 138,
+  "sitemap_term_matches": [],
+  "sitemap_errors": [],
+  "browser": {
+    "desktop": [
+      {
+        "path": "/",
+        "label": "home",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "fake_project_cards": 0,
+        "fake_review_cards": 0,
+        "gallery_link_count": 4,
+        "honest_reviews_empty_state": true,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/otzyvy/",
+        "label": "reviews",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/otzyvy/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "honest_reviews_empty_state": true,
+        "fake_review_cards": 0,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/proekty/",
+        "label": "projects_redirect",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/raboty/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "redirected_to_gallery": true,
+        "passed": true
+      },
+      {
+        "path": "/raboty/",
+        "label": "real_work_gallery",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/raboty/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "gallery_has_content": true,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/proekty/asfaltovyy-vyezd-petrovskoe/",
+        "label": "old_fake_project_url",
+        "http_status": 410,
+        "final_url": "https://stroy-garant1.ru/proekty/asfaltovyy-vyezd-petrovskoe/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "expected_gone": true,
+        "passed": true
+      },
+      {
+        "path": "/o-kompanii/",
+        "label": "about",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/o-kompanii/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "label": "services_index",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/uslugi/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      },
+      {
+        "path": "/styleguide.html",
+        "label": "styleguide",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/styleguide.html",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      }
+    ],
+    "mobile": [
+      {
+        "path": "/",
+        "label": "home",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "fake_project_cards": 0,
+        "fake_review_cards": 0,
+        "gallery_link_count": 4,
+        "honest_reviews_empty_state": true,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/otzyvy/",
+        "label": "reviews",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/otzyvy/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "honest_reviews_empty_state": true,
+        "fake_review_cards": 0,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/proekty/",
+        "label": "projects_redirect",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/raboty/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "redirected_to_gallery": true,
+        "passed": true
+      },
+      {
+        "path": "/raboty/",
+        "label": "real_work_gallery",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/raboty/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "gallery_has_content": true,
+        "horizontal_overflow": false,
+        "passed": true
+      },
+      {
+        "path": "/proekty/asfaltovyy-vyezd-petrovskoe/",
+        "label": "old_fake_project_url",
+        "http_status": 410,
+        "final_url": "https://stroy-garant1.ru/proekty/asfaltovyy-vyezd-petrovskoe/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "expected_gone": true,
+        "passed": true
+      },
+      {
+        "path": "/o-kompanii/",
+        "label": "about",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/o-kompanii/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      },
+      {
+        "path": "/uslugi/",
+        "label": "services_index",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/uslugi/",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      },
+      {
+        "path": "/styleguide.html",
+        "label": "styleguide",
+        "http_status": 200,
+        "final_url": "https://stroy-garant1.ru/styleguide.html",
+        "visible_demo_terms": 0,
+        "raw_html_demo_terms": 0,
+        "passed": true
+      }
+    ],
+    "desktop_page_errors": [],
+    "mobile_page_errors": []
+  },
+  "source_checks": {
+    "index.php": {
+      "sha256": "8e4b59f004443bfe1316dda5f43e0ee0628fed81f8ae076e4d60f649523bed66",
+      "expected_sha256": "8e4b59f004443bfe1316dda5f43e0ee0628fed81f8ae076e4d60f649523bed66",
+      "sha_matches": true,
+      "russian_demo_terms": 0
+    },
+    "site-page-router.php": {
+      "sha256": "6ac72bb38a7958cea1ebc2aea2679a2d253b2ca5b0ceb530a6dbe988f65b28dd",
+      "expected_sha256": "6ac72bb38a7958cea1ebc2aea2679a2d253b2ca5b0ceb530a6dbe988f65b28dd",
+      "sha_matches": true,
+      "russian_demo_terms": 0
+    },
+    "styleguide.html": {
+      "sha256": "ed9f65c1c94fc730c9a61f42902dfe8ef210e27d9f9333558712407deaf7b223",
+      "expected_sha256": "ed9f65c1c94fc730c9a61f42902dfe8ef210e27d9f9333558712407deaf7b223",
+      "sha_matches": true,
+      "russian_demo_terms": 0
+    },
+    "css/internal-pages.css": {
+      "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+      "expected_sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+      "sha_matches": true,
+      "demo_css_selectors": 0
+    }
+  },
+  "service_page_count": 136
+}
+TASK_FINISHED
