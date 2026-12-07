@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "77a9e4428cfef8b4fbaddca6a6ec0c0e6946f361",
+  "run_id": "47800145766",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-api-live-diagnostic.json",
+      "name": "Diagnose Site Files API reads and fetch current homepage/reviews HTML",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 360,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
