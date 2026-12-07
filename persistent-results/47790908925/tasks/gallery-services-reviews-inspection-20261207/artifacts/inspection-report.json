@@ -1,0 +1,1710 @@
+{
+  "started_utc": "2026-12-07T09:32:51.746416+00:00",
+  "site": "https://stroy-garant1.ru/",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "site_handler": {
+    "connected": true,
+    "capabilities": {
+      "handler_version": "2.5.0",
+      "api_version": 2,
+      "php_version": "8.4.28",
+      "sapi": "apache2handler",
+      "extensions": {
+        "pdo_drivers": [
+          "mysql",
+          "odbc",
+          "sqlite",
+          "pgsql"
+        ],
+        "zip": true,
+        "curl": true,
+        "mbstring": true,
+        "mysqli": true
+      },
+      "features": {
+        "pagination": true,
+        "recursive_inventory": true,
+        "inventory_snapshots": true,
+        "sha256": true,
+        "resumable_upload": true,
+        "backup_list_restore": true,
+        "zip_create": true,
+        "zip_list_test_extract": true,
+        "database": true,
+        "database_initialize": true,
+        "database_export": true,
+        "database_table_backups": true,
+        "database_write": true,
+        "database_group_restore": true,
+        "database_idempotency": true
+      },
+      "limits": {
+        "list_page_max": 1000,
+        "walk_page_max": 500,
+        "read_write_chunk_bytes": 1048576,
+        "upload_chunk_bytes": 1048576,
+        "walk_scan_max_entries": 500000,
+        "upload_session_max_age_seconds": 86400,
+        "inventory_snapshot_max_age_seconds": 3600
+      }
+    }
+  },
+  "inventory": {
+    "entry_count": 1007,
+    "relevant_entries": [
+      {
+        "name": "uslugi-illustration-01-landscape-garden.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-01-landscape-garden.png",
+        "type": "file",
+        "size": 112491,
+        "modified": 1796598267,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-02-earthworks-excavator.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-02-earthworks-excavator.png",
+        "type": "file",
+        "size": 111079,
+        "modified": 1796598271,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-03-drainage-trench.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-03-drainage-trench.png",
+        "type": "file",
+        "size": 129778,
+        "modified": 1796598275,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-04-automatic-irrigation.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-04-automatic-irrigation.png",
+        "type": "file",
+        "size": 116549,
+        "modified": 1796598280,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-05-rolled-turf.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-05-rolled-turf.png",
+        "type": "file",
+        "size": 105236,
+        "modified": 1796598284,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-06-paving-path.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-06-paving-path.png",
+        "type": "file",
+        "size": 120092,
+        "modified": 1796598289,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-07-tree-planting.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-07-tree-planting.png",
+        "type": "file",
+        "size": 121990,
+        "modified": 1796598293,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-08-gravel-parking.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-08-gravel-parking.png",
+        "type": "file",
+        "size": 117827,
+        "modified": 1796598297,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-09-stone-retaining-wall.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-09-stone-retaining-wall.png",
+        "type": "file",
+        "size": 120027,
+        "modified": 1796598303,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-10-garden-terrace.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-10-garden-terrace.png",
+        "type": "file",
+        "size": 122438,
+        "modified": 1796598307,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-11-site-clearing.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-11-site-clearing.png",
+        "type": "file",
+        "size": 116100,
+        "modified": 1796598312,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-12-mini-tractor.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-12-mini-tractor.png",
+        "type": "file",
+        "size": 118605,
+        "modified": 1796598316,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-13-stormwater-channel.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-13-stormwater-channel.png",
+        "type": "file",
+        "size": 116299,
+        "modified": 1796598321,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-14-geodetic-survey.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-14-geodetic-survey.png",
+        "type": "file",
+        "size": 108552,
+        "modified": 1796598325,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-15-garden-fence.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-15-garden-fence.png",
+        "type": "file",
+        "size": 107583,
+        "modified": 1796598330,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-16-stone-patio.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-16-stone-patio.png",
+        "type": "file",
+        "size": 107242,
+        "modified": 1796598334,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-17-lawn-edging.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-17-lawn-edging.png",
+        "type": "file",
+        "size": 125006,
+        "modified": 1796598339,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-18-foundation-excavation.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-18-foundation-excavation.png",
+        "type": "file",
+        "size": 117096,
+        "modified": 1796598343,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-19-conifer-planting.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-19-conifer-planting.png",
+        "type": "file",
+        "size": 122211,
+        "modified": 1796598347,
+        "depth": 3
+      },
+      {
+        "name": "uslugi-illustration-20-complete-garden.png",
+        "path": "assets/illustrative-objects/uslugi-illustration-20-complete-garden.png",
+        "type": "file",
+        "size": 107770,
+        "modified": 1796598352,
+        "depth": 3
+      },
+      {
+        "name": "portfolio",
+        "path": "assets/portfolio",
+        "type": "directory",
+        "size": null,
+        "modified": 1796626583,
+        "depth": 2
+      },
+      {
+        "name": "raboty-01.webp",
+        "path": "assets/portfolio/raboty-01.webp",
+        "type": "file",
+        "size": 245406,
+        "modified": 1796626468,
+        "depth": 3
+      },
+      {
+        "name": "raboty-02.webp",
+        "path": "assets/portfolio/raboty-02.webp",
+        "type": "file",
+        "size": 265400,
+        "modified": 1796626472,
+        "depth": 3
+      },
+      {
+        "name": "raboty-03.webp",
+        "path": "assets/portfolio/raboty-03.webp",
+        "type": "file",
+        "size": 129356,
+        "modified": 1796626476,
+        "depth": 3
+      },
+      {
+        "name": "raboty-04.webp",
+        "path": "assets/portfolio/raboty-04.webp",
+        "type": "file",
+        "size": 150776,
+        "modified": 1796626481,
+        "depth": 3
+      },
+      {
+        "name": "raboty-05.webp",
+        "path": "assets/portfolio/raboty-05.webp",
+        "type": "file",
+        "size": 124668,
+        "modified": 1796626485,
+        "depth": 3
+      },
+      {
+        "name": "raboty-06.webp",
+        "path": "assets/portfolio/raboty-06.webp",
+        "type": "file",
+        "size": 88272,
+        "modified": 1796626489,
+        "depth": 3
+      },
+      {
+        "name": "raboty-07.webp",
+        "path": "assets/portfolio/raboty-07.webp",
+        "type": "file",
+        "size": 167536,
+        "modified": 1796626494,
+        "depth": 3
+      },
+      {
+        "name": "raboty-08.webp",
+        "path": "assets/portfolio/raboty-08.webp",
+        "type": "file",
+        "size": 101560,
+        "modified": 1796626499,
+        "depth": 3
+      },
+      {
+        "name": "raboty-09.webp",
+        "path": "assets/portfolio/raboty-09.webp",
+        "type": "file",
+        "size": 332640,
+        "modified": 1796626503,
+        "depth": 3
+      },
+      {
+        "name": "raboty-10.webp",
+        "path": "assets/portfolio/raboty-10.webp",
+        "type": "file",
+        "size": 255268,
+        "modified": 1796626508,
+        "depth": 3
+      },
+      {
+        "name": "raboty-11.webp",
+        "path": "assets/portfolio/raboty-11.webp",
+        "type": "file",
+        "size": 143922,
+        "modified": 1796626512,
+        "depth": 3
+      },
+      {
+        "name": "raboty-12.webp",
+        "path": "assets/portfolio/raboty-12.webp",
+        "type": "file",
+        "size": 168792,
+        "modified": 1796626516,
+        "depth": 3
+      },
+      {
+        "name": "raboty-13.webp",
+        "path": "assets/portfolio/raboty-13.webp",
+        "type": "file",
+        "size": 328804,
+        "modified": 1796626521,
+        "depth": 3
+      },
+      {
+        "name": "raboty-14.webp",
+        "path": "assets/portfolio/raboty-14.webp",
+        "type": "file",
+        "size": 177148,
+        "modified": 1796626525,
+        "depth": 3
+      },
+      {
+        "name": "raboty-15.webp",
+        "path": "assets/portfolio/raboty-15.webp",
+        "type": "file",
+        "size": 122432,
+        "modified": 1796626529,
+        "depth": 3
+      },
+      {
+        "name": "raboty-16.webp",
+        "path": "assets/portfolio/raboty-16.webp",
+        "type": "file",
+        "size": 211306,
+        "modified": 1796626533,
+        "depth": 3
+      },
+      {
+        "name": "raboty-17.webp",
+        "path": "assets/portfolio/raboty-17.webp",
+        "type": "file",
+        "size": 205804,
+        "modified": 1796626538,
+        "depth": 3
+      },
+      {
+        "name": "raboty-18.webp",
+        "path": "assets/portfolio/raboty-18.webp",
+        "type": "file",
+        "size": 198222,
+        "modified": 1796626542,
+        "depth": 3
+      },
+      {
+        "name": "raboty-19.webp",
+        "path": "assets/portfolio/raboty-19.webp",
+        "type": "file",
+        "size": 260652,
+        "modified": 1796626547,
+        "depth": 3
+      },
+      {
+        "name": "raboty-20.webp",
+        "path": "assets/portfolio/raboty-20.webp",
+        "type": "file",
+        "size": 189806,
+        "modified": 1796626551,
+        "depth": 3
+      },
+      {
+        "name": "raboty-21.webp",
+        "path": "assets/portfolio/raboty-21.webp",
+        "type": "file",
+        "size": 158274,
+        "modified": 1796626555,
+        "depth": 3
+      },
+      {
+        "name": "raboty-22.webp",
+        "path": "assets/portfolio/raboty-22.webp",
+        "type": "file",
+        "size": 146374,
+        "modified": 1796626560,
+        "depth": 3
+      },
+      {
+        "name": "raboty-23.webp",
+        "path": "assets/portfolio/raboty-23.webp",
+        "type": "file",
+        "size": 287358,
+        "modified": 1796626564,
+        "depth": 3
+      },
+      {
+        "name": "raboty-24.webp",
+        "path": "assets/portfolio/raboty-24.webp",
+        "type": "file",
+        "size": 186728,
+        "modified": 1796626569,
+        "depth": 3
+      },
+      {
+        "name": "raboty-25.webp",
+        "path": "assets/portfolio/raboty-25.webp",
+        "type": "file",
+        "size": 97418,
+        "modified": 1796626574,
+        "depth": 3
+      },
+      {
+        "name": "raboty-26.webp",
+        "path": "assets/portfolio/raboty-26.webp",
+        "type": "file",
+        "size": 186580,
+        "modified": 1796626578,
+        "depth": 3
+      },
+      {
+        "name": "raboty-27.webp",
+        "path": "assets/portfolio/raboty-27.webp",
+        "type": "file",
+        "size": 321776,
+        "modified": 1796626583,
+        "depth": 3
+      },
+      {
+        "name": "review-avatar-01-landscape-design.png",
+        "path": "assets/review-avatar-01-landscape-design.png",
+        "type": "file",
+        "size": 265074,
+        "modified": 1795956626,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-02-earthworks.png",
+        "path": "assets/review-avatar-02-earthworks.png",
+        "type": "file",
+        "size": 246287,
+        "modified": 1795956628,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-03-drainage.png",
+        "path": "assets/review-avatar-03-drainage.png",
+        "type": "file",
+        "size": 262775,
+        "modified": 1795956630,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-04-irrigation.png",
+        "path": "assets/review-avatar-04-irrigation.png",
+        "type": "file",
+        "size": 257757,
+        "modified": 1795956631,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-05-planting.png",
+        "path": "assets/review-avatar-05-planting.png",
+        "type": "file",
+        "size": 257729,
+        "modified": 1795956633,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-06-paving.png",
+        "path": "assets/review-avatar-06-paving.png",
+        "type": "file",
+        "size": 252303,
+        "modified": 1795956635,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-07-curbs-parking.png",
+        "path": "assets/review-avatar-07-curbs-parking.png",
+        "type": "file",
+        "size": 246470,
+        "modified": 1795956637,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-08-site-clearing.png",
+        "path": "assets/review-avatar-08-site-clearing.png",
+        "type": "file",
+        "size": 243931,
+        "modified": 1795956638,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-09-demolition.png",
+        "path": "assets/review-avatar-09-demolition.png",
+        "type": "file",
+        "size": 229840,
+        "modified": 1795956640,
+        "depth": 2
+      },
+      {
+        "name": "review-avatar-10-complex-improvement.png",
+        "path": "assets/review-avatar-10-complex-improvement.png",
+        "type": "file",
+        "size": 263194,
+        "modified": 1795956641,
+        "depth": 2
+      },
+      {
+        "name": "service-drainage.svg",
+        "path": "assets/service-drainage.svg",
+        "type": "file",
+        "size": 500,
+        "modified": 1793000898,
+        "depth": 2
+      },
+      {
+        "name": "service-earthworks.svg",
+        "path": "assets/service-earthworks.svg",
+        "type": "file",
+        "size": 544,
+        "modified": 1793000899,
+        "depth": 2
+      },
+      {
+        "name": "service-landscaping.svg",
+        "path": "assets/service-landscaping.svg",
+        "type": "file",
+        "size": 559,
+        "modified": 1793000899,
+        "depth": 2
+      },
+      {
+        "name": "service-lawn.svg",
+        "path": "assets/service-lawn.svg",
+        "type": "file",
+        "size": 538,
+        "modified": 1793000900,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-01-landscape-design.png",
+        "path": "assets/service-parent-01-landscape-design.png",
+        "type": "file",
+        "size": 419116,
+        "modified": 1795869806,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-02-landscape-works.png",
+        "path": "assets/service-parent-02-landscape-works.png",
+        "type": "file",
+        "size": 444713,
+        "modified": 1795869806,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-03-engineering-communications.png",
+        "path": "assets/service-parent-03-engineering-communications.png",
+        "type": "file",
+        "size": 445599,
+        "modified": 1795869807,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-04-greening.png",
+        "path": "assets/service-parent-04-greening.png",
+        "type": "file",
+        "size": 424346,
+        "modified": 1795869808,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-05-site-improvement.png",
+        "path": "assets/service-parent-05-site-improvement.png",
+        "type": "file",
+        "size": 406253,
+        "modified": 1795869809,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-06-cleanup-clearing.png",
+        "path": "assets/service-parent-06-cleanup-clearing.png",
+        "type": "file",
+        "size": 452055,
+        "modified": 1795869810,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-07-demolition.png",
+        "path": "assets/service-parent-07-demolition.png",
+        "type": "file",
+        "size": 434235,
+        "modified": 1795869811,
+        "depth": 2
+      },
+      {
+        "name": "service-parent-08-engineering-survey.png",
+        "path": "assets/service-parent-08-engineering-survey.png",
+        "type": "file",
+        "size": 353452,
+        "modified": 1795869812,
+        "depth": 2
+      },
+      {
+        "name": "service-paths.svg",
+        "path": "assets/service-paths.svg",
+        "type": "file",
+        "size": 504,
+        "modified": 1793000900,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-01-landscape-design-2026.png",
+        "path": "assets/urban-service-parent-01-landscape-design-2026.png",
+        "type": "file",
+        "size": 3666250,
+        "modified": 1795893699,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-02-landscape-works-2026.png",
+        "path": "assets/urban-service-parent-02-landscape-works-2026.png",
+        "type": "file",
+        "size": 2959087,
+        "modified": 1795893702,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-03-engineering-communications-2026.png",
+        "path": "assets/urban-service-parent-03-engineering-communications-2026.png",
+        "type": "file",
+        "size": 3306312,
+        "modified": 1795893704,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-04-greening-2026.png",
+        "path": "assets/urban-service-parent-04-greening-2026.png",
+        "type": "file",
+        "size": 3147765,
+        "modified": 1795893708,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-05-site-improvement-2026.png",
+        "path": "assets/urban-service-parent-05-site-improvement-2026.png",
+        "type": "file",
+        "size": 2834962,
+        "modified": 1795893711,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-06-cleanup-clearing-2026.png",
+        "path": "assets/urban-service-parent-06-cleanup-clearing-2026.png",
+        "type": "file",
+        "size": 2955429,
+        "modified": 1795893713,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-07-demolition-2026.png",
+        "path": "assets/urban-service-parent-07-demolition-2026.png",
+        "type": "file",
+        "size": 3197688,
+        "modified": 1795893715,
+        "depth": 2
+      },
+      {
+        "name": "urban-service-parent-08-engineering-survey-2026.png",
+        "path": "assets/urban-service-parent-08-engineering-survey-2026.png",
+        "type": "file",
+        "size": 2485267,
+        "modified": 1795893717,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-excavation-refresh-20261204.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-excavation-refresh-20261204.webp",
+        "type": "file",
+        "size": 85404,
+        "modified": 1796378985,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-excavation.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-excavation.webp",
+        "type": "file",
+        "size": 73220,
+        "modified": 1796377407,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-marking-refresh-20261204.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-marking-refresh-20261204.webp",
+        "type": "file",
+        "size": 94728,
+        "modified": 1796378984,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-overview-refresh-20261204.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-overview-refresh-20261204.webp",
+        "type": "file",
+        "size": 60738,
+        "modified": 1796378982,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-overview.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-overview.webp",
+        "type": "file",
+        "size": 49160,
+        "modified": 1796377405,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-result-refresh-20261204.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-result-refresh-20261204.webp",
+        "type": "file",
+        "size": 87748,
+        "modified": 1796378987,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-result.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-result.webp",
+        "type": "file",
+        "size": 92554,
+        "modified": 1796377411,
+        "depth": 2
+      },
+      {
+        "name": "zemlyanye-raboty-vruchnuyu-trench.webp",
+        "path": "assets/zemlyanye-raboty-vruchnuyu-trench.webp",
+        "type": "file",
+        "size": 95700,
+        "modified": 1796377409,
+        "depth": 2
+      },
+      {
+        "name": "internal-pages.css",
+        "path": "css/internal-pages.css",
+        "type": "file",
+        "size": 41560,
+        "modified": 1796630593,
+        "depth": 2
+      },
+      {
+        "name": "service-pages.css",
+        "path": "css/service-pages.css",
+        "type": "file",
+        "size": 48384,
+        "modified": 1796596655,
+        "depth": 2
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 43999,
+        "modified": 1796632964,
+        "depth": 1
+      },
+      {
+        "name": "portfolio-gallery.js",
+        "path": "js/portfolio-gallery.js",
+        "type": "file",
+        "size": 3172,
+        "modified": 1796626586,
+        "depth": 2
+      },
+      {
+        "name": "page-template.php",
+        "path": "page-template.php",
+        "type": "file",
+        "size": 4933,
+        "modified": 1796046160,
+        "depth": 1
+      },
+      {
+        "name": "css_service-pages.css.20261206_163652.145e38e81a.bak",
+        "path": "private-backups/css_service-pages.css.20261206_163652.145e38e81a.bak",
+        "type": "file",
+        "size": 37726,
+        "modified": 1796575014,
+        "depth": 2
+      },
+      {
+        "name": "css_service-pages.css.20261206_164238.d31a6cc8b7.bak",
+        "path": "private-backups/css_service-pages.css.20261206_164238.d31a6cc8b7.bak",
+        "type": "file",
+        "size": 45305,
+        "modified": 1796575360,
+        "depth": 2
+      },
+      {
+        "name": "css_service-pages.css.20261206_220229.b188ca877a.bak",
+        "path": "private-backups/css_service-pages.css.20261206_220229.b188ca877a.bak",
+        "type": "file",
+        "size": 45449,
+        "modified": 1796594551,
+        "depth": 2
+      },
+      {
+        "name": "css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+        "path": "private-backups/css_service-pages.css.20261206_222742.0c032d8dfd.bak",
+        "type": "file",
+        "size": 47784,
+        "modified": 1796596062,
+        "depth": 2
+      },
+      {
+        "name": "css_service-pages.css.20261206_223729.b8dec74288.bak",
+        "path": "private-backups/css_service-pages.css.20261206_223729.b8dec74288.bak",
+        "type": "file",
+        "size": 48120,
+        "modified": 1796596650,
+        "depth": 2
+      },
+      {
+        "name": "service-pages.json",
+        "path": "service-pages.json",
+        "type": "file",
+        "size": 47433,
+        "modified": 1796023078,
+        "depth": 1
+      },
+      {
+        "name": "service-terms.html",
+        "path": "service-terms.html",
+        "type": "file",
+        "size": 9827,
+        "modified": 1795956646,
+        "depth": 1
+      },
+      {
+        "name": "site-footer.php",
+        "path": "site-footer.php",
+        "type": "file",
+        "size": 14245,
+        "modified": 1796594559,
+        "depth": 1
+      },
+      {
+        "name": "site-header.php",
+        "path": "site-header.php",
+        "type": "file",
+        "size": 221315,
+        "modified": 1796632966,
+        "depth": 1
+      },
+      {
+        "name": "site-page-router.php",
+        "path": "site-page-router.php",
+        "type": "file",
+        "size": 5815064,
+        "modified": 1796630687,
+        "depth": 1
+      }
+    ]
+  },
+  "source_files": {
+    ".htaccess": {
+      "size": 2133,
+      "sha256": "8db9edc01fdb3949a413ea434934b932b534f00677c369fd974cee996ae8a0a9",
+      "stat": {
+        "path": ".htaccess",
+        "type": "file",
+        "size": 2133,
+        "modified": 1796630692,
+        "permissions": "644"
+      },
+      "text_artifact": ".htaccess.txt",
+      "hits": {
+        "otzyvy": {
+          "count": 1,
+          "first_offsets": [
+            1421
+          ]
+        },
+        "услуг": {
+          "count": 1,
+          "first_offsets": [
+            1125
+          ]
+        },
+        "services": {
+          "count": 1,
+          "first_offsets": [
+            1243
+          ]
+        },
+        "raboty": {
+          "count": 1,
+          "first_offsets": [
+            1406
+          ]
+        }
+      }
+    },
+    "css/internal-pages.css": {
+      "size": 41560,
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521",
+      "stat": {
+        "path": "css/internal-pages.css",
+        "type": "file",
+        "size": 41560,
+        "modified": 1796630593,
+        "permissions": "644"
+      },
+      "text_artifact": "css__internal-pages.css.txt",
+      "hits": {
+        "demo": {
+          "count": 19,
+          "first_offsets": [
+            27701,
+            27730,
+            27774,
+            27843,
+            28000,
+            28062,
+            28264,
+            28321,
+            28403,
+            28521,
+            28669,
+            28753,
+            28878,
+            28910,
+            28991
+          ]
+        },
+        "reviews": {
+          "count": 7,
+          "first_offsets": [
+            27706,
+            27735,
+            27779,
+            27848,
+            28005,
+            28067,
+            28269
+          ]
+        },
+        "portfolio": {
+          "count": 41,
+          "first_offsets": [
+            29383,
+            29417,
+            29456,
+            29517,
+            29664,
+            29718,
+            29820,
+            30132,
+            30259,
+            30318,
+            30353,
+            30389,
+            30477,
+            30811,
+            31105
+          ]
+        },
+        "showcase": {
+          "count": 1,
+          "first_offsets": [
+            34036
+          ]
+        }
+      }
+    },
+    "css/service-pages.css": {
+      "size": 48384,
+      "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023",
+      "stat": {
+        "path": "css/service-pages.css",
+        "type": "file",
+        "size": 48384,
+        "modified": 1796596655,
+        "permissions": "644"
+      },
+      "text_artifact": "css__service-pages.css.txt",
+      "hits": {
+        "услуг": {
+          "count": 2,
+          "first_offsets": [
+            34,
+            34125
+          ]
+        },
+        "services": {
+          "count": 8,
+          "first_offsets": [
+            1140,
+            1265,
+            1465,
+            1801,
+            1907,
+            2062,
+            2142,
+            7658
+          ]
+        }
+      }
+    },
+    "index.php": {
+      "size": 43999,
+      "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af",
+      "stat": {
+        "path": "index.php",
+        "type": "file",
+        "size": 43999,
+        "modified": 1796632964,
+        "permissions": "644"
+      },
+      "text_artifact": "index.php.txt",
+      "hits": {
+        "демонстрационный пример": {
+          "count": 10,
+          "first_offsets": [
+            23465,
+            24239,
+            25015,
+            25786,
+            26544,
+            27311,
+            28091,
+            28854,
+            29613,
+            30394
+          ]
+        },
+        "Демонстрационный пример": {
+          "count": 10,
+          "first_offsets": [
+            23465,
+            24239,
+            25015,
+            25786,
+            26544,
+            27311,
+            28091,
+            28854,
+            29613,
+            30394
+          ]
+        },
+        "demo": {
+          "count": 3,
+          "first_offsets": [
+            10930,
+            11445,
+            29426
+          ]
+        },
+        "reviews": {
+          "count": 4,
+          "first_offsets": [
+            21936,
+            21962,
+            22030,
+            22200
+          ]
+        },
+        "услуг": {
+          "count": 3,
+          "first_offsets": [
+            1783,
+            13031,
+            16871
+          ]
+        },
+        "services": {
+          "count": 4,
+          "first_offsets": [
+            1764,
+            2993,
+            3020,
+            3371
+          ]
+        },
+        "portfolio": {
+          "count": 4,
+          "first_offsets": [
+            18259,
+            19152,
+            20046,
+            20954
+          ]
+        },
+        "raboty": {
+          "count": 5,
+          "first_offsets": [
+            6196,
+            18269,
+            19162,
+            20056,
+            20964
+          ]
+        },
+        "showcase": {
+          "count": 8,
+          "first_offsets": [
+            17366,
+            17480,
+            17510,
+            22007,
+            22078,
+            22108,
+            22363,
+            30893
+          ]
+        }
+      }
+    },
+    "page-template.php": {
+      "size": 4933,
+      "sha256": "c84ab17adeac16bf5ca3f03779ac3f078db060fd4a2182da1068324cc869d44b",
+      "stat": {
+        "path": "page-template.php",
+        "type": "file",
+        "size": 4933,
+        "modified": 1796046160,
+        "permissions": "644"
+      },
+      "text_artifact": "page-template.php.txt",
+      "hits": {}
+    },
+    "service-pages.json": {
+      "size": 47433,
+      "sha256": "74fdbffd6da223e0e1b744dcff8f4349e91d88625a16cd179d5818af7c5345dd",
+      "stat": {
+        "path": "service-pages.json",
+        "type": "file",
+        "size": 47433,
+        "modified": 1796023078,
+        "permissions": "644"
+      },
+      "text_artifact": "service-pages.json.txt",
+      "hits": {
+        "demo": {
+          "count": 108,
+          "first_offsets": [
+            35326,
+            35435,
+            35630,
+            35640,
+            35792,
+            35859,
+            35869,
+            35899,
+            36086,
+            36096,
+            36252,
+            36319,
+            36329,
+            36359,
+            36492
+          ]
+        },
+        "услуг": {
+          "count": 1,
+          "first_offsets": [
+            4417
+          ]
+        },
+        "services": {
+          "count": 26,
+          "first_offsets": [
+            278,
+            4472,
+            5335,
+            7256,
+            8349,
+            11103,
+            12422,
+            13126,
+            14364,
+            14998,
+            15940,
+            18569,
+            20940,
+            22764,
+            24494
+          ]
+        },
+        "raboty": {
+          "count": 75,
+          "first_offsets": [
+            5177,
+            5505,
+            5756,
+            6007,
+            6241,
+            6489,
+            6724,
+            6961,
+            7097,
+            7433,
+            7663,
+            7873,
+            8074,
+            8186,
+            8316
+          ]
+        }
+      }
+    },
+    "service-terms.html": {
+      "size": 9827,
+      "sha256": "da3b55a4d7b13466336e930593c242fe152648c08254493cd0fdd130b19e7c24",
+      "stat": {
+        "path": "service-terms.html",
+        "type": "file",
+        "size": 9827,
+        "modified": 1795956646,
+        "permissions": "644"
+      },
+      "text_artifact": "service-terms.html.txt",
+      "hits": {
+        "услуг": {
+          "count": 3,
+          "first_offsets": [
+            202,
+            4575,
+            7738
+          ]
+        }
+      }
+    },
+    "site-footer.php": {
+      "size": 14245,
+      "sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+      "stat": {
+        "path": "site-footer.php",
+        "type": "file",
+        "size": 14245,
+        "modified": 1796594559,
+        "permissions": "644"
+      },
+      "text_artifact": "site-footer.php.txt",
+      "hits": {
+        "demo": {
+          "count": 1,
+          "first_offsets": [
+            1568
+          ]
+        },
+        "otzyvy": {
+          "count": 1,
+          "first_offsets": [
+            1923
+          ]
+        },
+        "услуг": {
+          "count": 2,
+          "first_offsets": [
+            1811,
+            2392
+          ]
+        },
+        "services": {
+          "count": 1,
+          "first_offsets": [
+            2876
+          ]
+        },
+        "raboty": {
+          "count": 2,
+          "first_offsets": [
+            1227,
+            1840
+          ]
+        }
+      }
+    },
+    "site-header.php": {
+      "size": 221315,
+      "sha256": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0",
+      "stat": {
+        "path": "site-header.php",
+        "type": "file",
+        "size": 221315,
+        "modified": 1796632966,
+        "permissions": "644"
+      },
+      "text_artifact": "site-header.php.txt",
+      "hits": {
+        "demo": {
+          "count": 104,
+          "first_offsets": [
+            114492,
+            114587,
+            115418,
+            115428,
+            115943,
+            115953,
+            116435,
+            116445,
+            116915,
+            116932,
+            147636,
+            147731,
+            148550,
+            148560,
+            149075
+          ]
+        },
+        "otzyvy": {
+          "count": 2,
+          "first_offsets": [
+            122410,
+            124419
+          ]
+        },
+        "услуг": {
+          "count": 46,
+          "first_offsets": [
+            90587,
+            91013,
+            91459,
+            91850,
+            97567,
+            97931,
+            99046,
+            99073,
+            99131,
+            99707,
+            100085,
+            102452,
+            102839,
+            105697,
+            106042
+          ]
+        },
+        "services": {
+          "count": 23,
+          "first_offsets": [
+            5412,
+            5454,
+            5676,
+            5749,
+            5804,
+            5835,
+            5978,
+            6613,
+            25865,
+            26118,
+            36374,
+            36413,
+            36444,
+            39879,
+            40239
+          ]
+        },
+        "portfolio": {
+          "count": 21,
+          "first_offsets": [
+            31020,
+            31273,
+            31367,
+            31457,
+            31555,
+            31577,
+            31631,
+            31886,
+            31948,
+            32074,
+            32176,
+            36576,
+            37053,
+            37090,
+            37468
+          ]
+        },
+        "raboty": {
+          "count": 86,
+          "first_offsets": [
+            99682,
+            100648,
+            101193,
+            101687,
+            101704,
+            104998,
+            110184,
+            116945,
+            122323,
+            124298,
+            132816,
+            133770,
+            134315,
+            134809,
+            134826
+          ]
+        },
+        "showcase": {
+          "count": 36,
+          "first_offsets": [
+            29304,
+            29375,
+            29485,
+            29528,
+            29675,
+            29722,
+            29818,
+            32256,
+            32360,
+            36796,
+            36884,
+            37142,
+            37204,
+            37587,
+            75866
+          ]
+        }
+      }
+    },
+    "site-page-router.php": {
+      "size": 5815064,
+      "sha256": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41",
+      "stat": {
+        "path": "site-page-router.php",
+        "type": "file",
+        "size": 5815064,
+        "modified": 1796630687,
+        "permissions": "644"
+      },
+      "text_artifact": "site-page-router.php.txt",
+      "hits": {
+        "демонстрационный пример": {
+          "count": 2,
+          "first_offsets": [
+            4026669,
+            4044228
+          ]
+        },
+        "Демонстрационный пример": {
+          "count": 2,
+          "first_offsets": [
+            4026669,
+            4044228
+          ]
+        },
+        "demo": {
+          "count": 486,
+          "first_offsets": [
+            7233,
+            12428,
+            15071,
+            15201,
+            15255,
+            145197,
+            161520,
+            161530,
+            161848,
+            161858,
+            162159,
+            162169,
+            162464,
+            162481,
+            184783
+          ]
+        },
+        "reviews": {
+          "count": 9,
+          "first_offsets": [
+            12433,
+            4011003,
+            4025386,
+            4025420,
+            4025455,
+            4025560,
+            4025755,
+            4026005,
+            4053584
+          ]
+        },
+        "otzyvy": {
+          "count": 4,
+          "first_offsets": [
+            3611,
+            9426,
+            4031270,
+            4052877
+          ]
+        },
+        "услуг": {
+          "count": 1063,
+          "first_offsets": [
+            4378,
+            4734,
+            11634,
+            11681,
+            11738,
+            11864,
+            11927,
+            12109,
+            15980,
+            17281,
+            17574,
+            17839,
+            17880,
+            23980,
+            24276
+          ]
+        },
+        "services": {
+          "count": 4,
+          "first_offsets": [
+            2839,
+            2968,
+            10161,
+            11161
+          ]
+        },
+        "portfolio": {
+          "count": 67,
+          "first_offsets": [
+            4027162,
+            4027895,
+            4027934,
+            4027965,
+            4027997,
+            4028086,
+            4028291,
+            4028313,
+            4028345,
+            4028521,
+            4028560,
+            4028596,
+            4028677,
+            4028836,
+            4028912
+          ]
+        },
+        "raboty": {
+          "count": 311,
+          "first_offsets": [
+            3575,
+            6591,
+            9379,
+            12980,
+            13126,
+            38694,
+            55014,
+            55371,
+            55738,
+            56100,
+            56447,
+            56816,
+            162494,
+            202080,
+            247569
+          ]
+        }
+      }
+    }
+  },
+  "pages": {
+    "/": {
+      "error_type": "TypeError",
+      "detail": "unsupported operand type(s) for +: 'WindowsPath' and 'str'"
+    },
+    "/raboty/": {
+      "error_type": "TypeError",
+      "detail": "unsupported operand type(s) for +: 'WindowsPath' and 'str'"
+    },
+    "/uslugi/": {
+      "error_type": "TypeError",
+      "detail": "unsupported operand type(s) for +: 'WindowsPath' and 'str'"
+    },
+    "/otzyvy/": {
+      "error_type": "TypeError",
+      "detail": "unsupported operand type(s) for +: 'WindowsPath' and 'str'"
+    }
+  },
+  "service_urls": [],
+  "service_pages": {},
+  "gallery_inventory": {
+    "files": [
+      {
+        "path": "assets/portfolio/raboty-01.webp",
+        "size": 245406
+      },
+      {
+        "path": "assets/portfolio/raboty-02.webp",
+        "size": 265400
+      },
+      {
+        "path": "assets/portfolio/raboty-03.webp",
+        "size": 129356
+      },
+      {
+        "path": "assets/portfolio/raboty-04.webp",
+        "size": 150776
+      },
+      {
+        "path": "assets/portfolio/raboty-05.webp",
+        "size": 124668
+      },
+      {
+        "path": "assets/portfolio/raboty-06.webp",
+        "size": 88272
+      },
+      {
+        "path": "assets/portfolio/raboty-07.webp",
+        "size": 167536
+      },
+      {
+        "path": "assets/portfolio/raboty-08.webp",
+        "size": 101560
+      },
+      {
+        "path": "assets/portfolio/raboty-09.webp",
+        "size": 332640
+      },
+      {
+        "path": "assets/portfolio/raboty-10.webp",
+        "size": 255268
+      },
+      {
+        "path": "assets/portfolio/raboty-11.webp",
+        "size": 143922
+      },
+      {
+        "path": "assets/portfolio/raboty-12.webp",
+        "size": 168792
+      },
+      {
+        "path": "assets/portfolio/raboty-13.webp",
+        "size": 328804
+      },
+      {
+        "path": "assets/portfolio/raboty-14.webp",
+        "size": 177148
+      },
+      {
+        "path": "assets/portfolio/raboty-15.webp",
+        "size": 122432
+      },
+      {
+        "path": "assets/portfolio/raboty-16.webp",
+        "size": 211306
+      },
+      {
+        "path": "assets/portfolio/raboty-17.webp",
+        "size": 205804
+      },
+      {
+        "path": "assets/portfolio/raboty-18.webp",
+        "size": 198222
+      },
+      {
+        "path": "assets/portfolio/raboty-19.webp",
+        "size": 260652
+      },
+      {
+        "path": "assets/portfolio/raboty-20.webp",
+        "size": 189806
+      },
+      {
+        "path": "assets/portfolio/raboty-21.webp",
+        "size": 158274
+      },
+      {
+        "path": "assets/portfolio/raboty-22.webp",
+        "size": 146374
+      },
+      {
+        "path": "assets/portfolio/raboty-23.webp",
+        "size": 287358
+      },
+      {
+        "path": "assets/portfolio/raboty-24.webp",
+        "size": 186728
+      },
+      {
+        "path": "assets/portfolio/raboty-25.webp",
+        "size": 97418
+      },
+      {
+        "path": "assets/portfolio/raboty-26.webp",
+        "size": 186580
+      },
+      {
+        "path": "assets/portfolio/raboty-27.webp",
+        "size": 321776
+      }
+    ],
+    "count": 27
+  },
+  "contact_sheet_error": {
+    "type": "ModuleNotFoundError",
+    "message": "No module named 'PIL'"
+  }
+}

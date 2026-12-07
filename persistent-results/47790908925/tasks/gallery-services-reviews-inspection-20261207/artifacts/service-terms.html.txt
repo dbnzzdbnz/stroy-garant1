@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Условия оказания услуг — Строй Гарант</title>
+<meta name="description" content="Юридическая информация сайта Строй Гарант. Проект документа для заполнения и проверки оператором.">
+<style>
+:root{color-scheme:light;--ink:#17231b;--muted:#65736a;--green:#204d31;--lime:#a8d85c;--line:#e4eae3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 8% 12%,rgba(168,216,92,.18),transparent 30%),radial-gradient(circle at 92% 8%,rgba(51,111,75,.14),transparent 28%),#f4f7f2;line-height:1.65}
+a{color:#245b37;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#5d8c29}
+.legal-header{background:linear-gradient(115deg,#07180f,#123a25 58%,#1d4d2e);color:#fff;padding:18px 0;box-shadow:0 12px 35px rgba(8,28,16,.14)}
+.legal-wrap{width:min(1120px,calc(100% - 36px));margin:0 auto}
+.legal-header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.legal-brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.legal-logo-frame{width:50px;height:52px;flex:0 0 50px;overflow:hidden;display:block}
+.legal-logo-frame img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:left center}
+.legal-wordmark{font-weight:900;font-size:clamp(20px,2.4vw,27px);letter-spacing:-.04em;line-height:1;background:linear-gradient(95deg,#fff 0%,#e0efbd 65%,#a7d95a 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;text-shadow:none;white-space:nowrap}
+.legal-home{color:#f4f8ef;text-decoration:none;font-size:13px;font-weight:700;padding:10px 16px;border:1px solid rgba(255,255,255,.25);border-radius:999px}
+.legal-hero{padding:54px 0 32px;color:#fff;background:linear-gradient(130deg,#0d2417,#1b5633 62%,#274f2a)}
+.legal-eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:#d4e6b4;font-weight:800}
+.legal-hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+.legal-hero p{max-width:760px;margin:0;color:rgba(255,255,255,.82);font-size:15px}
+.legal-main{padding:34px 0 72px}
+.legal-card{background:#fff;border:1px solid rgba(27,65,39,.1);border-radius:24px;padding:clamp(22px,4vw,46px);box-shadow:0 22px 65px rgba(19,54,30,.09)}
+.legal-status{padding:16px 18px;border:1px solid #e6d5a7;border-left:5px solid #bf8d22;border-radius:12px;background:#fff9e9;color:#634d20;margin-bottom:28px;font-size:13px}
+.legal-status strong{display:block;margin-bottom:4px;color:#5a4213}
+.legal-card h2{font-size:20px;line-height:1.25;margin:30px 0 10px;color:#183b25}
+.legal-card h2:first-of-type{margin-top:0}
+.legal-card h3{font-size:16px;margin:22px 0 8px}
+.legal-card p,.legal-card li{font-size:14px;color:#405047}
+.legal-card ul,.legal-card ol{padding-left:22px}
+.legal-card li+li{margin-top:6px}
+.legal-card .placeholder{display:inline-block;background:#fff3c8;border:1px dashed #c99b39;border-radius:5px;padding:1px 5px;color:#754d08;font-weight:800}
+.legal-card .small-note{color:#77847a;font-size:12px}
+.legal-card .legal-sources{padding:16px 18px;background:#f2f7ef;border-radius:14px;margin-top:24px}
+.legal-footer{padding:24px 0 36px;background:#091b11;color:#b8c8bc}
+.legal-footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;font-size:12px}
+.legal-footer a{color:#d9ecbd;margin-right:14px}
+@media(max-width:640px){.legal-header-inner{align-items:flex-start}.legal-home{font-size:12px;padding:8px 11px}.legal-hero{padding:38px 0 26px}.legal-main{padding:20px 0 44px}.legal-card{border-radius:18px}.legal-footer-inner{display:grid;gap:10px}}
+</style>
+</head>
+<body>
+<header class="legal-header"><div class="legal-wrap legal-header-inner">
+<a class="legal-brand" href="/" aria-label="Строй Гарант — главная"><span class="legal-logo-frame" aria-hidden="true"><img src="/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%20%C2%AB%D0%A1%D1%82%D1%80%D0%BE%D0%B9%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%82%C2%BB%20%D1%81%20%D1%8D%D0%BA%D1%81%D0%BA%D0%B0%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%BC.png" alt="" width="2170" height="725"></span><span class="legal-wordmark">Строй Гарант</span></a>
+<a class="legal-home" href="/">На главную</a>
+</div></header>
+<section class="legal-hero"><div class="legal-wrap"><div class="legal-eyebrow">Порядок взаимодействия</div><h1>Условия оказания услуг</h1><p>Информационный документ сайта «Строй Гарант». Версия-макет от 29 ноября 2026 года.</p></div></section>
+<main class="legal-main"><div class="legal-wrap"><article class="legal-card">
+<div class="legal-status"><strong>Проект документа — требует заполнения и проверки</strong>Поля в жёлтой рамке оставлены намеренно: сведения об операторе, реквизиты, фактические процессы и сроки нельзя достоверно определить по одной главной странице. До заполнения не используйте эту страницу как подтверждение полного соответствия законодательству.</div>
+
+<h2>1. Статус страницы</h2>
+<p>Эта страница является проектом информационного описания порядка работы. Она <strong>не является публичной офертой</strong> и сама по себе не устанавливает стоимость, сроки или обязанность заключить договор.</p>
+<h2>2. Порядок согласования работ</h2>
+<ol><li>Обращение заказчика по подтверждённому каналу связи.</li><li>Уточнение адреса, состояния участка, пожеланий и исходных условий.</li><li>При необходимости — осмотр и замер: <strong class="placeholder">[описать условия, стоимость и порядок выезда]</strong>.</li><li>Подготовка состава работ, сметы и графика: <strong class="placeholder">[срок подготовки и срок действия расчёта]</strong>.</li><li>Согласование и подписание договора с указанием объёма, цены, сроков, порядка оплаты и приёмки.</li></ol>
+<h2>3. Стоимость и оплата</h2>
+<p>Порядок определения стоимости: <strong class="placeholder">[смета / цена за единицу / фиксированная цена и условия изменения]</strong>. Аванс, этапы оплаты, допустимые способы и документы: <strong class="placeholder">[заполнить по реальной договорной модели]</strong>.</p>
+<h2>4. Сроки, качество и приёмка</h2>
+<p>Начало и окончание работ, перенос сроков, порядок доступа к объекту, приёмка этапов и оформление замечаний: <strong class="placeholder">[описать условия]</strong>.</p>
+<p>Гарантийные обязательства, срок и исключения: <strong class="placeholder">[указать реальные условия и применимые законные требования]</strong>. Не указывайте универсальный срок гарантии без согласованной договорной модели.</p>
+<h2>5. Отмена, претензии и споры</h2>
+<p>Порядок изменения или расторжения договора, расчёты при прекращении работ, канал подачи претензии и срок ответа: <strong class="placeholder">[описать и сверить с обязательными нормами закона]</strong>.</p>
+<h2>6. Документы для завершения</h2>
+<p>Состав актов, смет, исполнительных материалов и иных документов: <strong class="placeholder">[перечень по виду работ]</strong>.</p>
+<div class="legal-sources"><strong>Перед публикацией:</strong> согласуйте текст с фактической договорной моделью, реквизитами исполнителя и применимыми положениями Закона РФ № 2300-1. Не используйте этот проект вместо договора и не включайте онлайн-акцепт публичной оферты, пока его условия и механизм не проверены.</div>
+</article></div></main>
+<footer class="legal-footer"><div class="legal-wrap legal-footer-inner"><span>© 2026 Строй Гарант</span><span><a href="/company-information.html">Сведения об исполнителе</a><a href="/privacy-policy.html">Политика ПДн</a><a href="/personal-data-consent.html">Согласие ПДн</a><a href="/service-terms.html">Условия услуг</a></span></div></footer>
+</body></html>

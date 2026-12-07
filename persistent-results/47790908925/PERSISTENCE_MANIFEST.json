@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47790908925",
+  "run_attempt": 1,
+  "source_commit": "3a2c9e415f82d9efadcf851133c8351eec1fca9c",
+  "results_branch": "sandbox-results/run-47790908925-attempt-1",
+  "published_at_utc": "2026-12-07T09:33:33.232469+00:00",
+  "persisted_file_count": 18,
+  "persisted_bytes": 6350555,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 514,
+      "sha256": "15de08470fb040de65dc56ef2a047dc367cd66d755c0aa5a2e6dc0428513a530"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2484,
+      "sha256": "dccae17e91baea2f905a8b044776bbf00915bdda880de3668b8412f4f7880d0f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1718,
+      "sha256": "61c92a42edef8905ade10de5fbd2d85bb0d2e13e24e1e521eb6c5ed3b5f505e3"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/.htaccess.txt",
+      "size_bytes": 2169,
+      "sha256": "df1b167dd74bff3570350ef5eb120e29570c467dcbf75b67d430d96b0cffddd8"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/css__internal-pages.css.txt",
+      "size_bytes": 42474,
+      "sha256": "3d6f1edbd01272d04c4c28284c04041144bbc2b3683628ff5f31ee53a0839b91"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/css__service-pages.css.txt",
+      "size_bytes": 49439,
+      "sha256": "ee5be9e46bb1231e4758c1156c1313fcef8d98aca3cb42df27971deff77fc6a4"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/index.php.txt",
+      "size_bytes": 44150,
+      "sha256": "eb2911f7c0194220663dd988c3abeacfe3bdbaa668bb9b2f1365cfa0631cd5d9"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/inspection-report.json",
+      "size_bytes": 44608,
+      "sha256": "d8cd91b9a16ce8a427a1e36f4f767700d493de27e129e68b5d4f3f9505ab8b08"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/page-template.php.txt",
+      "size_bytes": 5008,
+      "sha256": "55d289e5a8fd19a998fe4878f7e88a917abec525fc6d965e292625472b5c0662"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/service-pages.json.txt",
+      "size_bytes": 48469,
+      "sha256": "6bf98a68e6618f0ab44be513cafdab36baf5ccb6cd0cbfac008833ce35ae417a"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/service-terms.html.txt",
+      "size_bytes": 9897,
+      "sha256": "26238d96aea61dd932a423c9a988d03f6edb6eaf8e974294082f140a94dc8576"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/site-footer.php.txt",
+      "size_bytes": 14425,
+      "sha256": "77ff5f4c8e33429151c6acbb2e5199152316ca7fd3a9ac4df02f7ea8291f7a6c"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/site-header.php.txt",
+      "size_bytes": 223184,
+      "sha256": "9780e53e40877a0ccf3d0fbaa48ffc458e275386df1975eb2749740ea0a33dc8"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/artifacts/site-page-router.php.txt",
+      "size_bytes": 5836261,
+      "sha256": "a4809c2ae9dfc5f441c30c07e25d51761e083a2cfb3fba3eb3ced8d4413d3244"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/result.json",
+      "size_bytes": 1940,
+      "sha256": "c4dbea5fc6a5c4d0198fc4fe166bfca5922f34b74020a76a1c57e94d6741d2e1"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/stdout.log",
+      "size_bytes": 14728,
+      "sha256": "81a35aee90c65d3633fdc95d72eb909043fe6800845d69253c09a3d9debf615f"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-20261207/workspace/_cloud_task.py",
+      "size_bytes": 9087,
+      "sha256": "9f0c29bcf11748ce5ddf9213a8a1bd025ed245093c0bbf0501bfb8810c2cd4ec"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47790908925"
+}
