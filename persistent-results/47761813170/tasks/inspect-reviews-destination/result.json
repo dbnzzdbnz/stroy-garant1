@@ -1,0 +1,22 @@
+{
+  "id": "inspect-reviews-destination",
+  "name": "Read-only inspect source and destination page structure",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 210,
+  "duration_seconds": 0.289,
+  "started_at_utc": "2026-12-07T06:12:01.397987+00:00",
+  "finished_at_utc": "2026-12-07T06:12:01.688192+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-reviews-destination\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-reviews-destination/workspace",
+  "stdout": "tasks/inspect-reviews-destination/stdout.log",
+  "stderr": "tasks/inspect-reviews-destination/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

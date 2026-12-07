@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "215369ab735523560189d4784d83255d100f4852",
+  "run_id": "47761813170",
+  "manifests": [
+    {
+      "path": "inbox/20261207-inspect-reviews-destination.json",
+      "name": "Inspect current reviews block and /otzyvy routing",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 240,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
