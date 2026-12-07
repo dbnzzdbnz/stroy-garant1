@@ -1,0 +1,55 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T09:48:04.350058+00:00",
+  "finished_at_utc": "2026-12-07T09:51:26.694126+00:00",
+  "total_duration_seconds": 202.347,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-gallery-services-reviews-fixed-20261207",
+      "name": "Safely distribute gallery photos, update homepage demo names and remove numbered review labels",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1500,
+      "duration_seconds": 202.335,
+      "started_at_utc": "2026-12-07T09:48:04.358443+00:00",
+      "finished_at_utc": "2026-12-07T09:51:26.694126+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-gallery-services-reviews-fixed-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-gallery-services-reviews-fixed-20261207/workspace",
+      "stdout": "tasks/deploy-gallery-services-reviews-fixed-20261207/stdout.log",
+      "stderr": "tasks/deploy-gallery-services-reviews-fixed-20261207/stderr.log",
+      "artifacts": [
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/css__service-pages.css.new",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/css__service-pages.css.original.bak",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/homepage-reviews-after.png",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/index.php.lint.php",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/index.php.new",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/index.php.original.bak",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/otzyvy-after.png",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/reviews-services-deployment-plan.json",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/reviews-services-deployment-report.json",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/service-gallery-desktop-after.png",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/service-gallery-mobile-after.png",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/site-page-router.php.lint.php",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/site-page-router.php.new",
+        "tasks/deploy-gallery-services-reviews-fixed-20261207/artifacts/site-page-router.php.original.bak"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

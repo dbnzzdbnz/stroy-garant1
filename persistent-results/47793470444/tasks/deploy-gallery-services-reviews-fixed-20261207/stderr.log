@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\deploy-gallery-services-reviews-fixed-20261207\workspace\_cloud_task.py", line 515, in <module>
+    "otzyvy_review_card_count":review_cards.count(),
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 11106, in count
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.count()))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 112, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\deploy-gallery-services-reviews-fixed-20261207\workspace\_cloud_task.py", line 554, in <module>
+    raise RuntimeError("Browser QA failed; rollback attempted. "+str(exc)[:900])
+RuntimeError: Browser QA failed; rollback attempted. Event loop is closed! Is Playwright already stopped?

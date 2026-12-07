@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "2362c7eeab854837c3e831bd2b03a05c473c4e95",
+  "run_id": "47793470444",
+  "manifests": [
+    {
+      "path": "inbox/deploy-gallery-services-reviews-fixed-20261207.json",
+      "name": "Publish gallery/service and demo review changes (relative-path fix)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
