@@ -1,0 +1,34 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/otzyvy/",
+  "database_accessed": false,
+  "database_modified": false,
+  "files_modified": [],
+  "backups": {},
+  "before": {
+    "site-page-router.php": {
+      "size": 5807846,
+      "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65"
+    },
+    "css/internal-pages.css": {
+      "size": 41560,
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+    },
+    "index.php": {
+      "size": 42651,
+      "sha256": "cfca4faf4dc336bf9fb6a24d05c34b5e470243d5e01925cff447c8f7fe8c3ab6"
+    }
+  },
+  "after": {},
+  "restore": {
+    "review_count": 20,
+    "images": 0,
+    "svg_icons": true,
+    "disclosure": true
+  },
+  "browser_qa": {},
+  "rollback_performed": false,
+  "error": "RuntimeError: Preserved router review renderer/disclosure is incomplete.",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\restore-20-text-only-reviews-v2-20261207\\workspace\\_cloud_task.py\", line 84, in <module>\n    raise RuntimeError(\"Preserved router review renderer/disclosure is incomplete.\")\nRuntimeError: Preserved router review renderer/disclosure is incomplete.\n",
+  "rollback": []
+}
