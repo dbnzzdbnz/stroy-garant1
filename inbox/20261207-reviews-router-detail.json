@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect generated reviews route PHP source and homepage portfolio section",
+  "workers": 1,
+  "timeout_seconds": 480,
+  "tasks": [
+    {
+      "id": "reviews-router-detail",
+      "name": "Extract exact route condition, dynamic demo review generator and homepage showcase headings",
+      "timeout_seconds": 420,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\nimport json,os,sys,base64,re\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ndef read(path,chunk=262144):\n    data=bytearray();off=0\n    while True:\n        r=api.read_chunk(path,offset=off,limit=chunk); b=base64.b64decode(r[\"content_base64\"])\n        data.extend(b);off+=len(b)\n        if r.get(\"eof\") is True:return bytes(data)\n        if not b:raise RuntimeError(\"empty chunk\")\nrouter=read(\"site-page-router.php\").decode(\"utf-8\",errors=\"replace\")\nhome=read(\"index.html\").decode(\"utf-8-sig\",errors=\"replace\")\nterms=[\"Отзывы о работах\",\"$visualGallery\",\"sg-demo-reviews\",\"$demoReviewTexts\",\"$objectVisuals\",\"otzyvy\",\"Примеры отзывов по направлениям работ\",\"Демонстрационные отзывы\"]\nout={\"status\":\"success\",\"router\":{},\"home\":{},\"database_modified\":False,\"site_files_modified\":False,\"credentials_emitted\":False}\nfor term in terms:\n    ms=[m.start() for m in re.finditer(re.escape(term),router,re.I)]\n    out[\"router\"][term]=[{\"offset\":i,\"context\":router[max(0,i-1300):min(len(router),i+2400)]} for i in ms[:12]]\nfor term in [\"portfolio-card\",\"showcase-heading\",\"<section class=\\\"section section--soft review-section\\\"\",\"id=\\\"about\\\"\"]:\n    ms=[m.start() for m in re.finditer(re.escape(term),home,re.I)]\n    out[\"home\"][term]=[{\"offset\":i,\"context\":home[max(0,i-650):min(len(home),i+1200)]} for i in ms[:5]]\np=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);p.mkdir(parents=True,exist_ok=True)\n(p/\"reviews-router-detail.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"REVIEWS_ROUTER_DETAIL=SUCCESS\")\nprint(json.dumps(out,ensure_ascii=False,indent=2))"
+    }
+  ]
+}
