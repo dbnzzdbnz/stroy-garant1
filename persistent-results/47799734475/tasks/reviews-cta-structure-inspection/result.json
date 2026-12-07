@@ -1,0 +1,22 @@
+{
+  "id": "reviews-cta-structure-inspection",
+  "name": "Read source structure of homepage and reviews page; identify whole review containers and project-card CTA parents",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 3.464,
+  "started_at_utc": "2026-12-07T10:24:49.416670+00:00",
+  "finished_at_utc": "2026-12-07T10:24:52.880802+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-cta-structure-inspection\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-cta-structure-inspection/workspace",
+  "stdout": "tasks/reviews-cta-structure-inspection/stdout.log",
+  "stderr": "tasks/reviews-cta-structure-inspection/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
