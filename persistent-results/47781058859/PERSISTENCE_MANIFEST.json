@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47781058859",
+  "run_attempt": 1,
+  "source_commit": "620b145f8df5fade216f1b196e3d31ce4d0d28d0",
+  "results_branch": "sandbox-results/run-47781058859-attempt-1",
+  "published_at_utc": "2026-12-07T08:32:51.317016+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 4922264,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "16f956bf3635bb64d0f18856f39a6321bc6783021e5e32fd178636354944d477"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1802,
+      "sha256": "28dc1b7b01b818bad7ad3e889c75edacc7e8c54db2b822018d21c7996cea8872"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1114,
+      "sha256": "085ad900cf969b993a3d3b3829f48cc3b55a3bc145d717e1702adda70cadd4be"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/artifacts/homepage-before.html",
+      "size_bytes": 279599,
+      "sha256": "ea35e8926be8584d787fa58e005e55751d9ff2fbcd2c4c2c2c26b3c842208238"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/artifacts/homepage-before.png",
+      "size_bytes": 3658509,
+      "sha256": "42a9b3a2ff17df210398f0ea2d561108b2a9526b7dcb0f45dac017c35f413d3e"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/artifacts/site-link-audit-before.json",
+      "size_bytes": 885337,
+      "sha256": "28c761843f06dde033e2b9dbc26fcb1b5fb706d226f9f6816d1f1538806b2106"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/artifacts/site-link-audit-summary.json",
+      "size_bytes": 333,
+      "sha256": "e25bd69daaad0d2f918010e7bb40416d8f153fc4788ddd2adbe663476b517af1"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/result.json",
+      "size_bytes": 1286,
+      "sha256": "beae247d7ac45ef15d7f6e020fd34b0808d572e2ed672a5c5cc4d95d802a8c0a"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/stdout.log",
+      "size_bytes": 84149,
+      "sha256": "1182e4be6b0c6d13dbc4cde3192cb605fdbf3bed0b3267f186932acd656c1684"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-parallel-20261207/workspace/_cloud_task.py",
+      "size_bytes": 9617,
+      "sha256": "17a1499e6b1a46dcae72b0a1694519a27f389869b08c72ffa6f8dd60d1132020"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47781058859"
+}

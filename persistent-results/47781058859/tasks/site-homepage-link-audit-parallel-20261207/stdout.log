@@ -1,0 +1,1444 @@
+{
+  "site_handler": {
+    "connected": true,
+    "capabilities": {
+      "handler_version": "2.5.0",
+      "api_version": 2,
+      "php_version": "8.4.28",
+      "sapi": "apache2handler",
+      "extensions": {
+        "pdo_drivers": [
+          "mysql",
+          "odbc",
+          "sqlite",
+          "pgsql"
+        ],
+        "zip": true,
+        "curl": true,
+        "mbstring": true,
+        "mysqli": true
+      },
+      "features": {
+        "pagination": true,
+        "recursive_inventory": true,
+        "inventory_snapshots": true,
+        "sha256": true,
+        "resumable_upload": true,
+        "backup_list_restore": true,
+        "zip_create": true,
+        "zip_list_test_extract": true,
+        "database": true,
+        "database_initialize": true,
+        "database_export": true,
+        "database_table_backups": true,
+        "database_write": true,
+        "database_group_restore": true,
+        "database_idempotency": true
+      },
+      "limits": {
+        "list_page_max": 1000,
+        "walk_page_max": 500,
+        "read_write_chunk_bytes": 1048576,
+        "upload_chunk_bytes": 1048576,
+        "walk_scan_max_entries": 500000,
+        "upload_session_max_age_seconds": 86400,
+        "inventory_snapshot_max_age_seconds": 3600
+      }
+    },
+    "root_listing_meta": {
+      "path": "",
+      "count": 33,
+      "total": 33,
+      "limit": 500,
+      "cursor": 0,
+      "next_cursor": null,
+      "has_more": false
+    }
+  },
+  "root_entries_count": 33,
+  "source_preview_names": [
+    "index.php",
+    "index.html",
+    "index.htm",
+    "header.php",
+    "footer.php",
+    ".htaccess"
+  ],
+  "crawl_summary": {
+    "pages_checked": 221,
+    "pages_http_errors": 0,
+    "broken_internal_links": 0,
+    "broken_fragments": 0,
+    "fragment_links_checked": 218,
+    "same_origin_resources_checked": 177,
+    "resource_errors": 0,
+    "external_links_observed": 1928,
+    "page_limit": 300,
+    "unique_urls_queued_or_seen": 221,
+    "queue_remaining": 0
+  },
+  "homepage_live": {
+    "title": "Строй Гарант — земляные работы и благоустройство участков под ключ",
+    "headings": [
+      "Вызвать мастера",
+      "Участок мечты —\nот земли до идеального сада",
+      "Создаём пространство\nдля жизни",
+      "Ландшафтный дизайн",
+      "Ландшафтные работы",
+      "Инженерные коммуникации",
+      "Озеленение",
+      "Благоустройство",
+      "Уборка и расчистка",
+      "Снос и демонтаж",
+      "Инженерный замер",
+      "От идеи до участка,\nв котором всё на своём месте",
+      "Изучаем участок",
+      "Продумываем план",
+      "Создаём пространство",
+      "Благоустройство, которое\nначинается с деталей",
+      "Благоустройство\nбез лишней сложности",
+      "С чего начинается благоустройство участка?",
+      "Можно ли заказать только одну услугу?",
+      "Что входит в комплексное благоустройство?",
+      "Наши работы\nи идеи для участка",
+      "Ландшафтный дизайн",
+      "Ландшафтные работы",
+      "Инженерные коммуникации",
+      "Озеленение",
+      "Мощение и дорожки",
+      "Уборка и расчистка",
+      "Снос и демонтаж",
+      "Инженерный замер",
+      "Наши отзывы\nи мнение клиентов",
+      "Строй Гарант —\nпространство, продуманное до деталей",
+      "Поговорим о вашем участке?",
+      "Основные направления",
+      "Навигация по сайту",
+      "Правовая информация"
+    ],
+    "nav": [
+      "<nav class=\"main-nav\" aria-label=\"Основная навигация\">\n\n\n\n      <details class=\"nav-services\">\n\n        <summary aria-expanded=\"false\" aria-label=\"Открыть меню услуг\" title=\"Меню\"><span class=\"menu-burger\" aria-hidden=\"true\"><svg class=\"sg-menu-svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"sg-menu-svg__line--1\" d=\"M4 7h16\"></path><path class=\"sg-menu-svg__line--2\" d=\"M4 12h16\"></path><path class=\"sg-menu-svg__line--3\" d=\"M4 17h16\"></path></svg></span></summary>\n\n        <div class=\"mega-menu\" aria-label=\"Каталог услуг\">\n\n          <div class=\"mega-menu__top\">\n\n            <div class=\"mega-menu__intro\">\n\n              <span class=\"mega-menu__eyebrow\">Каталог направлений</span>\n\n              <strong>Всё для вашего участка — в одном месте</strong>\n\n              <span>Наведите на направление слева — справа появятся фотография и подкатегории с прямыми ссылками.</span>\n\n            </div>\n\n            <a class=\"mega-menu__all\" href=\"/uslugi/\">Все услуги <svg class=\"sg-header-link-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path></svg></a>\n\n          </div>\n\n          <div class=\"mega-menu__layout\" data-mega-menu=\"\" data-mega-ready=\"true\" data-active-category=\"1\"><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские категории услуг\"><button class=\"mega-menu__category is-active\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-1\" aria-controls=\"sg-mega-panel-1\" aria-selected=\"true\" tabindex=\"0\" data-mega-tab=\"1\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"></path><path d=\"M4 21c3-6 7-9 13-13\"></path></svg></span><span class=\"mega-menu__category-label\">Ландшафтный дизайн</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-2\" aria-controls=\"sg-mega-panel-2\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"2\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"></path></svg></span><span class=\"mega-menu__category-label\">Ландшафтные работы</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-3\" aria-controls=\"sg-mega-panel-3\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"3\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"></path></svg></span><span class=\"mega-menu__category-label\">Инженерные коммуникации</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-4\" aria-controls=\"sg-mega-panel-4\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"4\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"></path></svg></span><span class=\"mega-menu__category-label\">Озеленение</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-5\" aria-controls=\"sg-mega-panel-5\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"5\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"></path></svg></span><span class=\"mega-menu__category-label\">Благоустройство</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-6\" aria-controls=\"sg-mega-panel-6\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"6\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"></path><path d=\"m14 4 2-2 4 4-2 2\"></path></svg></span><span class=\"mega-menu__category-label\">Уборка и расчистка</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-7\" aria-controls=\"sg-mega-panel-7\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"7\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path></svg></span><span class=\"mega-menu__category-label\">Снос и демонтаж</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button><button class=\"mega-menu__category\" type=\"button\" role=\"tab\" id=\"sg-mega-tab-8\" aria-controls=\"sg-mega-panel-8\" aria-selected=\"false\" tabindex=\"-1\" data-mega-tab=\"8\"><span class=\"mega-menu__category-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"></circle><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4M12 8v4l3 2\"></path></svg></span><span class=\"mega-menu__category-label\">Инженерный замер</span><span class=\"mega-menu__category-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></button></div><div class=\"mega-menu__content\"><section class=\"mega-menu__panel is-active\" role=\"tabpanel\" id=\"sg-mega-panel-1\" aria-labelledby=\"sg-mega-tab-1\" tabindex=\"0\" data-mega-panel=\"1\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/landshaftnyy-dizayn/\" aria-label=\"Все услуги: Ландшафтный дизайн\"><img src=\"/assets/urban-service-parent-01-landscape-design-2026.png\" alt=\"Ландшафтный дизайн общественного двора между многоэтажными домами\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 01</span><span class=\"mega-menu__photo-title\">Ландшафтный дизайн</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">02 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/\" title=\"Проектирование ландшафта\" aria-label=\"Проектирование ландшафта\"><span class=\"mega-menu__subcategory-label\">Проектирование ландшафта</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/landshaftnyy-dizayn/drugie-uslugi/\" title=\"Другие услуги\" aria-label=\"Другие услуги\"><span class=\"mega-menu__subcategory-label\">Другие услуги</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-2\" aria-labelledby=\"sg-mega-tab-2\" tabindex=\"0\" data-mega-panel=\"2\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/landshaftnye-raboty/\" aria-label=\"Все услуги: Ландшафтные работы\"><img src=\"/assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 02</span><span class=\"mega-menu__photo-title\">Ландшафтные работы</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">03 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/\" title=\"Вспашка земли на дачном участке\" aria-label=\"Вспашка земли на дачном участке\"><span class=\"mega-menu__subcategory-label\">Вспашка земли на дачном участке</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/landshaftnye-raboty/obustroystvo-gazona/\" title=\"Обустройство газона\" aria-label=\"Обустройство газона\"><span class=\"mega-menu__subcategory-label\">Обустройство газона</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/\" title=\"Земляные работы и планировка\" aria-label=\"Земляные работы и планировка\"><span class=\"mega-menu__subcategory-label\">Земляные работы и планировка</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-3\" aria-labelledby=\"sg-mega-tab-3\" tabindex=\"0\" data-mega-panel=\"3\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/inzhenernye-kommunikatsii/\" aria-label=\"Все услуги: Инженерные коммуникации\"><img src=\"/assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 03</span><span class=\"mega-menu__photo-title\">Инженерные коммуникации</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">04 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/\" title=\"Дренажные системы\" aria-label=\"Дренажные системы\"><span class=\"mega-menu__subcategory-label\">Дренажные системы</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/\" title=\"Автоматический полив\" aria-label=\"Автоматический полив\"><span class=\"mega-menu__subcategory-label\">Автоматический полив</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/\" title=\"Ливневая канализация и водоотведение\" aria-label=\"Ливневая канализация и водоотведение\"><span class=\"mega-menu__subcategory-label\">Ливневая канализация и водоотведение</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/\" title=\"Дополнительные работы\" aria-label=\"Дополнительные работы\"><span class=\"mega-menu__subcategory-label\">Дополнительные работы</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-4\" aria-labelledby=\"sg-mega-tab-4\" tabindex=\"0\" data-mega-panel=\"4\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/ozelenenie/\" aria-label=\"Все услуги: Озеленение\"><img src=\"/assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 04</span><span class=\"mega-menu__photo-title\">Озеленение</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">01 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/ozelenenie/posadka-rasteniy/\" title=\"Посадка растений\" aria-label=\"Посадка растений\"><span class=\"mega-menu__subcategory-label\">Посадка растений</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-5\" aria-labelledby=\"sg-mega-tab-5\" tabindex=\"0\" data-mega-panel=\"5\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/blagoustroystvo/\" aria-label=\"Все услуги: Благоустройство\"><img src=\"/assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 05</span><span class=\"mega-menu__photo-title\">Благоустройство</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">05 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/blagoustroystvo/moshchenie-i-plitka/\" title=\"Мощение и плитка\" aria-label=\"Мощение и плитка\"><span class=\"mega-menu__subcategory-label\">Мощение и плитка</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/blagoustroystvo/otmostka-vokrug-doma/\" title=\"Отмостка вокруг дома\" aria-label=\"Отмостка вокруг дома\"><span class=\"mega-menu__subcategory-label\">Отмостка вокруг дома</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/blagoustroystvo/parkovki-i-zaezdy/\" title=\"Парковки и заезды\" aria-label=\"Парковки и заезды\"><span class=\"mega-menu__subcategory-label\">Парковки и заезды</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/\" title=\"Дорожки и покрытия\" aria-label=\"Дорожки и покрытия\"><span class=\"mega-menu__subcategory-label\">Дорожки и покрытия</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/blagoustroystvo/drugie-raboty/\" title=\"Другие работы\" aria-label=\"Другие работы\"><span class=\"mega-menu__subcategory-label\">Другие работы</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-6\" aria-labelledby=\"sg-mega-tab-6\" tabindex=\"0\" data-mega-panel=\"6\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/uborka-i-raschistka/\" aria-label=\"Все услуги: Уборка и расчистка\"><img src=\"/assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 06</span><span class=\"mega-menu__photo-title\">Уборка и расчистка</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">05 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/\" title=\"Обрезка деревьев и кустарников\" aria-label=\"Обрезка деревьев и кустарников\"><span class=\"mega-menu__subcategory-label\">Обрезка деревьев и кустарников</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/\" title=\"Корчёвка и удаление пней\" aria-label=\"Корчёвка и удаление пней\"><span class=\"mega-menu__subcategory-label\">Корчёвка и удаление пней</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/uborka-i-raschistka/udalenie-derevev/\" title=\"Удаление деревьев\" aria-label=\"Удаление деревьев\"><span class=\"mega-menu__subcategory-label\">Удаление деревьев</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/uborka-i-raschistka/raschistka-territorii/\" title=\"Расчистка территории\" aria-label=\"Расчистка территории\"><span class=\"mega-menu__subcategory-label\">Расчистка территории</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/uborka-i-raschistka/uborka-snega/\" title=\"Уборка снега\" aria-label=\"Уборка снега\"><span class=\"mega-menu__subcategory-label\">Уборка снега</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-7\" aria-labelledby=\"sg-mega-tab-7\" tabindex=\"0\" data-mega-panel=\"7\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/snos-i-demontazh/\" aria-label=\"Все услуги: Снос и демонтаж\"><img src=\"/assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 07</span><span class=\"mega-menu__photo-title\">Снос и демонтаж</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">04 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\" title=\"Демонтаж домов и сооружений\" aria-label=\"Демонтаж домов и сооружений\"><span class=\"mega-menu__subcategory-label\">Демонтаж домов и сооружений</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\" title=\"Демонтаж фундамента\" aria-label=\"Демонтаж фундамента\"><span class=\"mega-menu__subcategory-label\">Демонтаж фундамента</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/snos-i-demontazh/demontazh-zaborov/\" title=\"Демонтаж заборов\" aria-label=\"Демонтаж заборов\"><span class=\"mega-menu__subcategory-label\">Демонтаж заборов</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a><a class=\"mega-menu__subcategory\" href=\"/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/\" title=\"Другие демонтажные работы\" aria-label=\"Другие демонтажные работы\"><span class=\"mega-menu__subcategory-label\">Другие демонтажные работы</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section><section class=\"mega-menu__panel\" role=\"tabpanel\" id=\"sg-mega-panel-8\" aria-labelledby=\"sg-mega-tab-8\" tabindex=\"0\" data-mega-panel=\"8\" hidden=\"\"><div class=\"mega-menu__showcase\"><a class=\"mega-menu__photo-card\" href=\"/uslugi/inzhenernyy-zamer/\" aria-label=\"Все услуги: Инженерный замер\"><img src=\"/assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-menu__photo-kicker\">НАПРАВЛЕНИЕ 08</span><span class=\"mega-menu__photo-title\">Инженерный замер</span><span class=\"mega-menu__photo-action\">Все услуги направления <svg class=\"mega-menu__external\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13 5h6v6\"></path><path d=\"m19 5-9 9\"></path><path d=\"M17 13v6H5V7h6\"></path></svg></span></a><div class=\"mega-menu__subcategory-area\"><div class=\"mega-menu__subcategory-heading\"><span>Подкатегории направления</span><span class=\"mega-menu__subcategory-count\">01 раздела</span></div><div class=\"mega-menu__subcategories\"><a class=\"mega-menu__subcategory\" href=\"/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/\" title=\"Геодезия и измерения\" aria-label=\"Геодезия и измерения\"><span class=\"mega-menu__subcategory-label\">Геодезия и измерения</span><span class=\"mega-menu__subcategory-arrow\"><svg class=\"mega-menu__arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></span></a></div></div></div></section></div></div>\n\n          <div class=\"mega-menu__bottom\"><span class=\"mega-menu__leaf\" aria-hidden=\"true\"><svg class=\"sg-sparkle-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.8 14.7 9.3 21.2 12 14.7 14.7 12 21.2 9.3 14.7 2.8 12 9.3 9.3Z\"></path></svg></span><span>От подготовки участка до завершённых деталей благоустройства</span><a href=\"/kontakty/\">Обсудить задачу <svg class=\"sg-header-arrow-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h16\"></path><path d=\"m13 5 7 7-7 7\"></path></svg></a></div>\n\n        </div>\n\n      </details>\n\n<script>\n/* SG_TWO_COLUMN_MASONRY_MEGA_MENU_2026_12_06 */\n(function () {\n  function initTwoColumnMegaMenu() {\n    document.querySelectorAll('[data-mega-menu]').forEach(function (root) {\n      if (root.dataset.megaReady === 'true') return;\n      var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-mega-tab]'));\n      var panels = Array.prototype.slice.call(root.querySelectorAll('[data-mega-panel]'));\n      if (!tabs.length || !panels.length) return;\n\n      function activate(key) {\n        tabs.forEach(function (tab) {\n          var active = tab.getAttribute('data-mega-tab') === key;\n          tab.classList.toggle('is-active', active);\n          tab.setAttribute('aria-selected', active ? 'true' : 'false');\n          tab.tabIndex = active ? 0 : -1;\n        });\n        panels.forEach(function (panel) {\n          var active = panel.getAttribute('data-mega-panel') === key;\n          panel.classList.toggle('is-active', active);\n          panel.hidden = !active;\n        });\n        root.setAttribute('data-active-category', key);\n      }\n\n      tabs.forEach(function (tab, index) {\n        var key = tab.getAttribute('data-mega-tab');\n        tab.addEventListener('pointerenter', function () {\n          if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {\n            activate(key);\n          }\n        });\n        tab.addEventListener('focus', function () { activate(key); });\n        tab.addEventListener('click', function () { activate(key); });\n        tab.addEventListener('keydown', function (event) {\n          var nextIndex = index;\n          if (event.key === 'ArrowDown' || event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;\n          else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;\n          else if (event.key === 'Home') nextIndex = 0;\n          else if (event.key === 'End') nextIndex = tabs.length - 1;\n          else return;\n          event.preventDefault();\n          tabs[nextIndex].focus();\n          activate(tabs[nextIndex].getAttribute('data-mega-tab'));\n        });\n      });\n\n      root.dataset.megaReady = 'true';\n      activate(tabs[0].getAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\n\n        <a href=\"/\">Главная</a>\n\n        <a href=\"/o-kompanii/\">О компании</a>\n\n        <a href=\"/raboty/\">Примеры работ</a>\n\n        <a href=\"/otzyvy/\">Отзывы</a>\n\n        <a href=\"/kontakty/\">Контакты</a>\n\n      </nav>",
+      "<nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>"
+    ],
+    "links": [
+      {
+        "href": "#main",
+        "text": "Перейти к содержанию"
+      },
+      {
+        "href": "/",
+        "text": "Строй Гарант\nЗемляные работы и благоустройство участков"
+      },
+      {
+        "href": "/uslugi/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "text": ""
+      },
+      {
+        "href": "/kontakty/",
+        "text": ""
+      },
+      {
+        "href": "/",
+        "text": "Главная"
+      },
+      {
+        "href": "/o-kompanii/",
+        "text": "О компании"
+      },
+      {
+        "href": "/raboty/",
+        "text": "Примеры работ"
+      },
+      {
+        "href": "/otzyvy/",
+        "text": "Отзывы"
+      },
+      {
+        "href": "/kontakty/",
+        "text": "Контакты"
+      },
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/o-kompanii/",
+        "text": ""
+      },
+      {
+        "href": "/raboty/",
+        "text": ""
+      },
+      {
+        "href": "/otzyvy/",
+        "text": ""
+      },
+      {
+        "href": "/kontakty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "text": "НАПРАВЛЕНИЕ 02Ландшафтные работыВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "text": "Вспашка земли на дачном участке"
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "text": "Обустройство газона"
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "text": "Земляные работы и планировка"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "text": "НАПРАВЛЕНИЕ 03Инженерные коммуникацииВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "text": "Дренажные системы"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "text": "Автоматический полив"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "text": "Ливневая канализация и водоотведение"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "text": "Дополнительные работы"
+      },
+      {
+        "href": "/uslugi/ozelenenie/",
+        "text": "НАПРАВЛЕНИЕ 04ОзеленениеВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "text": "Посадка растений"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "text": "НАПРАВЛЕНИЕ 05БлагоустройствоВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "text": "Мощение и плитка"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "text": "Отмостка вокруг дома"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "text": "Парковки и заезды"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "text": "Дорожки и покрытия"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "text": "Другие работы"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "text": "НАПРАВЛЕНИЕ 06Уборка и расчисткаВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "text": "Обрезка деревьев и кустарников"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "text": "Корчёвка и удаление пней"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "text": "Удаление деревьев"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "text": "Расчистка территории"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "text": "Уборка снега"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "text": "НАПРАВЛЕНИЕ 07Снос и демонтажВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "text": "Демонтаж домов и сооружений"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "text": "Демонтаж фундамента"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "text": "Демонтаж заборов"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "text": "Другие демонтажные работы"
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "text": "НАПРАВЛЕНИЕ 08Инженерный замерВсе услуги направления"
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "text": "Геодезия и измерения"
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/vertikalnoe-proektirovanie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-avtopoliva/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-lesnykh-uchastkov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/eskiznyy-proekt/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/generalnyy-plan/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-podpornykh-stenok/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnoe-osveshchenie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/plan-pokrytiy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/topograficheskaya-syomka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/landshaftnyy-arkhitektor/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-livnevoy-kanalizatsii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/dendroplan/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-malykh-arkhitekturnykh-form/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/geoplastika/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/3d-vizualizatsiya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/proektirovanie-drenazhnykh-sistem/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/proektirovanie-landshafta/tekhnicheskiy-proekt-blagoustroystva-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/tseny-na-landshaftnyy-dizayn/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/drugie-uslugi/landshaftnoe-osveshchenie-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-traktorom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-mini-traktorom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-uchastka-pod-gazon/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-pod-ogorod/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-s-vyravnivaniem-zemli/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/kultivatsiya-zemli/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/vspashka-zemli-na-dachnom-uchastke/vspashka-zemli-motoblokom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ustroystvo-posevnogo-gazona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukladka-rulonnogo-gazona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/ukhod-za-gazonom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/obustroystvo-gazona/gazon-pod-klyuch/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/rulonnyy-gazon/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-zemli-motoblokom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka-traktorom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/tseny-na-vyravnivanie-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/kopka-transhei/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/zemlyanye-raboty-vruchnuyu/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podgotovka-pochvy-pod-gazon/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/ustroystvo-drenazha/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-vokrug-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/osushenie-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/drenazh-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/drenazhnye-sistemy/koltsevoy-drenazh-vokrug-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/montazh-sistemy-avtopoliva/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/avtomaticheskiy-poliv/avtopoliv-gazona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-livnevoy-kanalizatsii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodostokov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/montazh-vodootvodnykh-lotkov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/livnevaya-kanalizatsiya-i-vodootvedenie/obustroystvo-kanavy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/dopolnitelnye-raboty/novogodnee-osveshchenie-zagorodnogo-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-krupnomerov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/ozelenenie/posadka-rasteniy/posadka-khvoynykh-rasteniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-trotuarnoy-plitki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-plitki-s-nezhyostkim-osnovaniem/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/moshchenie-i-plitka/tsena-ukladki-trotuarnoy-plitki-za-m2/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/betonnaya-otmostka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/ustroystvo-uteplyonnoy-otmostki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-iz-trotuarnoy-plitki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-lentochnogo-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-plity-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-svayno-vintovogo-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/otmostka-vokrug-tsokolnogo-etazha/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/myagkaya-otmostka-vokrug-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-bu-dorozhnykh-plit/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-iz-betona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ploshchadka-pod-avtomobil-iz-trotuarnoy-plitki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ekoparkovka-iz-gazonnoy-reshyotki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-na-dache/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-spilov-dereva/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-betona/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-dosok/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/sadovye-dorozhki-iz-bruschatki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/ukladka-dorozhek-iz-plitki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustanovka-zaborov-pod-klyuch/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-profnastila/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/kirpichnye-zabory/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/zabory-iz-metallicheskogo-shtaketnika/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-prirodnogo-kamnya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-plitnyaka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-trotuarnoy-bruschatki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-granitnoy-bruschatki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ustroystvo-podpornykh-stenok/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/monolitnyy-fundament/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/fundamentnaya-plita-pod-garazh/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/uteplenie-fundamenta-doma/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukladka-georeshyotki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/ukreplenie-otkosov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/drugie-raboty/tseny-na-blagoustroystvo/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-plodovykh-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yablon/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-grush/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-sliv/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-yagodnykh-kustarnikov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/obrezka-derevev-i-kustarnikov/obrezka-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/korchyovka-pney-ekskavatorom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-korney-pney/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/udalenie-pney-drobleniem/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/khimicheskoe-udalenie-pney/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/korchyovka-i-udalenie-pney/frezerovanie-pney/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/spil-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/valka-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyvoz-spilennykh-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/udalenie-derevev/vyrubka-derevev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/tseny-na-raschistku-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/pokos-travy-trimmerom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/raskorchyovka-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyrubka-kustarnikov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/izmelchenie-vetok-v-shchepu/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/raschistka-territorii/vyvoz-musora-s-dachnogo-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-na-uchastke/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-vruchnuyu/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-v-snt/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-traktorom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/uborka-snega/uborka-snega-motoblokom/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-starykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-shchitovykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-chastnykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-kirpichnykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazh-karkasnykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/snos-zdaniy-i-sooruzheniy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/demontazhnye-raboty-zimoy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/sposoby-demontazha-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-betonnogo-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-lentochnogo-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-fundamenta/demontazh-kirpichnogo-fundamenta/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-setki-rabitsy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-metallicheskogo-shtaketnika/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zhelezobetonnogo-zabora/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-kirpichnogo-zabora/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-zabora-iz-proflista/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/demontazh-zaborov/demontazh-derevyannogo-zabora/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-dachnykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-derevyannykh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-sgorevshikh-domov/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-bani/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/snos-saraev/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-verandy/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/vyvoz-betonnykh-plit-s-uchastka/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-styazhki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-trotuarnoy-plitki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/demontazh-otmostki/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/drugie-demontazhnye-raboty/razbor-pechi-v-dome/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/",
+        "text": ""
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/geodeziya-i-izmereniya/inzhenernyy-zamer/",
+        "text": ""
+      },
+      {
+        "href": "tel:+79037252015",
+        "text": ""
+      },
+      {
+        "href": "tel:+74957252015",
+        "text": ""
+      },
+      {
+        "href": "mailto:ava-stroy-garant@yandex.ru",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/79150887040",
+        "text": ""
+      },
+      {
+        "href": "https://max.ru/u/f9LHodD0cOK4omZ6rqSaYRT_SvM6MMbjWTgczc88l3mH_JtbC2G6n6eNlQs",
+        "text": ""
+      },
+      {
+        "href": "https://m.vk.ru/avastroygarant",
+        "text": ""
+      },
+      {
+        "href": "https://t.me/u_darbina",
+        "text": ""
+      },
+      {
+        "href": "https://yandex.ru/maps/?text=%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%BF%D0%BE%D1%81.%20%D0%A1%D0%BE%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%2C%20%D0%B1-%D1%80%20%D0%A1%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D0%B0%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%B4.%204%2C%20%D0%BA.%201%2C%20%D0%BA%D0%B2.%20150&z=16",
+        "text": ""
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "политикой конфиденциальности"
+      },
+      {
+        "href": "/personal-data-consent/",
+        "text": "согласием на обработку данных"
+      },
+      {
+        "href": "#services",
+        "text": "Смотреть услуги"
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/ozelenenie/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "text": "Подробнее"
+      },
+      {
+        "href": "#contacts",
+        "text": "Обсудить задачу"
+      },
+      {
+        "href": "#contacts",
+        "text": "Подробнее"
+      },
+      {
+        "href": "#contacts",
+        "text": "Подробнее"
+      },
+      {
+        "href": "#contacts",
+        "text": "Подробнее"
+      },
+      {
+        "href": "/",
+        "text": "Строй Гарант\nЗемляные работы и благоустройство участков"
+      },
+      {
+        "href": "/uslugi/landshaftnyy-dizayn/",
+        "text": "Ландшафтный дизайн"
+      },
+      {
+        "href": "/uslugi/landshaftnye-raboty/",
+        "text": "Ландшафтные работы"
+      },
+      {
+        "href": "/uslugi/inzhenernye-kommunikatsii/",
+        "text": "Инженерные коммуникации"
+      },
+      {
+        "href": "/uslugi/ozelenenie/",
+        "text": "Озеленение"
+      },
+      {
+        "href": "/uslugi/blagoustroystvo/",
+        "text": "Благоустройство"
+      },
+      {
+        "href": "/uslugi/uborka-i-raschistka/",
+        "text": "Уборка и расчистка"
+      },
+      {
+        "href": "/uslugi/snos-i-demontazh/",
+        "text": "Снос и демонтаж"
+      },
+      {
+        "href": "/uslugi/inzhenernyy-zamer/",
+        "text": "Инженерный замер"
+      },
+      {
+        "href": "/o-kompanii/",
+        "text": "О компании"
+      },
+      {
+        "href": "/uslugi/",
+        "text": "Услуги"
+      },
+      {
+        "href": "/raboty/",
+        "text": "Наши работы"
+      },
+      {
+        "href": "/proekty/",
+        "text": "Проекты"
+      },
+      {
+        "href": "/otzyvy/",
+        "text": "Отзывы"
+      },
+      {
+        "href": "/faq/",
+        "text": "Вопросы и ответы"
+      },
+      {
+        "href": "/kontakty/",
+        "text": "Контакты"
+      },
+      {
+        "href": "/company-information/",
+        "text": "Сведения об исполнителе"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Политика обработки персональных данных"
+      },
+      {
+        "href": "/personal-data-consent/",
+        "text": "Согласие на обработку персональных данных"
+      },
+      {
+        "href": "/service-terms/",
+        "text": "Условия оказания услуг"
+      },
+      {
+        "href": "/company-information/",
+        "text": "Реквизиты исполнителя"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Политика ПДн"
+      },
+      {
+        "href": "/personal-data-consent/",
+        "text": "Согласие ПДн"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Политика обработки персональных данных"
+      },
+      {
+        "href": "/personal-data-consent/",
+        "text": "Согласие на обработку персональных данных"
+      },
+      {
+        "href": "tel:+79037252015",
+        "text": ""
+      },
+      {
+        "href": "tel:+74957252015",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/79150887040",
+        "text": ""
+      },
+      {
+        "href": "https://max.ru/u/f9LHodD0cOK4omZ6rqSaYRT_SvM6MMbjWTgczc88l3mH_JtbC2G6n6eNlQs",
+        "text": ""
+      },
+      {
+        "href": "https://m.vk.ru/avastroygarant",
+        "text": ""
+      },
+      {
+        "href": "https://t.me/u_darbina",
+        "text": ""
+      },
+      {
+        "href": "mailto:ava-stroy-garant@yandex.ru",
+        "text": ""
+      }
+    ],
+    "projectSections": [],
+    "contacts": [
+      {
+        "tag": "SECTION",
+        "className": "contact-section",
+        "text": "Поговорим о вашем участке?\n\nРасскажите, каким вы хотите видеть пространство. Вместе определим, с чего начать и какие работы помогут прийти к нужному результату.\n\nОставьте заявку — обсудим вашу задачу, этапы работ и удобное время для связи.\nВызвать мастера"
+      }
+    ],
+    "http_status": 200
+  }
+}
+AUDIT_REPORT_WRITTEN
