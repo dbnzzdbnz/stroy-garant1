@@ -1,0 +1,48 @@
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/",
+  "changes": [],
+  "backups": [
+    {
+      "source": "index.html",
+      "backup": "private-backups/production-review-cleanup-index-html-20261207-2.bak",
+      "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea",
+      "size": 171504,
+      "verified": true
+    },
+    {
+      "source": "site-page-router.php",
+      "backup": "private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak",
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+      "size": 5822595,
+      "verified": true
+    }
+  ],
+  "pre_write": {
+    "index.html": {
+      "size": 171504,
+      "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea"
+    },
+    "site-page-router.php": {
+      "size": 5822595,
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+    },
+    "php_lint": {
+      "returncode": 0,
+      "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\site-router-lint-5x0xr936.php",
+      "stderr": ""
+    }
+  },
+  "post_write": {},
+  "browser_qa": {},
+  "database_accessed": false,
+  "database_modified": false,
+  "rollback_performed": false,
+  "credentials_emitted": false,
+  "error": "SiteHandlerError: Could not reach PHP handler (TimeoutError).",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py\", line 274, in <module>\n    final_router = read_file(\"site-page-router.php\")\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py\", line 38, in read_file\n    response = api.read_chunk(path, offset=offset, limit=chunk_bytes)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\site_handler.py\", line 554, in read_chunk\n    return self.call(\"read\", path=path, offset=offset, limit=limit)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\site_handler.py\", line 420, in call\n    response = self.transport.post_json({\"op\": operation, **fields})\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\site_handler.py\", line 218, in post_json\n    raise SiteHandlerError(\nsite_handler.SiteHandlerError: Could not reach PHP handler (TimeoutError).\n",
+  "rollback_errors": [
+    "index.html: Could not reach PHP handler (URLError).",
+    "site-page-router.php: Could not reach PHP handler (URLError)."
+  ]
+}

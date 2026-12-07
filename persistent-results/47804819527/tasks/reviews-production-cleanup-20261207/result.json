@@ -1,0 +1,24 @@
+{
+  "id": "reviews-production-cleanup-20261207",
+  "name": "Safely deploy production review cleanup, correct links, lint PHP and browser verify",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 340.819,
+  "started_at_utc": "2026-12-07T10:55:27.293693+00:00",
+  "finished_at_utc": "2026-12-07T11:01:08.113540+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-production-cleanup-20261207/workspace",
+  "stdout": "tasks/reviews-production-cleanup-20261207/stdout.log",
+  "stderr": "tasks/reviews-production-cleanup-20261207/stderr.log",
+  "artifacts": [
+    "tasks/reviews-production-cleanup-20261207/artifacts/reviews-cleanup-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\reviews-production-cleanup-20261207\workspace\_cloud_task.py", line 368, in <module>
+    raise RuntimeError(report.get("error","Unknown reviews cleanup deployment failure"))
+RuntimeError: SiteHandlerError: Could not reach PHP handler (TimeoutError).
