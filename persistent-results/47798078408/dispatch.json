@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d621f2aec1b7aa9f5c0439de69198c64fc1922a6",
+  "run_id": "47798078408",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-demo-global-audit.json",
+      "name": "Read-only global audit of fabricated review content and CTA destinations",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
