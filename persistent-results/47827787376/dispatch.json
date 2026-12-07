@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2a100332eaff64f4b291b175e0fc394bc824492c",
+  "run_id": "47827787376",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-backup-recovery-inspection.json",
+      "name": "Inspect prior reviews route backup before restoring review content",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

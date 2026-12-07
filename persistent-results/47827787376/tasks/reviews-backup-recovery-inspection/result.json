@@ -1,0 +1,24 @@
+{
+  "id": "reviews-backup-recovery-inspection",
+  "name": "Verify preserved 20-review route backup, no-photo requirements and current live page",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 420,
+  "duration_seconds": 40.798,
+  "started_at_utc": "2026-12-07T13:12:01.966172+00:00",
+  "finished_at_utc": "2026-12-07T13:12:42.765217+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-backup-recovery-inspection\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-backup-recovery-inspection/workspace",
+  "stdout": "tasks/reviews-backup-recovery-inspection/stdout.log",
+  "stderr": "tasks/reviews-backup-recovery-inspection/stderr.log",
+  "artifacts": [
+    "tasks/reviews-backup-recovery-inspection/artifacts/reviews-backup-recovery-inspection.json"
+  ],
+  "error": null
+}

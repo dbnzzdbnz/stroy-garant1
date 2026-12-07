@@ -1,0 +1,83 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "current_router": {
+    "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65",
+    "size": 5807846
+  },
+  "backup": {
+    "path": "private-backups/production-review-cleanup-site-page-router-php-20261207.bak",
+    "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+    "size": 5822595,
+    "second_backup_exists": true
+  },
+  "second_backup": {
+    "path": "private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak",
+    "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+    "size": 5822595
+  },
+  "review_source_contexts": {
+    "$objectVisuals = [": {
+      "found": true,
+      "offset": 4022808,
+      "snippet": "</span></a>\n  </section>\n</section>\nSGABOUTPAGE;\n    } else {\n        $main='<div class=\"sg-service-page-intro\"><p class=\"sg-eyebrow sg-eyebrow--dark\">ИНФОРМАЦИЯ О КОМПАНИИ</p><h2>' . sgp_escape($title) . '</h2><p>Страница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.</p></div>';\n    }\n\n\n\n\n\n        $objectVisuals = [\n            ['title'=>'Сад с газоном и посадками','description'=>'Пример сочетания открытой газонной зоны, деревьев и посадочных групп.','image'=>'/assets/illustrative-objects/uslugi-illustration-01-landscape-garden.png'],\n            ['title'=>'Планировка грунта','description'=>'Иллюстрация механизированной подготовки и выравнивания поверхности участка.','image'=>'/assets/illustrative-objects/uslugi-illustration-02-earthworks-excavator.png'],\n            ['title'=>'Дренажная траншея','description'=>'Пример устройства дренажного слоя с трубой и щебёночной обсыпкой.','image'=>'/assets/illustrative-objects/uslugi-illustration-03-drainage-trench.png'],\n            ['title'=>'Автоматический полив','description'=>'Иллюстрация системы полива для поддержания газона и посадок.','image'=>'/assets/illustrative-objects/uslugi-illustration-04-automatic-irrigation.png'],\n            ['title'=>'Рулонный газон','description'=>'Пример покрытия из рулонной дернины после укладки.','image'=>'/assets/illustrative-objects/uslugi-illustration-05-rolled-turf.png'],\n            ['title'=>'Садовая дорожка','description'=>'Иллюстрация мощения с аккуратными примыканиями и бордюрным оформлением.','image'=>'/assets/illustrative-objects/uslugi-illustration-06-paving-path.png'],\n            ['title'=>'Посадка деревьев','description'=>'Пример подготовки посадочного места и размещения дерева.','image'=>'/assets/illustrative-objects/uslugi-illustration-07-tree-planting.png'],\n            ['title'=>'Площадка под автомобиль','description'=>'Иллюстрация парковочной зоны с гравийным покрытием и ограничителями.','image'=>'/assets/illustrative-objects/uslugi-illustration-08-gravel-parking.png'],\n            ['title'=>'Подпорная стенка','description'=>'Пример укрепления перепада высот природным камнем.','image'=>'/assets/illustrative-objects/uslugi-illustration-09-stone-retaining-wall.png'],\n            ['title'=>'Террасирование участка','description'=>'Иллюстрация организации территории с разными уровнями и ступенями.','image'=>'/assets/illustrative-objects/uslugi-illustration-10-garden-terrace.png'],\n            ['title'=>'Расчистка территории','description'=>'Пример участка после "
+    },
+    "$demoReviewTexts = [": {
+      "found": true,
+      "offset": 4026979,
+      "snippet": "ойными растениями.','image'=>'/assets/illustrative-objects/uslugi-illustration-19-conifer-planting.png'],\n            ['title'=>'Комплексное благоустройство','description'=>'Иллюстрация сочетания газона, дорожек, посадок и инженерных элементов.','image'=>'/assets/illustrative-objects/uslugi-illustration-20-complete-garden.png'],\n        ];\n        $demoReviewTexts = [\n            'Хотелось, чтобы сад выглядел цельно и при этом оставался удобным для повседневного использования. В таком решении нравится сочетание открытого газона, деревьев и аккуратных посадочных зон.',\n            'На участке требовалось подготовить поверхность под дальнейшее благоустройство. Важно было заранее продумать уровни и не оставлять случайных перепадов. Такой пример хорошо показывает, почему подготовка грунта влияет на весь последующий результат.',\n            'При устройстве дренажа главное — продумать маршрут отвода воды и правильно собрать слои системы. Здесь особенно важно внимание к деталям, потому что большая часть работы после завершения будет скрыта под грунтом.',\n            'Автоматический полив удобно планировать вместе с газоном и посадками. Тогда можно заранее учесть зоны орошения, расположение оборудования и доступ для обслуживания.',\n            'Рулонный газон даёт быстрый визуальный результат, но основание под ним должно быть подготовлено заранее. В этом примере нравится ровная поверхность и чёткое примыкание газона к соседним зонам.',\n            'Для дорожек важен не только рисунок мощения, но и основание, уклоны и аккуратные края. Продуманная последовательность работ помогает получить удобный маршрут по участку.',\n            'Посадка деревьев начинается с выбора места и подготовки посадочной ямы. Важно учитывать будущий размер кроны, расстояния до строений и то, как растение будет вписано в общий план сада.',\n            'Парковочную площадку нужно рассматривать как рабочую зону с конкретной нагрузкой. Основание, покрытие и отвод воды здесь не менее важны, чем внешний вид.',\n            'На участке с перепадом высот подпорная стенка может стать частью общей композиции. При этом нужно учитывать устойчивость конструкции, водоотведение и подготовку основания.',\n            'Террасирование помогает сделать склон более удобным и организовать пространство по уровням. Особенно важно заранее продумать ступени, проходы и отвод дождевой воды.',\n            'Перед благоустройством иногда нужно освободить площадку от лишней растительности и старых элементов. После расчистки становится проще оценить рельеф и спланировать "
+    },
+    "$visualGallery = '<section class=": {
+      "found": true,
+      "offset": 4031002,
+      "snippet": "а. При подборе посадок важно учитывать освещённость, размеры взрослых растений и расстояния между ними.',\n            'Комплексное благоустройство удобнее рассматривать как связанную последовательность: подготовка территории, инженерные решения, покрытия, газон и посадки. Тогда отдельные элементы не конфликтуют друг с другом.',\n        ];\n\n        $visualGallery = '<section class=\"sg-demo-reviews\" aria-labelledby=\"sg-demo-reviews-title\"><div class=\"sg-demo-reviews__header\"><span class=\"sg-eyebrow sg-eyebrow--dark\">ДЕМОНСТРАЦИОННЫЙ РАЗДЕЛ</span><h2 id=\"sg-demo-reviews-title\">Примеры отзывов по направлениям работ</h2><p>Ниже показано, как могут выглядеть отзывы о разных задачах: с тематическим изображением, текстом и оценкой.</p></div><p class=\"sg-demo-reviews__notice\"><strong>Демонстрационные отзывы.</strong> Тексты и оценки ниже придуманы для показа оформления раздела. Они не являются реальными отзывами клиентов, подтверждёнными заказами или фактическим рейтингом компании.</p><div class=\"sg-demo-reviews__list\">';\n        foreach ($objectVisuals as $index => $object) {\n            $number = str_pad((string)($index + 1), 2, '0', STR_PAD_LEFT);\n            $review = $demoReviewTexts[$index] ?? '';\n            $alt = 'Демонстрационная ИИ-визуализация: ' . $object['title'];\n            $visualGallery .= '<article class=\"sg-object-row sg-demo-review\"><figure class=\"sg-object-row__image\"><img src=\"' . sgp_escape($object['image']) . '\" alt=\"' . sgp_escape($alt) . '\" width=\"256\" height=\"205\" loading=\"lazy\" decoding=\"async\"><figcaption>Демонстрационная иллюстрация</figcaption></figure><div class=\"sg-object-row__content\"><div class=\"sg-demo-review__rating\" aria-label=\"Пять из пяти, условная демонстрационная оценка\"><span class=\"sg-demo-review__stars\" aria-hidden=\"true\">★★★★★</span><span class=\"sg-demo-review__score\">5/5 · условная оценка</span></div><h3>' . sgp_escape($object['title']) . '</h3><blockquote class=\"sg-demo-review__quote\">«' . sgp_escape($review) . '»</blockquote></div></article>';\n        }\n        $visualGallery .= '</div></section>';\n\n\n\n    $portfolioFiles = [\n        'raboty-01.webp',\n        'raboty-02.webp',\n        'raboty-03.webp',\n        'raboty-04.webp',\n        'raboty-05.webp',\n        'raboty-06.webp',\n        'raboty-07.webp',\n        'raboty-08.webp',\n        'raboty-09.webp',\n        'raboty-10.webp',\n        'raboty-11.webp',\n        'raboty-12.webp',\n        'raboty-13.webp',\n        'raboty-14.webp',\n        'raboty-15.webp',\n        'raboty-16.webp',\n        'raboty-17.webp',\n      "
+    },
+    "if ($slug === 'otzyvy')": {
+      "found": true,
+      "offset": 4058435,
+      "snippet": "</path></svg></a></div></article>';\n                $projectGrid .= $cardGrid;\n            }\n            $projectGrid .= '</div>';\n            $main = '<section class=\"sg-project-catalog\" aria-label=\"Демонстрационные проекты\">' . $projectNotice . $projectGrid . '</section>';\n            $sidebar = sgp_info_sidebar($infoItems);\n        }\n    }\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n        $main = $visualGallery;\n    } elseif ($slug === 'raboty') {\n        $pageTitle = 'Примеры выполненных работ — Строй Гарант';\n        $pageDescription = 'Фотографии выполненных работ Строй Гарант: благоустройство, земляные работы, озеленение и другие направления. Галерея с просмотром изображений в увеличенном размере.';\n        $pageHeroTitle = 'Примеры работ';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ФОТОГАЛЕРЕЯ';\n        $pageHeroIntro = 'Фотографии выполненных работ и объектов. Откройте снимок, чтобы рассмотреть его крупно, листать стрелками или перетаскиванием.';\n        $pageHeroImage = '';\n        $pageRobots = 'index,follow,max-image-preview:large';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-portfolio1';\n        $main = $portfolioGallery;\n    } elseif ($slug !== 'o-kompanii' && $slug !== 'proekty') foreach ($contentMap[$slug] as $item) $main .= sgp_placeholder_section($item,($slug==='raboty'||$slug==='proekty')?'gallery':'text');\n\n\n\n\n\n    $main .= '<div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined("
+    }
+  },
+  "review_code_counts": {
+    "object_visuals_count": 1,
+    "demo_texts_count": 1,
+    "sg_demo_review_occurrences": 11,
+    "disclosure_occurrences": 3,
+    "exact_ai_caption_count": 0,
+    "mock_label_count": 0
+  },
+  "css": {
+    "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521",
+    "sg_demo_reviews": true,
+    "sg_demo_review": true,
+    "object_row_rules": true,
+    "text_only_markers": [
+      "sg-demo-review__quote",
+      "sg-demo-review__rating",
+      "sg-demo-reviews__notice"
+    ]
+  },
+  "homepage_current": {
+    "exact_ai_caption_count": 0,
+    "mock_label_count": 0,
+    "review_cta_otzyvy": true
+  },
+  "live": {
+    "home": {
+      "http": 200,
+      "title": "Строй Гарант — земляные работы и благоустройство участков под ключ",
+      "sg_demo_review_count": 0,
+      "review_card_count": 10,
+      "text_preview": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nПроекты\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\nКрасивые участки начинаются с правильной основы\nУчасток мечты —\nот земли до идеального сада\n\nЗемляные работы, озеленение и благоустройство территории — от подготовки грунта до продуманных деталей ландшафта.\n\nВызвать мастера\nСмотреть услуги\nПланировка\nучастка\nГазон\nпод ключ\nДренаж\nи мощение\nСоздаём пространство\nдля жизни\nПродумываем территорию как единое пространство: рельеф, водоотведение, покрытия, газон и растения. Каждый этап работает на общий результат.\nКомплексный\nподход\nПланирование\nэтапов\nВнимание\nк деталям\n01\nЛандшафтный дизайн\n\nПроектирование с"
+    },
+    "reviews": {
+      "http": 200,
+      "title": "Отзывы клиентов — Строй Гарант",
+      "sg_demo_review_count": 0,
+      "review_card_count": 0,
+      "text_preview": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nПроекты\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\n\nСТРОЙ ГАРАНТ · ОБРАТНАЯ СВЯЗЬ\n\nОтзывы клиентов\n\nЕсли вы уже сотрудничали с нами, расскажите о своём опыте. Для обратной связи воспользуйтесь контактами компании.\n\nГлавная\n Отзывы\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПоделитесь впечатлениями о сотрудничестве\n\nЧтобы оставить отзыв о выполненных работах, свяжитесь с нами через страницу контактов.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с н"
+    }
+  }
+}
