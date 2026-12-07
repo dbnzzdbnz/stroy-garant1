@@ -1,0 +1,273 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru/raboty/",
+  "read_only": true,
+  "database_modified": false,
+  "site_files_modified": false,
+  "handler_ping": {
+    "api": "deepseekchat-site-files",
+    "version": 2,
+    "backward_compatible": true,
+    "operations": [
+      "ping",
+      "capabilities",
+      "list",
+      "walk",
+      "walk_close",
+      "read",
+      "hash",
+      "write",
+      "upload_begin",
+      "upload_chunk",
+      "upload_status",
+      "upload_commit",
+      "upload_abort",
+      "zip_create",
+      "zip_list",
+      "zip_test",
+      "zip_extract",
+      "db_initialize",
+      "db_ping",
+      "db_schema",
+      "db_query",
+      "db_execute",
+      "db_export_create",
+      "db_export_read",
+      "db_export_delete",
+      "db_backup_list",
+      "db_backup_restore",
+      "db_backup_restore_group",
+      "db_backup_delete",
+      "backup_list",
+      "backup_restore",
+      "delete",
+      "mkdir",
+      "rmdir",
+      "copy",
+      "move",
+      "stat"
+    ]
+  },
+  "gallery_photo_count": 27,
+  "directory": "assets/portfolio/",
+  "page_referenced_names_found": [
+    "raboty-01.webp",
+    "raboty-02.webp",
+    "raboty-03.webp",
+    "raboty-04.webp",
+    "raboty-05.webp",
+    "raboty-06.webp",
+    "raboty-07.webp",
+    "raboty-08.webp",
+    "raboty-09.webp",
+    "raboty-10.webp",
+    "raboty-11.webp",
+    "raboty-12.webp",
+    "raboty-13.webp",
+    "raboty-14.webp",
+    "raboty-15.webp",
+    "raboty-16.webp",
+    "raboty-17.webp",
+    "raboty-18.webp",
+    "raboty-19.webp",
+    "raboty-20.webp",
+    "raboty-21.webp",
+    "raboty-22.webp",
+    "raboty-23.webp",
+    "raboty-24.webp",
+    "raboty-25.webp",
+    "raboty-26.webp",
+    "raboty-27.webp"
+  ],
+  "photos": [
+    {
+      "number": 1,
+      "filename": "raboty-01.webp",
+      "site_path": "assets/portfolio/raboty-01.webp",
+      "bytes": 245406,
+      "sha256": "61950d6c68ffe18c30207a51bd2d418aa8ad6c8c96a543062baf509968fdef80"
+    },
+    {
+      "number": 2,
+      "filename": "raboty-02.webp",
+      "site_path": "assets/portfolio/raboty-02.webp",
+      "bytes": 265400,
+      "sha256": "4efb770faa0fc45dbce1a322f47e8cbb3bef3fe4bf28b20ed4729e78b8f82ec3"
+    },
+    {
+      "number": 3,
+      "filename": "raboty-03.webp",
+      "site_path": "assets/portfolio/raboty-03.webp",
+      "bytes": 129356,
+      "sha256": "69c70d382e6d14c1ba0a57701b8da17a2174899f8b2d3862a59d05da86390909"
+    },
+    {
+      "number": 4,
+      "filename": "raboty-04.webp",
+      "site_path": "assets/portfolio/raboty-04.webp",
+      "bytes": 150776,
+      "sha256": "6d64aa67b7f4f0e4d2fdf4be521f2797afccc89f5a550dde7d5b1909bcc1ece2"
+    },
+    {
+      "number": 5,
+      "filename": "raboty-05.webp",
+      "site_path": "assets/portfolio/raboty-05.webp",
+      "bytes": 124668,
+      "sha256": "ba9ff24c76c648e3e141ba424e43ec4cb1cf03eb899054209e48d5ff011300dc"
+    },
+    {
+      "number": 6,
+      "filename": "raboty-06.webp",
+      "site_path": "assets/portfolio/raboty-06.webp",
+      "bytes": 88272,
+      "sha256": "a1ea4979a5938bb7fc503989bb50fc5ca19915ecaf0cf8bc8144d87619249350"
+    },
+    {
+      "number": 7,
+      "filename": "raboty-07.webp",
+      "site_path": "assets/portfolio/raboty-07.webp",
+      "bytes": 167536,
+      "sha256": "f41424ebc8d2fc91472ebe01658971e977c97dd377e338359bc2ebfc189a8671"
+    },
+    {
+      "number": 8,
+      "filename": "raboty-08.webp",
+      "site_path": "assets/portfolio/raboty-08.webp",
+      "bytes": 101560,
+      "sha256": "618a7a8aa1a4ae044f294cfecd24b35010fbabfafc9d4498e0a374f73e467d23"
+    },
+    {
+      "number": 9,
+      "filename": "raboty-09.webp",
+      "site_path": "assets/portfolio/raboty-09.webp",
+      "bytes": 332640,
+      "sha256": "41ded3aa0ee83a6179bcbb30f77aef83564e1ad07667c3cd35b2ae3c73ed2393"
+    },
+    {
+      "number": 10,
+      "filename": "raboty-10.webp",
+      "site_path": "assets/portfolio/raboty-10.webp",
+      "bytes": 255268,
+      "sha256": "5e96eef2eb21369279daa80d2ce5199313dc9fbd227bef6f73facdd0066fa444"
+    },
+    {
+      "number": 11,
+      "filename": "raboty-11.webp",
+      "site_path": "assets/portfolio/raboty-11.webp",
+      "bytes": 143922,
+      "sha256": "084cf7ca9af677902f52e94788a71cfbae7ade203719da371b2f6b7191104a61"
+    },
+    {
+      "number": 12,
+      "filename": "raboty-12.webp",
+      "site_path": "assets/portfolio/raboty-12.webp",
+      "bytes": 168792,
+      "sha256": "caf3b843b643c0e45759e06c9b1e385330e9f227bb5d9133dd52a81eef86bee7"
+    },
+    {
+      "number": 13,
+      "filename": "raboty-13.webp",
+      "site_path": "assets/portfolio/raboty-13.webp",
+      "bytes": 328804,
+      "sha256": "a3619827d3452430795fd1072b21c51421c56f3993c1095dfd6545a06ca167db"
+    },
+    {
+      "number": 14,
+      "filename": "raboty-14.webp",
+      "site_path": "assets/portfolio/raboty-14.webp",
+      "bytes": 177148,
+      "sha256": "349399bddb0971e1f5876ea59ab0e9a64109f0d580dd2fa0bc077beb6b1d3b33"
+    },
+    {
+      "number": 15,
+      "filename": "raboty-15.webp",
+      "site_path": "assets/portfolio/raboty-15.webp",
+      "bytes": 122432,
+      "sha256": "95a375249e4c08a0093ea0abd8c8f6239462623e000ebef1885c4d9960955941"
+    },
+    {
+      "number": 16,
+      "filename": "raboty-16.webp",
+      "site_path": "assets/portfolio/raboty-16.webp",
+      "bytes": 211306,
+      "sha256": "4ee1f6c1eb7d2bac47414a0e22ce4fc29b636ceee8488f1c530e33e4508edc3c"
+    },
+    {
+      "number": 17,
+      "filename": "raboty-17.webp",
+      "site_path": "assets/portfolio/raboty-17.webp",
+      "bytes": 205804,
+      "sha256": "f466524cd1a3c1278b6e9ef344fb13951efa43c405b995bd11a0cf28aaa293f5"
+    },
+    {
+      "number": 18,
+      "filename": "raboty-18.webp",
+      "site_path": "assets/portfolio/raboty-18.webp",
+      "bytes": 198222,
+      "sha256": "fa82c683d193072c186ae02b1d2477b5a66af7294c04a7c3e2759b34994b6533"
+    },
+    {
+      "number": 19,
+      "filename": "raboty-19.webp",
+      "site_path": "assets/portfolio/raboty-19.webp",
+      "bytes": 260652,
+      "sha256": "1e4172bd1b74a3e588b7cb2fb68740026196fff9f0e29be06459920fbaddc3e3"
+    },
+    {
+      "number": 20,
+      "filename": "raboty-20.webp",
+      "site_path": "assets/portfolio/raboty-20.webp",
+      "bytes": 189806,
+      "sha256": "1a950dc022f217475b78774bc2c8ab279b52758120c821884e9edcb34a184f03"
+    },
+    {
+      "number": 21,
+      "filename": "raboty-21.webp",
+      "site_path": "assets/portfolio/raboty-21.webp",
+      "bytes": 158274,
+      "sha256": "3af78eb43a1c09b6212f8c9192d22d541b10e10ef9f58f4414a971f07b5897bb"
+    },
+    {
+      "number": 22,
+      "filename": "raboty-22.webp",
+      "site_path": "assets/portfolio/raboty-22.webp",
+      "bytes": 146374,
+      "sha256": "64df46c2c8c5797bbccf73e9eaed605f12d8bb9171af57d1d1373eed5cb95550"
+    },
+    {
+      "number": 23,
+      "filename": "raboty-23.webp",
+      "site_path": "assets/portfolio/raboty-23.webp",
+      "bytes": 287358,
+      "sha256": "f1dcba1bf418c7f137670c4d1059b14a15a7b1c6a467034368f1f5d2ca1927ae"
+    },
+    {
+      "number": 24,
+      "filename": "raboty-24.webp",
+      "site_path": "assets/portfolio/raboty-24.webp",
+      "bytes": 186728,
+      "sha256": "acb0ef9eb1417ef82113ddec9a200739241a16ce501132c6c6bdc8c807dfb7c6"
+    },
+    {
+      "number": 25,
+      "filename": "raboty-25.webp",
+      "site_path": "assets/portfolio/raboty-25.webp",
+      "bytes": 97418,
+      "sha256": "e0ec38cbe62c233849d4f0b3ae70bfd625561dd38f0e658e6ca01aeb9dd91524"
+    },
+    {
+      "number": 26,
+      "filename": "raboty-26.webp",
+      "site_path": "assets/portfolio/raboty-26.webp",
+      "bytes": 186580,
+      "sha256": "afa16a1a8bfed9e07240c36447cb9ff46f22f8e4e433eeaad8f71dcc98461e02"
+    },
+    {
+      "number": 27,
+      "filename": "raboty-27.webp",
+      "site_path": "assets/portfolio/raboty-27.webp",
+      "bytes": 321776,
+      "sha256": "98741c4b75752d61c887e7c259391781f0619a82cb35d1d025c6df42d37772b9"
+    }
+  ]
+}
