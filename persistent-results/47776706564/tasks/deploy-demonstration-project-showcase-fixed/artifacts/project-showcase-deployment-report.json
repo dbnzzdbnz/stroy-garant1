@@ -1,0 +1,131 @@
+{
+  "status": "success",
+  "backup_paths": {
+    ".htaccess": "private-backups/project-showcase-_htaccess-20261207_080303.bak",
+    "site-page-router.php": "private-backups/project-showcase-site-page-router_php-20261207_080303.bak",
+    "css/internal-pages.css": "private-backups/project-showcase-css_internal-pages_css-20261207_080303.bak"
+  },
+  "original_sha256": {
+    ".htaccess": "280063c2844f84dc9349559896fbb3192c7811fff65f3450a395c9da131a3c9d",
+    "site-page-router.php": "44f073c12579c196983445e3c532ecf782a3227c509e735b64eca1a540a3962c",
+    "css/internal-pages.css": "82f24304e2dd689a862137a76d1ce5b94d14e887ae6aa8e59e8bdc3b5e05abbc"
+  },
+  "new_sha256": {
+    ".htaccess": "8db9edc01fdb3949a413ea434934b932b534f00677c369fd974cee996ae8a0a9",
+    "site-page-router.php": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41",
+    "css/internal-pages.css": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+  },
+  "database_modified": false,
+  "site": "https://stroy-garant1.ru/proekty/",
+  "project_count": 13,
+  "photo_count": 27,
+  "photos_per_detail_row": 2,
+  "listing_cards_per_desktop_row": 2,
+  "listing_url": "/proekty/",
+  "detail_url_pattern": "/proekty/<project-slug>/",
+  "files_modified": [
+    ".htaccess",
+    "site-page-router.php",
+    "css/internal-pages.css"
+  ],
+  "final_sha256": {
+    ".htaccess": "8db9edc01fdb3949a413ea434934b932b534f00677c369fd974cee996ae8a0a9",
+    "site-page-router.php": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41",
+    "css/internal-pages.css": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+  },
+  "browser_qa": {
+    "desktop": {
+      "catalog": {
+        "status": 200,
+        "cards": 13,
+        "columns": 2
+      },
+      "gruntovaya-ploshchadka-konstantinovo": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "gruntovoy-proezd-kuznetsovo": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "raschistka-lesnogo-proezda-luzhki": {
+        "status": 200,
+        "photo_count": 3,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "razrabotka-grunta-novoselki": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "peschanaya-ploshchadka-pirogovo": {
+        "status": 200,
+        "photo_count": 3,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "betonnye-borty-deulino": {
+        "status": 200,
+        "photo_count": 3,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "pesochnoe-osnovanie-tashirovo": {
+        "status": 200,
+        "photo_count": 5,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "shchebenochnyy-proezd-sosny": {
+        "status": 200,
+        "photo_count": 5,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "dostavka-dorozhnoy-tehniki-kubinka": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "proezd-s-pokrytiem-aksakovo": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "asfaltovyy-vyezd-petrovskoe": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "asfalt-vdol-ograzhdeniya-dedenevo": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      },
+      "shchebenochnaya-povorotnaya-ploshchadka-zhukovka": {
+        "status": 200,
+        "photo_count": 1,
+        "photo_columns": 2,
+        "lightbox_open_close": "passed"
+      }
+    },
+    "mobile": {
+      "catalog_columns": 1,
+      "project_photo_columns": 2,
+      "horizontal_overflow": false
+    },
+    "page_errors": []
+  },
+  "database_accessed": false,
+  "site_files_modified": true
+}

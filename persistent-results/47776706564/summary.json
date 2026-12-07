@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T08:02:36.354079+00:00",
+  "finished_at_utc": "2026-12-07T08:05:10.120130+00:00",
+  "total_duration_seconds": 153.766,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-demonstration-project-showcase-fixed",
+      "name": "Deploy /proekty/ showcase with pre-deploy lint and verified rollback",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1740,
+      "duration_seconds": 153.756,
+      "started_at_utc": "2026-12-07T08:02:36.362124+00:00",
+      "finished_at_utc": "2026-12-07T08:05:10.118008+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-demonstration-project-showcase-fixed\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-demonstration-project-showcase-fixed/workspace",
+      "stdout": "tasks/deploy-demonstration-project-showcase-fixed/stdout.log",
+      "stderr": "tasks/deploy-demonstration-project-showcase-fixed/stderr.log",
+      "artifacts": [
+        "tasks/deploy-demonstration-project-showcase-fixed/artifacts/project-showcase-deployment-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
