@@ -1,0 +1,24 @@
+{
+  "id": "reviews-site-state-after-timeout",
+  "name": "Verify live site hashes and saved backups; no file changes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 9.862,
+  "started_at_utc": "2026-12-07T11:03:36.447131+00:00",
+  "finished_at_utc": "2026-12-07T11:03:46.309231+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-site-state-after-timeout\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-site-state-after-timeout/workspace",
+  "stdout": "tasks/reviews-site-state-after-timeout/stdout.log",
+  "stderr": "tasks/reviews-site-state-after-timeout/stderr.log",
+  "artifacts": [
+    "tasks/reviews-site-state-after-timeout/artifacts/reviews-site-state-after-timeout.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,114 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified_by_this_check": false,
+  "files": {
+    "index.html": {
+      "hash": {
+        "path": "index.html",
+        "size": 159433,
+        "sha256": "7d3355136d4ca4aeb28f18db3e330666c2563764aa5fb15aaa697ff1764a148e"
+      },
+      "stat": {
+        "path": "index.html",
+        "type": "file",
+        "size": 159433,
+        "modified": 1796641154,
+        "permissions": "700"
+      }
+    },
+    "site-page-router.php": {
+      "hash": {
+        "path": "site-page-router.php",
+        "size": 5807846,
+        "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65"
+      },
+      "stat": {
+        "path": "site-page-router.php",
+        "type": "file",
+        "size": 5807846,
+        "modified": 1796641149,
+        "permissions": "644"
+      }
+    },
+    "private-backups/production-review-cleanup-index-html-20261207.bak": {
+      "hash": {
+        "path": "private-backups/production-review-cleanup-index-html-20261207.bak",
+        "size": 171504,
+        "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea"
+      },
+      "stat": {
+        "path": "private-backups/production-review-cleanup-index-html-20261207.bak",
+        "type": "file",
+        "size": 171504,
+        "modified": 1796640633,
+        "permissions": "600"
+      }
+    },
+    "private-backups/production-review-cleanup-site-page-router-php-20261207.bak": {
+      "hash": {
+        "path": "private-backups/production-review-cleanup-site-page-router-php-20261207.bak",
+        "size": 5822595,
+        "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+      },
+      "stat": {
+        "path": "private-backups/production-review-cleanup-site-page-router-php-20261207.bak",
+        "type": "file",
+        "size": 5822595,
+        "modified": 1796640635,
+        "permissions": "600"
+      }
+    },
+    "private-backups/production-review-cleanup-index-html-20261207-2.bak": {
+      "hash": {
+        "path": "private-backups/production-review-cleanup-index-html-20261207-2.bak",
+        "size": 171504,
+        "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea"
+      },
+      "stat": {
+        "path": "private-backups/production-review-cleanup-index-html-20261207-2.bak",
+        "type": "file",
+        "size": 171504,
+        "modified": 1796640978,
+        "permissions": "600"
+      }
+    },
+    "private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak": {
+      "hash": {
+        "path": "private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak",
+        "size": 5822595,
+        "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+      },
+      "stat": {
+        "path": "private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak",
+        "type": "file",
+        "size": 5822595,
+        "modified": 1796640979,
+        "permissions": "600"
+      }
+    }
+  },
+  "errors": [],
+  "handler": {
+    "reachable": true,
+    "version": null,
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": true,
+      "database_initialize": true,
+      "database_export": true,
+      "database_table_backups": true,
+      "database_write": true,
+      "database_group_restore": true,
+      "database_idempotency": true
+    }
+  }
+}
