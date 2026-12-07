@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "caea21d9d3ae3646fe45fcd60497d7c75bc0335a",
+  "run_id": "47784218885",
+  "manifests": [
+    {
+      "path": "inbox/external-links-check-20261207.json",
+      "name": "Read-only reachability check for unique external links found on the website",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
