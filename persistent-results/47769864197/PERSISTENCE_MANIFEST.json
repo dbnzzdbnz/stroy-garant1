@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47769864197",
+  "run_attempt": 1,
+  "source_commit": "fe49c49cd4df7f6cb86be3aa097e604768071bd7",
+  "results_branch": "sandbox-results/run-47769864197-attempt-1",
+  "published_at_utc": "2026-12-07T07:16:18.545465+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 11589386,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "4e1fdeafb506c33f2cbc9e0ed2d9f3e88d1c1c5ca8cedbeaa336811bd58d84f6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1565,
+      "sha256": "5d3e00496aab18151a4a771f4153655083ffe9550f171f6cc3cdd77de9e8c26d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 925,
+      "sha256": "80e3071513a60b2717d9643f4ade70404b5454326f9509f8fe0c48dfa500a60b"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/artifacts/site-page-router.php.after",
+      "size_bytes": 5785599,
+      "sha256": "44f073c12579c196983445e3c532ecf782a3227c509e735b64eca1a540a3962c"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/artifacts/site-page-router.php.before",
+      "size_bytes": 5784853,
+      "sha256": "d2b7b735f7a0714523335e6cd081d0fdf2a8a989ef7a7ee2ff4b7dc21b567766"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/result.json",
+      "size_bytes": 1057,
+      "sha256": "f7d981d7da183c3440c1cea5e97b3544c6f4529cc7ab568a4ed062e8b494cae5"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/stderr.log",
+      "size_bytes": 2971,
+      "sha256": "38679e072849f7d241075280e593eeb38981f002cb22b946b1f369c8e84a7cb3"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/portfolio-gallery-svg-controls/workspace/_cloud_task.py",
+      "size_bytes": 11911,
+      "sha256": "92c0109f55e6008b8466cfb4d0ad4fdcb6e3a0a8eb24160869cb1fd365916012"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47769864197"
+}

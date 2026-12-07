@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fe49c49cd4df7f6cb86be3aa097e604768071bd7",
+  "run_id": "47769864197",
+  "manifests": [
+    {
+      "path": "inbox/20261207-portfolio-gallery-svg-controls.json",
+      "name": "Replace portfolio viewer controls with inline SVG icons",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

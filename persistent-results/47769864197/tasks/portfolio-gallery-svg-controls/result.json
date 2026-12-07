@@ -1,0 +1,25 @@
+{
+  "id": "portfolio-gallery-svg-controls",
+  "name": "Replace close and navigation glyphs with inline SVG and verify live gallery",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 214.835,
+  "started_at_utc": "2026-12-07T07:12:42.141201+00:00",
+  "finished_at_utc": "2026-12-07T07:16:16.980483+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\portfolio-gallery-svg-controls\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/portfolio-gallery-svg-controls/workspace",
+  "stdout": "tasks/portfolio-gallery-svg-controls/stdout.log",
+  "stderr": "tasks/portfolio-gallery-svg-controls/stderr.log",
+  "artifacts": [
+    "tasks/portfolio-gallery-svg-controls/artifacts/site-page-router.php.after",
+    "tasks/portfolio-gallery-svg-controls/artifacts/site-page-router.php.before"
+  ],
+  "error": "Task process exited with code 1."
+}
