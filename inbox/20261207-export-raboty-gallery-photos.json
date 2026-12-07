@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only export of all 27 /raboty/ gallery photos",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "export-raboty-gallery-photos",
+      "name": "Download original gallery photos through Site Files API",
+      "timeout_seconds": 840,
+      "code": "from __future__ import annotations\nimport hashlib, json, os, re, sys, zipfile\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nhandler = api.handler_capabilities()\nping = api.ping()\ncaps = api.capabilities(refresh=True)\npage_bytes = api.read_bytes(\"site-page-router.php\")\npage_text = page_bytes.decode(\"utf-8\", errors=\"replace\")\nreferenced_names = sorted(set(re.findall(r\"raboty-\\d{2,}\\.webp\", page_text)))\nartifacts = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nphoto_dir = artifacts / \"photos\"\nphoto_dir.mkdir(parents=True, exist_ok=True)\ninventory = []\nfor number in range(1, 28):\n    name = f\"raboty-{number:02d}.webp\"\n    path = \"assets/portfolio/\" + name\n    raw = api.read_bytes(path)\n    (photo_dir / name).write_bytes(raw)\n    inventory.append({\n        \"number\": number,\n        \"filename\": name,\n        \"site_path\": path,\n        \"bytes\": len(raw),\n        \"sha256\": hashlib.sha256(raw).hexdigest()\n    })\nreport = {\n    \"status\": \"success\",\n    \"site\": \"https://stroy-garant1.ru/raboty/\",\n    \"read_only\": True,\n    \"database_modified\": False,\n    \"site_files_modified\": False,\n    \"handler_ping\": ping,\n    \"gallery_photo_count\": len(inventory),\n    \"directory\": \"assets/portfolio/\",\n    \"page_referenced_names_found\": referenced_names,\n    \"photos\": inventory\n}\n(artifacts / \"gallery-photo-inventory.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nwith zipfile.ZipFile(artifacts / \"gallery-original-photos.zip\", \"w\", compression=zipfile.ZIP_DEFLATED) as zf:\n    for file in sorted(photo_dir.glob(\"*.webp\")):\n        zf.write(file, file.name)\nprint(json.dumps({\n    \"status\": \"success\",\n    \"photos\": len(inventory),\n    \"total_bytes\": sum(item[\"bytes\"] for item in inventory),\n    \"referenced_in_router\": len(referenced_names),\n    \"site_files_modified\": False,\n    \"database_modified\": False\n}, ensure_ascii=False))\nprint(\"TASK_FINISHED\")"
+    }
+  ]
+}
