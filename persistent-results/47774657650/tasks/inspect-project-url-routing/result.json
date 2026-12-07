@@ -1,0 +1,28 @@
+{
+  "id": "inspect-project-url-routing",
+  "name": "Inspect .htaccess, index, shared template and info navigation",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 14.677,
+  "started_at_utc": "2026-12-07T07:48:12.470253+00:00",
+  "finished_at_utc": "2026-12-07T07:48:27.148336+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-project-url-routing\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-project-url-routing/workspace",
+  "stdout": "tasks/inspect-project-url-routing/stdout.log",
+  "stderr": "tasks/inspect-project-url-routing/stderr.log",
+  "artifacts": [
+    "tasks/inspect-project-url-routing/artifacts/index_php.txt",
+    "tasks/inspect-project-url-routing/artifacts/page-template_php.txt",
+    "tasks/inspect-project-url-routing/artifacts/routes-and-page-shell.json",
+    "tasks/inspect-project-url-routing/artifacts/site-header_php.txt",
+    "tasks/inspect-project-url-routing/artifacts/_htaccess.txt"
+  ],
+  "error": null
+}

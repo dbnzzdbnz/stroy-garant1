@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c874b8e1efa3c4215aa8a28f4036a8bfff20f2f0",
+  "run_id": "47774657650",
+  "manifests": [
+    {
+      "path": "inbox/20261207-inspect-project-url-routing.json",
+      "name": "Read-only inspect rewrite rules and page wrapper for project detail routes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

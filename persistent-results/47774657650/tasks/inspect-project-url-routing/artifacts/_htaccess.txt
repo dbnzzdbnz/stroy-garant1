@@ -1,0 +1,35 @@
+# Строй Гарант: PHP-страницы и человекопонятные URL.
+DirectoryIndex index.php index.html
+RewriteEngine On
+
+# Канонический адрес главной страницы; исходный index.html сохраняется.
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s]) [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Чистые URL для существующих правовых документов.
+RewriteCond %{THE_REQUEST} \s/+privacy-policy\.html(?:[?\s]) [NC]
+RewriteRule ^privacy-policy\.html$ /privacy-policy/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+personal-data-consent\.html(?:[?\s]) [NC]
+RewriteRule ^personal-data-consent\.html$ /personal-data-consent/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+company-information\.html(?:[?\s]) [NC]
+RewriteRule ^company-information\.html$ /company-information/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+service-terms\.html(?:[?\s]) [NC]
+RewriteRule ^service-terms\.html$ /service-terms/ [R=301,L]
+
+RewriteRule ^privacy-policy/?$ privacy-policy.html [L]
+RewriteRule ^personal-data-consent/?$ personal-data-consent.html [L]
+RewriteRule ^company-information/?$ company-information.html [L]
+RewriteRule ^service-terms/?$ service-terms.html [L]
+
+# Каталог услуг и информационные страницы: единый PHP-обработчик.
+RewriteRule ^uslugi(?:/(.*))?/?$ site-page-router.php?section=services&path=$1 [L,QSA,NC]
+RewriteRule ^(o-kompanii|raboty|proekty|otzyvy|faq)/?$ site-page-router.php?section=info&slug=$1 [L,QSA,NC]
+
+# Существующие физические файлы и каталоги не переписываем.
+# Это сохраняет form-handler.php, CSS, JS, изображения и прежние HTML-документы.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# ЧПУ: /slug/ -> /slug.php; /section/slug/ -> /section/slug.php.
+RewriteRule ^([A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*)/?$ $1.php [L,QSA,NC]

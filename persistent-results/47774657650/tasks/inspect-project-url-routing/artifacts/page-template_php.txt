@@ -1,0 +1,75 @@
+<?php
+// Общий шаблон внутренних страниц.
+if (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {
+    http_response_code(404);
+    exit;
+}
+$pageTitle = (isset($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';
+$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';
+$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/';
+$pageStylesheetUrl = (isset($pageStylesheetUrl) && is_string($pageStylesheetUrl)) ? $pageStylesheetUrl : '/css/internal-pages.css';
+$sgHeroTitle = (isset($pageHeroTitle) && is_string($pageHeroTitle)) ? $pageHeroTitle : $pageTitle;
+$sgHeroIntro = (isset($pageHeroIntro) && is_string($pageHeroIntro)) ? $pageHeroIntro : '';
+$sgHeroEyebrow = (isset($pageHeroEyebrow) && is_string($pageHeroEyebrow)) ? $pageHeroEyebrow : 'СТРОЙ ГАРАНТ';
+$sgHeroImage = (isset($pageHeroImage) && is_string($pageHeroImage) && preg_match('~^/assets/[A-Za-z0-9._/-]+$~', $pageHeroImage)) ? $pageHeroImage : '/assets/city-landscaping-hero.webp';
+$sgBreadcrumbs = (isset($pageBreadcrumbs) && is_array($pageBreadcrumbs)) ? $pageBreadcrumbs : [];
+$sgBodyHtml = (isset($pageBodyHtml) && is_string($pageBodyHtml)) ? $pageBodyHtml : '';
+require __DIR__ . '/site-header.php';
+
+$sgBreadcrumbSchemaItems = [];
+if (!empty($sgBreadcrumbs) && is_array($sgBreadcrumbs)) {
+    foreach (array_values($sgBreadcrumbs) as $crumb) {
+        if (!is_array($crumb) || !isset($crumb['label']) || !is_string($crumb['label']) || $crumb['label'] === '') continue;
+        $itemUrl = isset($crumb['url']) && is_string($crumb['url']) && $crumb['url'] !== ''
+            ? (preg_match('~^https?://~i', $crumb['url']) ? $crumb['url'] : 'https://stroy-garant1.ru' . (str_starts_with($crumb['url'], '/') ? $crumb['url'] : '/' . $crumb['url']))
+            : (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) ? $pageCanonicalUrl : 'https://stroy-garant1.ru/');
+        $sgBreadcrumbSchemaItems[] = [
+            '@type' => 'ListItem',
+            'position' => count($sgBreadcrumbSchemaItems) + 1,
+            'name' => $crumb['label'],
+            'item' => $itemUrl
+        ];
+    }
+}
+if (count($sgBreadcrumbSchemaItems) >= 2) {
+    $sgBreadcrumbSchema = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $sgBreadcrumbSchemaItems];
+    echo "\n<script type=\"application/ld+json\">" . json_encode($sgBreadcrumbSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) . "</script>\n";
+}
+if (isset($pageSchemaData) && is_array($pageSchemaData)) {
+    echo "\n<script type=\"application/ld+json\">" . json_encode($pageSchemaData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) . "</script>\n";
+}
+?>
+<main id="main" class="sg-internal-page">
+  <section class="sg-interior-hero" style="--sg-interior-hero-image: url('<?= htmlspecialchars($sgHeroImage, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>')" aria-labelledby="sg-interior-title">
+    <div class="sg-container sg-interior-hero__inner">
+      <div class="sg-interior-hero__copy">
+        <p class="sg-eyebrow"><?= htmlspecialchars($sgHeroEyebrow, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>
+        <h1 id="sg-interior-title"><?= htmlspecialchars($sgHeroTitle, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h1>
+        <?php if ($sgHeroIntro !== ''): ?>
+          <p class="sg-interior-hero__lead"><?= htmlspecialchars($sgHeroIntro, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>
+        <?php endif; ?>
+      </div>
+    </div>
+  </section>
+  <?php if ($sgBreadcrumbs): ?>
+    <nav class="sg-breadcrumbs sg-container" aria-label="Хлебные крошки">
+      <ol>
+        <?php foreach ($sgBreadcrumbs as $index => $crumb):
+          if (!is_array($crumb) || !isset($crumb['label'])) continue;
+          $label = is_string($crumb['label']) ? $crumb['label'] : '';
+          $url = isset($crumb['url']) && is_string($crumb['url']) ? $crumb['url'] : '';
+        ?>
+          <li>
+            <?php if ($url !== '' && $index < count($sgBreadcrumbs) - 1): ?>
+              <a href="<?= htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></a>
+            <?php else: ?>
+              <span aria-current="page"><?= htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>
+            <?php endif; ?>
+          </li>
+        <?php endforeach; ?>
+      </ol>
+    </nav>
+  <?php endif; ?>
+  <div class="sg-container sg-internal-content"><?= $sgBodyHtml ?></div>
+</main>
+<?php require __DIR__ . '/site-footer.php'; ?>
