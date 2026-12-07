@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "319719b0a6e639197fb78c438f08c2856a6b7de6",
+  "run_id": "47767191143",
+  "manifests": [
+    {
+      "path": "inbox/20261207-deploy-portfolio-gallery-raboty-v3.json",
+      "name": "Deploy compressed WebP portfolio gallery with corrected drag QA",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

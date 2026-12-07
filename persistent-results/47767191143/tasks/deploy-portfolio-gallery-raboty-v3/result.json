@@ -1,0 +1,31 @@
+{
+  "id": "deploy-portfolio-gallery-raboty-v3",
+  "name": "Optimize 27 root photos and deploy interactive /raboty/ gallery; remove /uslugi/ catalog block",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1400,
+  "duration_seconds": 267.86,
+  "started_at_utc": "2026-12-07T06:52:52.535883+00:00",
+  "finished_at_utc": "2026-12-07T06:57:20.395501+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-portfolio-gallery-raboty-v3\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-portfolio-gallery-raboty-v3/workspace",
+  "stdout": "tasks/deploy-portfolio-gallery-raboty-v3/stdout.log",
+  "stderr": "tasks/deploy-portfolio-gallery-raboty-v3/stderr.log",
+  "artifacts": [
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/internal-pages.css.new",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/internal-pages.css.original",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/portfolio-gallery-deployment-report.json",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/portfolio-gallery.js",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/raboty-desktop.png",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/raboty-mobile.png",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/site-page-router.php.new",
+    "tasks/deploy-portfolio-gallery-raboty-v3/artifacts/site-page-router.php.original"
+  ],
+  "error": null
+}
