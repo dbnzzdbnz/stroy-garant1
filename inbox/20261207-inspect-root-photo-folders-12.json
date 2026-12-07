@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect both root photo folders for correct gallery source",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-root-photo-folders-12",
+      "name": "Compare image files in root folders 1 and 2",
+      "code": "from __future__ import annotations\nimport json, os, sys, subprocess, hashlib\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nhandler=api.handler_capabilities();ping=api.ping();caps=api.capabilities(refresh=True)\nfeatures=caps.get(\"features\",{}) if isinstance(caps,dict) else {}\ndb={\"configured\":features.get(\"database\") is True,\"checked\":False,\"connected\":None,\"driver\":None}\nif db[\"configured\"]:\n x=api.db_ping();db.update({\"checked\":True,\"connected\":x.get(\"connected\") is True,\"driver\":x.get(\"driver\")})\nif not ping or(db[\"configured\"] and not db[\"connected\"]):raise RuntimeError(\"Preflight failed\")\nexts=(\".jpg\",\".jpeg\",\".png\",\".webp\",\".gif\",\".bmp\",\".tif\",\".tiff\",\".avif\",\".heic\")\nroot=api.list_dir(\"\",limit=500)\nfiles={}\nfor directory in [\"1\",\"2\"]:\n items=api.walk_all(directory,limit=500,max_depth=8,max_entries=20000,include_hidden=False)\n files[directory]=[x for x in items if str(x.get(\"path\",\"\")).lower().endswith(exts)]\nroot_images=[x for x in root.get(\"items\",[]) if str(x.get(\"name\",\"\")).lower().endswith(exts)]\n# Check format and dimensions with the runner's installed ImageMagick, without changing site files.\nmagick=Path(r\"C:\\Program Files\\ImageMagick-7.1.2-Q16-HDRI\\magick.exe\")\ndims={}\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);work=art/\"image-samples\";work.mkdir(parents=True,exist_ok=True)\nfor path in [\"1/Благоустройство.jpg\",\"2/__dummy__\"]:\n try:\n  if api.exists(path):\n   b=api.read_bytes(path);local=work/(Path(path).name)\n   local.write_bytes(b)\n   if magick.exists():\n    q=subprocess.run([str(magick),\"identify\",\"-format\",\"%m %wx%h %[channels] %b\",str(local)],capture_output=True,text=True,timeout=30)\n    dims[path]={\"identify\":q.stdout.strip(),\"stderr\":q.stderr[-500:],\"bytes\":len(b)}\n except Exception as e:dims[path]={\"error\":str(e)}\nout={\"status\":\"success\",\"preflight\":{\"handler_version\":(handler.get(\"capabilities\",{}).get(\"handler\",{}) or {}).get(\"version\"),\"api_reachable\":bool(ping),\"database\":db,\"credentials_emitted\":False,\"database_modified\":False,\"site_files_modified\":False},\"root_images\":root_images,\"folders\":files,\"image_dimensions_sample\":dims,\"magick_exists\":magick.exists()}\n(art/\"root-photo-folder-comparison.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"ROOT_PHOTO_COMPARISON=SUCCESS\")\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 270
+    }
+  ]
+}
