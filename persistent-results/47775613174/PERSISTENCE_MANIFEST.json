@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47775613174",
+  "run_attempt": 1,
+  "source_commit": "2d6f4a5fa2eecee2216c06c4fc88b46a6ceca273",
+  "results_branch": "sandbox-results/run-47775613174-attempt-1",
+  "published_at_utc": "2026-12-07T07:55:42.261702+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 5830504,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "acd8b925981f7bff6542bcc9cf80b7bbd50060fb5967b01ede377cfd23a9743c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1613,
+      "sha256": "ff27f1dd4483bc8a7ab478a2af6c11362e83dec33b88b57ca7229bf9744208e6"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 947,
+      "sha256": "baf73370fbc21751dce470b431c1819bb1820c7c5ffb9435d24f3759de004c8f"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/artifacts/project-showcase-diagnostic.json",
+      "size_bytes": 4128,
+      "sha256": "147d8a91100dcf9f963724e4430a15114edad982a55a4b5a2408f99f5af124f5"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/artifacts/site-page-router.php",
+      "size_bytes": 5815035,
+      "sha256": "e7f2676ef056b9a53c817d048b7ffff400ddde6ca64d2056b650fc91e79dc5dd"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/result.json",
+      "size_bytes": 1105,
+      "sha256": "ca7b542e9c69a874629290dab9a194397e732df6e83ad008cb890ad2b9eae324"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/stdout.log",
+      "size_bytes": 3488,
+      "sha256": "6bf72c68b40905d8f814c4dc8b16ab08f1602ed5c837d37ec57b7b66eb98f22a"
+    },
+    {
+      "path": "tasks/diagnose-project-showcase-after-browser-qa/workspace/_cloud_task.py",
+      "size_bytes": 3673,
+      "sha256": "8b143db8a2032100552afc84d7496ed9bea0f0afabdebf03f92f3d9857eeebae"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47775613174"
+}

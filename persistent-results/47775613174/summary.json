@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T07:55:07.348674+00:00",
+  "finished_at_utc": "2026-12-07T07:55:40.633773+00:00",
+  "total_duration_seconds": 33.286,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "diagnose-project-showcase-after-browser-qa",
+      "name": "Verify live hashes, backups, PHP syntax and project page HTTP response",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 33.274,
+      "started_at_utc": "2026-12-07T07:55:07.357519+00:00",
+      "finished_at_utc": "2026-12-07T07:55:40.633342+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\diagnose-project-showcase-after-browser-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/diagnose-project-showcase-after-browser-qa/workspace",
+      "stdout": "tasks/diagnose-project-showcase-after-browser-qa/stdout.log",
+      "stderr": "tasks/diagnose-project-showcase-after-browser-qa/stderr.log",
+      "artifacts": [
+        "tasks/diagnose-project-showcase-after-browser-qa/artifacts/project-showcase-diagnostic.json",
+        "tasks/diagnose-project-showcase-after-browser-qa/artifacts/site-page-router.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
