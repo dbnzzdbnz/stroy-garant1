@@ -1,0 +1,80 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": true,
+  "backups": {
+    "css/internal-pages.css": {
+      "path": "private-backups/reviews-recovery-20261207-internal-pages-current.bak",
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521",
+      "verified": true
+    }
+  },
+  "before": {
+    "css/internal-pages.css": {
+      "size": 41560,
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+    },
+    "site-page-router.php": {
+      "size": 5823336,
+      "sha256": "19815422f38c88c8f527c2713a20195f8ef3a962c22f9254e6c125584217a461"
+    },
+    "index.php": {
+      "size": 42651,
+      "sha256": "cfca4faf4dc336bf9fb6a24d05c34b5e470243d5e01925cff447c8f7fe8c3ab6"
+    }
+  },
+  "after": {
+    "css/internal-pages.css": {
+      "size": 43653,
+      "sha256": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd",
+      "read_back_verified": true,
+      "upload": {
+        "upload_id": "040dfb7dc387508f5e2f0c314afbb8d7",
+        "path": "css/internal-pages.css",
+        "bytes": 43653,
+        "sha256": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd",
+        "backup": "private-backups/css/internal-pages.20261207_162555.407e8fc1.css.bak",
+        "committed": true
+      }
+    }
+  },
+  "browser_qa": {
+    "checks": {
+      "desktop": {
+        "http": 200,
+        "review_sections": 1,
+        "review_cards": 20,
+        "review_quotes": 20,
+        "svg_stars": 100,
+        "svg_topics": 20,
+        "images_inside_cards": 0,
+        "stylesheet_href": "/css/internal-pages.css?v=20261207-text-reviews2",
+        "first_card_columns": "794px",
+        "first_star_width": 15,
+        "horizontal_overflow": false,
+        "forbidden_ai_caption_count": 0,
+        "forbidden_mock_label_count": 0
+      },
+      "mobile": {
+        "http": 200,
+        "review_sections": 1,
+        "review_cards": 20,
+        "review_quotes": 20,
+        "svg_stars": 100,
+        "svg_topics": 20,
+        "images_inside_cards": 0,
+        "stylesheet_href": "/css/internal-pages.css?v=20261207-text-reviews2",
+        "first_card_columns": "330px",
+        "first_star_width": 15,
+        "horizontal_overflow": false,
+        "forbidden_ai_caption_count": 0,
+        "forbidden_mock_label_count": 0
+      }
+    },
+    "page_errors": [],
+    "console_errors": [],
+    "status": "success"
+  },
+  "rollback_performed": false
+}

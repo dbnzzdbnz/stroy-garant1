@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T13:25:36.586058+00:00",
+  "finished_at_utc": "2026-12-07T13:26:09.150226+00:00",
+  "total_duration_seconds": 32.564,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "finish-text-only-reviews-css-20261207",
+      "name": "Upload text-only review CSS, bust cache and verify desktop/mobile page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 32.554,
+      "started_at_utc": "2026-12-07T13:25:36.594106+00:00",
+      "finished_at_utc": "2026-12-07T13:26:09.149435+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\finish-text-only-reviews-css-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/finish-text-only-reviews-css-20261207/workspace",
+      "stdout": "tasks/finish-text-only-reviews-css-20261207/stdout.log",
+      "stderr": "tasks/finish-text-only-reviews-css-20261207/stderr.log",
+      "artifacts": [
+        "tasks/finish-text-only-reviews-css-20261207/artifacts/css-internal-pages.css.new",
+        "tasks/finish-text-only-reviews-css-20261207/artifacts/otzyvy-restored-desktop-final.png",
+        "tasks/finish-text-only-reviews-css-20261207/artifacts/otzyvy-restored-mobile-final.png",
+        "tasks/finish-text-only-reviews-css-20261207/artifacts/reviews-css-finish-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

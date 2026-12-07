@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47830284540",
+  "run_attempt": 1,
+  "source_commit": "9f8e9c8cc091ba05c23de4287830392906010d86",
+  "results_branch": "sandbox-results/run-47830284540-attempt-1",
+  "published_at_utc": "2026-12-07T13:26:10.639367+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 2795693,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "529628f144f1ba6c4cd3bd4d53199e48ee6aea095b11cd836c314e68e20c9eb1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1781,
+      "sha256": "b8c1d2e1ed09ca2917df95b85f624d8379126fe3bd7f78039ef20307cbf3a711"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1098,
+      "sha256": "65bcc7d5f99b925eb7d2dd5a625389508f83b791645203efb40cfe0f1fbe860b"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/artifacts/css-internal-pages.css.new",
+      "size_bytes": 43653,
+      "sha256": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/artifacts/otzyvy-restored-desktop-final.png",
+      "size_bytes": 1818376,
+      "sha256": "d03f8fd94314332e781b6a1fc7ff52110824b7a4489fad724b89fdbbcb253229"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/artifacts/otzyvy-restored-mobile-final.png",
+      "size_bytes": 912892,
+      "sha256": "d8179011be8409bd96e3b644e10f5c3dfc741d9df2349299c4ec54f9dcf03e39"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/artifacts/reviews-css-finish-report.json",
+      "size_bytes": 2555,
+      "sha256": "6d546ecd476672bbd0f5e2d21aa83499182b548939a118f9fb2a85bdecd72e1d"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/result.json",
+      "size_bytes": 1265,
+      "sha256": "aac42af1597c5a0adbbfaf8ddb76c85b0a2b05b2cd533a46550933c0d098e39c"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/stdout.log",
+      "size_bytes": 2585,
+      "sha256": "5f1ca9c3cd9a87091db533f927a7489a41ac722f625ea9ed9e888e68fec67c0b"
+    },
+    {
+      "path": "tasks/finish-text-only-reviews-css-20261207/workspace/_cloud_task.py",
+      "size_bytes": 10975,
+      "sha256": "d4e406b569170aa9153e3037e2ae6d67da02851f0d47ee6c7ca3c72787b5b611"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47830284540"
+}
