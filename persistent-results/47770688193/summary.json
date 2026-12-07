@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T07:18:38.234199+00:00",
+  "finished_at_utc": "2026-12-07T07:18:51.332123+00:00",
+  "total_duration_seconds": 13.099,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "portfolio-gallery-svg-controls-chrome-qa",
+      "name": "Check live PHP hash and verify SVG viewer buttons in installed Chrome",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 13.089,
+      "started_at_utc": "2026-12-07T07:18:38.242251+00:00",
+      "finished_at_utc": "2026-12-07T07:18:51.330103+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\portfolio-gallery-svg-controls-chrome-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/portfolio-gallery-svg-controls-chrome-qa/workspace",
+      "stdout": "tasks/portfolio-gallery-svg-controls-chrome-qa/stdout.log",
+      "stderr": "tasks/portfolio-gallery-svg-controls-chrome-qa/stderr.log",
+      "artifacts": [
+        "tasks/portfolio-gallery-svg-controls-chrome-qa/artifacts/svg-gallery-verification-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

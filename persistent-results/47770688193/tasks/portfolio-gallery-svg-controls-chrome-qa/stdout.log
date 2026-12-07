@@ -1,0 +1,78 @@
+{
+  "status": "success",
+  "site": "https://stroy-garant1.ru/raboty/",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "file": "site-page-router.php",
+  "backup": null,
+  "original_sha256": "d2b7b735f7a0714523335e6cd081d0fdf2a8a989ef7a7ee2ff4b7dc21b567766",
+  "final_sha256": "44f073c12579c196983445e3c532ecf782a3227c509e735b64eca1a540a3962c",
+  "svg_icon_count": 3,
+  "icons": [
+    "close X",
+    "previous arrow",
+    "next arrow"
+  ],
+  "inline_svg": true,
+  "accessible_aria_labels_preserved": true,
+  "preflight": {
+    "handler_capabilities": "passed",
+    "site_ping": "passed",
+    "capabilities_refresh": "passed",
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    }
+  },
+  "browser_qa": {
+    "desktop": {
+      "http_status": 200,
+      "gallery_items": 27,
+      "inline_svg_controls": 3,
+      "svg_geometry": {
+        "close": {
+          "width": 21,
+          "height": 21,
+          "stroke": "rgb(255, 255, 255)"
+        },
+        "previous": {
+          "width": 25,
+          "height": 25,
+          "stroke": "rgb(255, 255, 255)"
+        },
+        "next": {
+          "width": 25,
+          "height": 25,
+          "stroke": "rgb(255, 255, 255)"
+        }
+      },
+      "arrow_navigation_keyboard_and_close": "passed"
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "svg_geometry": {
+        "close": {
+          "width": 21,
+          "height": 21
+        },
+        "previous": {
+          "width": 25,
+          "height": 25
+        },
+        "next": {
+          "width": 25,
+          "height": 25
+        }
+      },
+      "open_and_close": "passed"
+    },
+    "page_errors": [],
+    "same_origin_failures": []
+  },
+  "database_modified": false,
+  "rollback": {
+    "attempted": false,
+    "succeeded": false
+  }
+}
+TASK_FINISHED
