@@ -1,0 +1,40 @@
+{
+  "status": "published",
+  "execution_status": "cancelled",
+  "execute_step_outcome": "cancelled",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47779693731",
+  "run_attempt": 1,
+  "source_commit": "f578e0a58315d966b59bd2266037d63bcf86c06a",
+  "results_branch": "sandbox-results/run-47779693731-attempt-1",
+  "published_at_utc": "2026-12-07T08:25:28.070512+00:00",
+  "persisted_file_count": 4,
+  "persisted_bytes": 3668444,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "tasks/site-homepage-link-audit-corrected-20261207/artifacts/homepage-before.png",
+      "size_bytes": 3658502,
+      "sha256": "7b2098f9933937af48f92466a41162a367fa53ca5fcf81f3314a549d54a344f5"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-corrected-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-corrected-20261207/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-homepage-link-audit-corrected-20261207/workspace/_cloud_task.py",
+      "size_bytes": 9942,
+      "sha256": "c17eec1416fe8850373fab2e9211affc0f04fd9ffb7fd34bd583b2795334c946"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47779693731"
+}
