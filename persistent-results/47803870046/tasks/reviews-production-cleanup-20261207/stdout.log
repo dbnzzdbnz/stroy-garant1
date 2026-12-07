@@ -1,0 +1,78 @@
+REVIEWS_CLEANUP_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/",
+  "changes": [
+    {
+      "file": "index.html",
+      "operation": "replace homepage review carousel with truthful feedback section; correct three 'Подробнее' destinations",
+      "old_sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea",
+      "new_sha256": "7d3355136d4ca4aeb28f18db3e330666c2563764aa5fb15aaa697ff1764a148e",
+      "size_before": 171504,
+      "size_after": 159433,
+      "homepage_mock_review_cards_removed": 10
+    },
+    {
+      "file": "site-page-router.php",
+      "operation": "remove all PHP-generated fake review data/cards and replace /otzyvy/ route with a feedback invitation",
+      "old_sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+      "new_sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65",
+      "size_before": 5822595,
+      "size_after": 5807846
+    }
+  ],
+  "backups": [
+    {
+      "source": "index.html",
+      "backup": "private-backups/production-review-cleanup-index-html-20261207.bak",
+      "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea",
+      "size": 171504,
+      "verified": true
+    },
+    {
+      "source": "site-page-router.php",
+      "backup": "private-backups/production-review-cleanup-site-page-router-php-20261207.bak",
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+      "size": 5822595,
+      "verified": true
+    }
+  ],
+  "pre_write": {
+    "index.html": {
+      "size": 171504,
+      "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea"
+    },
+    "site-page-router.php": {
+      "size": 5822595,
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+    },
+    "php_lint": {
+      "returncode": 0,
+      "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\site-router-lint-3fr3tegn.php",
+      "stderr": ""
+    }
+  },
+  "post_write": {
+    "index.html": {
+      "sha256": "7d3355136d4ca4aeb28f18db3e330666c2563764aa5fb15aaa697ff1764a148e",
+      "size": 159433,
+      "read_back_verified": true
+    },
+    "site-page-router.php": {
+      "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65",
+      "size": 5807846,
+      "read_back_verified": true
+    },
+    "php_lint": {
+      "returncode": 0,
+      "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\site-router-lint-3fr3tegn.php"
+    }
+  },
+  "browser_qa": {},
+  "database_accessed": false,
+  "database_modified": false,
+  "rollback_performed": true,
+  "credentials_emitted": false,
+  "error": "Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\runneradmin\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py\", line 294, in <module>\n    browser = p.chromium.launch(headless=True)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 4113, in launch\n    self._sync(\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 124, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\browser_type.py\", line 176, in launch\n    await self._channel.launch(\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\nplaywright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\runneradmin\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝\n"
+}

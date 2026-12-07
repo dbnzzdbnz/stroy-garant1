@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T10:49:51.277557+00:00",
+  "finished_at_utc": "2026-12-07T10:52:46.704043+00:00",
+  "total_duration_seconds": 175.427,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-production-cleanup-20261207",
+      "name": "Safely deploy production review cleanup, correct links, lint PHP and browser verify",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 175.417,
+      "started_at_utc": "2026-12-07T10:49:51.285232+00:00",
+      "finished_at_utc": "2026-12-07T10:52:46.704043+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-production-cleanup-20261207/workspace",
+      "stdout": "tasks/reviews-production-cleanup-20261207/stdout.log",
+      "stderr": "tasks/reviews-production-cleanup-20261207/stderr.log",
+      "artifacts": [
+        "tasks/reviews-production-cleanup-20261207/artifacts/reviews-cleanup-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
