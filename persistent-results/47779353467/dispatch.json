@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "eb16de7cc4bf17b91e905da69c7566d7be43ac7a",
+  "run_id": "47779353467",
+  "manifests": [
+    {
+      "path": "inbox/site-homepage-links-audit-20261207.json",
+      "name": "Read-only site connection, homepage review and internal link audit",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
