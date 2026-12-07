@@ -1,0 +1,777 @@
+{
+  "started_utc": "2026-12-07T09:54:05.062049+00:00",
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": true,
+  "site_handler_connected": true,
+  "files": {
+    "index.php": {
+      "old_sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af",
+      "size": 43999,
+      "new_sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2",
+      "upload": {
+        "upload_id": "59c6cfbb8b7267565ef5b92d7beb5344",
+        "path": "index.php",
+        "bytes": 44062,
+        "sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2",
+        "backup": "private-backups/index.20261207_125551.1efeec3c.php.bak",
+        "committed": true
+      },
+      "verified": true
+    },
+    "site-page-router.php": {
+      "old_sha256": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41",
+      "size": 5815064,
+      "new_sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+      "upload": {
+        "upload_id": "47347cf25513c7ee7e93e5b8ff322eea",
+        "path": "site-page-router.php",
+        "bytes": 5822595,
+        "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+        "backup": "private-backups/site-page-router.20261207_125606.190ca706.php.bak",
+        "committed": true
+      },
+      "verified": true
+    },
+    "css/service-pages.css": {
+      "old_sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023",
+      "size": 48384,
+      "new_sha256": "d57c2f1dc16da576d8cea77a5dd9203a3accd6581b0f684a9e26ac3ab4955806",
+      "upload": {
+        "upload_id": "9d871335b57e223b4746f42b03985331",
+        "path": "css/service-pages.css",
+        "bytes": 49815,
+        "sha256": "d57c2f1dc16da576d8cea77a5dd9203a3accd6581b0f684a9e26ac3ab4955806",
+        "backup": "private-backups/css/service-pages.20261207_125609.5f2bb358.css.bak",
+        "committed": true
+      },
+      "verified": true
+    }
+  },
+  "backups": {
+    "index.php": {
+      "path": "private-backups/reviews-services-index_php-20261207_095524.bak",
+      "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af"
+    },
+    "site-page-router.php": {
+      "path": "private-backups/reviews-services-site-page-router_php-20261207_095524.bak",
+      "sha256": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41"
+    },
+    "css/service-pages.css": {
+      "path": "private-backups/reviews-services-css_service-pages_css-20261207_095524.bak",
+      "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023"
+    }
+  },
+  "changes": {
+    "service_pages": [
+      {
+        "slug": "otsypka-uchastka-gruntom",
+        "title": "Отсыпка участка грунтом",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "photos": [
+          "/assets/portfolio/raboty-01.webp",
+          "/assets/portfolio/raboty-04.webp"
+        ]
+      },
+      {
+        "slug": "podnyatie-zemelnogo-uchastka",
+        "title": "Поднятие земельного участка",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "photos": [
+          "/assets/portfolio/raboty-01.webp",
+          "/assets/portfolio/raboty-02.webp"
+        ]
+      },
+      {
+        "slug": "vyravnivanie-uchastka",
+        "title": "Выравнивание участка",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "photos": [
+          "/assets/portfolio/raboty-02.webp",
+          "/assets/portfolio/raboty-04.webp"
+        ]
+      },
+      {
+        "slug": "uborka-i-raschistka-uchastka",
+        "title": "Уборка и расчистка участка",
+        "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "photos": [
+          "/assets/portfolio/raboty-03.webp",
+          "/assets/portfolio/raboty-09.webp"
+        ]
+      },
+      {
+        "slug": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+        "title": "Мощение дорожек с устройством песчаного основания",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "photos": [
+          "/assets/portfolio/raboty-13.webp",
+          "/assets/portfolio/raboty-16.webp"
+        ]
+      },
+      {
+        "slug": "ukladka-bordyurnogo-kamnya",
+        "title": "Укладка бордюрного камня",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "photos": [
+          "/assets/portfolio/raboty-11.webp",
+          "/assets/portfolio/raboty-12.webp"
+        ]
+      },
+      {
+        "slug": "ukladka-dorozhnogo-bordyura",
+        "title": "Укладка дорожного бордюра",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+        "photos": [
+          "/assets/portfolio/raboty-10.webp",
+          "/assets/portfolio/raboty-12.webp"
+        ]
+      },
+      {
+        "slug": "shcheben-i-graviy",
+        "title": "Щебень и гравий",
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "photos": [
+          "/assets/portfolio/raboty-21.webp",
+          "/assets/portfolio/raboty-23.webp"
+        ]
+      },
+      {
+        "slug": "parkovka-pod-mashinu",
+        "title": "Парковка под машину",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "photos": [
+          "/assets/portfolio/raboty-18.webp",
+          "/assets/portfolio/raboty-24.webp"
+        ]
+      },
+      {
+        "slug": "stoyanka-iz-shchebnya",
+        "title": "Стоянка из щебня",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "photos": [
+          "/assets/portfolio/raboty-20.webp",
+          "/assets/portfolio/raboty-21.webp"
+        ]
+      },
+      {
+        "slug": "ustroystvo-zaezda-na-uchastok",
+        "title": "Устройство заезда на участок",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "photos": [
+          "/assets/portfolio/raboty-25.webp",
+          "/assets/portfolio/raboty-26.webp"
+        ]
+      },
+      {
+        "slug": "dorozhki-iz-shchebnya",
+        "title": "Дорожки из щебня",
+        "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "photos": [
+          "/assets/portfolio/raboty-19.webp",
+          "/assets/portfolio/raboty-27.webp"
+        ]
+      }
+    ],
+    "homepage_review_names": [
+      {
+        "number": 1,
+        "name": "Елена М.",
+        "avatar_gender": "female",
+        "topic": "ландшафтное проектирование"
+      },
+      {
+        "number": 2,
+        "name": "Андрей К.",
+        "avatar_gender": "male",
+        "topic": "подготовка участка и земляные работы"
+      },
+      {
+        "number": 3,
+        "name": "Ольга С.",
+        "avatar_gender": "female",
+        "topic": "дренаж и водоотведение"
+      },
+      {
+        "number": 4,
+        "name": "Сергей П.",
+        "avatar_gender": "male",
+        "topic": "автоматический полив"
+      },
+      {
+        "number": 5,
+        "name": "Мария В.",
+        "avatar_gender": "female",
+        "topic": "озеленение и посадки"
+      },
+      {
+        "number": 6,
+        "name": "Дмитрий Н.",
+        "avatar_gender": "male",
+        "topic": "укладка тротуарной плитки"
+      },
+      {
+        "number": 7,
+        "name": "Наталья Р.",
+        "avatar_gender": "female",
+        "topic": "бордюры и парковки"
+      },
+      {
+        "number": 8,
+        "name": "Алексей Т.",
+        "avatar_gender": "male",
+        "topic": "расчистка территории"
+      },
+      {
+        "number": 9,
+        "name": "Екатерина Л.",
+        "avatar_gender": "female",
+        "topic": "демонтаж и подготовка площадки"
+      },
+      {
+        "number": 10,
+        "name": "Михаил Д.",
+        "avatar_gender": "male",
+        "topic": "комплексное благоустройство"
+      }
+    ],
+    "homepage_review_placeholder_count_replaced": 10,
+    "homepage_avatar_alt_count_updated": 10,
+    "otzyvy_numbered_eyebrow_removed": true,
+    "service_gallery_page_count": 12,
+    "service_gallery_image_count": 24,
+    "service_gallery_mapping": [
+      {
+        "slug": "otsypka-uchastka-gruntom",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "title": "Отсыпка участка грунтом",
+        "photos": [
+          "raboty-01.webp",
+          "raboty-04.webp"
+        ]
+      },
+      {
+        "slug": "podnyatie-zemelnogo-uchastka",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "title": "Поднятие земельного участка",
+        "photos": [
+          "raboty-01.webp",
+          "raboty-02.webp"
+        ]
+      },
+      {
+        "slug": "vyravnivanie-uchastka",
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "title": "Выравнивание участка",
+        "photos": [
+          "raboty-02.webp",
+          "raboty-04.webp"
+        ]
+      },
+      {
+        "slug": "uborka-i-raschistka-uchastka",
+        "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "title": "Уборка и расчистка участка",
+        "photos": [
+          "raboty-03.webp",
+          "raboty-09.webp"
+        ]
+      },
+      {
+        "slug": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "title": "Мощение дорожек с устройством песчаного основания",
+        "photos": [
+          "raboty-13.webp",
+          "raboty-16.webp"
+        ]
+      },
+      {
+        "slug": "ukladka-bordyurnogo-kamnya",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "title": "Укладка бордюрного камня",
+        "photos": [
+          "raboty-11.webp",
+          "raboty-12.webp"
+        ]
+      },
+      {
+        "slug": "ukladka-dorozhnogo-bordyura",
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+        "title": "Укладка дорожного бордюра",
+        "photos": [
+          "raboty-10.webp",
+          "raboty-12.webp"
+        ]
+      },
+      {
+        "slug": "shcheben-i-graviy",
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "title": "Щебень и гравий",
+        "photos": [
+          "raboty-21.webp",
+          "raboty-23.webp"
+        ]
+      },
+      {
+        "slug": "parkovka-pod-mashinu",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "title": "Парковка под машину",
+        "photos": [
+          "raboty-18.webp",
+          "raboty-24.webp"
+        ]
+      },
+      {
+        "slug": "stoyanka-iz-shchebnya",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "title": "Стоянка из щебня",
+        "photos": [
+          "raboty-20.webp",
+          "raboty-21.webp"
+        ]
+      },
+      {
+        "slug": "ustroystvo-zaezda-na-uchastok",
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "title": "Устройство заезда на участок",
+        "photos": [
+          "raboty-25.webp",
+          "raboty-26.webp"
+        ]
+      },
+      {
+        "slug": "dorozhki-iz-shchebnya",
+        "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "title": "Дорожки из щебня",
+        "photos": [
+          "raboty-19.webp",
+          "raboty-27.webp"
+        ]
+      }
+    ],
+    "new_sha256": {
+      "index.php": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2",
+      "site-page-router.php": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5",
+      "css/service-pages.css": "d57c2f1dc16da576d8cea77a5dd9203a3accd6581b0f684a9e26ac3ab4955806"
+    },
+    "private_backups": {
+      "index.php": {
+        "path": "private-backups/reviews-services-index_php-20261207_095524.bak",
+        "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af"
+      },
+      "site-page-router.php": {
+        "path": "private-backups/reviews-services-site-page-router_php-20261207_095524.bak",
+        "sha256": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41"
+      },
+      "css/service-pages.css": {
+        "path": "private-backups/reviews-services-css_service-pages_css-20261207_095524.bak",
+        "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023"
+      }
+    }
+  },
+  "qa": {
+    "php_lint": {
+      "index.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-gallery-services-reviews-final-20261207\\artifacts\\index.php.lint.php\n",
+        "stderr": ""
+      },
+      "site-page-router.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-gallery-services-reviews-final-20261207\\artifacts\\site-page-router.php.lint.php\n",
+        "stderr": ""
+      }
+    },
+    "homepage_status": 200,
+    "homepage_review_card_count": 10,
+    "homepage_review_names": [
+      "Елена М.",
+      "Андрей К.",
+      "Ольга С.",
+      "Сергей П.",
+      "Мария В.",
+      "Дмитрий Н.",
+      "Наталья Р.",
+      "Алексей Т.",
+      "Екатерина Л.",
+      "Михаил Д."
+    ],
+    "homepage_avatar_gender_order": [
+      "female",
+      "male",
+      "female",
+      "male",
+      "female",
+      "male",
+      "female",
+      "male",
+      "female",
+      "male"
+    ],
+    "homepage_demo_disclaimer_kept": true,
+    "otzyvy_status": 200,
+    "otzyvy_review_card_count": 0,
+    "otzyvy_numbered_labels_removed": true,
+    "otzyvy_demo_disclaimer_kept": true,
+    "service_pages": [
+      {
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/otsypka-uchastka-gruntom/",
+        "title": "Отсыпка участка грунтом",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-01.webp",
+              "alt": "Грунт, подготовленный для отсыпки участка рядом с ограждением",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Подготовленный грунт на площадке"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-04.webp",
+              "alt": "Земляные работы и перемещение грунта на участке рядом с домом",
+              "naturalWidth": 719,
+              "naturalHeight": 1280
+            },
+            "caption": "Земляные работы и формирование рельефа"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/podnyatie-zemelnogo-uchastka/",
+        "title": "Поднятие земельного участка",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-01.webp",
+              "alt": "Грунт на участке перед распределением и поднятием отметок",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Материал для изменения высотных отметок"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-02.webp",
+              "alt": "Грунтовая поверхность участка с перепадами уровня до планировки",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Исходное состояние грунтовой площадки"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/landshaftnye-raboty/zemlyanye-raboty-i-planirovka/vyravnivanie-uchastka/",
+        "title": "Выравнивание участка",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-02.webp",
+              "alt": "Неровная грунтовая поверхность проезда перед выравниванием",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Грунтовая поверхность до планировки"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-04.webp",
+              "alt": "Подготовка и выравнивание грунта на участке с применением техники",
+              "naturalWidth": 719,
+              "naturalHeight": 1280
+            },
+            "caption": "Разработка и перемещение грунта"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/uborka-i-raschistka/raschistka-territorii/uborka-i-raschistka-uchastka/",
+        "title": "Уборка и расчистка участка",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-03.webp",
+              "alt": "Грунтовый проезд среди деревьев после расчистки территории",
+              "naturalWidth": 576,
+              "naturalHeight": 1280
+            },
+            "caption": "Расчистка и подготовка проезда"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-09.webp",
+              "alt": "Подготовленный проезд на участке с лесной растительностью по краям",
+              "naturalWidth": 1280,
+              "naturalHeight": 963
+            },
+            "caption": "Очищенный проезд на территории"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya/",
+        "title": "Мощение дорожек с устройством песчаного основания",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-13.webp",
+              "alt": "Проверка толщины песчаного слоя при подготовке основания дорожки",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Контроль толщины подготовительного слоя"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-16.webp",
+              "alt": "Уплотнение песчаного основания дорожного покрытия катком",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Уплотнение подготовленного основания"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-bordyurnogo-kamnya/",
+        "title": "Укладка бордюрного камня",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-11.webp",
+              "alt": "Бетонные бордюры вдоль подготовленного участка проезда",
+              "naturalWidth": 780,
+              "naturalHeight": 1040
+            },
+            "caption": "Бордюрная линия на подготовленном проезде"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-12.webp",
+              "alt": "Смонтированный бетонный бордюр крупным планом",
+              "naturalWidth": 780,
+              "naturalHeight": 1040
+            },
+            "caption": "Пример установленного бордюрного камня"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/moshchenie-i-plitka/ukladka-dorozhnogo-bordyura/",
+        "title": "Укладка дорожного бордюра",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-10.webp",
+              "alt": "Бетонный дорожный бордюр вдоль грунтового основания проезда",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Устройство дорожной бордюрной линии"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-12.webp",
+              "alt": "Установленный бетонный бордюр вдоль края площадки",
+              "naturalWidth": 780,
+              "naturalHeight": 1040
+            },
+            "caption": "Установленный бордюр по краю покрытия"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/otmostka-vokrug-doma/shcheben-i-graviy/",
+        "title": "Щебень и гравий",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-21.webp",
+              "alt": "Поверхность из щебня крупным планом",
+              "naturalWidth": 576,
+              "naturalHeight": 1280
+            },
+            "caption": "Фактура щебёночного покрытия"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-23.webp",
+              "alt": "Готовый проезд с ровным дорожным покрытием и обочинами",
+              "naturalWidth": 961,
+              "naturalHeight": 1280
+            },
+            "caption": "Готовый проезд после устройства покрытия"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/parkovka-pod-mashinu/",
+        "title": "Парковка под машину",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-18.webp",
+              "alt": "Подготовленная гравийная площадка для стоянки автомобиля",
+              "naturalWidth": 720,
+              "naturalHeight": 1280
+            },
+            "caption": "Площадка под парковку"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-24.webp",
+              "alt": "Подготовка площадки под автомобиль с бордюрным ограничением",
+              "naturalWidth": 1280,
+              "naturalHeight": 720
+            },
+            "caption": "Основание парковочной площадки"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/stoyanka-iz-shchebnya/",
+        "title": "Стоянка из щебня",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-20.webp",
+              "alt": "Распределение щебня на площадке под стоянку",
+              "naturalWidth": 720,
+              "naturalHeight": 1280
+            },
+            "caption": "Распределение щебёночного материала"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-21.webp",
+              "alt": "Щебёночная поверхность стояночной площадки крупным планом",
+              "naturalWidth": 576,
+              "naturalHeight": 1280
+            },
+            "caption": "Готовая щебёночная поверхность"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/parkovki-i-zaezdy/ustroystvo-zaezda-na-uchastok/",
+        "title": "Устройство заезда на участок",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-25.webp",
+              "alt": "Готовый въезд к частному участку с асфальтовым покрытием",
+              "naturalWidth": 961,
+              "naturalHeight": 1280
+            },
+            "caption": "Готовый асфальтированный въезд"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-26.webp",
+              "alt": "Работы по укладке асфальта вдоль ограждения участка",
+              "naturalWidth": 961,
+              "naturalHeight": 1280
+            },
+            "caption": "Укладка асфальта вдоль ограждения"
+          }
+        ]
+      },
+      {
+        "url": "/uslugi/blagoustroystvo/dorozhki-i-pokrytiya/dorozhki-iz-shchebnya/",
+        "title": "Дорожки из щебня",
+        "http_status": 200,
+        "photo_count": 2,
+        "desktop_columns": 2,
+        "photos": [
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-19.webp",
+              "alt": "Готовый щебёночный проезд на участке",
+              "naturalWidth": 960,
+              "naturalHeight": 1280
+            },
+            "caption": "Щебёночный проезд"
+          },
+          {
+            "image": {
+              "src": "https://stroy-garant1.ru/assets/portfolio/raboty-27.webp",
+              "alt": "Щебёночная площадка с закруглённым въездом",
+              "naturalWidth": 961,
+              "naturalHeight": 1280
+            },
+            "caption": "Площадка и закруглённый въезд"
+          }
+        ]
+      }
+    ],
+    "service_page_count": 12,
+    "service_gallery_total_photo_count": 24,
+    "mobile_gallery_columns": 1,
+    "raboty_and_proekty_status": "200",
+    "page_errors": [],
+    "same_origin_http_errors": []
+  },
+  "rollback": {},
+  "photo_preflight": {
+    "unique_existing_photos": 19,
+    "files": [
+      "/assets/portfolio/raboty-01.webp",
+      "/assets/portfolio/raboty-02.webp",
+      "/assets/portfolio/raboty-03.webp",
+      "/assets/portfolio/raboty-04.webp",
+      "/assets/portfolio/raboty-09.webp",
+      "/assets/portfolio/raboty-10.webp",
+      "/assets/portfolio/raboty-11.webp",
+      "/assets/portfolio/raboty-12.webp",
+      "/assets/portfolio/raboty-13.webp",
+      "/assets/portfolio/raboty-16.webp",
+      "/assets/portfolio/raboty-18.webp",
+      "/assets/portfolio/raboty-19.webp",
+      "/assets/portfolio/raboty-20.webp",
+      "/assets/portfolio/raboty-21.webp",
+      "/assets/portfolio/raboty-23.webp",
+      "/assets/portfolio/raboty-24.webp",
+      "/assets/portfolio/raboty-25.webp",
+      "/assets/portfolio/raboty-26.webp",
+      "/assets/portfolio/raboty-27.webp"
+    ]
+  },
+  "completed_utc": "2026-12-07T09:56:36.430237+00:00"
+}

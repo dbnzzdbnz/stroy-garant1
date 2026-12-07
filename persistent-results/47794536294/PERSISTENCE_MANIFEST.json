@@ -1,0 +1,125 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47794536294",
+  "run_attempt": 1,
+  "source_commit": "f2bca6285f0c8a432ec404e246bfbc00e6befbe5",
+  "results_branch": "sandbox-results/run-47794536294-attempt-1",
+  "published_at_utc": "2026-12-07T09:56:37.997629+00:00",
+  "persisted_file_count": 21,
+  "persisted_bytes": 29246803,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 549,
+      "sha256": "2199b11454335dc30cebc7ef67db1f36dc1d12cb3ba71293fd0d4933997c2c15"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2931,
+      "sha256": "2eaa96d1428b6655df26d8339a97796d34d37eb15a44660a4fd109cb5ad967ee"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2129,
+      "sha256": "0cd62af43fcf29c325d07741eb7455cc1c58c392877daa0ef311c87b24edbe5d"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/css__service-pages.css.new",
+      "size_bytes": 49815,
+      "sha256": "d57c2f1dc16da576d8cea77a5dd9203a3accd6581b0f684a9e26ac3ab4955806"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/css__service-pages.css.original.bak",
+      "size_bytes": 48384,
+      "sha256": "2855c6a3fd8e7af7811546cdcbee25257e8feefa7b84a950fc5a5ea279187023"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/homepage-reviews-after.png",
+      "size_bytes": 3727239,
+      "sha256": "86c60f45e12815b9c996f1757d9df79089870dc48976921014763ead8a3cf034"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/index.php.lint.php",
+      "size_bytes": 44062,
+      "sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/index.php.new",
+      "size_bytes": 44062,
+      "sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/index.php.original.bak",
+      "size_bytes": 43999,
+      "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/otzyvy-after.png",
+      "size_bytes": 1911558,
+      "sha256": "01046b2e65f167d177085c5c1800266b0c3963f7afe865d3ec6e868f1ea6a2bb"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/reviews-services-deployment-plan.json",
+      "size_bytes": 14097,
+      "sha256": "acf6bf78e0e93da2c5d062b288ec5a28ec44df39b38a74a15ed4177773a24c35"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/reviews-services-deployment-report.json",
+      "size_bytes": 30743,
+      "sha256": "467052afe19c0dd9c26f12e0aa25074c7e144e3f8e9edf87113bcf90838c59af"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/service-gallery-desktop-after.png",
+      "size_bytes": 4187698,
+      "sha256": "36413bc1a5a71506462812e923a08fd51ba507c9cf5d8d6672a6e3022d3661a0"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/service-gallery-mobile-after.png",
+      "size_bytes": 1615731,
+      "sha256": "f0899f23d676bde0695d3422a0bf2ad7d1f43f4dd9b3dea5fb132d5622100c6d"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/site-page-router.php.lint.php",
+      "size_bytes": 5822595,
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/site-page-router.php.new",
+      "size_bytes": 5822595,
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/artifacts/site-page-router.php.original.bak",
+      "size_bytes": 5815064,
+      "sha256": "3359e1cbfd180380ff085c976f705f667f175891e092d4b6fe94f74664625b41"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/result.json",
+      "size_bytes": 2374,
+      "sha256": "2c175c99e82d4c88bfdf4a9f5e25a30d88037e0110e829e9a145e25be1624c0f"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/stdout.log",
+      "size_bytes": 28600,
+      "sha256": "45656076b34169e439624dd986dc8cf777b2471e368f4df26ed8a6ab631940ca"
+    },
+    {
+      "path": "tasks/deploy-gallery-services-reviews-final-20261207/workspace/_cloud_task.py",
+      "size_bytes": 32578,
+      "sha256": "0847e92114cddd313c1639a8b61569419bab3537de70a1db2dd3cb108d2a0e2f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47794536294"
+}

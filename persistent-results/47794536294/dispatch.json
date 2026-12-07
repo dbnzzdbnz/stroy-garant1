@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "f2bca6285f0c8a432ec404e246bfbc00e6befbe5",
+  "run_id": "47794536294",
+  "manifests": [
+    {
+      "path": "inbox/deploy-gallery-services-reviews-final-20261207.json",
+      "name": "Publish gallery/service and demo review changes (capture QA values before closing browser)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
