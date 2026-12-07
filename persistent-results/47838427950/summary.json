@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T14:09:48.669617+00:00",
+  "finished_at_utc": "2026-12-07T14:10:09.588717+00:00",
+  "total_duration_seconds": 20.919,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "source-audit-and-backup",
+      "name": "Read target sources, extract exact demo sections and create exact file backups",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 20.909,
+      "started_at_utc": "2026-12-07T14:09:48.677692+00:00",
+      "finished_at_utc": "2026-12-07T14:10:09.588717+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\source-audit-and-backup\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/source-audit-and-backup/workspace",
+      "stdout": "tasks/source-audit-and-backup/stdout.log",
+      "stderr": "tasks/source-audit-and-backup/stderr.log",
+      "artifacts": [
+        "tasks/source-audit-and-backup/artifacts/full-site-source-audit.json",
+        "tasks/source-audit-and-backup/artifacts/site-prechange-source-backup.zip",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/.htaccess",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/index.php",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/site-page-router.php",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/sitemap.xml",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/styleguide.html",
+        "tasks/source-audit-and-backup/artifacts/prechange-backup/css/internal-pages.css"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "status": "success",
+  "files": {
+    "index.php": {
+      "size": 42651,
+      "sha256": "cfca4faf4dc336bf9fb6a24d05c34b5e470243d5e01925cff447c8f7fe8c3ab6"
+    },
+    "site-page-router.php": {
+      "size": 5823336,
+      "sha256": "19815422f38c88c8f527c2713a20195f8ef3a962c22f9254e6c125584217a461"
+    },
+    "styleguide.html": {
+      "size": 22507,
+      "sha256": "d8bdb75238ba75ef8b9049107470f6a029edf9815b15ca0bb6d7291f045637de"
+    },
+    "css/internal-pages.css": {
+      "size": 43653,
+      "sha256": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd"
+    },
+    ".htaccess": {
+      "size": 2133,
+      "sha256": "8db9edc01fdb3949a413ea434934b932b534f00677c369fd974cee996ae8a0a9"
+    },
+    "sitemap.xml": {
+      "size": 19653,
+      "sha256": "c45c1d592f1262a508a9f24322e5fe16d3f9c2ba6d92ad4a5f933dd888295063"
+    }
+  },
+  "matches": {
+    "index.php": {
+      "демонстр": [
+        {
+          "offset": 17830,
+          "snippet": "о объектов</div><h2 id=\"works-title\">Наши работы <span>и идеи для участка</span></h2><p>Посмотрите примеры земляных, дорожных и благоустроительных работ — с фотографиями и описанием каждого объекта.</p><p class=\"sg-home-projects__note\">В каталоге представлены демонстрационные примеры: названия объектов и локации используются как образцы оформления проектных страниц.</p></div></div><div class=\"sg-home-projects-grid\"><article class=\"sg-home-project-card\" data-project-slug=\"asfaltovyy-vyezd-petrovskoe\"><a class=\"sg-home-project-card__media\" href=\"/proekty/asfaltovyy-vyezd-petrovskoe/\" aria-label=\"Подробнее о проекте: Асфальтирование въездной дороги к частному дому\"><img src="
+        },
+        {
+          "offset": 21670,
+          "snippet": "ome-project-card__button\" href=\"/proekty/betonnye-borty-deulino/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></article></div><div class=\"sg-home-projects-footer\"><p>В каталоге «Проекты» собраны все 13 демонстрационных объектов.</p><a class=\"btn btn--shine\" href=\"/proekty/\"><span>Все проекты</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></div></section>\n\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\"><div class=\"wrap\"><div class=\"showcase-carousel\" id=\"reviews-carousel\" data-carousel>\r\r\r\n<div class=\"showcase-hea"
+        },
+        {
+          "offset": 22414,
+          "snippet": "cker\">Доверие начинается с опыта</div><h2 id=\"reviews-title\">Наши отзывы <span>и мнение клиентов</span></h2><p>Здесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.</p><div class=\"showcase-disclaimer\">Портреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывами; фотографии клиентов размещайте только с их согласия.</div></div>\r\r\r\n<div class=\"carousel-controls\" aria-label=\"Управление каруселью отзывов\"><button class=\"carousel-arrow\" type=\"button\" data-carousel-prev aria-label=\"Предыдущие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m14.5 5-7 7 7 7\"/></svg></button><button class=\"ca"
+        },
+        {
+          "offset": 23118,
+          "snippet": "on\" data-carousel-next aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong></div></div><span class=\"review-c"
+        },
+        {
+          "offset": 23321,
+          "snippet": "ousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong></div></div><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и порт"
+        },
+        {
+          "offset": 23747,
+          "snippet": ">Елена М.</strong></div></div><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__perso"
+        },
+        {
+          "offset": 24001,
+          "snippet": "рет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong></div></div><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__not"
+        },
+        {
+          "offset": 24442,
+          "snippet": "ей К.</strong></div></div><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга"
+        },
+        {
+          "offset": 24694,
+          "snippet": "ртрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong></div></div><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — д"
+        },
+        {
+          "offset": 25113,
+          "snippet": "ong>Ольга С.</strong></div></div><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Серге"
+        },
+        {
+          "offset": 25367,
+          "snippet": "рет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong></div></div><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрацион"
+        },
+        {
+          "offset": 25774,
+          "snippet": "rson\"><strong>Сергей П.</strong></div></div><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В"
+        },
+        {
+          "offset": 26026,
+          "snippet": "ртрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong></div></div><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — дем"
+        },
+        {
+          "offset": 26443,
+          "snippet": "ong>Мария В.</strong></div></div><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмит"
+        },
+        {
+          "offset": 26693,
+          "snippet": "портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong></div></div><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и "
+        },
+        {
+          "offset": 27123,
+          "snippet": "рий Н.</strong></div></div><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ната"
+        },
+        {
+          "offset": 27380,
+          "snippet": " — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong></div></div><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационн"
+        },
+        {
+          "offset": 27786,
+          "snippet": "son\"><strong>Наталья Р.</strong></div></div><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ал"
+        },
+        {
+          "offset": 28043,
+          "snippet": " — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong></div></div><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрацион"
+        },
+        {
+          "offset": 28450,
+          "snippet": "rson\"><strong>Алексей Т.</strong></div></div><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><st"
+        },
+        {
+          "offset": 28704,
+          "snippet": "рет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и"
+        },
+        {
+          "offset": 29135,
+          "snippet": "Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__perso"
+        },
+        {
+          "offset": 29398,
+          "snippet": "онстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong></div></div><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__not"
+        },
+        {
+          "offset": 29839,
+          "snippet": "rong></div></div><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r"
+        },
+        {
+          "offset": 29971,
+          "snippet": "мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby=\"about-title\"><div class=\"wrap\"><div class=\"company-card\">\r\r\r\n"
+        }
+      ],
+      "demo": [
+        {
+          "offset": 10930,
+          "snippet": "roke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж ст"
+        },
+        {
+          "offset": 11445,
+          "snippet": "17v-4h5l3 4M13 13l4-5 3 2-3 5\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"service-card__more\" href=\"/uslugi/snos-i-demontazh/\" aria-label=\"Подробнее: Снос и демонтаж\" title=\"Открыть раздел: Снос и демонтаж\"><span>Подробнее</span><span class=\"service-card__more-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></span></a></div></article>\r\r\r\n          <article clas"
+        },
+        {
+          "offset": 28661,
+          "snippet": "span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»"
+        }
+      ],
+      "пример": [
+        {
+          "offset": 16926,
+          "snippet": "та, водоотведения и задач, которые должно решать пространство. После этого проще определить последовательность работ.</p></article>\r\r\r\n          <article class=\"faq-item\"><h3>Можно ли заказать только одну услугу?</h3><p>Да. Можно начать с отдельного этапа — например, планировки, дренажа или устройства газона — либо объединить несколько направлений в общий проект.</p></article>\r\r\r\n          <article class=\"faq-item\"><h3>Что входит в комплексное благоустройство?</h3><p>В зависимости от участка это могут быть земляные работы, подготовка основания, устройство дорожек, дренаж, газон и озеленение.</p></article>\r\r\r\n        </div>\r\r\r\n      </div>\r\r\r\n    </section>\r\r\r\n\r\r\r\n\r\r\r\n<sec"
+        },
+        {
+          "offset": 17669,
+          "snippet": "id=\"works\" aria-labelledby=\"works-title\"><div class=\"wrap\"><div class=\"showcase-heading\"><div class=\"showcase-heading__copy\"><div class=\"section-kicker\">Портфолио объектов</div><h2 id=\"works-title\">Наши работы <span>и идеи для участка</span></h2><p>Посмотрите примеры земляных, дорожных и благоустроительных работ — с фотографиями и описанием каждого объекта.</p><p class=\"sg-home-projects__note\">В каталоге представлены демонстрационные примеры: названия объектов и локации используются как образцы оформления проектных страниц.</p></div></div><div class=\"sg-home-projects-grid\"><article class=\"sg-home-project-card\" data-project-slug=\"asfaltovyy-vyezd-petrovskoe\"><a class=\"sg-h"
+        },
+        {
+          "offset": 17847,
+          "snippet": "h2 id=\"works-title\">Наши работы <span>и идеи для участка</span></h2><p>Посмотрите примеры земляных, дорожных и благоустроительных работ — с фотографиями и описанием каждого объекта.</p><p class=\"sg-home-projects__note\">В каталоге представлены демонстрационные примеры: названия объектов и локации используются как образцы оформления проектных страниц.</p></div></div><div class=\"sg-home-projects-grid\"><article class=\"sg-home-project-card\" data-project-slug=\"asfaltovyy-vyezd-petrovskoe\"><a class=\"sg-home-project-card__media\" href=\"/proekty/asfaltovyy-vyezd-petrovskoe/\" aria-label=\"Подробнее о проекте: Асфальтирование въездной дороги к частному дому\"><img src=\"/assets/portfoli"
+        },
+        {
+          "offset": 18410,
+          "snippet": "ovskoe/\" aria-label=\"Подробнее о проекте: Асфальтирование въездной дороги к частному дому\"><img src=\"/assets/portfolio/raboty-25.webp\" alt=\"Готовый асфальтированный въезд к частному дому\" loading=\"lazy\" decoding=\"async\"><span class=\"sg-home-project-card__tag\">Пример объекта</span></a><div class=\"sg-home-project-card__body\"><h3><a href=\"/proekty/asfaltovyy-vyezd-petrovskoe/\">Асфальтирование въездной дороги к частному дому</a></h3><p class=\"sg-home-project-card__description\">Подготовка въездной зоны и устройство аккуратного асфальтового покрытия.</p><a class=\"sg-home-project-card__button\" href=\"/proekty/asfaltovyy-vyezd-petrovskoe/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hi"
+        },
+        {
+          "offset": 19311,
+          "snippet": "hnyy-proezd-sosny/\" aria-label=\"Подробнее о проекте: Щебёночный проезд и площадка\"><img src=\"/assets/portfolio/raboty-18.webp\" alt=\"Подготовленный щебёночный проезд и площадка на участке\" loading=\"lazy\" decoding=\"async\"><span class=\"sg-home-project-card__tag\">Пример объекта</span></a><div class=\"sg-home-project-card__body\"><h3><a href=\"/proekty/shchebenochnyy-proezd-sosny/\">Щебёночный проезд и площадка</a></h3><p class=\"sg-home-project-card__description\">Формирование въезда и площадки с подготовкой и уплотнением основания.</p><a class=\"sg-home-project-card__button\" href=\"/proekty/shchebenochnyy-proezd-sosny/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M"
+        },
+        {
+          "offset": 20216,
+          "snippet": "ia-label=\"Подробнее о проекте: Формирование песчаного основания дороги\"><img src=\"/assets/portfolio/raboty-13.webp\" alt=\"Подготовка песчаного основания дороги с выравниванием поверхности\" loading=\"lazy\" decoding=\"async\"><span class=\"sg-home-project-card__tag\">Пример объекта</span></a><div class=\"sg-home-project-card__body\"><h3><a href=\"/proekty/pesochnoe-osnovanie-tashirovo/\">Формирование песчаного основания дороги</a></h3><p class=\"sg-home-project-card__description\">Послойное распределение и уплотнение песка при подготовке проезда.</p><a class=\"sg-home-project-card__button\" href=\"/proekty/pesochnoe-osnovanie-tashirovo/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hidden=\"true"
+        },
+        {
+          "offset": 21118,
+          "snippet": "ria-label=\"Подробнее о проекте: Монтаж бетонных бортов на внутреннем проезде\"><img src=\"/assets/portfolio/raboty-10.webp\" alt=\"Бетонные борта по краям подготовленного внутреннего проезда\" loading=\"lazy\" decoding=\"async\"><span class=\"sg-home-project-card__tag\">Пример объекта</span></a><div class=\"sg-home-project-card__body\"><h3><a href=\"/proekty/betonnye-borty-deulino/\">Монтаж бетонных бортов на внутреннем проезде</a></h3><p class=\"sg-home-project-card__description\">Установка бетонных бортов и подготовка границ будущего покрытия.</p><a class=\"sg-home-project-card__button\" href=\"/proekty/betonnye-borty-deulino/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\""
+        },
+        {
+          "offset": 23586,
+          "snippet": "страционного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong></div></div><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демон"
+        },
+        {
+          "offset": 24287,
+          "snippet": "о теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong></div></div><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрацион"
+        },
+        {
+          "offset": 24951,
+          "snippet": "ра демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong></div></div><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демо"
+        },
+        {
+          "offset": 25621,
+          "snippet": "втора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong></div></div><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационно"
+        },
+        {
+          "offset": 26279,
+          "snippet": "автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong></div></div><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонс"
+        },
+        {
+          "offset": 26958,
+          "snippet": "страционного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong></div></div><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автор"
+        },
+        {
+          "offset": 27631,
+          "snippet": "я автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong></div></div><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстр"
+        },
+        {
+          "offset": 28298,
+          "snippet": "тора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong></div></div><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационн"
+        },
+        {
+          "offset": 28981,
+          "snippet": " отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора дем"
+        },
+        {
+          "offset": 29666,
+          "snippet": "ационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong></div></div><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"bt"
+        },
+        {
+          "offset": 29988,
+          "snippet": "ние согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby=\"about-title\"><div class=\"wrap\"><div class=\"company-card\">\r\r\r\n<div class=\"compa"
+        }
+      ],
+      "макет": [
+        {
+          "offset": 22431,
+          "snippet": "инается с опыта</div><h2 id=\"reviews-title\">Наши отзывы <span>и мнение клиентов</span></h2><p>Здесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.</p><div class=\"showcase-disclaimer\">Портреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывами; фотографии клиентов размещайте только с их согласия.</div></div>\r\r\r\n<div class=\"carousel-controls\" aria-label=\"Управление каруселью отзывов\"><button class=\"carousel-arrow\" type=\"button\" data-carousel-prev aria-label=\"Предыдущие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m14.5 5-7 7 7 7\"/></svg></button><button class=\"carousel-arrow\" typ"
+        },
+        {
+          "offset": 23135,
+          "snippet": "-next aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong></div></div><span class=\"review-card__topic\">Ландш"
+        }
+      ]
+    },
+    "site-page-router.php": {
+      "демонстр": [
+        {
+          "offset": 4031439,
+          "snippet": "И ОПЫТ СОТРУДНИЧЕСТВА</span><h2 id=\"sg-demo-reviews-title\">Примеры отзывов по направлениям работ</h2><p>Подборка тематических примеров показывает, как можно описать задачи и впечатления от выполненных работ.</p></div><p class=\"sg-demo-reviews__notice\"><strong>Демонстрационные отзывы.</strong> Тексты и оценки ниже придуманы для показа оформления раздела. Они не являются реальными отзывами клиентов, подтверждёнными заказами или фактическим рейтингом компании.</p><div class=\"sg-demo-reviews__list\">';\n        foreach ($objectVisuals as $index => $object) {\n            $number = str_pad((string)($index + 1), 2, '0', STR_PAD_LEFT);\n            $review = $demoReviewTexts[$index]"
+        },
+        {
+          "offset": 4032208,
+          "snippet": "mo-review--text\" style=\"grid-template-columns:minmax(0,1fr)\"><div class=\"sg-object-row__content\"><div class=\"sg-demo-review__meta\"><span class=\"sg-demo-review__index\">' . $number . '</span><div class=\"sg-demo-review__rating\" aria-label=\"Пять из пяти, условная демонстрационная оценка\"><span class=\"sg-demo-review__stars\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.7 14.8 8.4 21.1 9.3 16.55 13.75 17.62 20 12 17.05 6.38 20l1.07-6.25L2.9 9.3l6.3-.9Z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.7 14.8 8.4 21.1 9.3 16.55 13.75 17.62 20 12 17.05 6.38 20l1.07-6.25L2.9 9.3l6.3-.9Z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.7 14.8 8.4 21.1 9.3 16.55 13.75 17.6"
+        },
+        {
+          "offset": 4040317,
+          "snippet": "тографиях 03, 05 и 09 виден один и тот же ориентир — опора с маркировкой «36А». Кадры показывают расчистку полосы вдоль деревьев, удаление мешающих ветвей и разработку грунта по краям проезда. Повторяющийся ориентир позволяет уверенно объединить снимки в один демонстрационный объект.',\n                'work' => ['Расчистка кустарника и ветвей вдоль проезда', 'Разработка грунта в краевой зоне и формирование рабочей полосы', 'Подготовка обочины и примыканий к дальнейшему устройству покрытия'],\n                'photos' => ['raboty-03.webp', 'raboty-05.webp', 'raboty-09.webp']\n            ],\n            'razrabotka-grunta-novoselki' => [\n                'title' => 'Разработка"
+        },
+        {
+          "offset": 4045835,
+          "snippet": "область',\n                'short' => 'Подвоз дорожной техники на низкорамном трале перед началом работ на площадке.',\n                'description' => 'На снимке запечатрана перевозка дорожной техники: на платформе видны дорожный каток и асфальтоукладчик. Это демонстрация этапа логистики и мобилизации техники. Сам процесс укладки покрытия на данном кадре не показан.',\n                'work' => ['Подготовка техники к выезду на объект', 'Перевозка дорожных машин на низкорамной платформе', 'Организация доставки оборудования к месту производства работ'],\n                'photos' => ['raboty-22.webp']\n            ],\n            'proezd-s-pokrytiem-aksakovo' => [\n              "
+        },
+        {
+          "offset": 4048469,
+          "snippet": "у линии ограждения.',\n                'description' => 'На снимке показана укладка тёмного асфальтового слоя вдоль ограждения и жилого дома. Рабочий выравнивает край покрытия ручным инструментом; рядом остаётся видимым каменистый слой основания. Это отдельный демонстрационный объект, не объединённый с другими асфальтовыми кадрами без визуального совпадения места.',\n                'work' => ['Распределение асфальтового материала по рабочей полосе', 'Ручное выравнивание кромки покрытия', 'Сопряжение нового слоя с подготовленным каменистым основанием'],\n                'photos' => ['raboty-26.webp']\n            ],\n            'shchebenochnaya-povorotnaya-ploshchadka-zhukovk"
+        },
+        {
+          "offset": 4050512,
+          "snippet": "           http_response_code(404);\n                exit('Страница проекта не найдена.');\n            }\n            $project = $projectCatalog[$projectSlug];\n            $photoCount = count($project['photos']);\n            $pageTitle = $project['title'] . ' — демонстрационный проект | Строй Гарант';\n            $pageDescription = $project['short'] . ' Демонстрационный пример по фотографиям.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/' . $projectSlug . '/';\n            $pageHeroTitle = $project['title'];\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ';\n            $pageHeroIntro = $project['short'];\n            $pageHeroImage ="
+        },
+        {
+          "offset": 4050606,
+          "snippet": "        }\n            $project = $projectCatalog[$projectSlug];\n            $photoCount = count($project['photos']);\n            $pageTitle = $project['title'] . ' — демонстрационный проект | Строй Гарант';\n            $pageDescription = $project['short'] . ' Демонстрационный пример по фотографиям.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/' . $projectSlug . '/';\n            $pageHeroTitle = $project['title'];\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ';\n            $pageHeroIntro = $project['short'];\n            $pageHeroImage = '/assets/portfolio/' . $project['photos'][0];\n            $pageBreadcrumbs = [\n              "
+        },
+        {
+          "offset": 4050830,
+          "snippet": "Description = $project['short'] . ' Демонстрационный пример по фотографиям.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/' . $projectSlug . '/';\n            $pageHeroTitle = $project['title'];\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ';\n            $pageHeroIntro = $project['short'];\n            $pageHeroImage = '/assets/portfolio/' . $project['photos'][0];\n            $pageBreadcrumbs = [\n                ['label' => 'Главная', 'url' => '/'],\n                ['label' => 'Проекты', 'url' => '/proekty/'],\n                ['label' => $project['title']]\n            ];\n            $projectSidebar = '<aside class=\"sg-service-side"
+        },
+        {
+          "offset": 4052358,
+          "snippet": "ain = '<article class=\"sg-project-detail\"><div class=\"sg-project-detail__notice\"><span class=\"sg-project-detail__notice-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3 3.5 19h17L12 3Z\"/><path d=\"M12 9v4M12 16.5h.01\"/></svg></span><div><strong>Демонстрационный проект</strong><p>Название объекта и привязка к населённому пункту условные. Описание подготовлено по фотографиям; точный адрес и скрытые этапы работ по снимкам не определяются.</p></div></div>';\n            $main .= '<section class=\"sg-project-detail__overview\"><div><span class=\"sg-eyebrow sg-eyebrow--dark\">УСЛОВНАЯ ЛОКАЦИЯ</span><p class=\"sg-project-detail__location\">' . sgp_escape($project['locati"
+        },
+        {
+          "offset": 4056406,
+          "snippet": "d=\"M5 12h14m-7-7 7 7-7 7\"></path></svg></button></div></dialog><script src=\"/js/portfolio-gallery.js?v=20261207-projects1\" defer></script>';\n            $main .= '<section class=\"sg-project-detail__next\"><a href=\"/proekty/\" class=\"sg-project-detail__back\">Все демонстрационные проекты <span aria-hidden=\"true\">→</span></a></section></article>';\n            $sidebar = $projectSidebar;\n        } else {\n            $pageTitle = 'Демонстрационные проекты — Строй Гарант';\n            $pageDescription = 'Витрина демонстрационных проектов по земляным и дорожным работам, подготовке оснований и благоустройству участков. Названия объектов и локации условные.';\n            $pageCanoni"
+        },
+        {
+          "offset": 4056574,
+          "snippet": "ion class=\"sg-project-detail__next\"><a href=\"/proekty/\" class=\"sg-project-detail__back\">Все демонстрационные проекты <span aria-hidden=\"true\">→</span></a></section></article>';\n            $sidebar = $projectSidebar;\n        } else {\n            $pageTitle = 'Демонстрационные проекты — Строй Гарант';\n            $pageDescription = 'Витрина демонстрационных проектов по земляным и дорожным работам, подготовке оснований и благоустройству участков. Названия объектов и локации условные.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/';\n            $pageHeroTitle = 'Проекты';\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННОЕ ПОРТФОЛИО';\n         "
+        },
+        {
+          "offset": 4056656,
+          "snippet": "back\">Все демонстрационные проекты <span aria-hidden=\"true\">→</span></a></section></article>';\n            $sidebar = $projectSidebar;\n        } else {\n            $pageTitle = 'Демонстрационные проекты — Строй Гарант';\n            $pageDescription = 'Витрина демонстрационных проектов по земляным и дорожным работам, подготовке оснований и благоустройству участков. Названия объектов и локации условные.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/';\n            $pageHeroTitle = 'Проекты';\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННОЕ ПОРТФОЛИО';\n            $pageHeroIntro = 'Примеры объектов, сгруппированные по фотографиям. Откройте пр"
+        },
+        {
+          "offset": 4056956,
+          "snippet": "дорожным работам, подготовке оснований и благоустройству участков. Названия объектов и локации условные.';\n            $pageCanonicalUrl = 'https://' . $host . '/proekty/';\n            $pageHeroTitle = 'Проекты';\n            $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННОЕ ПОРТФОЛИО';\n            $pageHeroIntro = 'Примеры объектов, сгруппированные по фотографиям. Откройте проект, чтобы посмотреть описание работ и снимки каждого объекта.';\n            $pageHeroImage = '/assets/portfolio/raboty-18.webp';\n            $pageBreadcrumbs = [['label' => 'Главная', 'url' => '/'], ['label' => 'Проекты']];\n            $projectNotice = '<div class=\"sg-project-catalog__notice\"><str"
+        },
+        {
+          "offset": 4057380,
+          "snippet": "ки каждого объекта.';\n            $pageHeroImage = '/assets/portfolio/raboty-18.webp';\n            $pageBreadcrumbs = [['label' => 'Главная', 'url' => '/'], ['label' => 'Проекты']];\n            $projectNotice = '<div class=\"sg-project-catalog__notice\"><strong>Демонстрационная витрина.</strong> Фотографии взяты из галереи работ. Названия объектов и населённые пункты указаны условно для показа оформления; точные адреса по фотографиям не определяются.</div>';\n            $projectGrid = '<div class=\"sg-project-catalog__grid\">';\n            foreach ($projectCatalog as $cardSlug => $card) {\n                $cardPhoto = $card['photos'][0];\n                $count = count($card['p"
+        },
+        {
+          "offset": 4059090,
+          "snippet": "0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></article>';\n                $projectGrid .= $cardGrid;\n            }\n            $projectGrid .= '</div>';\n            $main = '<section class=\"sg-project-catalog\" aria-label=\"Демонстрационные проекты\">' . $projectNotice . $projectGrid . '</section>';\n            $sidebar = sgp_info_sidebar($infoItems);\n        }\n    }\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реа"
+        },
+        {
+          "offset": 4059288,
+          "snippet": "     $main = '<section class=\"sg-project-catalog\" aria-label=\"Демонстрационные проекты\">' . $projectNotice . $projectGrid . '</section>';\n            $sidebar = sgp_info_sidebar($infoItems);\n        }\n    }\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные "
+        },
+        {
+          "offset": 4059376,
+          "snippet": "' . $projectNotice . $projectGrid . '</section>';\n            $sidebar = sgp_info_sidebar($infoItems);\n        }\n    }\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстра"
+        },
+        {
+          "offset": 4059626,
+          "snippet": "'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-text-reviews2';\n        $main = $visualGallery;\n    } elseif ($slug === 'raboty') {\n     "
+        },
+        {
+          "offset": 4059691,
+          "snippet": ". Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-text-reviews2';\n        $main = $visualGallery;\n    } elseif ($slug === 'raboty') {\n        $pageTitle = 'Примеры выполненных работ — Строй Гарант';\n     "
+        }
+      ],
+      "demo": [
+        {
+          "offset": 7233,
+          "snippet": "  'blagoustroystvo' => '<path d=\"m3 8 9-5 9 5-9 5-9-5Z\"/><path d=\"m3 13 9 5 9-5\"/><path d=\"m3 17 9 5 9-5\"/>',\n\n\n            'uborka-i-raschistka' => '<path d=\"m14 4 6 6\"/><path d=\"m12 6 6 6\"/><path d=\"M4 20 15 9\"/><path d=\"m2 17 5 5\"/>',\n\n\n            'snos-i-demontazh' => '<path d=\"m14 5 5 5\"/><path d=\"m12 7 4-4 5 5-4 4\"/><path d=\"m3 21 10-10\"/>',\n\n\n            'inzhenernyy-zamer' => '<path d=\"M4 6h16v12H4z\"/><path d=\"M8 6v5M12 6v3M16 6v5\"/>'\n\n\n        ];\n\n\n        $path = $paths[$slug] ?? '<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 8v8M8 12h8\"/>';\n\n\n        return '<svg class=\"sg-svg-icon sg-service-category-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" s"
+        },
+        {
+          "offset": 12428,
+          "snippet": " 'От подготовки грунта и инженерных систем до газона, посадок и мощения. Выберите направление или откройте подробный список работ.';\n        $pageRobots = 'index,follow,max-image-preview:large';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n\n        $homepageCategories = [\n            ['number'=>'01','slug'=>'landshaftnyy-dizayn','title'=>'Ландшафтный дизайн','description'=>'Проектирование сада, рельефа и функциональных зон участка.','url'=>'/uslugi/landshaftnyy-dizayn/','image'=>'/assets/urban-service-parent-01-landscape-design-2026.png','alt'=>'Иллюстрация ландшафтного дизайна и озеленённой территории','icon'=>'<path d=\"M20 4C10 4 5 7 "
+        },
+        {
+          "offset": 15071,
+          "snippet": "ka/','image'=>'/assets/urban-service-parent-06-cleanup-clearing-2026.png','alt'=>'Иллюстрация расчистки и уборки территории','icon'=>'<path d=\"m4 18 2 2 12-12-2-2L4 18Z\"></path><path d=\"m14 4 2-2 4 4-2 2\"></path>'],\n            ['number'=>'07','slug'=>'snos-i-demontazh','title'=>'Снос и демонтаж','description'=>'Демонтаж старых строений, фундаментов и ограждений.','url'=>'/uslugi/snos-i-demontazh/','image'=>'/assets/urban-service-parent-07-demolition-2026.png','alt'=>'Иллюстрация демонтажных работ на строительной площадке','icon'=>'<path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path>'],\n            ['number'=>'08','slug'=>'inzhenernyy-zamer'"
+        },
+        {
+          "offset": 15201,
+          "snippet": "'=>'<path d=\"m4 18 2 2 12-12-2-2L4 18Z\"></path><path d=\"m14 4 2-2 4 4-2 2\"></path>'],\n            ['number'=>'07','slug'=>'snos-i-demontazh','title'=>'Снос и демонтаж','description'=>'Демонтаж старых строений, фундаментов и ограждений.','url'=>'/uslugi/snos-i-demontazh/','image'=>'/assets/urban-service-parent-07-demolition-2026.png','alt'=>'Иллюстрация демонтажных работ на строительной площадке','icon'=>'<path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path>'],\n            ['number'=>'08','slug'=>'inzhenernyy-zamer','title'=>'Инженерный замер','description'=>'Геодезические измерения и подготовка данных для планирования.','url'=>'/uslugi/inzhen"
+        },
+        {
+          "offset": 15255,
+          "snippet": "=\"m14 4 2-2 4 4-2 2\"></path>'],\n            ['number'=>'07','slug'=>'snos-i-demontazh','title'=>'Снос и демонтаж','description'=>'Демонтаж старых строений, фундаментов и ограждений.','url'=>'/uslugi/snos-i-demontazh/','image'=>'/assets/urban-service-parent-07-demolition-2026.png','alt'=>'Иллюстрация демонтажных работ на строительной площадке','icon'=>'<path d=\"M4 17h15l2 2H5z\"></path><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"></path>'],\n            ['number'=>'08','slug'=>'inzhenernyy-zamer','title'=>'Инженерный замер','description'=>'Геодезические измерения и подготовка данных для планирования.','url'=>'/uslugi/inzhenernyy-zamer/','image'=>'/assets/urban-service-parent-0"
+        },
+        {
+          "offset": 145197,
+          "snippet": "viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"/><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"/></svg><span>Связаться и обсудить объект</span></a></section>\n</div>\nSGTEXTONLYPAGE;\n} elseif (($category['url'] ?? '') === '/uslugi/snos-i-demontazh/') {\n            $pageTitle = 'Снос и демонтаж — работы на участке и услуги | Строй Гарант';\n            $pageDescription = 'Снос и демонтаж: обзор подразделов, этапы выполнения, подготовка участка и факторы стоимости. Подбор состава работ с учётом рельефа и задач объекта.';\n            $pageHeroTitle = 'Снос и демонтаж';\n            $pageHeroEyebrow = 'УСЛУГИ · СНОС И ДЕМОНТАЖ';\n            $pageHeroIntro "
+        },
+        {
+          "offset": 161520,
+          "snippet": "h2><p>При комплексном благоустройстве удобно заранее связать покрытие с соседними маршрутами, парковкой, въездом и водоотведением. Посмотрите смежные услуги:</p><div class=\"sg-related-grid\" id=\"service-related\">\n<a class=\"sg-related-link\" href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"/></svg><span>Демонтаж домов и сооружений</span></a>\n<a class=\"sg-related-link\" href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+        },
+        {
+          "offset": 161530,
+          "snippet": "комплексном благоустройстве удобно заранее связать покрытие с соседними маршрутами, парковкой, въездом и водоотведением. Посмотрите смежные услуги:</p><div class=\"sg-related-grid\" id=\"service-related\">\n<a class=\"sg-related-link\" href=\"/uslugi/snos-i-demontazh/demontazh-domov-i-sooruzheniy/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"/></svg><span>Демонтаж домов и сооружений</span></a>\n<a class=\"sg-related-link\" href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable="
+        },
+        {
+          "offset": 161848,
+          "snippet": "x=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"/></svg><span>Демонтаж домов и сооружений</span></a>\n<a class=\"sg-related-link\" href=\"/uslugi/snos-i-demontazh/demontazh-fundamenta/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><path d=\"M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v1\"/></svg><span>Демонтаж фундамента</span></a>\n<a class=\"sg-related-link\"
+TASK_FINISHED
