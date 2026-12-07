@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Guide — Зелёный Мастер</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="sg-layout">
+        <aside class="sg-sidebar">
+            <h2>Зелёный Мастер<br>Style Guide</h2>
+            <nav class="sg-nav">
+                <a href="#overview" class="active">1. Обзор</a>
+                <a href="#homepage">2. Главная страница</a>
+                <a href="#colors">3. Цвета и токены</a>
+                <a href="#typography">4. Типографика</a>
+                <a href="#buttons">5. Кнопки</a>
+                <a href="#forms">6. Формы</a>
+                <a href="#cards">7. Карточки</a>
+                <a href="#navigation">8. Навигация</a>
+                <a href="#ui-elements">9. UI Элементы</a>
+                <a href="#patterns">10. Паттерны</a>
+                <a href="#media">11. Медиа</a>
+                <a href="#templates">12. Шаблоны</a>
+                <a href="#responsive">13. Адаптивность</a>
+                <a href="#accessibility">14. Доступность</a>
+                <a href="#handoff">15. Инструкция</a>
+                <a href="#motion">16. Анимации</a>
+                <a href="#icons">17. Иконография</a>
+                <a href="#surfaces">18. Фоны</a>
+                <a href="#lab">19. Лаборатория</a>
+                <a href="#contrast">20. Контраст</a>
+                <a href="#overlays">21. Модальные окна</a>
+                <a href="#cookies">22. Cookie consent</a>
+                <a href="#responsive-qa">23. Адаптивность QA</a>
+            </nav>
+            <div style="margin-top: 40px;">
+                <a href="index.html" class="btn btn-primary" style="width: 100%;">На главную</a>
+            </div>
+        </aside>
+        
+        <main class="sg-main">
+            <section id="overview" class="sg-section">
+                <h2>1. Обзор</h2>
+                <p>Дизайн-система для сайта «Зелёный Мастер». Визуальный язык основан на природных оттенках, контрастном акцентном цвете и чистых формах. Система предназначена для создания ощущения надежности, профессионализма и близости к природе.</p>
+            </section>
+
+            <section id="homepage" class="sg-section">
+                <h2>2. Главная страница</h2>
+                <p>Полноценная реализация главной страницы доступна по ссылке ниже.</p>
+                <a href="index.html" class="btn btn-primary" target="_blank">Открыть главную страницу <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </section>
+
+            <section id="colors" class="sg-section">
+                <h2>3. Цвета и токены</h2>
+                <p>Основная палитра включает глубокий зеленый, яркий лаймовый акцент и нейтральные оттенки для фонов и текста.</p>
+                <div class="sg-grid">
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #2d5a27;">#2d5a27<br>Primary</div>
+                        <strong>Основной зеленый</strong><br>Логотип, заголовки, фоны иконок
+                    </div>
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #a4e113; color: #1a1a1a;">#a4e113<br>Accent</div>
+                        <strong>Лаймовый акцент</strong><br>CTA кнопки, активные элементы
+                    </div>
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #102912;">#102912<br>Dark BG</div>
+                        <strong>Темный фон</strong><br>Hero overlay, контрастные секции
+                    </div>
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #f8faf8; border: 1px solid #ddd; color: #333;">#f8faf8<br>Light BG</div>
+                        <strong>Светлый фон</strong><br>Секции, карточки стайлгайда
+                    </div>
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #1a1a1a;">#1a1a1a<br>Text</div>
+                        <strong>Основной текст</strong><br>Заголовки, параграфы
+                    </div>
+                    <div class="sg-box">
+                        <div class="color-swatch" style="background: #666666;">#666666<br>Muted</div>
+                        <strong>Второстепенный текст</strong><br>Описания, подписи
+                    </div>
+                </div>
+            </section>
+
+            <section id="typography" class="sg-section">
+                <h2>4. Типографика</h2>
+                <p>Используется шрифт Montserrat (основной) и Caveat (акцентный рукописный).</p>
+                <div class="sg-box" style="display: flex; flex-direction: column; gap: 24px;">
+                    <div>
+                        <div style="font-size: 12px; color: #999; margin-bottom: 8px;">Accent / Caveat / 36px</div>
+                        <div style="font-family: var(--font-script); font-size: 36px; color: var(--color-primary); line-height: 1;">Красивые участки начинаются с нас</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 12px; color: #999; margin-bottom: 8px;">H1 / 72px / 800</div>
+                        <h1 style="font-size: 48px; font-weight: 800; margin: 0; line-height: 1.1;">Участок мечты</h1>
+                    </div>
+                    <div>
+                        <div style="font-size: 12px; color: #999; margin-bottom: 8px;">H2 / 44px / 800</div>
+                        <h2 style="font-size: 32px; font-weight: 800; margin: 0; color: var(--color-primary);">Создаём пространство</h2>
+                    </div>
+                    <div>
+                        <div style="font-size: 12px; color: #999; margin-bottom: 8px;">Body / 16px / 400</div>
+                        <p style="font-size: 16px; margin: 0; color: var(--color-text-muted);">Профессионально выполняем земляные работы, озеленение и благоустройство участков любой сложности.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="buttons" class="sg-section">
+                <h2>5. Кнопки</h2>
+                <p>Кнопки имеют скругленные углы и четкие состояния.</p>
+                <div class="sg-grid">
+                    <div class="sg-box">
+                        <strong style="display: block; margin-bottom: 16px;">Primary</strong>
+                        <div class="btn-row">
+                            <a href="#" class="btn btn-primary">Получить расчёт <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                            <a href="#" class="btn btn-primary btn-sm">Small</a>
+                        </div>
+                    </div>
+                    <div class="sg-box">
+                        <strong style="display: block; margin-bottom: 16px;">Outline</strong>
+                        <div class="btn-row">
+                            <a href="#" class="btn btn-outline">Подробнее</a>
+                            <button class="btn btn-outline" disabled>Disabled</button>
+                        </div>
+                    </div>
+                    <div class="sg-box">
+                        <strong style="display: block; margin-bottom: 16px;">Icon Button</strong>
+                        <div class="btn-row">
+                            <a href="#" class="card-btn" style="align-self: flex-start;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="forms" class="sg-section">
+                <h2>6. Формы</h2>
+                <p>Элементы форм должны быть крупными и удобными для мобильных устройств.</p>
+                <div class="sg-grid">
+                    <div class="sg-box">
+                        <div class="input-group">
+                            <label>Ваше имя</label>
+                            <input type="text" class="input-field" placeholder="Иван Иванов">
+                        </div>
+                        <div class="input-group">
+                            <label>Телефон</label>
+                            <input type="tel" class="input-field" placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <a href="#" class="btn btn-primary" style="width: 100%;">Отправить</a>
+                    </div>
+                    <div class="sg-box">
+                        <div class="input-group">
+                            <label style="color: #e53935;">Email (Ошибка)</label>
+                            <input type="email" class="input-field error" value="mail@mail">
+                            <div class="input-error-text">Введите корректный email</div>
+                        </div>
+                        <div class="input-group">
+                            <label>Комментарий</label>
+                            <textarea class="input-field" rows="3"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cards" class="sg-section">
+                <h2>7. Карточки</h2>
+                <p>Карточки услуг с изображением, иконкой и призывом к действию.</p>
+                <div style="max-width: 320px;">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="assets/service-lawn.svg" alt="Газон">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12C12 7 7 4 7 4c0 5 5 8 5 8zM12 12c0-5 5-8 5-8 0 5-5 8-5 8z"/></svg></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Газон</h3>
+                            <p class="card-desc">Устройство рулонного и посевного газона.</p>
+                            <a href="#" class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="navigation" class="sg-section">
+                <h2>8. Навигация</h2>
+                <p>Шапка, хлебные крошки и пагинация.</p>
+                <div class="sg-box">
+                    <p style="font-size: 14px; margin-bottom: 16px; color: #666;">Хлебные крошки:</p>
+                    <div style="font-size: 14px; margin-bottom: 24px;">
+                        <a href="#" style="color: var(--color-primary);">Главная</a> / 
+                        <a href="#" style="color: var(--color-primary);">Услуги</a> / 
+                        <span style="color: #999;">Газон</span>
+                    </div>
+                    <p style="font-size: 14px; margin-bottom: 16px; color: #666;">Пагинация:</p>
+                    <div style="display: flex; gap: 8px;">
+                        <a href="#" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--color-border); border-radius: 8px;">1</a>
+                        <a href="#" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-primary); color: #fff;">2</a>
+                        <a href="#" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--color-border); border-radius: 8px;">3</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ui-elements" class="sg-section">
+                <h2>9. UI Элементы</h2>
+                <p>Бейджи, алерты и подсказки.</p>
+                <div class="sg-grid">
+                    <div class="sg-box">
+                        <span class="badge badge-success">Успешно</span>
+                        <span class="badge badge-error">Ошибка</span>
+                    </div>
+                    <div class="sg-box">
+                        <div class="alert alert-success">Заявка успешно отправлена!</div>
+                        <div class="alert alert-info">Мы свяжемся с вами в течение 15 минут.</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="patterns" class="sg-section">
+                <h2>10. Паттерны</h2>
+                <p>Композиционные блоки, используемые на сайте.</p>
+                <div class="alert alert-info">Hero-блок, Сетка карточек, Блок с преимуществами (текст + иконки).</div>
+            </section>
+
+            <section id="media" class="sg-section">
+                <h2>11. Медиа</h2>
+                <p>Правила использования изображений.</p>
+                <ul style="font-size: 14px; color: #666; line-height: 1.8; padding-left: 20px;">
+                    <li>Hero-фото: широкоформатные, 1920x1080, object-fit: cover.</li>
+                    <li>Карточки услуг: 600x400, соотношение 3:2.</li>
+                    <li>Ленивая загрузка (loading="lazy") для изображений ниже первого экрана.</li>
+                </ul>
+            </section>
+
+            <section id="templates" class="sg-section">
+                <h2>12. Шаблоны страниц</h2>
+                <p>В демо-проекте реализована главная страница. В реальном проекте сюда добавляются шаблоны услуг, портфолио, контактов и т.д.</p>
+            </section>
+
+            <section id="responsive" class="sg-section">
+                <h2>13. Адаптивность</h2>
+                <p>Breakpoint-ы: 1200px (планшет), 768px (мобильный).</p>
+                <div class="alert alert-info">Сетка карточек перестраивается с 5 колонок на 3 и затем на 1.</div>
+            </section>
+
+            <section id="accessibility" class="sg-section">
+                <h2>14. Доступность</h2>
+                <p>Все интерактивные элементы имеют видимый фокус. Цветовые контрасты соответствуют стандартам WCAG AA.</p>
+            </section>
+
+            <section id="handoff" class="sg-section">
+                <h2>15. Инструкция разработчика</h2>
+                <p>Для изменения цветов отредактируйте переменные в <code>:root</code> файла <code>css/style.css</code>. Для добавления новой страницы создайте HTML-файл и подключите общие стили.</p>
+            </section>
+
+            <section id="motion" class="sg-section">
+                <h2>16. Анимации</h2>
+                <p>Плавные переходы 0.3s ease. Для карточек используется hover-эффект поднятия и масштабирования картинки.</p>
+            </section>
+
+            <section id="icons" class="sg-section">
+                <h2>17. Иконография</h2>
+                <p>Используются SVG-иконки с закругленными линиями (stroke-linecap: round). Цвет наследуется через currentColor.</p>
+                <div class="sg-grid" style="grid-template-columns: repeat(4, 1fr);">
+                    <div class="sg-box" style="text-align: center;"><svg width="32" height="32" style="color: var(--color-primary); margin: 0 auto 8px;" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C15 20 20 13 20 7V2h-3v6z"/></svg><br>Leaf</div>
+                    <div class="sg-box" style="text-align: center;"><svg width="32" height="32" style="color: var(--color-primary); margin: 0 auto 8px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18M9 21H5a2 2 0 0 1-2-2V9m18 0v10a2 2 0 0 1-2 2h-4M9 9V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4"/></svg><br>Tractor</div>
+                    <div class="sg-box" style="text-align: center;"><svg width="32" height="32" style="color: var(--color-primary); margin: 0 auto 8px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12C12 7 7 4 7 4c0 5 5 8 5 8zM12 12c0-5 5-8 5-8 0 5-5 8-5 8z"/></svg><br>Grass</div>
+                    <div class="sg-box" style="text-align: center;"><svg width="32" height="32" style="color: var(--color-primary); margin: 0 auto 8px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg><br>Water</div>
+                </div>
+            </section>
+
+            <section id="surfaces" class="sg-section">
+                <h2>18. Фоны</h2>
+                <p>Основные поверхности: белый (#ffffff), светло-зеленый (#f8faf8) и темный (#102912) для контрастных секций.</p>
+            </section>
+
+            <section id="lab" class="sg-section">
+                <h2>19. Лаборатория эффектов</h2>
+                <p>Интерактивные состояния: наведите на кнопку или карточку.</p>
+                <div class="btn-row">
+                    <a href="#" class="btn btn-primary">Наведи на меня</a>
+                    <a href="#" class="btn btn-outline">Hover эффект</a>
+                </div>
+            </section>
+
+            <section id="contrast" class="sg-section">
+                <h2>20. Контраст</h2>
+                <p>Проверка контраста текста на фонах.</p>
+                <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                    <div style="background: #2d5a27; color: #fff; padding: 16px; border-radius: 8px;">Белый на темно-зеленом</div>
+                    <div style="background: #a4e113; color: #1a1a1a; padding: 16px; border-radius: 8px;">Черный на лаймовом</div>
+                </div>
+            </section>
+
+            <section id="overlays" class="sg-section">
+                <h2>21. Модальные окна</h2>
+                <p>Демонстрация работы модального окна.</p>
+                <button id="modal-trigger" class="btn btn-primary">Открыть модальное окно</button>
+            </section>
+
+            <section id="cookies" class="sg-section">
+                <h2>22. Cookie consent</h2>
+                <p>Баннер согласия на использование cookie реализован на главной странице.</p>
+            </section>
+
+            <section id="responsive-qa" class="sg-section">
+                <h2>23. Адаптивность QA</h2>
+                <p>Тестируйте сайт на разных ширинах экрана (320px, 768px, 1024px, 1440px). Горизонтальный скролл отсутствует.</p>
+            </section>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3 style="margin-bottom: 16px; color: var(--color-primary);">Пример модального окна</h3>
+            <p style="margin-bottom: 24px;">Это демонстрация работы оверлеев. Нажмите Esc или кликните вне окна, чтобы закрыть.</p>
+            <button class="btn btn-primary" id="modal-close-btn" onclick="document.getElementById('modal-overlay').classList.remove('active')">Понятно</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

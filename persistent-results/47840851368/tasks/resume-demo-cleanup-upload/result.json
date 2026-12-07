@@ -1,0 +1,32 @@
+{
+  "id": "resume-demo-cleanup-upload",
+  "name": "Resume PHP router transfer and publish the remaining prevalidated files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 64.399,
+  "started_at_utc": "2026-12-07T14:21:53.524006+00:00",
+  "finished_at_utc": "2026-12-07T14:22:57.926687+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\resume-demo-cleanup-upload\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/resume-demo-cleanup-upload/workspace",
+  "stdout": "tasks/resume-demo-cleanup-upload/stdout.log",
+  "stderr": "tasks/resume-demo-cleanup-upload/stderr.log",
+  "artifacts": [
+    "tasks/resume-demo-cleanup-upload/artifacts/cleanup-resume-report.json",
+    "tasks/resume-demo-cleanup-upload/artifacts/prechange/index.php",
+    "tasks/resume-demo-cleanup-upload/artifacts/prechange/site-page-router.php",
+    "tasks/resume-demo-cleanup-upload/artifacts/prechange/styleguide.html",
+    "tasks/resume-demo-cleanup-upload/artifacts/staged/index.php",
+    "tasks/resume-demo-cleanup-upload/artifacts/staged/site-page-router.php",
+    "tasks/resume-demo-cleanup-upload/artifacts/staged/styleguide.html",
+    "tasks/resume-demo-cleanup-upload/artifacts/prechange/css/internal-pages.css",
+    "tasks/resume-demo-cleanup-upload/artifacts/staged/css/internal-pages.css"
+  ],
+  "error": null
+}

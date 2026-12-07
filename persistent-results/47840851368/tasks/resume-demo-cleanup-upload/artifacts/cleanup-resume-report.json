@@ -1,0 +1,89 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "old_sha256": {
+    "index.php": "cfca4faf4dc336bf9fb6a24d05c34b5e470243d5e01925cff447c8f7fe8c3ab6",
+    "site-page-router.php": "19815422f38c88c8f527c2713a20195f8ef3a962c22f9254e6c125584217a461",
+    "styleguide.html": "d8bdb75238ba75ef8b9049107470f6a029edf9815b15ca0bb6d7291f045637de",
+    "css/internal-pages.css": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd"
+  },
+  "new_sha256": {
+    "index.php": "8e4b59f004443bfe1316dda5f43e0ee0628fed81f8ae076e4d60f649523bed66",
+    "site-page-router.php": "6ac72bb38a7958cea1ebc2aea2679a2d253b2ca5b0ceb530a6dbe988f65b28dd",
+    "styleguide.html": "ed9f65c1c94fc730c9a61f42902dfe8ef210e27d9f9333558712407deaf7b223",
+    "css/internal-pages.css": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e"
+  },
+  "old_sizes": {
+    "index.php": 42651,
+    "site-page-router.php": 5823336,
+    "styleguide.html": 22507,
+    "css/internal-pages.css": 43653
+  },
+  "new_sizes": {
+    "index.php": 26966,
+    "site-page-router.php": 5778444,
+    "styleguide.html": 22398,
+    "css/internal-pages.css": 27799
+  },
+  "resumed_upload_id": "87abc7d7c19432bb2aa07fda7bd36326",
+  "backups": "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\resume-demo-cleanup-upload\\artifacts\\prechange",
+  "staging": "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\resume-demo-cleanup-upload\\artifacts\\staged",
+  "site_files_modified": true,
+  "upload_results": [
+    {
+      "path": "site-page-router.php",
+      "status": "resumed",
+      "result": {
+        "upload_id": "87abc7d7c19432bb2aa07fda7bd36326",
+        "path": "site-page-router.php",
+        "bytes": 5778444,
+        "sha256": "6ac72bb38a7958cea1ebc2aea2679a2d253b2ca5b0ceb530a6dbe988f65b28dd",
+        "backup": "private-backups/site-page-router.20261207_172247.437a6cda.php.bak",
+        "committed": true
+      }
+    },
+    {
+      "path": "index.php",
+      "status": "uploaded",
+      "result": {
+        "upload_id": "1baf09080769a42a6fbbc44bd53c7bc3",
+        "path": "index.php",
+        "bytes": 26966,
+        "sha256": "8e4b59f004443bfe1316dda5f43e0ee0628fed81f8ae076e4d60f649523bed66",
+        "backup": "private-backups/index.20261207_172250.a9a0d767.php.bak",
+        "committed": true
+      }
+    },
+    {
+      "path": "styleguide.html",
+      "status": "uploaded",
+      "result": {
+        "upload_id": "8ad1896d3ecc0d0ce3ce629876878903",
+        "path": "styleguide.html",
+        "bytes": 22398,
+        "sha256": "ed9f65c1c94fc730c9a61f42902dfe8ef210e27d9f9333558712407deaf7b223",
+        "backup": "private-backups/styleguide.20261207_172253.22acf089.html.bak",
+        "committed": true
+      }
+    },
+    {
+      "path": "css/internal-pages.css",
+      "status": "uploaded",
+      "result": {
+        "upload_id": "e9f6386e2b60bd6292fb5237f4be4190",
+        "path": "css/internal-pages.css",
+        "bytes": 27799,
+        "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+        "backup": "private-backups/css/internal-pages.20261207_172255.1b75a034.css.bak",
+        "committed": true
+      }
+    }
+  ],
+  "remote_sha256": {
+    "index.php": "8e4b59f004443bfe1316dda5f43e0ee0628fed81f8ae076e4d60f649523bed66",
+    "site-page-router.php": "6ac72bb38a7958cea1ebc2aea2679a2d253b2ca5b0ceb530a6dbe988f65b28dd",
+    "styleguide.html": "ed9f65c1c94fc730c9a61f42902dfe8ef210e27d9f9333558712407deaf7b223",
+    "css/internal-pages.css": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e"
+  }
+}
