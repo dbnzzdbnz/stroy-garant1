@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T10:44:19.903660+00:00",
+  "finished_at_utc": "2026-12-07T10:44:19.913709+00:00",
+  "total_duration_seconds": 0.01,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-production-cleanup-20261207",
+      "name": "Back up, safely replace fake review sections on homepage and /otzyvy/, fix homepage 'Подробнее' destinations, lint and browser-verify",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": null,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 0.002,
+      "started_at_utc": "2026-12-07T10:44:19.911698+00:00",
+      "finished_at_utc": "2026-12-07T10:44:19.913709+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-production-cleanup-20261207/workspace",
+      "stdout": "tasks/reviews-production-cleanup-20261207/stdout.log",
+      "stderr": "tasks/reviews-production-cleanup-20261207/stderr.log",
+      "artifacts": [],
+      "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 130-138: character maps to <undefined>",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
