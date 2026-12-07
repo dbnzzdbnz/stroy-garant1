@@ -1,0 +1,25 @@
+{
+  "id": "homepage-projects-final-verification-20261207",
+  "name": "Verify live site hashes, backups, photo decode, menu and contacts anchor",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 31.603,
+  "started_at_utc": "2026-12-07T08:45:59.921408+00:00",
+  "finished_at_utc": "2026-12-07T08:46:31.524108+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-projects-final-verification-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-projects-final-verification-20261207/workspace",
+  "stdout": "tasks/homepage-projects-final-verification-20261207/stdout.log",
+  "stderr": "tasks/homepage-projects-final-verification-20261207/stderr.log",
+  "artifacts": [
+    "tasks/homepage-projects-final-verification-20261207/artifacts/homepage-projects-desktop-verified.png",
+    "tasks/homepage-projects-final-verification-20261207/artifacts/homepage-projects-mobile-verified.png"
+  ],
+  "error": "Task process exited with code 1."
+}
