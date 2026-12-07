@@ -1,0 +1,3797 @@
+PORTFOLIO_PATH_DIAGNOSTIC=SUCCESS
+{
+  "preflight": {
+    "handler_version": "2.5.0",
+    "ping": true,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "root": {
+    "ok": true,
+    "items": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size": 2023,
+        "modified": 1796023084
+      },
+      {
+        "name": "001.png",
+        "path": "001.png",
+        "type": "file",
+        "size": 2473566,
+        "modified": 1795862802
+      },
+      {
+        "name": "1",
+        "path": "1",
+        "type": "directory",
+        "size": null,
+        "modified": 1793008675
+      },
+      {
+        "name": "2",
+        "path": "2",
+        "type": "directory",
+        "size": null,
+        "modified": 1796624899
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 157,
+        "modified": 1793000903
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size": null,
+        "modified": 1796598263
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796130243
+      },
+      {
+        "name": "company-information.html",
+        "path": "company-information.html",
+        "type": "file",
+        "size": 9325,
+        "modified": 1795956645
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796127213
+      },
+      {
+        "name": "css",
+        "path": "css",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623503
+      },
+      {
+        "name": "favicon.ico",
+        "path": "favicon.ico",
+        "type": "file",
+        "size": 123058,
+        "modified": 1795961165
+      },
+      {
+        "name": "form-handler.php",
+        "path": "form-handler.php",
+        "type": "file",
+        "size": 9126,
+        "modified": 1796046166
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size": 171504,
+        "modified": 1795972460
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 45015,
+        "modified": 1796564125
+      },
+      {
+        "name": "js",
+        "path": "js",
+        "type": "directory",
+        "size": null,
+        "modified": 1796594563
+      },
+      {
+        "name": "kontakty.php",
+        "path": "kontakty.php",
+        "type": "file",
+        "size": 20447,
+        "modified": 1796024776
+      },
+      {
+        "name": "page-checklist-before-sitemap-fix-20261203.html",
+        "path": "page-checklist-before-sitemap-fix-20261203.html",
+        "type": "file",
+        "size": 95224,
+        "modified": 1796307232
+      },
+      {
+        "name": "page-checklist.html",
+        "path": "page-checklist.html",
+        "type": "file",
+        "size": 95086,
+        "modified": 1796307234
+      },
+      {
+        "name": "page-template.php",
+        "path": "page-template.php",
+        "type": "file",
+        "size": 4933,
+        "modified": 1796046160
+      },
+      {
+        "name": "personal-data-consent.html",
+        "path": "personal-data-consent.html",
+        "type": "file",
+        "size": 10813,
+        "modified": 1795956644
+      },
+      {
+        "name": "privacy-policy.html",
+        "path": "privacy-policy.html",
+        "type": "file",
+        "size": 15031,
+        "modified": 1795956642
+      },
+      {
+        "name": "private-backups",
+        "path": "private-backups",
+        "type": "directory",
+        "size": null,
+        "modified": 1796624300
+      },
+      {
+        "name": "robots.txt",
+        "path": "robots.txt",
+        "type": "file",
+        "size": 113,
+        "modified": 1796046169
+      },
+      {
+        "name": "seo_standard_stroy_garant.md",
+        "path": "seo_standard_stroy_garant.md",
+        "type": "file",
+        "size": 78270,
+        "modified": 1796063969
+      },
+      {
+        "name": "service-pages.json",
+        "path": "service-pages.json",
+        "type": "file",
+        "size": 47433,
+        "modified": 1796023078
+      },
+      {
+        "name": "service-terms.html",
+        "path": "service-terms.html",
+        "type": "file",
+        "size": 9827,
+        "modified": 1795956646
+      },
+      {
+        "name": "site-footer.php",
+        "path": "site-footer.php",
+        "type": "file",
+        "size": 14245,
+        "modified": 1796594559
+      },
+      {
+        "name": "site-header.php",
+        "path": "site-header.php",
+        "type": "file",
+        "size": 221203,
+        "modified": 1796598894
+      },
+      {
+        "name": "site-page-router.php",
+        "path": "site-page-router.php",
+        "type": "file",
+        "size": 5780811,
+        "modified": 1796624339
+      },
+      {
+        "name": "sitemap.xml",
+        "path": "sitemap.xml",
+        "type": "file",
+        "size": 19653,
+        "modified": 1796117578
+      },
+      {
+        "name": "spasibo.php",
+        "path": "spasibo.php",
+        "type": "file",
+        "size": 2681,
+        "modified": 1796047001
+      },
+      {
+        "name": "styleguide.html",
+        "path": "styleguide.html",
+        "type": "file",
+        "size": 22507,
+        "modified": 1793000903
+      },
+      {
+        "name": "Логотип «Стройгарант» с экскаватором.png",
+        "path": "Логотип «Стройгарант» с экскаватором.png",
+        "type": "file",
+        "size": 1709982,
+        "modified": 1795889162
+      }
+    ]
+  },
+  "js": {
+    "ok": true,
+    "items": [
+      {
+        "name": "contact-ui.js",
+        "path": "js/contact-ui.js",
+        "type": "file",
+        "size": 24963,
+        "modified": 1796594563
+      },
+      {
+        "name": "main.js",
+        "path": "js/main.js",
+        "type": "file",
+        "size": 2367,
+        "modified": 1793000902
+      },
+      {
+        "name": "mobile-navigation.js",
+        "path": "js/mobile-navigation.js",
+        "type": "file",
+        "size": 4545,
+        "modified": 1795969395
+      }
+    ]
+  },
+  "assets": {
+    "ok": true,
+    "items": [
+      {
+        "name": "3d-vizualizatsiya-materials.webp",
+        "path": "assets/3d-vizualizatsiya-materials.webp",
+        "type": "file",
+        "size": 89800,
+        "modified": 1796376357
+      },
+      {
+        "name": "3d-vizualizatsiya-model.webp",
+        "path": "assets/3d-vizualizatsiya-model.webp",
+        "type": "file",
+        "size": 27740,
+        "modified": 1796376355
+      },
+      {
+        "name": "3d-vizualizatsiya-overview.webp",
+        "path": "assets/3d-vizualizatsiya-overview.webp",
+        "type": "file",
+        "size": 87658,
+        "modified": 1796376353
+      },
+      {
+        "name": "3d-vizualizatsiya-result.webp",
+        "path": "assets/3d-vizualizatsiya-result.webp",
+        "type": "file",
+        "size": 106076,
+        "modified": 1796376359
+      },
+      {
+        "name": "apple-pruning-01.svg",
+        "path": "assets/apple-pruning-01.svg",
+        "type": "file",
+        "size": 2673,
+        "modified": 1796115327
+      },
+      {
+        "name": "apple-pruning-02.svg",
+        "path": "assets/apple-pruning-02.svg",
+        "type": "file",
+        "size": 2630,
+        "modified": 1796115328
+      },
+      {
+        "name": "apple-pruning-03.svg",
+        "path": "assets/apple-pruning-03.svg",
+        "type": "file",
+        "size": 2640,
+        "modified": 1796115329
+      },
+      {
+        "name": "apple-pruning-04.svg",
+        "path": "assets/apple-pruning-04.svg",
+        "type": "file",
+        "size": 2595,
+        "modified": 1796115329
+      },
+      {
+        "name": "avtopoliv-gazona-finished.webp",
+        "path": "assets/avtopoliv-gazona-finished.webp",
+        "type": "file",
+        "size": 93320,
+        "modified": 1796335210
+      },
+      {
+        "name": "avtopoliv-gazona-overview.webp",
+        "path": "assets/avtopoliv-gazona-overview.webp",
+        "type": "file",
+        "size": 96230,
+        "modified": 1796335204
+      },
+      {
+        "name": "avtopoliv-gazona-sprinkler-installation.webp",
+        "path": "assets/avtopoliv-gazona-sprinkler-installation.webp",
+        "type": "file",
+        "size": 104252,
+        "modified": 1796335208
+      },
+      {
+        "name": "avtopoliv-gazona-sprinkler-layout.webp",
+        "path": "assets/avtopoliv-gazona-sprinkler-layout.webp",
+        "type": "file",
+        "size": 86520,
+        "modified": 1796335207
+      },
+      {
+        "name": "berry-pruning-01.svg",
+        "path": "assets/berry-pruning-01.svg",
+        "type": "file",
+        "size": 2528,
+        "modified": 1796115633
+      },
+      {
+        "name": "berry-pruning-02.svg",
+        "path": "assets/berry-pruning-02.svg",
+        "type": "file",
+        "size": 2504,
+        "modified": 1796115634
+      },
+      {
+        "name": "berry-pruning-03.svg",
+        "path": "assets/berry-pruning-03.svg",
+        "type": "file",
+        "size": 2569,
+        "modified": 1796115635
+      },
+      {
+        "name": "berry-pruning-04.svg",
+        "path": "assets/berry-pruning-04.svg",
+        "type": "file",
+        "size": 2581,
+        "modified": 1796115635
+      },
+      {
+        "name": "betonnaya-otmostka-base-refresh-20261204.webp",
+        "path": "assets/betonnaya-otmostka-base-refresh-20261204.webp",
+        "type": "file",
+        "size": 85024,
+        "modified": 1796379944
+      },
+      {
+        "name": "betonnaya-otmostka-overview-refresh-20261204.webp",
+        "path": "assets/betonnaya-otmostka-overview-refresh-20261204.webp",
+        "type": "file",
+        "size": 60090,
+        "modified": 1796379941
+      },
+      {
+        "name": "betonnaya-otmostka-pouring-refresh-20261204.webp",
+        "path": "assets/betonnaya-otmostka-pouring-refresh-20261204.webp",
+        "type": "file",
+        "size": 60258,
+        "modified": 1796379945
+      },
+      {
+        "name": "betonnaya-otmostka-result-refresh-20261204.webp",
+        "path": "assets/betonnaya-otmostka-result-refresh-20261204.webp",
+        "type": "file",
+        "size": 54274,
+        "modified": 1796379947
+      },
+      {
+        "name": "board-path-01.webp",
+        "path": "assets/board-path-01.webp",
+        "type": "file",
+        "size": 243124,
+        "modified": 1796114012
+      },
+      {
+        "name": "board-path-02.webp",
+        "path": "assets/board-path-02.webp",
+        "type": "file",
+        "size": 35934,
+        "modified": 1796114012
+      },
+      {
+        "name": "board-path-03.webp",
+        "path": "assets/board-path-03.webp",
+        "type": "file",
+        "size": 8386,
+        "modified": 1796114013
+      },
+      {
+        "name": "board-path-04.webp",
+        "path": "assets/board-path-04.webp",
+        "type": "file",
+        "size": 52722,
+        "modified": 1796114014
+      },
+      {
+        "name": "branch-chipping-01.svg",
+        "path": "assets/branch-chipping-01.svg",
+        "type": "file",
+        "size": 2389,
+        "modified": 1796116746
+      },
+      {
+        "name": "branch-chipping-02.svg",
+        "path": "assets/branch-chipping-02.svg",
+        "type": "file",
+        "size": 2434,
+        "modified": 1796116746
+      },
+      {
+        "name": "branch-chipping-03.svg",
+        "path": "assets/branch-chipping-03.svg",
+        "type": "file",
+        "size": 2432,
+        "modified": 1796116747
+      },
+      {
+        "name": "branch-chipping-04.svg",
+        "path": "assets/branch-chipping-04.svg",
+        "type": "file",
+        "size": 2370,
+        "modified": 1796116748
+      },
+      {
+        "name": "brick-fence-columns-foundation.webp",
+        "path": "assets/brick-fence-columns-foundation.webp",
+        "type": "file",
+        "size": 108802,
+        "modified": 1796321526
+      },
+      {
+        "name": "brick-fence-masonry-removal.webp",
+        "path": "assets/brick-fence-masonry-removal.webp",
+        "type": "file",
+        "size": 88010,
+        "modified": 1796321521
+      },
+      {
+        "name": "brick-fence-overview.webp",
+        "path": "assets/brick-fence-overview.webp",
+        "type": "file",
+        "size": 94162,
+        "modified": 1796321517
+      },
+      {
+        "name": "brick-fence-rubble-sorting.webp",
+        "path": "assets/brick-fence-rubble-sorting.webp",
+        "type": "file",
+        "size": 113188,
+        "modified": 1796321530
+      },
+      {
+        "name": "brick-house-demolition-01.svg",
+        "path": "assets/brick-house-demolition-01.svg",
+        "type": "file",
+        "size": 2361,
+        "modified": 1796117562
+      },
+      {
+        "name": "brick-house-demolition-02.svg",
+        "path": "assets/brick-house-demolition-02.svg",
+        "type": "file",
+        "size": 2388,
+        "modified": 1796117562
+      },
+      {
+        "name": "brick-house-demolition-03.svg",
+        "path": "assets/brick-house-demolition-03.svg",
+        "type": "file",
+        "size": 2411,
+        "modified": 1796117563
+      },
+      {
+        "name": "brick-house-demolition-04.svg",
+        "path": "assets/brick-house-demolition-04.svg",
+        "type": "file",
+        "size": 2313,
+        "modified": 1796117564
+      },
+      {
+        "name": "bruschatka-path-01.webp",
+        "path": "assets/bruschatka-path-01.webp",
+        "type": "file",
+        "size": 26782,
+        "modified": 1796114345
+      },
+      {
+        "name": "bruschatka-path-02.webp",
+        "path": "assets/bruschatka-path-02.webp",
+        "type": "file",
+        "size": 37682,
+        "modified": 1796114345
+      },
+      {
+        "name": "bruschatka-path-03.webp",
+        "path": "assets/bruschatka-path-03.webp",
+        "type": "file",
+        "size": 213896,
+        "modified": 1796114346
+      },
+      {
+        "name": "bruschatka-path-04.webp",
+        "path": "assets/bruschatka-path-04.webp",
+        "type": "file",
+        "size": 161746,
+        "modified": 1796114348
+      },
+      {
+        "name": "building-demolition-01.svg",
+        "path": "assets/building-demolition-01.svg",
+        "type": "file",
+        "size": 2409,
+        "modified": 1796117568
+      },
+      {
+        "name": "building-demolition-02.svg",
+        "path": "assets/building-demolition-02.svg",
+        "type": "file",
+        "size": 2320,
+        "modified": 1796117569
+      },
+      {
+        "name": "building-demolition-03.svg",
+        "path": "assets/building-demolition-03.svg",
+        "type": "file",
+        "size": 2354,
+        "modified": 1796117570
+      },
+      {
+        "name": "building-demolition-04.svg",
+        "path": "assets/building-demolition-04.svg",
+        "type": "file",
+        "size": 2322,
+        "modified": 1796117571
+      },
+      {
+        "name": "callback-city-landscape.webp",
+        "path": "assets/callback-city-landscape.webp",
+        "type": "file",
+        "size": 2030990,
+        "modified": 1795984332
+      },
+      {
+        "name": "chemical-stump-01.svg",
+        "path": "assets/chemical-stump-01.svg",
+        "type": "file",
+        "size": 2513,
+        "modified": 1796115766
+      },
+      {
+        "name": "chemical-stump-02.svg",
+        "path": "assets/chemical-stump-02.svg",
+        "type": "file",
+        "size": 2493,
+        "modified": 1796115767
+      },
+      {
+        "name": "chemical-stump-03.svg",
+        "path": "assets/chemical-stump-03.svg",
+        "type": "file",
+        "size": 2591,
+        "modified": 1796115768
+      },
+      {
+        "name": "chemical-stump-04.svg",
+        "path": "assets/chemical-stump-04.svg",
+        "type": "file",
+        "size": 2620,
+        "modified": 1796115768
+      },
+      {
+        "name": "city-landscaping-hero.webp",
+        "path": "assets/city-landscaping-hero.webp",
+        "type": "file",
+        "size": 2154206,
+        "modified": 1795984328
+      },
+      {
+        "name": "clearing-pricing-01.svg",
+        "path": "assets/clearing-pricing-01.svg",
+        "type": "file",
+        "size": 2323,
+        "modified": 1796116517
+      },
+      {
+        "name": "clearing-pricing-02.svg",
+        "path": "assets/clearing-pricing-02.svg",
+        "type": "file",
+        "size": 2349,
+        "modified": 1796116518
+      },
+      {
+        "name": "clearing-pricing-03.svg",
+        "path": "assets/clearing-pricing-03.svg",
+        "type": "file",
+        "size": 2342,
+        "modified": 1796116519
+      },
+      {
+        "name": "clearing-pricing-04.svg",
+        "path": "assets/clearing-pricing-04.svg",
+        "type": "file",
+        "size": 2384,
+        "modified": 1796116520
+      },
+      {
+        "name": "concrete-foundation-breaker.webp",
+        "path": "assets/concrete-foundation-breaker.webp",
+        "type": "file",
+        "size": 87662,
+        "modified": 1796327324
+      },
+      {
+        "name": "concrete-foundation-cleared-site.webp",
+        "path": "assets/concrete-foundation-cleared-site.webp",
+        "type": "file",
+        "size": 92544,
+        "modified": 1796327329
+      },
+      {
+        "name": "concrete-foundation-overview.webp",
+        "path": "assets/concrete-foundation-overview.webp",
+        "type": "file",
+        "size": 101186,
+        "modified": 1796327322
+      },
+      {
+        "name": "concrete-foundation-rebar.webp",
+        "path": "assets/concrete-foundation-rebar.webp",
+        "type": "file",
+        "size": 114046,
+        "modified": 1796327326
+      },
+      {
+        "name": "concrete-path-01.webp",
+        "path": "assets/concrete-path-01.webp",
+        "type": "file",
+        "size": 154478,
+        "modified": 1796114009
+      },
+      {
+        "name": "concrete-path-02.webp",
+        "path": "assets/concrete-path-02.webp",
+        "type": "file",
+        "size": 74336,
+        "modified": 1796114010
+      },
+      {
+        "name": "concrete-path-03.webp",
+        "path": "assets/concrete-path-03.webp",
+        "type": "file",
+        "size": 85414,
+        "modified": 1796114010
+      },
+      {
+        "name": "concrete-path-04.webp",
+        "path": "assets/concrete-path-04.webp",
+        "type": "file",
+        "size": 67584,
+        "modified": 1796114011
+      },
+      {
+        "name": "contacts-hero-ai.webp",
+        "path": "assets/contacts-hero-ai.webp",
+        "type": "file",
+        "size": 6930,
+        "modified": 1795978592
+      },
+      {
+        "name": "dacha-waste-01.svg",
+        "path": "assets/dacha-waste-01.svg",
+        "type": "file",
+        "size": 2345,
+        "modified": 1796116976
+      },
+      {
+        "name": "dacha-waste-02.svg",
+        "path": "assets/dacha-waste-02.svg",
+        "type": "file",
+        "size": 2372,
+        "modified": 1796116977
+      },
+      {
+        "name": "dacha-waste-03.svg",
+        "path": "assets/dacha-waste-03.svg",
+        "type": "file",
+        "size": 2342,
+        "modified": 1796116978
+      },
+      {
+        "name": "dacha-waste-04.svg",
+        "path": "assets/dacha-waste-04.svg",
+        "type": "file",
+        "size": 2467,
+        "modified": 1796116979
+      },
+      {
+        "name": "demontazh-bani-breaker.webp",
+        "path": "assets/demontazh-bani-breaker.webp",
+        "type": "file",
+        "size": 93432,
+        "modified": 1796328566
+      },
+      {
+        "name": "demontazh-bani-cleared-site.webp",
+        "path": "assets/demontazh-bani-cleared-site.webp",
+        "type": "file",
+        "size": 108736,
+        "modified": 1796328571
+      },
+      {
+        "name": "demontazh-bani-overview.webp",
+        "path": "assets/demontazh-bani-overview.webp",
+        "type": "file",
+        "size": 96320,
+        "modified": 1796328564
+      },
+      {
+        "name": "demontazh-bani-rebar.webp",
+        "path": "assets/demontazh-bani-rebar.webp",
+        "type": "file",
+        "size": 99488,
+        "modified": 1796328568
+      },
+      {
+        "name": "demontazh-karkasnykh-domov-overview-20261204-r66.webp",
+        "path": "assets/demontazh-karkasnykh-domov-overview-20261204-r66.webp",
+        "type": "file",
+        "size": 83338,
+        "modified": 1796391784
+      },
+      {
+        "name": "demontazh-karkasnykh-domov-process-20261204-r66.webp",
+        "path": "assets/demontazh-karkasnykh-domov-process-20261204-r66.webp",
+        "type": "file",
+        "size": 96586,
+        "modified": 1796391787
+      },
+      {
+        "name": "demontazh-karkasnykh-domov-result-20261204-r66.webp",
+        "path": "assets/demontazh-karkasnykh-domov-result-20261204-r66.webp",
+        "type": "file",
+        "size": 94490,
+        "modified": 1796391789
+      },
+      {
+        "name": "demontazh-karkasnykh-domov-survey-20261204-r66.webp",
+        "path": "assets/demontazh-karkasnykh-domov-survey-20261204-r66.webp",
+        "type": "file",
+        "size": 71964,
+        "modified": 1796391786
+      },
+      {
+        "name": "demontazh-kirpichnogo-fundamenta-breaker.webp",
+        "path": "assets/demontazh-kirpichnogo-fundamenta-breaker.webp",
+        "type": "file",
+        "size": 99570,
+        "modified": 1796327953
+      },
+      {
+        "name": "demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+        "path": "assets/demontazh-kirpichnogo-fundamenta-cleared-site.webp",
+        "type": "file",
+        "size": 108708,
+        "modified": 1796327957
+      },
+      {
+        "name": "demontazh-kirpichnogo-fundamenta-overview.webp",
+        "path": "assets/demontazh-kirpichnogo-fundamenta-overview.webp",
+        "type": "file",
+        "size": 96666,
+        "modified": 1796327949
+      },
+      {
+        "name": "demontazh-kirpichnogo-fundamenta-rebar.webp",
+        "path": "assets/demontazh-kirpichnogo-fundamenta-rebar.webp",
+        "type": "file",
+        "size": 107458,
+        "modified": 1796327955
+      },
+      {
+        "name": "demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+        "path": "assets/demontazh-kirpichnykh-domov-overview-20261204-r66.webp",
+        "type": "file",
+        "size": 82422,
+        "modified": 1796391662
+      },
+      {
+        "name": "demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+        "path": "assets/demontazh-kirpichnykh-domov-process-20261204-r66.webp",
+        "type": "file",
+        "size": 81606,
+        "modified": 1796391668
+      },
+      {
+        "name": "demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+        "path": "assets/demontazh-kirpichnykh-domov-result-20261204-r66.webp",
+        "type": "file",
+        "size": 88788,
+        "modified": 1796391671
+      },
+      {
+        "name": "demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+        "path": "assets/demontazh-kirpichnykh-domov-survey-20261204-r66.webp",
+        "type": "file",
+        "size": 71360,
+        "modified": 1796391665
+      },
+      {
+        "name": "demontazh-lentochnogo-fundamenta-breaker.webp",
+        "path": "assets/demontazh-lentochnogo-fundamenta-breaker.webp",
+        "type": "file",
+        "size": 101926,
+        "modified": 1796327753
+      },
+      {
+        "name": "demontazh-lentochnogo-fundamenta-cleared-site.webp",
+        "path": "assets/demontazh-lentochnogo-fundamenta-cleared-site.webp",
+        "type": "file",
+        "size": 104560,
+        "modified": 1796327757
+      },
+      {
+        "name": "demontazh-lentochnogo-fundamenta-overview.webp",
+        "path": "assets/demontazh-lentochnogo-fundamenta-overview.webp",
+        "type": "file",
+        "size": 91304,
+        "modified": 1796327751
+      },
+      {
+        "name": "demontazh-lentochnogo-fundamenta-rebar.webp",
+        "path": "assets/demontazh-lentochnogo-fundamenta-rebar.webp",
+        "type": "file",
+        "size": 107754,
+        "modified": 1796327755
+      },
+      {
+        "name": "demontazh-otmostki-breaker.webp",
+        "path": "assets/demontazh-otmostki-breaker.webp",
+        "type": "file",
+        "size": 79236,
+        "modified": 1796330672
+      },
+      {
+        "name": "demontazh-otmostki-cleared-site.webp",
+        "path": "assets/demontazh-otmostki-cleared-site.webp",
+        "type": "file",
+        "size": 81760,
+        "modified": 1796330680
+      },
+      {
+        "name": "demontazh-otmostki-overview.webp",
+        "path": "assets/demontazh-otmostki-overview.webp",
+        "type": "file",
+        "size": 83608,
+        "modified": 1796330669
+      },
+      {
+        "name": "demontazh-otmostki-rebar.webp",
+        "path": "assets/demontazh-otmostki-rebar.webp",
+        "type": "file",
+        "size": 105800,
+        "modified": 1796330677
+      },
+      {
+        "name": "demontazh-shchitovykh-domov-overview-20261204-r66.webp",
+        "path": "assets/demontazh-shchitovykh-domov-overview-20261204-r66.webp",
+        "type": "file",
+        "size": 72160,
+        "modified": 1796391375
+      },
+      {
+        "name": "demontazh-shchitovykh-domov-process-20261204-r66.webp",
+        "path": "assets/demontazh-shchitovykh-domov-process-20261204-r66.webp",
+        "type": "file",
+        "size": 83998,
+        "modified": 1796391378
+      },
+      {
+        "name": "demontazh-shchitovykh-domov-result-20261204-r66.webp",
+        "path": "assets/demontazh-shchitovykh-domov-result-20261204-r66.webp",
+        "type": "file",
+        "size": 89090,
+        "modified": 1796391383
+      },
+      {
+        "name": "demontazh-shchitovykh-domov-survey-20261204-r66.webp",
+        "path": "assets/demontazh-shchitovykh-domov-survey-20261204-r66.webp",
+        "type": "file",
+        "size": 45350,
+        "modified": 1796391376
+      },
+      {
+        "name": "demontazh-styazhki-breaker.webp",
+        "path": "assets/demontazh-styazhki-breaker.webp",
+        "type": "file",
+        "size": 62772,
+        "modified": 1796330197
+      },
+      {
+        "name": "demontazh-styazhki-cleared-site.webp",
+        "path": "assets/demontazh-styazhki-cleared-site.webp",
+        "type": "file",
+        "size": 54596,
+        "modified": 1796330200
+      },
+      {
+        "name": "demontazh-styazhki-overview.webp",
+        "path": "assets/demontazh-styazhki-overview.webp",
+        "type": "file",
+        "size": 41372,
+        "modified": 1796330195
+      },
+      {
+        "name": "demontazh-styazhki-rebar.webp",
+        "path": "assets/demontazh-styazhki-rebar.webp",
+        "type": "file",
+        "size": 88112,
+        "modified": 1796330199
+      },
+      {
+        "name": "demontazh-trotuarnoy-plitki-breaker.webp",
+        "path": "assets/demontazh-trotuarnoy-plitki-breaker.webp",
+        "type": "file",
+        "size": 72590,
+        "modified": 1796330425
+      },
+      {
+        "name": "demontazh-trotuarnoy-plitki-cleared-site.webp",
+        "path": "assets/demontazh-trotuarnoy-plitki-cleared-site.webp",
+        "type": "file",
+        "size": 94954,
+        "modified": 1796330433
+      },
+      {
+        "name": "demontazh-trotuarnoy-plitki-overview.webp",
+        "path": "assets/demontazh-trotuarnoy-plitki-overview.webp",
+        "type": "file",
+        "size": 76878,
+        "modified": 1796330423
+      },
+      {
+        "name": "demontazh-trotuarnoy-plitki-rebar.webp",
+        "path": "assets/demontazh-trotuarnoy-plitki-rebar.webp",
+        "type": "file",
+        "size": 103324,
+        "modified": 1796330430
+      },
+      {
+        "name": "demontazh-verandy-breaker.webp",
+        "path": "assets/demontazh-verandy-breaker.webp",
+        "type": "file",
+        "size": 67764,
+        "modified": 1796329743
+      },
+      {
+        "name": "demontazh-verandy-cleared-site.webp",
+        "path": "assets/demontazh-verandy-cleared-site.webp",
+        "type": "file",
+        "size": 74094,
+        "modified": 1796329746
+      },
+      {
+        "name": "demontazh-verandy-overview.webp",
+        "path": "assets/demontazh-verandy-overview.webp",
+        "type": "file",
+        "size": 76226,
+        "modified": 1796329741
+      },
+      {
+        "name": "demontazh-verandy-rebar.webp",
+        "path": "assets/demontazh-verandy-rebar.webp",
+        "type": "file",
+        "size": 56162,
+        "modified": 1796329744
+      },
+      {
+        "name": "dendroplan-inventory.webp",
+        "path": "assets/dendroplan-inventory.webp",
+        "type": "file",
+        "size": 92442,
+        "modified": 1796375949
+      },
+      {
+        "name": "dendroplan-overview.webp",
+        "path": "assets/dendroplan-overview.webp",
+        "type": "file",
+        "size": 124592,
+        "modified": 1796375947
+      },
+      {
+        "name": "dendroplan-result.webp",
+        "path": "assets/dendroplan-result.webp",
+        "type": "file",
+        "size": 127838,
+        "modified": 1796375952
+      },
+      {
+        "name": "dendroplan-scheme.webp",
+        "path": "assets/dendroplan-scheme.webp",
+        "type": "file",
+        "size": 62298,
+        "modified": 1796375950
+      },
+      {
+        "name": "drenazh-fundamenta-excavation.webp",
+        "path": "assets/drenazh-fundamenta-excavation.webp",
+        "type": "file",
+        "size": 82426,
+        "modified": 1796374191
+      },
+      {
+        "name": "drenazh-fundamenta-filter.webp",
+        "path": "assets/drenazh-fundamenta-filter.webp",
+        "type": "file",
+        "size": 93726,
+        "modified": 1796374196
+      },
+      {
+        "name": "drenazh-fundamenta-finished.webp",
+        "path": "assets/drenazh-fundamenta-finished.webp",
+        "type": "file",
+        "size": 88746,
+        "modified": 1796374199
+      },
+      {
+        "name": "drenazh-fundamenta-overview.webp",
+        "path": "assets/drenazh-fundamenta-overview.webp",
+        "type": "file",
+        "size": 96124,
+        "modified": 1796374187
+      },
+      {
+        "name": "drenazh-vokrug-doma-overview.webp",
+        "path": "assets/drenazh-vokrug-doma-overview.webp",
+        "type": "file",
+        "size": 71540,
+        "modified": 1796374005
+      },
+      {
+        "name": "drenazh-vokrug-doma-pipe.webp",
+        "path": "assets/drenazh-vokrug-doma-pipe.webp",
+        "type": "file",
+        "size": 89598,
+        "modified": 1796374008
+      },
+      {
+        "name": "drenazh-vokrug-doma-trench.webp",
+        "path": "assets/drenazh-vokrug-doma-trench.webp",
+        "type": "file",
+        "size": 93238,
+        "modified": 1796374007
+      },
+      {
+        "name": "drenazh-vokrug-doma-well.webp",
+        "path": "assets/drenazh-vokrug-doma-well.webp",
+        "type": "file",
+        "size": 87528,
+        "modified": 1796374009
+      },
+      {
+        "name": "driveway-01.webp",
+        "path": "assets/driveway-01.webp",
+        "type": "file",
+        "size": 15402,
+        "modified": 1796113720
+      },
+      {
+        "name": "driveway-02.webp",
+        "path": "assets/driveway-02.webp",
+        "type": "file",
+        "size": 21800,
+        "modified": 1796113721
+      },
+      {
+        "name": "driveway-03.webp",
+        "path": "assets/driveway-03.webp",
+        "type": "file",
+        "size": 18590,
+        "modified": 1796113721
+      },
+      {
+        "name": "driveway-04.webp",
+        "path": "assets/driveway-04.webp",
+        "type": "file",
+        "size": 20310,
+        "modified": 1796113722
+      },
+      {
+        "name": "eskiznyy-proekt-01.png",
+        "path": "assets/eskiznyy-proekt-01.png",
+        "type": "file",
+        "size": 590925,
+        "modified": 1796062299
+      },
+      {
+        "name": "eskiznyy-proekt-02.png",
+        "path": "assets/eskiznyy-proekt-02.png",
+        "type": "file",
+        "size": 726571,
+        "modified": 1796062300
+      },
+      {
+        "name": "eskiznyy-proekt-03.png",
+        "path": "assets/eskiznyy-proekt-03.png",
+        "type": "file",
+        "size": 712785,
+        "modified": 1796062302
+      },
+      {
+        "name": "eskiznyy-proekt-04.png",
+        "path": "assets/eskiznyy-proekt-04.png",
+        "type": "file",
+        "size": 651008,
+        "modified": 1796062303
+      },
+      {
+        "name": "favicon-256.png",
+        "path": "assets/favicon-256.png",
+        "type": "file",
+        "size": 123036,
+        "modified": 1795961162
+      },
+      {
+        "name": "feature-hardscaping-2026.png",
+        "path": "assets/feature-hardscaping-2026.png",
+        "type": "file",
+        "size": 3238901,
+        "modified": 1795869805
+      },
+      {
+        "name": "fence-01.webp",
+        "path": "assets/fence-01.webp",
+        "type": "file",
+        "size": 162748,
+        "modified": 1796114352
+      },
+      {
+        "name": "fence-02.webp",
+        "path": "assets/fence-02.webp",
+        "type": "file",
+        "size": 40512,
+        "modified": 1796114352
+      },
+      {
+        "name": "fence-03.webp",
+        "path": "assets/fence-03.webp",
+        "type": "file",
+        "size": 17558,
+        "modified": 1796114353
+      },
+      {
+        "name": "fence-04.webp",
+        "path": "assets/fence-04.webp",
+        "type": "file",
+        "size": 35898,
+        "modified": 1796114354
+      },
+      {
+        "name": "fence-brick-01.webp",
+        "path": "assets/fence-brick-01.webp",
+        "type": "file",
+        "size": 78622,
+        "modified": 1796114615
+      },
+      {
+        "name": "fence-brick-02.svg",
+        "path": "assets/fence-brick-02.svg",
+        "type": "file",
+        "size": 2626,
+        "modified": 1796114619
+      },
+      {
+        "name": "fence-brick-03.svg",
+        "path": "assets/fence-brick-03.svg",
+        "type": "file",
+        "size": 2646,
+        "modified": 1796114620
+      },
+      {
+        "name": "fence-brick-04.svg",
+        "path": "assets/fence-brick-04.svg",
+        "type": "file",
+        "size": 2641,
+        "modified": 1796114620
+      },
+      {
+        "name": "fence-profile-overview.webp",
+        "path": "assets/fence-profile-overview.webp",
+        "type": "file",
+        "size": 76720,
+        "modified": 1796320561
+      },
+      {
+        "name": "fence-profile-posts-foundation.webp",
+        "path": "assets/fence-profile-posts-foundation.webp",
+        "type": "file",
+        "size": 100688,
+        "modified": 1796320564
+      },
+      {
+        "name": "fence-profile-sheet-removal.webp",
+        "path": "assets/fence-profile-sheet-removal.webp",
+        "type": "file",
+        "size": 41868,
+        "modified": 1796320563
+      },
+      {
+        "name": "fence-profile-sorted-materials.webp",
+        "path": "assets/fence-profile-sorted-materials.webp",
+        "type": "file",
+        "size": 99042,
+        "modified": 1796320566
+      },
+      {
+        "name": "fence-profnastil-01.webp",
+        "path": "assets/fence-profnastil-01.webp",
+        "type": "file",
+        "size": 19822,
+        "modified": 1796114614
+      },
+      {
+        "name": "fence-profnastil-02.svg",
+        "path": "assets/fence-profnastil-02.svg",
+        "type": "file",
+        "size": 2648,
+        "modified": 1796114617
+      },
+      {
+        "name": "fence-profnastil-03.svg",
+        "path": "assets/fence-profnastil-03.svg",
+        "type": "file",
+        "size": 2712,
+        "modified": 1796114618
+      },
+      {
+        "name": "fence-profnastil-04.svg",
+        "path": "assets/fence-profnastil-04.svg",
+        "type": "file",
+        "size": 2686,
+        "modified": 1796114619
+      },
+      {
+        "name": "fence-shtaketnik-01.webp",
+        "path": "assets/fence-shtaketnik-01.webp",
+        "type": "file",
+        "size": 351086,
+        "modified": 1796114616
+      },
+      {
+        "name": "fence-shtaketnik-02.svg",
+        "path": "assets/fence-shtaketnik-02.svg",
+        "type": "file",
+        "size": 2658,
+        "modified": 1796114621
+      },
+      {
+        "name": "fence-shtaketnik-03.svg",
+        "path": "assets/fence-shtaketnik-03.svg",
+        "type": "file",
+        "size": 2626,
+        "modified": 1796114621
+      },
+      {
+        "name": "fence-shtaketnik-04.svg",
+        "path": "assets/fence-shtaketnik-04.svg",
+        "type": "file",
+        "size": 2642,
+        "modified": 1796114622
+      },
+      {
+        "name": "flagstone-01.svg",
+        "path": "assets/flagstone-01.svg",
+        "type": "file",
+        "size": 2662,
+        "modified": 1796114797
+      },
+      {
+        "name": "flagstone-02.svg",
+        "path": "assets/flagstone-02.svg",
+        "type": "file",
+        "size": 2622,
+        "modified": 1796114798
+      },
+      {
+        "name": "flagstone-03.svg",
+        "path": "assets/flagstone-03.svg",
+        "type": "file",
+        "size": 2627,
+        "modified": 1796114798
+      },
+      {
+        "name": "flagstone-04.svg",
+        "path": "assets/flagstone-04.svg",
+        "type": "file",
+        "size": 2656,
+        "modified": 1796114799
+      },
+      {
+        "name": "foundation-01.svg",
+        "path": "assets/foundation-01.svg",
+        "type": "file",
+        "size": 2655,
+        "modified": 1796114956
+      },
+      {
+        "name": "foundation-02.svg",
+        "path": "assets/foundation-02.svg",
+        "type": "file",
+        "size": 2666,
+        "modified": 1796114957
+      },
+      {
+        "name": "foundation-03.svg",
+        "path": "assets/foundation-03.svg",
+        "type": "file",
+        "size": 2670,
+        "modified": 1796114958
+      },
+      {
+        "name": "foundation-04.svg",
+        "path": "assets/foundation-04.svg",
+        "type": "file",
+        "size": 2639,
+        "modified": 1796114959
+      },
+      {
+        "name": "foundation-insulation-01.svg",
+        "path": "assets/foundation-insulation-01.svg",
+        "type": "file",
+        "size": 2568,
+        "modified": 1796115069
+      },
+      {
+        "name": "foundation-insulation-02.svg",
+        "path": "assets/foundation-insulation-02.svg",
+        "type": "file",
+        "size": 2598,
+        "modified": 1796115070
+      },
+      {
+        "name": "foundation-insulation-03.svg",
+        "path": "assets/foundation-insulation-03.svg",
+        "type": "file",
+        "size": 2584,
+        "modified": 1796115070
+      },
+      {
+        "name": "foundation-insulation-04.svg",
+        "path": "assets/foundation-insulation-04.svg",
+        "type": "file",
+        "size": 2598,
+        "modified": 1796115071
+      },
+      {
+        "name": "frame-house-demolition-01.svg",
+        "path": "assets/frame-house-demolition-01.svg",
+        "type": "file",
+        "size": 2387,
+        "modified": 1796117565
+      },
+      {
+        "name": "frame-house-demolition-02.svg",
+        "path": "assets/frame-house-demolition-02.svg",
+        "type": "file",
+        "size": 2368,
+        "modified": 1796117566
+      },
+      {
+        "name": "frame-house-demolition-03.svg",
+        "path": "assets/frame-house-demolition-03.svg",
+        "type": "file",
+        "size": 2328,
+        "modified": 1796117567
+      },
+      {
+        "name": "frame-house-demolition-04.svg",
+        "path": "assets/frame-house-demolition-04.svg",
+        "type": "file",
+        "size": 2361,
+        "modified": 1796117567
+      },
+      {
+        "name": "frezerovanie-pney-overview-20261204-r63.webp",
+        "path": "assets/frezerovanie-pney-overview-20261204-r63.webp",
+        "type": "file",
+        "size": 100098,
+        "modified": 1796386804
+      },
+      {
+        "name": "frezerovanie-pney-process-20261204-r63.webp",
+        "path": "assets/frezerovanie-pney-process-20261204-r63.webp",
+        "type": "file",
+        "size": 105276,
+        "modified": 1796386810
+      },
+      {
+        "name": "frezerovanie-pney-result-20261204-r63.webp",
+        "path": "assets/frezerovanie-pney-result-20261204-r63.webp",
+        "type": "file",
+        "size": 110336,
+        "modified": 1796386814
+      },
+      {
+        "name": "frezerovanie-pney-survey-20261204-r63.webp",
+        "path": "assets/frezerovanie-pney-survey-20261204-r63.webp",
+        "type": "file",
+        "size": 98928,
+        "modified": 1796386807
+      },
+      {
+        "name": "garage-slab-01.svg",
+        "path": "assets/garage-slab-01.svg",
+        "type": "file",
+        "size": 2638,
+        "modified": 1796115067
+      },
+      {
+        "name": "garage-slab-02.svg",
+        "path": "assets/garage-slab-02.svg",
+        "type": "file",
+        "size": 2574,
+        "modified": 1796115067
+      },
+      {
+        "name": "garage-slab-03.svg",
+        "path": "assets/garage-slab-03.svg",
+        "type": "file",
+        "size": 2556,
+        "modified": 1796115068
+      },
+      {
+        "name": "garage-slab-04.svg",
+        "path": "assets/garage-slab-04.svg",
+        "type": "file",
+        "size": 2556,
+        "modified": 1796115069
+      },
+      {
+        "name": "garden-path-01.webp",
+        "path": "assets/garden-path-01.webp",
+        "type": "file",
+        "size": 30832,
+        "modified": 1796113723
+      },
+      {
+        "name": "garden-path-02.webp",
+        "path": "assets/garden-path-02.webp",
+        "type": "file",
+        "size": 29820,
+        "modified": 1796113723
+      },
+      {
+        "name": "garden-path-03.webp",
+        "path": "assets/garden-path-03.webp",
+        "type": "file",
+        "size": 14212,
+        "modified": 1796113724
+      },
+      {
+        "name": "garden-path-04.webp",
+        "path": "assets/garden-path-04.webp",
+        "type": "file",
+        "size": 32578,
+        "modified": 1796113725
+      },
+      {
+        "name": "gazon-pod-klyuch-install.webp",
+        "path": "assets/gazon-pod-klyuch-install.webp",
+        "type": "file",
+        "size": 80902,
+        "modified": 1796376855
+      },
+      {
+        "name": "gazon-pod-klyuch-overview.webp",
+        "path": "assets/gazon-pod-klyuch-overview.webp",
+        "type": "file",
+        "size": 110214,
+        "modified": 1796376851
+      },
+      {
+        "name": "gazon-pod-klyuch-result.webp",
+        "path": "assets/gazon-pod-klyuch-result.webp",
+        "type": "file",
+        "size": 102594,
+        "modified": 1796376857
+      },
+      {
+        "name": "gazon-pod-klyuch-soil.webp",
+        "path": "assets/gazon-pod-klyuch-soil.webp",
+        "type": "file",
+        "size": 95344,
+        "modified": 1796376853
+      },
+      {
+        "name": "generalnyy-plan-layout.webp",
+        "path": "assets/generalnyy-plan-layout.webp",
+        "type": "file",
+        "size": 63342,
+        "modified": 1796375586
+      },
+      {
+        "name": "generalnyy-plan-overview.webp",
+        "path": "assets/generalnyy-plan-overview.webp",
+        "type": "file",
+        "size": 106210,
+        "modified": 1796375582
+      },
+      {
+        "name": "generalnyy-plan-result.webp",
+        "path": "assets/generalnyy-plan-result.webp",
+        "type": "file",
+        "size": 105484,
+        "modified": 1796375588
+      },
+      {
+        "name": "generalnyy-plan-zoning.webp",
+        "path": "assets/generalnyy-plan-zoning.webp",
+        "type": "file",
+        "size": 60500,
+        "modified": 1796375583
+      },
+      {
+        "name": "geogrid-01.svg",
+        "path": "assets/geogrid-01.svg",
+        "type": "file",
+        "size": 2545,
+        "modified": 1796115072
+      },
+      {
+        "name": "geogrid-02.svg",
+        "path": "assets/geogrid-02.svg",
+        "type": "file",
+        "size": 2558,
+        "modified": 1796115072
+      },
+      {
+        "name": "geogrid-03.svg",
+        "path": "assets/geogrid-03.svg",
+        "type": "file",
+        "size": 2592,
+        "modified": 1796115073
+      },
+      {
+        "name": "geogrid-04.svg",
+        "path": "assets/geogrid-04.svg",
+        "type": "file",
+        "size": 2599,
+        "modified": 1796115073
+      },
+      {
+        "name": "geoplastika-earthworks-20261204-r59.webp",
+        "path": "assets/geoplastika-earthworks-20261204-r59.webp",
+        "type": "file",
+        "size": 90798,
+        "modified": 1796384582
+      },
+      {
+        "name": "geoplastika-overview-20261204-r59.webp",
+        "path": "assets/geoplastika-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 98774,
+        "modified": 1796384578
+      },
+      {
+        "name": "geoplastika-result-20261204-r59.webp",
+        "path": "assets/geoplastika-result-20261204-r59.webp",
+        "type": "file",
+        "size": 110910,
+        "modified": 1796384584
+      },
+      {
+        "name": "geoplastika-survey-20261204-r59.webp",
+        "path": "assets/geoplastika-survey-20261204-r59.webp",
+        "type": "file",
+        "size": 79910,
+        "modified": 1796384580
+      },
+      {
+        "name": "granite-01.svg",
+        "path": "assets/granite-01.svg",
+        "type": "file",
+        "size": 2703,
+        "modified": 1796114951
+      },
+      {
+        "name": "granite-02.svg",
+        "path": "assets/granite-02.svg",
+        "type": "file",
+        "size": 2710,
+        "modified": 1796114952
+      },
+      {
+        "name": "granite-03.svg",
+        "path": "assets/granite-03.svg",
+        "type": "file",
+        "size": 2606,
+        "modified": 1796114952
+      },
+      {
+        "name": "granite-04.svg",
+        "path": "assets/granite-04.svg",
+        "type": "file",
+        "size": 2643,
+        "modified": 1796114953
+      },
+      {
+        "name": "grass-mowing-01.svg",
+        "path": "assets/grass-mowing-01.svg",
+        "type": "file",
+        "size": 2343,
+        "modified": 1796116520
+      },
+      {
+        "name": "grass-mowing-02.svg",
+        "path": "assets/grass-mowing-02.svg",
+        "type": "file",
+        "size": 2400,
+        "modified": 1796116521
+      },
+      {
+        "name": "grass-mowing-03.svg",
+        "path": "assets/grass-mowing-03.svg",
+        "type": "file",
+        "size": 2389,
+        "modified": 1796116522
+      },
+      {
+        "name": "grass-mowing-04.svg",
+        "path": "assets/grass-mowing-04.svg",
+        "type": "file",
+        "size": 2403,
+        "modified": 1796116523
+      },
+      {
+        "name": "gravel-path-01.webp",
+        "path": "assets/gravel-path-01.webp",
+        "type": "file",
+        "size": 213282,
+        "modified": 1796113725
+      },
+      {
+        "name": "gravel-path-02.webp",
+        "path": "assets/gravel-path-02.webp",
+        "type": "file",
+        "size": 193520,
+        "modified": 1796113726
+      },
+      {
+        "name": "gravel-path-03.webp",
+        "path": "assets/gravel-path-03.webp",
+        "type": "file",
+        "size": 240128,
+        "modified": 1796113727
+      },
+      {
+        "name": "gravel-path-04.webp",
+        "path": "assets/gravel-path-04.webp",
+        "type": "file",
+        "size": 217130,
+        "modified": 1796113728
+      },
+      {
+        "name": "grinding-01.svg",
+        "path": "assets/grinding-01.svg",
+        "type": "file",
+        "size": 2549,
+        "modified": 1796115764
+      },
+      {
+        "name": "grinding-02.svg",
+        "path": "assets/grinding-02.svg",
+        "type": "file",
+        "size": 2519,
+        "modified": 1796115764
+      },
+      {
+        "name": "grinding-03.svg",
+        "path": "assets/grinding-03.svg",
+        "type": "file",
+        "size": 2544,
+        "modified": 1796115765
+      },
+      {
+        "name": "grinding-04.svg",
+        "path": "assets/grinding-04.svg",
+        "type": "file",
+        "size": 2537,
+        "modified": 1796115766
+      },
+      {
+        "name": "hero.svg",
+        "path": "assets/hero.svg",
+        "type": "file",
+        "size": 2093,
+        "modified": 1793000898
+      },
+      {
+        "name": "home-hero-city-improvement-2026.webp",
+        "path": "assets/home-hero-city-improvement-2026.webp",
+        "type": "file",
+        "size": 2343148,
+        "modified": 1795954633
+      },
+      {
+        "name": "home-hero-landscape-2026.png",
+        "path": "assets/home-hero-landscape-2026.png",
+        "type": "file",
+        "size": 3254426,
+        "modified": 1795869802
+      },
+      {
+        "name": "illustrative-objects",
+        "path": "assets/illustrative-objects",
+        "type": "directory",
+        "size": null,
+        "modified": 1796598352
+      },
+      {
+        "name": "inzhenernyy-zamer-measurement-plan.webp",
+        "path": "assets/inzhenernyy-zamer-measurement-plan.webp",
+        "type": "file",
+        "size": 35926,
+        "modified": 1796333027
+      },
+      {
+        "name": "inzhenernyy-zamer-overview.webp",
+        "path": "assets/inzhenernyy-zamer-overview.webp",
+        "type": "file",
+        "size": 73202,
+        "modified": 1796333022
+      },
+      {
+        "name": "inzhenernyy-zamer-site-points.webp",
+        "path": "assets/inzhenernyy-zamer-site-points.webp",
+        "type": "file",
+        "size": 88352,
+        "modified": 1796333026
+      },
+      {
+        "name": "inzhenernyy-zamer-total-station.webp",
+        "path": "assets/inzhenernyy-zamer-total-station.webp",
+        "type": "file",
+        "size": 32276,
+        "modified": 1796333023
+      },
+      {
+        "name": "izmelchenie-vetok-v-shchepu-overview-20261204-r67.webp",
+        "path": "assets/izmelchenie-vetok-v-shchepu-overview-20261204-r67.webp",
+        "type": "file",
+        "size": 113466,
+        "modified": 1796393706
+      },
+      {
+        "name": "izmelchenie-vetok-v-shchepu-process-20261204-r67.webp",
+        "path": "assets/izmelchenie-vetok-v-shchepu-process-20261204-r67.webp",
+        "type": "file",
+        "size": 107070,
+        "modified": 1796393710
+      },
+      {
+        "name": "izmelchenie-vetok-v-shchepu-result-20261204-r67.webp",
+        "path": "assets/izmelchenie-vetok-v-shchepu-result-20261204-r67.webp",
+        "type": "file",
+        "size": 122674,
+        "modified": 1796393712
+      },
+      {
+        "name": "izmelchenie-vetok-v-shchepu-survey-20261204-r67.webp",
+        "path": "assets/izmelchenie-vetok-v-shchepu-survey-20261204-r67.webp",
+        "type": "file",
+        "size": 105622,
+        "modified": 1796393708
+      },
+      {
+        "name": "khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+        "path": "assets/khimicheskoe-udalenie-pney-overview-20261204-r63.webp",
+        "type": "file",
+        "size": 107302,
+        "modified": 1796386663
+      },
+      {
+        "name": "khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+        "path": "assets/khimicheskoe-udalenie-pney-process-20261204-r63.webp",
+        "type": "file",
+        "size": 39310,
+        "modified": 1796386669
+      },
+      {
+        "name": "khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+        "path": "assets/khimicheskoe-udalenie-pney-result-20261204-r63.webp",
+        "type": "file",
+        "size": 114080,
+        "modified": 1796386673
+      },
+      {
+        "name": "khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+        "path": "assets/khimicheskoe-udalenie-pney-survey-20261204-r63.webp",
+        "type": "file",
+        "size": 95094,
+        "modified": 1796386667
+      },
+      {
+        "name": "koltsevoy-drenazh-vokrug-doma-chamber.webp",
+        "path": "assets/koltsevoy-drenazh-vokrug-doma-chamber.webp",
+        "type": "file",
+        "size": 103246,
+        "modified": 1796374340
+      },
+      {
+        "name": "koltsevoy-drenazh-vokrug-doma-filter.webp",
+        "path": "assets/koltsevoy-drenazh-vokrug-doma-filter.webp",
+        "type": "file",
+        "size": 100328,
+        "modified": 1796374339
+      },
+      {
+        "name": "koltsevoy-drenazh-vokrug-doma-overview.webp",
+        "path": "assets/koltsevoy-drenazh-vokrug-doma-overview.webp",
+        "type": "file",
+        "size": 98260,
+        "modified": 1796374334
+      },
+      {
+        "name": "koltsevoy-drenazh-vokrug-doma-trench.webp",
+        "path": "assets/koltsevoy-drenazh-vokrug-doma-trench.webp",
+        "type": "file",
+        "size": 107594,
+        "modified": 1796374337
+      },
+      {
+        "name": "kopka-transhei-equipment.webp",
+        "path": "assets/kopka-transhei-equipment.webp",
+        "type": "file",
+        "size": 94156,
+        "modified": 1796371135
+      },
+      {
+        "name": "kopka-transhei-excavation.webp",
+        "path": "assets/kopka-transhei-excavation.webp",
+        "type": "file",
+        "size": 109306,
+        "modified": 1796371137
+      },
+      {
+        "name": "kopka-transhei-overview.webp",
+        "path": "assets/kopka-transhei-overview.webp",
+        "type": "file",
+        "size": 94674,
+        "modified": 1796371134
+      },
+      {
+        "name": "kopka-transhei-result.webp",
+        "path": "assets/kopka-transhei-result.webp",
+        "type": "file",
+        "size": 105306,
+        "modified": 1796371139
+      },
+      {
+        "name": "korchyovka-pney-ekskavatorom-overview-20261204-r65.webp",
+        "path": "assets/korchyovka-pney-ekskavatorom-overview-20261204-r65.webp",
+        "type": "file",
+        "size": 92796,
+        "modified": 1796388999
+      },
+      {
+        "name": "korchyovka-pney-ekskavatorom-process-20261204-r65.webp",
+        "path": "assets/korchyovka-pney-ekskavatorom-process-20261204-r65.webp",
+        "type": "file",
+        "size": 91162,
+        "modified": 1796389004
+      },
+      {
+        "name": "korchyovka-pney-ekskavatorom-result-20261204-r65.webp",
+        "path": "assets/korchyovka-pney-ekskavatorom-result-20261204-r65.webp",
+        "type": "file",
+        "size": 101820,
+        "modified": 1796389006
+      },
+      {
+        "name": "korchyovka-pney-ekskavatorom-survey-20261204-r65.webp",
+        "path": "assets/korchyovka-pney-ekskavatorom-survey-20261204-r65.webp",
+        "type": "file",
+        "size": 84244,
+        "modified": 1796389001
+      },
+      {
+        "name": "kultivatsiya-zemli-equipment.webp",
+        "path": "assets/kultivatsiya-zemli-equipment.webp",
+        "type": "file",
+        "size": 109986,
+        "modified": 1796366032
+      },
+      {
+        "name": "kultivatsiya-zemli-overview.webp",
+        "path": "assets/kultivatsiya-zemli-overview.webp",
+        "type": "file",
+        "size": 121364,
+        "modified": 1796366030
+      },
+      {
+        "name": "kultivatsiya-zemli-process.webp",
+        "path": "assets/kultivatsiya-zemli-process.webp",
+        "type": "file",
+        "size": 83194,
+        "modified": 1796366034
+      },
+      {
+        "name": "kultivatsiya-zemli-result.webp",
+        "path": "assets/kultivatsiya-zemli-result.webp",
+        "type": "file",
+        "size": 116540,
+        "modified": 1796366036
+      },
+      {
+        "name": "land-clearing-01.svg",
+        "path": "assets/land-clearing-01.svg",
+        "type": "file",
+        "size": 2472,
+        "modified": 1796116736
+      },
+      {
+        "name": "land-clearing-02.svg",
+        "path": "assets/land-clearing-02.svg",
+        "type": "file",
+        "size": 2394,
+        "modified": 1796116737
+      },
+      {
+        "name": "land-clearing-03.svg",
+        "path": "assets/land-clearing-03.svg",
+        "type": "file",
+        "size": 2422,
+        "modified": 1796116738
+      },
+      {
+        "name": "land-clearing-04.svg",
+        "path": "assets/land-clearing-04.svg",
+        "type": "file",
+        "size": 2392,
+        "modified": 1796116738
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-accent-20261204-r59.webp",
+        "path": "assets/landshaftnoe-osveshchenie-accent-20261204-r59.webp",
+        "type": "file",
+        "size": 103090,
+        "modified": 1796384417
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-layout-20261204-r59.webp",
+        "path": "assets/landshaftnoe-osveshchenie-layout-20261204-r59.webp",
+        "type": "file",
+        "size": 53632,
+        "modified": 1796384416
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-overview-20261204-r59.webp",
+        "path": "assets/landshaftnoe-osveshchenie-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 92586,
+        "modified": 1796384414
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-result-20261204-r59.webp",
+        "path": "assets/landshaftnoe-osveshchenie-result-20261204-r59.webp",
+        "type": "file",
+        "size": 88444,
+        "modified": 1796384419
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+        "path": "assets/landshaftnoe-osveshchenie-uchastka-fixtures.webp",
+        "type": "file",
+        "size": 72946,
+        "modified": 1796376668
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-uchastka-overview.webp",
+        "path": "assets/landshaftnoe-osveshchenie-uchastka-overview.webp",
+        "type": "file",
+        "size": 83606,
+        "modified": 1796376663
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-uchastka-plan.webp",
+        "path": "assets/landshaftnoe-osveshchenie-uchastka-plan.webp",
+        "type": "file",
+        "size": 62514,
+        "modified": 1796376666
+      },
+      {
+        "name": "landshaftnoe-osveshchenie-uchastka-result.webp",
+        "path": "assets/landshaftnoe-osveshchenie-uchastka-result.webp",
+        "type": "file",
+        "size": 95124,
+        "modified": 1796376669
+      },
+      {
+        "name": "landshaftnyy-arkhitektor-concept.webp",
+        "path": "assets/landshaftnyy-arkhitektor-concept.webp",
+        "type": "file",
+        "size": 54234,
+        "modified": 1796375847
+      },
+      {
+        "name": "landshaftnyy-arkhitektor-materials.webp",
+        "path": "assets/landshaftnyy-arkhitektor-materials.webp",
+        "type": "file",
+        "size": 83648,
+        "modified": 1796375849
+      },
+      {
+        "name": "landshaftnyy-arkhitektor-overview.webp",
+        "path": "assets/landshaftnyy-arkhitektor-overview.webp",
+        "type": "file",
+        "size": 104486,
+        "modified": 1796375845
+      },
+      {
+        "name": "landshaftnyy-arkhitektor-result.webp",
+        "path": "assets/landshaftnyy-arkhitektor-result.webp",
+        "type": "file",
+        "size": 95608,
+        "modified": 1796375851
+      },
+      {
+        "name": "logo-excavator-symbol.png",
+        "path": "assets/logo-excavator-symbol.png",
+        "type": "file",
+        "size": 1972353,
+        "modified": 1795972458
+      },
+      {
+        "name": "logs-removal-01.svg",
+        "path": "assets/logs-removal-01.svg",
+        "type": "file",
+        "size": 2447,
+        "modified": 1796116306
+      },
+      {
+        "name": "logs-removal-02.svg",
+        "path": "assets/logs-removal-02.svg",
+        "type": "file",
+        "size": 2442,
+        "modified": 1796116306
+      },
+      {
+        "name": "logs-removal-03.svg",
+        "path": "assets/logs-removal-03.svg",
+        "type": "file",
+        "size": 2443,
+        "modified": 1796116307
+      },
+      {
+        "name": "logs-removal-04.svg",
+        "path": "assets/logs-removal-04.svg",
+        "type": "file",
+        "size": 2439,
+        "modified": 1796116308
+      },
+      {
+        "name": "mesh-fence-overview.webp",
+        "path": "assets/mesh-fence-overview.webp",
+        "type": "file",
+        "size": 67280,
+        "modified": 1796321290
+      },
+      {
+        "name": "mesh-fence-section-removal.webp",
+        "path": "assets/mesh-fence-section-removal.webp",
+        "type": "file",
+        "size": 102136,
+        "modified": 1796321295
+      },
+      {
+        "name": "mesh-fence-sorted-materials.webp",
+        "path": "assets/mesh-fence-sorted-materials.webp",
+        "type": "file",
+        "size": 97972,
+        "modified": 1796321297
+      },
+      {
+        "name": "mesh-fence-tension-removal.webp",
+        "path": "assets/mesh-fence-tension-removal.webp",
+        "type": "file",
+        "size": 45368,
+        "modified": 1796321293
+      },
+      {
+        "name": "metal-picket-fence-overview.webp",
+        "path": "assets/metal-picket-fence-overview.webp",
+        "type": "file",
+        "size": 90822,
+        "modified": 1796322199
+      },
+      {
+        "name": "metal-picket-rails-posts.webp",
+        "path": "assets/metal-picket-rails-posts.webp",
+        "type": "file",
+        "size": 75226,
+        "modified": 1796322206
+      },
+      {
+        "name": "metal-picket-slat-removal.webp",
+        "path": "assets/metal-picket-slat-removal.webp",
+        "type": "file",
+        "size": 31564,
+        "modified": 1796322202
+      },
+      {
+        "name": "metal-picket-sorted-materials.webp",
+        "path": "assets/metal-picket-sorted-materials.webp",
+        "type": "file",
+        "size": 99944,
+        "modified": 1796322209
+      },
+      {
+        "name": "montazh-livnevoy-kanalizatsii-inlet.webp",
+        "path": "assets/montazh-livnevoy-kanalizatsii-inlet.webp",
+        "type": "file",
+        "size": 96566,
+        "modified": 1796374482
+      },
+      {
+        "name": "montazh-livnevoy-kanalizatsii-overview.webp",
+        "path": "assets/montazh-livnevoy-kanalizatsii-overview.webp",
+        "type": "file",
+        "size": 88634,
+        "modified": 1796374479
+      },
+      {
+        "name": "montazh-livnevoy-kanalizatsii-trench.webp",
+        "path": "assets/montazh-livnevoy-kanalizatsii-trench.webp",
+        "type": "file",
+        "size": 110010,
+        "modified": 1796374480
+      },
+      {
+        "name": "montazh-livnevoy-kanalizatsii-well.webp",
+        "path": "assets/montazh-livnevoy-kanalizatsii-well.webp",
+        "type": "file",
+        "size": 76482,
+        "modified": 1796374483
+      },
+      {
+        "name": "montazh-sistemy-avtopoliva-finished.webp",
+        "path": "assets/montazh-sistemy-avtopoliva-finished.webp",
+        "type": "file",
+        "size": 108944,
+        "modified": 1796335091
+      },
+      {
+        "name": "montazh-sistemy-avtopoliva-overview.webp",
+        "path": "assets/montazh-sistemy-avtopoliva-overview.webp",
+        "type": "file",
+        "size": 107946,
+        "modified": 1796335086
+      },
+      {
+        "name": "montazh-sistemy-avtopoliva-valve-installation.webp",
+        "path": "assets/montazh-sistemy-avtopoliva-valve-installation.webp",
+        "type": "file",
+        "size": 85822,
+        "modified": 1796335089
+      },
+      {
+        "name": "montazh-sistemy-avtopoliva-zone-layout.webp",
+        "path": "assets/montazh-sistemy-avtopoliva-zone-layout.webp",
+        "type": "file",
+        "size": 111288,
+        "modified": 1796335088
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-base.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-base.webp",
+        "type": "file",
+        "size": 83872,
+        "modified": 1796377639
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-channel-refresh-20261204.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-channel-refresh-20261204.webp",
+        "type": "file",
+        "size": 57368,
+        "modified": 1796379223
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-install-refresh-20261204.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-install-refresh-20261204.webp",
+        "type": "file",
+        "size": 83312,
+        "modified": 1796379224
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-install.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-install.webp",
+        "type": "file",
+        "size": 66374,
+        "modified": 1796377641
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-overview-refresh-20261204.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-overview-refresh-20261204.webp",
+        "type": "file",
+        "size": 87568,
+        "modified": 1796379221
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-overview.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-overview.webp",
+        "type": "file",
+        "size": 65438,
+        "modified": 1796377637
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-result-refresh-20261204.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-result-refresh-20261204.webp",
+        "type": "file",
+        "size": 63798,
+        "modified": 1796379226
+      },
+      {
+        "name": "montazh-vodootvodnykh-lotkov-result.webp",
+        "path": "assets/montazh-vodootvodnykh-lotkov-result.webp",
+        "type": "file",
+        "size": 55984,
+        "modified": 1796377642
+      },
+      {
+        "name": "montazh-vodostokov-gutter.webp",
+        "path": "assets/montazh-vodostokov-gutter.webp",
+        "type": "file",
+        "size": 34600,
+        "modified": 1796377564
+      },
+      {
+        "name": "montazh-vodostokov-gutters-refresh-20261204.webp",
+        "path": "assets/montazh-vodostokov-gutters-refresh-20261204.webp",
+        "type": "file",
+        "size": 30760,
+        "modified": 1796379154
+      },
+      {
+        "name": "montazh-vodostokov-overview-refresh-20261204.webp",
+        "path": "assets/montazh-vodostokov-overview-refresh-20261204.webp",
+        "type": "file",
+        "size": 39042,
+        "modified": 1796379152
+      },
+      {
+        "name": "montazh-vodostokov-overview.webp",
+        "path": "assets/montazh-vodostokov-overview.webp",
+        "type": "file",
+        "size": 44514,
+        "modified": 1796377563
+      },
+      {
+        "name": "montazh-vodostokov-pipe.webp",
+        "path": "assets/montazh-vodostokov-pipe.webp",
+        "type": "file",
+        "size": 39096,
+        "modified": 1796377566
+      },
+      {
+        "name": "montazh-vodostokov-pipes-refresh-20261204.webp",
+        "path": "assets/montazh-vodostokov-pipes-refresh-20261204.webp",
+        "type": "file",
+        "size": 46162,
+        "modified": 1796379156
+      },
+      {
+        "name": "montazh-vodostokov-result-refresh-20261204.webp",
+        "path": "assets/montazh-vodostokov-result-refresh-20261204.webp",
+        "type": "file",
+        "size": 81246,
+        "modified": 1796379158
+      },
+      {
+        "name": "montazh-vodostokov-result.webp",
+        "path": "assets/montazh-vodostokov-result.webp",
+        "type": "file",
+        "size": 67136,
+        "modified": 1796377568
+      },
+      {
+        "name": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-overview.webp",
+        "path": "assets/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-overview.webp",
+        "type": "file",
+        "size": 107596,
+        "modified": 1796375008
+      },
+      {
+        "name": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-result.webp",
+        "path": "assets/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-result.webp",
+        "type": "file",
+        "size": 89094,
+        "modified": 1796375014
+      },
+      {
+        "name": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-sand.webp",
+        "path": "assets/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-sand.webp",
+        "type": "file",
+        "size": 93984,
+        "modified": 1796375012
+      },
+      {
+        "name": "moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-subbase.webp",
+        "path": "assets/moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya-subbase.webp",
+        "type": "file",
+        "size": 118506,
+        "modified": 1796375010
+      },
+      {
+        "name": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-base.webp",
+        "path": "assets/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-base.webp",
+        "type": "file",
+        "size": 107024,
+        "modified": 1796375252
+      },
+      {
+        "name": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-excavation.webp",
+        "path": "assets/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-excavation.webp",
+        "type": "file",
+        "size": 99042,
+        "modified": 1796375250
+      },
+      {
+        "name": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-overview.webp",
+        "path": "assets/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-overview.webp",
+        "type": "file",
+        "size": 77324,
+        "modified": 1796375248
+      },
+      {
+        "name": "moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-result.webp",
+        "path": "assets/moshchenie-parkovki-s-podgotovkoy-kapitalnogo-osnovaniya-result.webp",
+        "type": "file",
+        "size": 66274,
+        "modified": 1796375253
+      },
+      {
+        "name": "moshchenie-trotuarnoy-plitki-base.webp",
+        "path": "assets/moshchenie-trotuarnoy-plitki-base.webp",
+        "type": "file",
+        "size": 108090,
+        "modified": 1796374844
+      },
+      {
+        "name": "moshchenie-trotuarnoy-plitki-layout.webp",
+        "path": "assets/moshchenie-trotuarnoy-plitki-layout.webp",
+        "type": "file",
+        "size": 57332,
+        "modified": 1796374846
+      },
+      {
+        "name": "moshchenie-trotuarnoy-plitki-overview.webp",
+        "path": "assets/moshchenie-trotuarnoy-plitki-overview.webp",
+        "type": "file",
+        "size": 107178,
+        "modified": 1796374843
+      },
+      {
+        "name": "moshchenie-trotuarnoy-plitki-result.webp",
+        "path": "assets/moshchenie-trotuarnoy-plitki-result.webp",
+        "type": "file",
+        "size": 73658,
+        "modified": 1796374848
+      },
+      {
+        "name": "natural-stone-01.svg",
+        "path": "assets/natural-stone-01.svg",
+        "type": "file",
+        "size": 2763,
+        "modified": 1796114794
+      },
+      {
+        "name": "natural-stone-02.svg",
+        "path": "assets/natural-stone-02.svg",
+        "type": "file",
+        "size": 2703,
+        "modified": 1796114795
+      },
+      {
+        "name": "natural-stone-03.svg",
+        "path": "assets/natural-stone-03.svg",
+        "type": "file",
+        "size": 2682,
+        "modified": 1796114795
+      },
+      {
+        "name": "natural-stone-04.svg",
+        "path": "assets/natural-stone-04.svg",
+        "type": "file",
+        "size": 2667,
+        "modified": 1796114796
+      },
+      {
+        "name": "obrezka-derevev-overview-20261204-r61.webp",
+        "path": "assets/obrezka-derevev-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 125060,
+        "modified": 1796385801
+      },
+      {
+        "name": "obrezka-derevev-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-derevev-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 97238,
+        "modified": 1796385804
+      },
+      {
+        "name": "obrezka-derevev-result-20261204-r61.webp",
+        "path": "assets/obrezka-derevev-result-20261204-r61.webp",
+        "type": "file",
+        "size": 111546,
+        "modified": 1796385807
+      },
+      {
+        "name": "obrezka-derevev-survey-20261204-r61.webp",
+        "path": "assets/obrezka-derevev-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 103598,
+        "modified": 1796385802
+      },
+      {
+        "name": "obrezka-grush-overview-20261204-r61.webp",
+        "path": "assets/obrezka-grush-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 116334,
+        "modified": 1796385508
+      },
+      {
+        "name": "obrezka-grush-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-grush-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 44760,
+        "modified": 1796385511
+      },
+      {
+        "name": "obrezka-grush-result-20261204-r61.webp",
+        "path": "assets/obrezka-grush-result-20261204-r61.webp",
+        "type": "file",
+        "size": 110334,
+        "modified": 1796385513
+      },
+      {
+        "name": "obrezka-grush-survey-20261204-r61.webp",
+        "path": "assets/obrezka-grush-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 83978,
+        "modified": 1796385510
+      },
+      {
+        "name": "obrezka-plodovykh-derevev-overview-20261204-r61.webp",
+        "path": "assets/obrezka-plodovykh-derevev-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 113748,
+        "modified": 1796385290
+      },
+      {
+        "name": "obrezka-plodovykh-derevev-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-plodovykh-derevev-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 66758,
+        "modified": 1796385294
+      },
+      {
+        "name": "obrezka-plodovykh-derevev-result-20261204-r61.webp",
+        "path": "assets/obrezka-plodovykh-derevev-result-20261204-r61.webp",
+        "type": "file",
+        "size": 110296,
+        "modified": 1796385297
+      },
+      {
+        "name": "obrezka-plodovykh-derevev-survey-20261204-r61.webp",
+        "path": "assets/obrezka-plodovykh-derevev-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 73448,
+        "modified": 1796385292
+      },
+      {
+        "name": "obrezka-sliv-overview-20261204-r61.webp",
+        "path": "assets/obrezka-sliv-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 117770,
+        "modified": 1796385607
+      },
+      {
+        "name": "obrezka-sliv-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-sliv-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 60942,
+        "modified": 1796385610
+      },
+      {
+        "name": "obrezka-sliv-result-20261204-r61.webp",
+        "path": "assets/obrezka-sliv-result-20261204-r61.webp",
+        "type": "file",
+        "size": 120182,
+        "modified": 1796385612
+      },
+      {
+        "name": "obrezka-sliv-survey-20261204-r61.webp",
+        "path": "assets/obrezka-sliv-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 107666,
+        "modified": 1796385609
+      },
+      {
+        "name": "obrezka-yablon-overview-20261204-r61.webp",
+        "path": "assets/obrezka-yablon-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 119456,
+        "modified": 1796385406
+      },
+      {
+        "name": "obrezka-yablon-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-yablon-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 56172,
+        "modified": 1796385409
+      },
+      {
+        "name": "obrezka-yablon-result-20261204-r61.webp",
+        "path": "assets/obrezka-yablon-result-20261204-r61.webp",
+        "type": "file",
+        "size": 113974,
+        "modified": 1796385411
+      },
+      {
+        "name": "obrezka-yablon-survey-20261204-r61.webp",
+        "path": "assets/obrezka-yablon-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 94422,
+        "modified": 1796385408
+      },
+      {
+        "name": "obrezka-yagodnykh-kustarnikov-overview-20261204-r61.webp",
+        "path": "assets/obrezka-yagodnykh-kustarnikov-overview-20261204-r61.webp",
+        "type": "file",
+        "size": 114942,
+        "modified": 1796385711
+      },
+      {
+        "name": "obrezka-yagodnykh-kustarnikov-pruning-20261204-r61.webp",
+        "path": "assets/obrezka-yagodnykh-kustarnikov-pruning-20261204-r61.webp",
+        "type": "file",
+        "size": 78264,
+        "modified": 1796385715
+      },
+      {
+        "name": "obrezka-yagodnykh-kustarnikov-result-20261204-r61.webp",
+        "path": "assets/obrezka-yagodnykh-kustarnikov-result-20261204-r61.webp",
+        "type": "file",
+        "size": 122366,
+        "modified": 1796385717
+      },
+      {
+        "name": "obrezka-yagodnykh-kustarnikov-survey-20261204-r61.webp",
+        "path": "assets/obrezka-yagodnykh-kustarnikov-survey-20261204-r61.webp",
+        "type": "file",
+        "size": 102968,
+        "modified": 1796385714
+      },
+      {
+        "name": "obustroystvo-kanavy-install-20261204-r59.webp",
+        "path": "assets/obustroystvo-kanavy-install-20261204-r59.webp",
+        "type": "file",
+        "size": 103620,
+        "modified": 1796384757
+      },
+      {
+        "name": "obustroystvo-kanavy-overview-20261204-r59.webp",
+        "path": "assets/obustroystvo-kanavy-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 106274,
+        "modified": 1796384753
+      },
+      {
+        "name": "obustroystvo-kanavy-result-20261204-r59.webp",
+        "path": "assets/obustroystvo-kanavy-result-20261204-r59.webp",
+        "type": "file",
+        "size": 106910,
+        "modified": 1796384759
+      },
+      {
+        "name": "obustroystvo-kanavy-survey-20261204-r59.webp",
+        "path": "assets/obustroystvo-kanavy-survey-20261204-r59.webp",
+        "type": "file",
+        "size": 95716,
+        "modified": 1796384755
+      },
+      {
+        "name": "old-house-demolition-01.svg",
+        "path": "assets/old-house-demolition-01.svg",
+        "type": "file",
+        "size": 2442,
+        "modified": 1796117366
+      },
+      {
+        "name": "old-house-demolition-02.svg",
+        "path": "assets/old-house-demolition-02.svg",
+        "type": "file",
+        "size": 2407,
+        "modified": 1796117366
+      },
+      {
+        "name": "old-house-demolition-03.svg",
+        "path": "assets/old-house-demolition-03.svg",
+        "type": "file",
+        "size": 2425,
+        "modified": 1796117367
+      },
+      {
+        "name": "old-house-demolition-04.svg",
+        "path": "assets/old-house-demolition-04.svg",
+        "type": "file",
+        "size": 2432,
+        "modified": 1796117368
+      },
+      {
+        "name": "osushenie-uchastka-drain.webp",
+        "path": "assets/osushenie-uchastka-drain.webp",
+        "type": "file",
+        "size": 98720,
+        "modified": 1796374101
+      },
+      {
+        "name": "osushenie-uchastka-grading.webp",
+        "path": "assets/osushenie-uchastka-grading.webp",
+        "type": "file",
+        "size": 97360,
+        "modified": 1796374099
+      },
+      {
+        "name": "osushenie-uchastka-overview.webp",
+        "path": "assets/osushenie-uchastka-overview.webp",
+        "type": "file",
+        "size": 95290,
+        "modified": 1796374098
+      },
+      {
+        "name": "osushenie-uchastka-result.webp",
+        "path": "assets/osushenie-uchastka-result.webp",
+        "type": "file",
+        "size": 87614,
+        "modified": 1796374103
+      },
+      {
+        "name": "otmostka-iz-trotuarnoy-plitki-finished.webp",
+        "path": "assets/otmostka-iz-trotuarnoy-plitki-finished.webp",
+        "type": "file",
+        "size": 75840,
+        "modified": 1796331807
+      },
+      {
+        "name": "otmostka-iz-trotuarnoy-plitki-installation.webp",
+        "path": "assets/otmostka-iz-trotuarnoy-plitki-installation.webp",
+        "type": "file",
+        "size": 78702,
+        "modified": 1796331803
+      },
+      {
+        "name": "otmostka-iz-trotuarnoy-plitki-layers.webp",
+        "path": "assets/otmostka-iz-trotuarnoy-plitki-layers.webp",
+        "type": "file",
+        "size": 97004,
+        "modified": 1796331805
+      },
+      {
+        "name": "otmostka-iz-trotuarnoy-plitki-overview.webp",
+        "path": "assets/otmostka-iz-trotuarnoy-plitki-overview.webp",
+        "type": "file",
+        "size": 82466,
+        "modified": 1796331801
+      },
+      {
+        "name": "otmostka-vokrug-lentochnogo-fundamenta-finished.webp",
+        "path": "assets/otmostka-vokrug-lentochnogo-fundamenta-finished.webp",
+        "type": "file",
+        "size": 71332,
+        "modified": 1796332052
+      },
+      {
+        "name": "otmostka-vokrug-lentochnogo-fundamenta-layers.webp",
+        "path": "assets/otmostka-vokrug-lentochnogo-fundamenta-layers.webp",
+        "type": "file",
+        "size": 96072,
+        "modified": 1796332051
+      },
+      {
+        "name": "otmostka-vokrug-lentochnogo-fundamenta-overview.webp",
+        "path": "assets/otmostka-vokrug-lentochnogo-fundamenta-overview.webp",
+        "type": "file",
+        "size": 65792,
+        "modified": 1796332045
+      },
+      {
+        "name": "otmostka-vokrug-lentochnogo-fundamenta-preparation.webp",
+        "path": "assets/otmostka-vokrug-lentochnogo-fundamenta-preparation.webp",
+        "type": "file",
+        "size": 82702,
+        "modified": 1796332047
+      },
+      {
+        "name": "otmostka-vokrug-plity-fundamenta-edge-preparation.webp",
+        "path": "assets/otmostka-vokrug-plity-fundamenta-edge-preparation.webp",
+        "type": "file",
+        "size": 72880,
+        "modified": 1796332182
+      },
+      {
+        "name": "otmostka-vokrug-plity-fundamenta-finished.webp",
+        "path": "assets/otmostka-vokrug-plity-fundamenta-finished.webp",
+        "type": "file",
+        "size": 68404,
+        "modified": 1796332186
+      },
+      {
+        "name": "otmostka-vokrug-plity-fundamenta-layers.webp",
+        "path": "assets/otmostka-vokrug-plity-fundamenta-layers.webp",
+        "type": "file",
+        "size": 91534,
+        "modified": 1796332185
+      },
+      {
+        "name": "otmostka-vokrug-plity-fundamenta-overview.webp",
+        "path": "assets/otmostka-vokrug-plity-fundamenta-overview.webp",
+        "type": "file",
+        "size": 72404,
+        "modified": 1796332180
+      },
+      {
+        "name": "otmostka-vokrug-svayno-vintovogo-fundamenta-finished.webp",
+        "path": "assets/otmostka-vokrug-svayno-vintovogo-fundamenta-finished.webp",
+        "type": "file",
+        "size": 85186,
+        "modified": 1796332299
+      },
+      {
+        "name": "otmostka-vokrug-svayno-vintovogo-fundamenta-layers.webp",
+        "path": "assets/otmostka-vokrug-svayno-vintovogo-fundamenta-layers.webp",
+        "type": "file",
+        "size": 91012,
+        "modified": 1796332298
+      },
+      {
+        "name": "otmostka-vokrug-svayno-vintovogo-fundamenta-overview.webp",
+        "path": "assets/otmostka-vokrug-svayno-vintovogo-fundamenta-overview.webp",
+        "type": "file",
+        "size": 81938,
+        "modified": 1796332293
+      },
+      {
+        "name": "otmostka-vokrug-svayno-vintovogo-fundamenta-preparation.webp",
+        "path": "assets/otmostka-vokrug-svayno-vintovogo-fundamenta-preparation.webp",
+        "type": "file",
+        "size": 101168,
+        "modified": 1796332295
+      },
+      {
+        "name": "otmostka-vokrug-tsokolnogo-etazha-finished.webp",
+        "path": "assets/otmostka-vokrug-tsokolnogo-etazha-finished.webp",
+        "type": "file",
+        "size": 66416,
+        "modified": 1796332432
+      },
+      {
+        "name": "otmostka-vokrug-tsokolnogo-etazha-layers.webp",
+        "path": "assets/otmostka-vokrug-tsokolnogo-etazha-layers.webp",
+        "type": "file",
+        "size": 100460,
+        "modified": 1796332430
+      },
+      {
+        "name": "otmostka-vokrug-tsokolnogo-etazha-overview.webp",
+        "path": "assets/otmostka-vokrug-tsokolnogo-etazha-overview.webp",
+        "type": "file",
+        "size": 60404,
+        "modified": 1796332425
+      },
+      {
+        "name": "otmostka-vokrug-tsokolnogo-etazha-preparation.webp",
+        "path": "assets/otmostka-vokrug-tsokolnogo-etazha-preparation.webp",
+        "type": "file",
+        "size": 89306,
+        "modified": 1796332426
+      },
+      {
+        "name": "otsypka-uchastka-gruntom-delivery.webp",
+        "path": "assets/otsypka-uchastka-gruntom-delivery.webp",
+        "type": "file",
+        "size": 78666,
+        "modified": 1796370802
+      },
+      {
+        "name": "otsypka-uchastka-gruntom-overview.webp",
+        "path": "assets/otsypka-uchastka-gruntom-overview.webp",
+        "type": "file",
+        "size": 102728,
+        "modified": 1796370800
+      },
+      {
+        "name": "otsypka-uchastka-gruntom-result.webp",
+        "path": "assets/otsypka-uchastka-gruntom-result.webp",
+        "type": "file",
+        "size": 90390,
+        "modified": 1796370806
+      },
+      {
+        "name": "otsypka-uchastka-gruntom-spreading.webp",
+        "path": "assets/otsypka-uchastka-gruntom-spreading.webp",
+        "type": "file",
+        "size": 100526,
+        "modified": 1796370804
+      },
+      {
+        "name": "panel-house-dismantling-01.svg",
+        "path": "assets/panel-house-dismantling-01.svg",
+        "type": "file",
+        "size": 2367,
+        "modified": 1796117369
+      },
+      {
+        "name": "panel-house-dismantling-02.svg",
+        "path": "assets/panel-house-dismantling-02.svg",
+        "type": "file",
+        "size": 2325,
+        "modified": 1796117370
+      },
+      {
+        "name": "panel-house-dismantling-03.svg",
+        "path": "assets/panel-house-dismantling-03.svg",
+        "type": "file",
+        "size": 2337,
+        "modified": 1796117371
+      },
+      {
+        "name": "panel-house-dismantling-04.svg",
+        "path": "assets/panel-house-dismantling-04.svg",
+        "type": "file",
+        "size": 2355,
+        "modified": 1796117372
+      },
+      {
+        "name": "parking-concrete-01.png",
+        "path": "assets/parking-concrete-01.png",
+        "type": "file",
+        "size": 880286,
+        "modified": 1796113370
+      },
+      {
+        "name": "parking-concrete-02.png",
+        "path": "assets/parking-concrete-02.png",
+        "type": "file",
+        "size": 651985,
+        "modified": 1796113371
+      },
+      {
+        "name": "parking-concrete-03.webp",
+        "path": "assets/parking-concrete-03.webp",
+        "type": "file",
+        "size": 358978,
+        "modified": 1796113372
+      },
+      {
+        "name": "parking-concrete-04.webp",
+        "path": "assets/parking-concrete-04.webp",
+        "type": "file",
+        "size": 348692,
+        "modified": 1796113373
+      },
+      {
+        "name": "parking-eco-01.webp",
+        "path": "assets/parking-eco-01.webp",
+        "type": "file",
+        "size": 17972,
+        "modified": 1796113377
+      },
+      {
+        "name": "parking-eco-02.webp",
+        "path": "assets/parking-eco-02.webp",
+        "type": "file",
+        "size": 40010,
+        "modified": 1796113377
+      },
+      {
+        "name": "parking-eco-03.webp",
+        "path": "assets/parking-eco-03.webp",
+        "type": "file",
+        "size": 27020,
+        "modified": 1796113378
+      },
+      {
+        "name": "parking-eco-04.webp",
+        "path": "assets/parking-eco-04.webp",
+        "type": "file",
+        "size": 30056,
+        "modified": 1796113379
+      },
+      {
+        "name": "parking-paving-01.webp",
+        "path": "assets/parking-paving-01.webp",
+        "type": "file",
+        "size": 23968,
+        "modified": 1796113373
+      },
+      {
+        "name": "parking-paving-02.webp",
+        "path": "assets/parking-paving-02.webp",
+        "type": "file",
+        "size": 34096,
+        "modified": 1796113374
+      },
+      {
+        "name": "parking-paving-03.webp",
+        "path": "assets/parking-paving-03.webp",
+        "type": "file",
+        "size": 25892,
+        "modified": 1796113375
+      },
+      {
+        "name": "parking-paving-04.webp",
+        "path": "assets/parking-paving-04.webp",
+        "type": "file",
+        "size": 30380,
+        "modified": 1796113376
+      },
+      {
+        "name": "parkovka-iz-bu-dorozhnykh-plit-base-layers.webp",
+        "path": "assets/parkovka-iz-bu-dorozhnykh-plit-base-layers.webp",
+        "type": "file",
+        "size": 99638,
+        "modified": 1796332677
+      },
+      {
+        "name": "parkovka-iz-bu-dorozhnykh-plit-finished.webp",
+        "path": "assets/parkovka-iz-bu-dorozhnykh-plit-finished.webp",
+        "type": "file",
+        "size": 74506,
+        "modified": 1796332679
+      },
+      {
+        "name": "parkovka-iz-bu-dorozhnykh-plit-overview.webp",
+        "path": "assets/parkovka-iz-bu-dorozhnykh-plit-overview.webp",
+        "type": "file",
+        "size": 81838,
+        "modified": 1796332674
+      },
+      {
+        "name": "parkovka-iz-bu-dorozhnykh-plit-slab-installation.webp",
+        "path": "assets/parkovka-iz-bu-dorozhnykh-plit-slab-installation.webp",
+        "type": "file",
+        "size": 82384,
+        "modified": 1796332675
+      },
+      {
+        "name": "parkovka-pod-mashinu-base-layers.webp",
+        "path": "assets/parkovka-pod-mashinu-base-layers.webp",
+        "type": "file",
+        "size": 91382,
+        "modified": 1796332792
+      },
+      {
+        "name": "parkovka-pod-mashinu-finished.webp",
+        "path": "assets/parkovka-pod-mashinu-finished.webp",
+        "type": "file",
+        "size": 70872,
+        "modified": 1796332793
+      },
+      {
+        "name": "parkovka-pod-mashinu-ground-preparation.webp",
+        "path": "assets/parkovka-pod-mashinu-ground-preparation.webp",
+        "type": "file",
+        "size": 87182,
+        "modified": 1796332791
+      },
+      {
+        "name": "parkovka-pod-mashinu-overview.webp",
+        "path": "assets/parkovka-pod-mashinu-overview.webp",
+        "type": "file",
+        "size": 72326,
+        "modified": 1796332789
+      },
+      {
+        "name": "pavers-01.svg",
+        "path": "assets/pavers-01.svg",
+        "type": "file",
+        "size": 2654,
+        "modified": 1796114800
+      },
+      {
+        "name": "pavers-02.svg",
+        "path": "assets/pavers-02.svg",
+        "type": "file",
+        "size": 2670,
+        "modified": 1796114800
+      },
+      {
+        "name": "pavers-03.svg",
+        "path": "assets/pavers-03.svg",
+        "type": "file",
+        "size": 2597,
+        "modified": 1796114801
+      },
+      {
+        "name": "pavers-04.svg",
+        "path": "assets/pavers-04.svg",
+        "type": "file",
+        "size": 2667,
+        "modified": 1796114802
+      },
+      {
+        "name": "pear-pruning-01.svg",
+        "path": "assets/pear-pruning-01.svg",
+        "type": "file",
+        "size": 2638,
+        "modified": 1796115330
+      },
+      {
+        "name": "pear-pruning-02.svg",
+        "path": "assets/pear-pruning-02.svg",
+        "type": "file",
+        "size": 2644,
+        "modified": 1796115331
+      },
+      {
+        "name": "pear-pruning-03.svg",
+        "path": "assets/pear-pruning-03.svg",
+        "type": "file",
+        "size": 2648,
+        "modified": 1796115332
+      },
+      {
+        "name": "pear-pruning-04.svg",
+        "path": "assets/pear-pruning-04.svg",
+        "type": "file",
+        "size": 2587,
+        "modified": 1796115333
+      },
+      {
+        "name": "plan-pokrytiy-materials.webp",
+        "path": "assets/plan-pokrytiy-materials.webp",
+        "type": "file",
+        "size": 87892,
+        "modified": 1796375678
+      },
+      {
+        "name": "plan-pokrytiy-overview.webp",
+        "path": "assets/plan-pokrytiy-overview.webp",
+        "type": "file",
+        "size": 82972,
+        "modified": 1796375675
+      },
+      {
+        "name": "plan-pokrytiy-result.webp",
+        "path": "assets/plan-pokrytiy-result.webp",
+        "type": "file",
+        "size": 73498,
+        "modified": 1796375680
+      },
+      {
+        "name": "plan-pokrytiy-scheme.webp",
+        "path": "assets/plan-pokrytiy-scheme.webp",
+        "type": "file",
+        "size": 56958,
+        "modified": 1796375676
+      },
+      {
+        "name": "plum-pruning-01.svg",
+        "path": "assets/plum-pruning-01.svg",
+        "type": "file",
+        "size": 2593,
+        "modified": 1796115334
+      },
+      {
+        "name": "plum-pruning-02.svg",
+        "path": "assets/plum-pruning-02.svg",
+        "type": "file",
+        "size": 2595,
+        "modified": 1796115335
+      },
+      {
+        "name": "plum-pruning-03.svg",
+        "path": "assets/plum-pruning-03.svg",
+        "type": "file",
+        "size": 2591,
+        "modified": 1796115336
+      },
+      {
+        "name": "plum-pruning-04.svg",
+        "path": "assets/plum-pruning-04.svg",
+        "type": "file",
+        "size": 2631,
+        "modified": 1796115337
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-cleaning-refresh-20261204.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-cleaning-refresh-20261204.webp",
+        "type": "file",
+        "size": 111458,
+        "modified": 1796379070
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-cleanup.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-cleanup.webp",
+        "type": "file",
+        "size": 107204,
+        "modified": 1796377485
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-overview-refresh-20261204.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-overview-refresh-20261204.webp",
+        "type": "file",
+        "size": 124490,
+        "modified": 1796379068
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-overview.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-overview.webp",
+        "type": "file",
+        "size": 118960,
+        "modified": 1796377483
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-result-refresh-20261204.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-result-refresh-20261204.webp",
+        "type": "file",
+        "size": 103562,
+        "modified": 1796379074
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-result.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-result.webp",
+        "type": "file",
+        "size": 91242,
+        "modified": 1796377491
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-soil-refresh-20261204.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-soil-refresh-20261204.webp",
+        "type": "file",
+        "size": 114132,
+        "modified": 1796379072
+      },
+      {
+        "name": "podgotovka-pochvy-pod-gazon-topsoil.webp",
+        "path": "assets/podgotovka-pochvy-pod-gazon-topsoil.webp",
+        "type": "file",
+        "size": 98086,
+        "modified": 1796377489
+      },
+      {
+        "name": "podnyatie-zemelnogo-uchastka-fill.webp",
+        "path": "assets/podnyatie-zemelnogo-uchastka-fill.webp",
+        "type": "file",
+        "size": 95048,
+        "modified": 1796370704
+      },
+      {
+        "name": "podnyatie-zemelnogo-uchastka-layering.webp",
+        "path": "assets/podnyatie-zemelnogo-uchastka-layering.webp",
+        "type": "file",
+        "size": 96548,
+        "modified": 1796370706
+      },
+      {
+        "name": "podnyatie-zemelnogo-uchastka-overview.webp",
+        "path": "assets/podnyatie-zemelnogo-uchastka-overview.webp",
+        "type": "file",
+        "size": 99428,
+        "modified": 1796370702
+      },
+      {
+        "name": "podnyatie-zemelnogo-uchastka-result.webp",
+        "path": "assets/podnyatie-zemelnogo-uchastka-result.webp",
+        "type": "file",
+        "size": 93668,
+        "modified": 1796370708
+      },
+      {
+        "name": "pokos-travy-overview-20261204-r65.webp",
+        "path": "assets/pokos-travy-overview-20261204-r65.webp",
+        "type": "file",
+        "size": 115440,
+        "modified": 1796389357
+      },
+      {
+        "name": "pokos-travy-process-20261204-r65.webp",
+        "path": "assets/pokos-travy-process-20261204-r65.webp",
+        "type": "file",
+        "size": 117168,
+        "modified": 1796389362
+      },
+      {
+        "name": "pokos-travy-result-20261204-r65.webp",
+        "path": "assets/pokos-travy-result-20261204-r65.webp",
+        "type": "file",
+        "size": 110076,
+        "modified": 1796389365
+      },
+      {
+        "name": "pokos-travy-survey-20261204-r65.webp",
+        "path": "assets/pokos-travy-survey-20261204-r65.webp",
+        "type": "file",
+        "size": 116230,
+        "modified": 1796389360
+      },
+      {
+        "name": "pokos-travy-trimmerom-overview-20261204-r67.webp",
+        "path": "assets/pokos-travy-trimmerom-overview-20261204-r67.webp",
+        "type": "file",
+        "size": 113080,
+        "modified": 1796393396
+      },
+      {
+        "name": "pokos-travy-trimmerom-process-20261204-r67.webp",
+        "path": "assets/pokos-travy-trimmerom-process-20261204-r67.webp",
+        "type": "file",
+        "size": 102450,
+        "modified": 1796393400
+      },
+      {
+        "name": "pokos-travy-trimmerom-result-20261204-r67.webp",
+        "path": "assets/pokos-travy-trimmerom-result-20261204-r67.webp",
+        "type": "file",
+        "size": 98608,
+        "modified": 1796393402
+      },
+      {
+        "name": "pokos-travy-trimmerom-survey-20261204-r67.webp",
+        "path": "assets/pokos-travy-trimmerom-survey-20261204-r67.webp",
+        "type": "file",
+        "size": 98206,
+        "modified": 1796393398
+      },
+      {
+        "name": "posadka-derevev-overview.webp",
+        "path": "assets/posadka-derevev-overview.webp",
+        "type": "file",
+        "size": 88350,
+        "modified": 1796366203
+      },
+      {
+        "name": "posadka-derevev-planting.webp",
+        "path": "assets/posadka-derevev-planting.webp",
+        "type": "file",
+        "size": 80758,
+        "modified": 1796366207
+      },
+      {
+        "name": "posadka-derevev-preparation.webp",
+        "path": "assets/posadka-derevev-preparation.webp",
+        "type": "file",
+        "size": 96472,
+        "modified": 1796366205
+      },
+      {
+        "name": "posadka-derevev-result.webp",
+        "path": "assets/posadka-derevev-result.webp",
+        "type": "file",
+        "size": 103762,
+        "modified": 1796366208
+      },
+      {
+        "name": "posadka-khvoynykh-rasteniy-overview.webp",
+        "path": "assets/posadka-khvoynykh-rasteniy-overview.webp",
+        "type": "file",
+        "size": 113880,
+        "modified": 1796366410
+      },
+      {
+        "name": "posadka-khvoynykh-rasteniy-planting.webp",
+        "path": "assets/posadka-khvoynykh-rasteniy-planting.webp",
+        "type": "file",
+        "size": 102916,
+        "modified": 1796366413
+      },
+      {
+        "name": "posadka-khvoynykh-rasteniy-preparation.webp",
+        "path": "assets/posadka-khvoynykh-rasteniy-preparation.webp",
+        "type": "file",
+        "size": 88946,
+        "modified": 1796366412
+      },
+      {
+        "name": "posadka-khvoynykh-rasteniy-result.webp",
+        "path": "assets/posadka-khvoynykh-rasteniy-result.webp",
+        "type": "file",
+        "size": 110832,
+        "modified": 1796366415
+      },
+      {
+        "name": "posadka-krupnomerov-installation.webp",
+        "path": "assets/posadka-krupnomerov-installation.webp",
+        "type": "file",
+        "size": 103566,
+        "modified": 1796366323
+      },
+      {
+        "name": "posadka-krupnomerov-overview.webp",
+        "path": "assets/posadka-krupnomerov-overview.webp",
+        "type": "file",
+        "size": 106808,
+        "modified": 1796366319
+      },
+      {
+        "name": "posadka-krupnomerov-result.webp",
+        "path": "assets/posadka-krupnomerov-result.webp",
+        "type": "file",
+        "size": 110888,
+        "modified": 1796366325
+      },
+      {
+        "name": "posadka-krupnomerov-rootball.webp",
+        "path": "assets/posadka-krupnomerov-rootball.webp",
+        "type": "file",
+        "size": 117980,
+        "modified": 1796366321
+      },
+      {
+        "name": "pricing-01.svg",
+        "path": "assets/pricing-01.svg",
+        "type": "file",
+        "size": 2532,
+        "modified": 1796115215
+      },
+      {
+        "name": "pricing-02.svg",
+        "path": "assets/pricing-02.svg",
+        "type": "file",
+        "size": 2579,
+        "modified": 1796115216
+      },
+      {
+        "name": "pricing-03.svg",
+        "path": "assets/pricing-03.svg",
+        "type": "file",
+        "size": 2545,
+        "modified": 1796115216
+      },
+      {
+        "name": "pricing-04.svg",
+        "path": "assets/pricing-04.svg",
+        "type": "file",
+        "size": 2615,
+        "modified": 1796115217
+      },
+      {
+        "name": "private-house-demolition-01.svg",
+        "path": "assets/private-house-demolition-01.svg",
+        "type": "file",
+        "size": 2395,
+        "modified": 1796117373
+      },
+      {
+        "name": "private-house-demolition-02.svg",
+        "path": "assets/private-house-demolition-02.svg",
+        "type": "file",
+        "size": 2378,
+        "modified": 1796117374
+      },
+      {
+        "name": "private-house-demolition-03.svg",
+        "path": "assets/private-house-demolition-03.svg",
+        "type": "file",
+        "size": 2361,
+        "modified": 1796117374
+      },
+      {
+        "name": "private-house-demolition-04.svg",
+        "path": "assets/private-house-demolition-04.svg",
+        "type": "file",
+        "size": 2318,
+        "modified": 1796117375
+      },
+      {
+        "name": "proektirovanie-drenazhnykh-sistem-install-20261204-r59.webp",
+        "path": "assets/proektirovanie-drenazhnykh-sistem-install-20261204-r59.webp",
+        "type": "file",
+        "size": 102284,
+        "modified": 1796384672
+      },
+      {
+        "name": "proektirovanie-drenazhnykh-sistem-overview-20261204-r59.webp",
+        "path": "assets/proektirovanie-drenazhnykh-sistem-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 89012,
+        "modified": 1796384668
+      },
+      {
+        "name": "proektirovanie-drenazhnykh-sistem-plan-20261204-r59.webp",
+        "path": "assets/proektirovanie-drenazhnykh-sistem-plan-20261204-r59.webp",
+        "type": "file",
+        "size": 75066,
+        "modified": 1796384670
+      },
+      {
+        "name": "proektirovanie-drenazhnykh-sistem-result-20261204-r59.webp",
+        "path": "assets/proektirovanie-drenazhnykh-sistem-result-20261204-r59.webp",
+        "type": "file",
+        "size": 105716,
+        "modified": 1796384674
+      },
+      {
+        "name": "proektirovanie-livnevoy-kanalizatsii-install-20261204-r59.webp",
+        "path": "assets/proektirovanie-livnevoy-kanalizatsii-install-20261204-r59.webp",
+        "type": "file",
+        "size": 104354,
+        "modified": 1796384493
+      },
+      {
+        "name": "proektirovanie-livnevoy-kanalizatsii-layout-20261204-r59.webp",
+        "path": "assets/proektirovanie-livnevoy-kanalizatsii-layout-20261204-r59.webp",
+        "type": "file",
+        "size": 58274,
+        "modified": 1796384491
+      },
+      {
+        "name": "proektirovanie-livnevoy-kanalizatsii-overview-20261204-r59.webp",
+        "path": "assets/proektirovanie-livnevoy-kanalizatsii-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 70956,
+        "modified": 1796384489
+      },
+      {
+        "name": "proektirovanie-livnevoy-kanalizatsii-result-20261204-r59.webp",
+        "path": "assets/proektirovanie-livnevoy-kanalizatsii-result-20261204-r59.webp",
+        "type": "file",
+        "size": 90510,
+        "modified": 1796384495
+      },
+      {
+        "name": "proektirovanie-malykh-arkhitekturnykh-form-materials.webp",
+        "path": "assets/proektirovanie-malykh-arkhitekturnykh-form-materials.webp",
+        "type": "file",
+        "size": 73972,
+        "modified": 1796376038
+      },
+      {
+        "name": "proektirovanie-malykh-arkhitekturnykh-form-overview.webp",
+        "path": "assets/proektirovanie-malykh-arkhitekturnykh-form-overview.webp",
+        "type": "file",
+        "size": 111416,
+        "modified": 1796376034
+      },
+      {
+        "name": "proektirovanie-malykh-arkhitekturnykh-form-result.webp",
+        "path": "assets/proektirovanie-malykh-arkhitekturnykh-form-result.webp",
+        "type": "file",
+        "size": 104152,
+        "modified": 1796376040
+      },
+      {
+        "name": "proektirovanie-malykh-arkhitekturnykh-form-sketch.webp",
+        "path": "assets/proektirovanie-malykh-arkhitekturnykh-form-sketch.webp",
+        "type": "file",
+        "size": 58302,
+        "modified": 1796376036
+      },
+      {
+        "name": "proektirovanie-podpornykh-stenok-drainage-20261204-r59.webp",
+        "path": "assets/proektirovanie-podpornykh-stenok-drainage-20261204-r59.webp",
+        "type": "file",
+        "size": 118088,
+        "modified": 1796384315
+      },
+      {
+        "name": "proektirovanie-podpornykh-stenok-overview-20261204-r59.webp",
+        "path": "assets/proektirovanie-podpornykh-stenok-overview-20261204-r59.webp",
+        "type": "file",
+        "size": 117762,
+        "modified": 1796384311
+      },
+      {
+        "name": "proektirovanie-podpornykh-stenok-result-20261204-r59.webp",
+        "path": "assets/proektirovanie-podpornykh-stenok-result-20261204-r59.webp",
+        "type": "file",
+        "size": 117716,
+        "modified": 1796384317
+      },
+      {
+        "name": "proektirovanie-podpornykh-stenok-survey-20261204-r59.webp",
+        "path": "assets/proektirovanie-podpornykh-stenok-survey-20261204-r59.webp",
+        "type": "file",
+        "size": 94882,
+        "modified": 1796384313
+      },
+      {
+        "name": "pruning-01.svg",
+        "path": "assets/pruning-01.svg",
+        "type": "file",
+        "size": 2580,
+        "modified": 1796115218
+      },
+      {
+        "name": "pruning-02.svg",
+        "path": "assets/pruning-02.svg",
+        "type": "file",
+        "size": 2640,
+        "modified": 1796115219
+      },
+      {
+        "name": "pruning-03.svg",
+        "path": "assets/pruning-03.svg",
+        "type": "file",
+        "size": 2540,
+        "modified": 1796115220
+      },
+      {
+        "name": "pruning-04.svg",
+        "path": "assets/pruning-04.svg",
+        "type": "file",
+        "size": 2695,
+        "modified": 1796115221
+      },
+      {
+        "name": "raskorchyovka-uchastka-overview-20261204-r65.webp",
+        "path": "assets/raskorchyovka-uchastka-overview-20261204-r65.webp",
+        "type": "file",
+        "size": 129850,
+        "modified": 1796389484
+      },
+      {
+        "name": "raskorchyovka-uchastka-process-20261204-r65.webp",
+        "path": "assets/raskorchyovka-uchastka-process-20261204-r65.webp",
+        "type": "file",
+        "size": 106726,
+        "modified": 1796389489
+      },
+      {
+        "name": "raskorchyovka-uchastka-result-20261204-r65.webp",
+        "path": "assets/raskorchyovka-uchastka-result-20261204-r65.webp",
+        "type": "file",
+        "size": 111010,
+        "modified": 1796389491
+      },
+      {
+        "name": "raskorchyovka-uchastka-survey-20261204-r65.webp",
+        "path": "assets/raskorchyovka-uchastka-survey-20261204-r65.webp",
+        "type": "file",
+        "size": 118176,
+        "modified": 1796389487
+      },
+      {
+        "name": "razbor-derevyannykh-domov-breaker.webp",
+        "path": "assets/razbor-derevyannykh-domov-breaker.webp",
+        "type": "file",
+        "size": 72290,
+        "modified": 1796328973
+      },
+      {
+        "name": "razbor-derevyannykh-domov-cleared-site.webp",
+        "path": "assets/razbor-derevyannykh-domov-cleared-site.webp",
+        "type": "file",
+        "size": 100774,
+        "modified": 1796328979
+      },
+      {
+        "name": "razbor-derevyannykh-domov-overview.webp",
+        "path": "assets/razbor-derevyannykh-domov-overview.webp",
+        "type": "file",
+        "size": 102406,
+        "modified": 1796328969
+      },
+      {
+        "name": "razbor-derevyannykh-domov-rebar.webp",
+        "path": "assets/razbor-derevyannykh-domov-rebar.webp",
+        "type": "file",
+        "size": 87254,
+        "modified": 1796328976
+      },
+      {
+        "name": "razbor-pechi-v-dome-chimney-flue.webp",
+        "path": "assets/razbor-pechi-v-dome-chimney-flue.webp",
+        "type": "file",
+        "size": 67402,
+        "modified": 1796331041
+      },
+      {
+        "name": "razbor-pechi-v-dome-cleared-room.webp",
+        "path": "assets/razbor-pechi-v-dome-cleared-room.webp",
+        "type": "file",
+        "size": 55178,
+        "modified": 1796331043
+      },
+      {
+        "name": "razbor-pechi-v-dome-masonry-disassembly.webp",
+        "path": "assets/razbor-pechi-v-dome-masonry-disassembly.webp",
+        "type": "file",
+        "size": 66098,
+        "modified": 1796331040
+      },
+      {
+        "name": "razbor-pechi-v-dome-overview.webp",
+        "path": "assets/razbor-pechi-v-dome-overview.webp",
+        "type": "file",
+        "size": 52716,
+        "modified": 1796331038
+      },
+      {
+        "name": "razbor-sgorevshikh-domov-breaker.webp",
+        "path": "assets/razbor-sgorevshikh-domov-breaker.webp",
+        "type": "file",
+        "size": 83738,
+        "modified": 1796329217
+      },
+      {
+        "name": "razbor-sgorevshikh-domov-cleared-site.webp",
+        "path": "assets/razbor-sgorevshikh-domov-cleared-site.webp",
+        "type": "file",
+        "size": 91972,
+        "modified": 1796329222
+      },
+      {
+        "name": "razbor-sgorevshikh-domov-overview.webp",
+        "path": "assets/razbor-sgorevshikh-domov-overview.webp",
+        "type": "file",
+        "size": 82342,
+        "modified": 1796329215
+      },
+      {
+        "name": "razbor-sgorevshikh-domov-rebar.webp",
+        "path": "assets/razbor-sgorevshikh-domov-rebar.webp",
+        "type": "file",
+        "size": 104104,
+        "modified": 1796329219
+      },
+      {
+        "name": "reinforced-concrete-fence-overview.webp",
+        "path": "assets/reinforced-concrete-fence-overview.webp",
+        "type": "file",
+        "size": 77770,
+        "modified": 1796321914
+      },
+      {
+        "name": "reinforced-concrete-panel-removal.webp",
+        "path": "assets/reinforced-concrete-panel-removal.webp",
+        "type": "file",
+        "size": 81210,
+        "modified": 1796321919
+      },
+      {
+        "name": "reinforced-concrete-post-foundation.webp",
+        "path": "assets/reinforced-concrete-post-foundation.webp",
+        "type": "file",
+        "size": 105446,
+        "modified": 1796321921
+      },
+      {
+        "name": "reinforced-concrete-rubble-sorting.webp",
+        "path": "assets/reinforced-concrete-rubble-sorting.webp",
+        "type": "file",
+        "size": 103864,
+        "modified": 1796321922
+      },
+      {
+        "name": "retaining-01.svg",
+        "path": "assets/retaining-01.svg",
+        "type": "file",
+        "size": 2717,
+        "modified": 1796114954
+      },
+      {
+        "name": "retaining-02.svg",
+        "path": "assets/retaining-02.svg",
+        "type": "file",
+        "size": 2639,
+        "modified": 1796114954
+      },
+      {
+        "name": "retaining-03.svg",
+        "path": "assets/retaining-03.svg",
+        "type": "file",
+        "size": 2686,
+        "modified": 1796114955
+      },
+      {
+        "name": "retaining-04.svg",
+        "path": "assets/retaining-04.svg",
+        "type": "file",
+        "size": 2663,
+        "modified": 1796114955
+      },
+      {
+        "name": "review-avatar-01-landscape-design.png",
+        "path": "assets/review-avatar-01-landscape-design.png",
+        "type": "file",
+        "size": 265074,
+        "modified": 1795956626
+      },
+      {
+        "name": "review-avatar-02-earthworks.png",
+        "path": "assets/review-avatar-02-earthworks.png",
+        "type": "file",
+        "size": 246287,
+        "modified": 1795956628
+      },
+      {
+        "name": "review-avatar-03-drainage.png",
+        "path": "assets/review-avatar-03-drainage.png",
+        "type": "file",
+        "size": 262775,
+        "modified": 1795956630
+      },
+      {
+        "name": "review-avatar-04-irrigation.png",
+        "path": "assets/review-avatar-04-irrigation.png",
+        "type": "file",
+        "size": 257757,
+        "modified": 1795956631
+      },
+      {
+        "name": "review-avatar-05-planting.png",
+        "path": "assets/review-avatar-05-planting.png",
+        "type": "file",
+        "size": 257729,
+        "modified": 1795956633
+      },
+      {
+        "name": "review-avatar-06-paving.png",
+        "path": "assets/review-avatar-06-paving.png",
+        "type": "file",
+        "size": 252303,
+        "modified": 1795956635
+      }
+    ]
+  },
+  "assets_portfolio": {
+    "ok": false,
+    "error_type": "SiteHandlerError",
+    "message": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.",
+    "error_code": "site_files_operation_rejected",
+    "http_status": 400
+  },
+  "site-page-router.php": {
+    "bytes": 5780811,
+    "sha256": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279"
+  },
+  "css/internal-pages.css": {
+    "bytes": 29482,
+    "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212"
+  }
+}

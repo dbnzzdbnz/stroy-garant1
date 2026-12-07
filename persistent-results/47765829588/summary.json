@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:42:44.832223+00:00",
+  "finished_at_utc": "2026-12-07T06:43:00.686353+00:00",
+  "total_duration_seconds": 15.855,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-portfolio-destination-paths",
+      "name": "Read-only inspect js and assets directory listings",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 15.845,
+      "started_at_utc": "2026-12-07T06:42:44.840573+00:00",
+      "finished_at_utc": "2026-12-07T06:43:00.686353+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-portfolio-destination-paths\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-portfolio-destination-paths/workspace",
+      "stdout": "tasks/inspect-portfolio-destination-paths/stdout.log",
+      "stderr": "tasks/inspect-portfolio-destination-paths/stderr.log",
+      "artifacts": [
+        "tasks/inspect-portfolio-destination-paths/artifacts/portfolio-destination-path-diagnostic.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
