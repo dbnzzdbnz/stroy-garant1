@@ -1,0 +1,76 @@
+{
+  "started_utc": "2026-12-07T10:00:44.727195+00:00",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "homepage": {
+    "status": 200,
+    "review_card_count": 10,
+    "names": [
+      {
+        "name": "Елена М.",
+        "image": "assets/review-avatar-01-landscape-design.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»"
+      },
+      {
+        "name": "Андрей К.",
+        "image": "assets/review-avatar-02-earthworks.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»"
+      },
+      {
+        "name": "Ольга С.",
+        "image": "assets/review-avatar-03-drainage.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»"
+      },
+      {
+        "name": "Сергей П.",
+        "image": "assets/review-avatar-04-irrigation.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»"
+      },
+      {
+        "name": "Мария В.",
+        "image": "assets/review-avatar-05-planting.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»"
+      },
+      {
+        "name": "Дмитрий Н.",
+        "image": "assets/review-avatar-06-paving.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»"
+      },
+      {
+        "name": "Наталья Р.",
+        "image": "assets/review-avatar-07-curbs-parking.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»"
+      },
+      {
+        "name": "Алексей Т.",
+        "image": "assets/review-avatar-08-site-clearing.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»"
+      },
+      {
+        "name": "Екатерина Л.",
+        "image": "assets/review-avatar-09-demolition.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»"
+      },
+      {
+        "name": "Михаил Д.",
+        "image": "assets/review-avatar-10-complex-improvement.png",
+        "alt": "ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»"
+      }
+    ],
+    "all_expected_names": true
+  },
+  "otzyvy": {
+    "status": 200,
+    "title": "Демонстрационные отзывы о работах — Строй Гарант",
+    "objectRows": 20,
+    "demoReviewNodes": 20,
+    "reviewContents": 20,
+    "eyebrowNodes": 0,
+    "numberedDemoNodes": 0,
+    "hasNumberedDemoText": false,
+    "hasDisclaimer": true
+  },
+  "status": "success",
+  "completed_utc": "2026-12-07T10:00:53.909775+00:00"
+}

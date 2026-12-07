@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "52a29d277a071770336ca5ac9f3c5a2fb123054e",
+  "run_id": "47795610180",
+  "manifests": [
+    {
+      "path": "inbox/reviews-independent-final-check-20261207.json",
+      "name": "Read-only independent final verification of homepage review names and /otzyvy/ placeholder cleanup",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47795610180",
+  "run_attempt": 1,
+  "source_commit": "52a29d277a071770336ca5ac9f3c5a2fb123054e",
+  "results_branch": "sandbox-results/run-47795610180-attempt-1",
+  "published_at_utc": "2026-12-07T10:00:55.489030+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 1925802,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 550,
+      "sha256": "f6deff46e1166047f76e2a34df3be5adfa97dd6b874585af10101693a0ab6282"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1634,
+      "sha256": "710e38e46e96c672bed9f1b14b97bb5e60b1734bb46d3913726f29318b067fd1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 970,
+      "sha256": "adaae9c893b26d623d377ee677412f5395a5da3590cd0876cc6f2519d16983af"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/artifacts/otzyvy-readonly-final-check.png",
+      "size_bytes": 1911525,
+      "sha256": "17f1887dfd0b98618477b9587db94fb2ae995440d4b4961569aa30c34e4e5200"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/artifacts/reviews-independent-verification.json",
+      "size_bytes": 3611,
+      "sha256": "6ca433669619925b0e048ca2664e556a98e00e386f072a97c502bde7536c25d9"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/result.json",
+      "size_bytes": 1127,
+      "sha256": "64c5348358110b8eca603c3d8463fc63a422dd86aef92d6a74d07e07207154c2"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/stdout.log",
+      "size_bytes": 3613,
+      "sha256": "ae2ec5f8113ae0d93a9aa0c6ada20f4c3c545dc216f395913c32a0c2bfd8765e"
+    },
+    {
+      "path": "tasks/reviews-independent-final-check-20261207/workspace/_cloud_task.py",
+      "size_bytes": 2772,
+      "sha256": "d4dfc53f6ddcf1c7d790f29f892483fb00d46e911534083dd4cf0760a7c16ea5"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47795610180"
+}
