@@ -1,0 +1,113 @@
+{
+  "started_utc": "2026-12-07T08:49:26.992254+00:00",
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "files": {
+    "index.php": {
+      "expected": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af",
+      "actual": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af",
+      "verified": true
+    },
+    "site-header.php": {
+      "expected": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0",
+      "actual": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0",
+      "verified": true
+    },
+    "css/home-projects.css": {
+      "expected": "839bd6ff48ee27c008d24f2eb3c0d17542472d861989ce561d4564c8178858ab",
+      "actual": "839bd6ff48ee27c008d24f2eb3c0d17542472d861989ce561d4564c8178858ab",
+      "verified": true
+    }
+  },
+  "backups": {
+    "private-backups/homepage-projects-index.php-20261207_084236.bak": {
+      "expected": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "actual": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "verified": true
+    },
+    "private-backups/homepage-projects-site-header.php-20261207_084236.bak": {
+      "expected": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "actual": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "verified": true
+    }
+  },
+  "browser": {
+    "homepage_status": 200,
+    "cards": 4,
+    "desktop_columns": 2,
+    "mobile_columns": 1,
+    "desktop_images": [
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-25.webp",
+        "naturalWidth": 961,
+        "naturalHeight": 1280,
+        "complete": true
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-18.webp",
+        "naturalWidth": 720,
+        "naturalHeight": 1280,
+        "complete": true
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-13.webp",
+        "naturalWidth": 960,
+        "naturalHeight": 1280,
+        "complete": true
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-10.webp",
+        "naturalWidth": 960,
+        "naturalHeight": 1280,
+        "complete": true
+      }
+    ],
+    "mobile_images": [
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-25.webp",
+        "naturalWidth": 961,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-18.webp",
+        "naturalWidth": 720,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-13.webp",
+        "naturalWidth": 960,
+        "naturalHeight": 1280
+      },
+      {
+        "src": "https://stroy-garant1.ru/assets/portfolio/raboty-10.webp",
+        "naturalWidth": 960,
+        "naturalHeight": 1280
+      }
+    ],
+    "project_links": [
+      {
+        "href": "/proekty/asfaltovyy-vyezd-petrovskoe/",
+        "status": 200
+      },
+      {
+        "href": "/proekty/shchebenochnyy-proezd-sosny/",
+        "status": 200
+      },
+      {
+        "href": "/proekty/pesochnoe-osnovanie-tashirovo/",
+        "status": 200
+      },
+      {
+        "href": "/proekty/betonnye-borty-deulino/",
+        "status": 200
+      }
+    ],
+    "contacts_id_count": 1,
+    "mobile_projects_link": true,
+    "mobile_nav_root_exists": true,
+    "page_errors": [],
+    "same_origin_http_errors": []
+  },
+  "completed_utc": "2026-12-07T08:49:46.164121+00:00"
+}
