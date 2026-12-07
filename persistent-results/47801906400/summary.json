@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:37:47.319687+00:00",
+  "finished_at_utc": "2026-12-07T10:38:40.843102+00:00",
+  "total_duration_seconds": 53.525,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-page-design-inspection",
+      "name": "Read helper/layout styles and verify portfolio/about/contact route targets before editing",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 53.515,
+      "started_at_utc": "2026-12-07T10:37:47.327215+00:00",
+      "finished_at_utc": "2026-12-07T10:38:40.842801+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-page-design-inspection\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-page-design-inspection/workspace",
+      "stdout": "tasks/reviews-page-design-inspection/stdout.log",
+      "stderr": "tasks/reviews-page-design-inspection/stderr.log",
+      "artifacts": [
+        "tasks/reviews-page-design-inspection/artifacts/reviews-page-design-inspection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
