@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T07:52:55.378765+00:00",
+  "finished_at_utc": "2026-12-07T07:53:33.385383+00:00",
+  "total_duration_seconds": 38.006,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-demonstration-project-showcase",
+      "name": "Deploy /proekty/ catalog with 13 demo projects and photo detail pages",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1740,
+      "duration_seconds": 37.993,
+      "started_at_utc": "2026-12-07T07:52:55.390874+00:00",
+      "finished_at_utc": "2026-12-07T07:53:33.385383+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-demonstration-project-showcase\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-demonstration-project-showcase/workspace",
+      "stdout": "tasks/deploy-demonstration-project-showcase/stdout.log",
+      "stderr": "tasks/deploy-demonstration-project-showcase/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
