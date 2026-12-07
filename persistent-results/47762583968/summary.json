@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:18:07.176463+00:00",
+  "finished_at_utc": "2026-12-07T06:19:22.866268+00:00",
+  "total_duration_seconds": 75.689,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "move-demo-reviews-to-otzyvy-v2",
+      "name": "Move the existing 20 clearly labelled demonstration reviews to /otzyvy/",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 75.678,
+      "started_at_utc": "2026-12-07T06:18:07.186537+00:00",
+      "finished_at_utc": "2026-12-07T06:19:22.865749+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\move-demo-reviews-to-otzyvy-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/move-demo-reviews-to-otzyvy-v2/workspace",
+      "stdout": "tasks/move-demo-reviews-to-otzyvy-v2/stdout.log",
+      "stderr": "tasks/move-demo-reviews-to-otzyvy-v2/stderr.log",
+      "artifacts": [
+        "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/move-demo-reviews-report.json",
+        "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/reviews-moved-desktop.png",
+        "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/reviews-moved-mobile.png",
+        "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/site-page-router.php.new",
+        "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/site-page-router.php.original"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

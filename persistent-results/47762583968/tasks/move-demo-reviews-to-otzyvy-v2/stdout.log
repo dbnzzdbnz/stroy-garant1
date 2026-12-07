@@ -1,0 +1,111 @@
+MOVE_DEMO_REVIEWS_STATUS=SUCCESS
+{
+  "changes": {
+    "site-page-router.php": {
+      "bytes_before": 5779687,
+      "bytes_after": 5780811,
+      "sha256_before": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c",
+      "sha256_after": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279",
+      "backup": "private-backups/site-page-router.php.20261207_061819.664cfdcc52.bak",
+      "backup_sha256": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c",
+      "upload": {
+        "upload_id": "4d9c04ac95e5ce70291ffe91df9ef74e",
+        "path": "site-page-router.php",
+        "bytes": 5780811,
+        "sha256": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279",
+        "backup": "private-backups/site-page-router.20261207_091859.2f30f4bd.php.bak",
+        "committed": true
+      }
+    },
+    "css/internal-pages.css": {
+      "changed": false,
+      "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212",
+      "review_styles_reused": true
+    }
+  },
+  "movement": {
+    "from": "/uslugi/",
+    "to": "/otzyvy/",
+    "review_count": 20,
+    "images": 20,
+    "stars_per_review": 5,
+    "source_reviews_removed": true,
+    "destination_placeholders_removed": true,
+    "demo_disclosure_preserved": true
+  },
+  "browser": {
+    "desktop:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "review_sections": 0,
+      "review_cards": 0,
+      "rating_rows": 0,
+      "star_rows": 0,
+      "image_count": 0,
+      "image_failures": [],
+      "demo_notice_present": false,
+      "filler_placeholder_count": 0,
+      "horizontal_overflow": false,
+      "first_review_grid_columns": null,
+      "first_review_image_left_of_text": null
+    },
+    "desktop:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "review_sections": 1,
+      "review_cards": 20,
+      "rating_rows": 20,
+      "star_rows": 20,
+      "image_count": 20,
+      "image_failures": [],
+      "demo_notice_present": true,
+      "filler_placeholder_count": 0,
+      "horizontal_overflow": false,
+      "first_review_grid_columns": "280px 492px",
+      "first_review_image_left_of_text": true
+    },
+    "mobile:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "review_sections": 0,
+      "review_cards": 0,
+      "rating_rows": 0,
+      "star_rows": 0,
+      "image_count": 0,
+      "image_failures": [],
+      "demo_notice_present": false,
+      "filler_placeholder_count": 0,
+      "horizontal_overflow": false,
+      "first_review_grid_columns": null,
+      "first_review_image_left_of_text": null
+    },
+    "mobile:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "review_sections": 1,
+      "review_cards": 20,
+      "rating_rows": 20,
+      "star_rows": 20,
+      "image_count": 20,
+      "image_failures": [],
+      "demo_notice_present": true,
+      "filler_placeholder_count": 0,
+      "horizontal_overflow": false,
+      "first_review_grid_columns": "330px",
+      "first_review_image_left_of_text": true
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47762583968",
+  "run_attempt": 1,
+  "source_commit": "2204e61458f990c8f4e457bcd2dc1dbb15ea92a1",
+  "results_branch": "sandbox-results/run-47762583968-attempt-1",
+  "published_at_utc": "2026-12-07T06:19:24.445060+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 19547783,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 548,
+      "sha256": "c99ee19f94aa39781e5520cbb42c064fcbc485f3840611d7ecbd72d3f4133954"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1789,
+      "sha256": "d98397796b1cfb0d57c1e9920cb12003a99f9c0a3c31393cf6f75e959eb00171"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1102,
+      "sha256": "cc4f9a2b269d61c4c8620fdc6397158b31442c1c78ac32394f9d84c1732bf84f"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/move-demo-reviews-report.json",
+      "size_bytes": 3958,
+      "sha256": "4c4530b071cfaddf140134a6eef1160e23c990b8747d687f2370179b835198e3"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/reviews-moved-desktop.png",
+      "size_bytes": 4595675,
+      "sha256": "414df2a1156a7d513b36ffd978042da4ea80944952d8844ba409bf9b76fb85de"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/reviews-moved-mobile.png",
+      "size_bytes": 3362962,
+      "sha256": "61952337719d8c78c454356c2bf77c37f4b184b085e423db8699337a778c300c"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/site-page-router.php.new",
+      "size_bytes": 5780811,
+      "sha256": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/artifacts/site-page-router.php.original",
+      "size_bytes": 5779687,
+      "sha256": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/result.json",
+      "size_bytes": 1269,
+      "sha256": "2f899f54a561cf029f715ca038444c4d4626a405e80b8c6dab21c7ce5af8b5a9"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/stdout.log",
+      "size_bytes": 3666,
+      "sha256": "453787c1715d33374ff91642e9d0a9ca5243f39b77158b316bbbda18cf0c1a39"
+    },
+    {
+      "path": "tasks/move-demo-reviews-to-otzyvy-v2/workspace/_cloud_task.py",
+      "size_bytes": 16316,
+      "sha256": "375685b5db0d0beec72b78560ab97873a6c92307b84f3d1e04f6bf653b4cb1f8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47762583968"
+}
