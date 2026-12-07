@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4df51d68414b1ba280a9c6fcfcaa181e981f8879",
+  "run_id": "47782398161",
+  "manifests": [
+    {
+      "path": "inbox/deploy-homepage-project-showcase-20261207.json",
+      "name": "Publish homepage project showcase and add Projects to shared navigation with full QA",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
