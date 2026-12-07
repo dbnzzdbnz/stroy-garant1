@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "5a95e1f7882c3879cb09b420e750c9b236a78a2a",
+  "run_id": "47771567254",
+  "manifests": [
+    {
+      "path": "inbox/20261207-inspect-raboty-photos-contact-sheets.json",
+      "name": "Read all /raboty/ gallery photos and build visual contact sheets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
