@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "c4af792544de6db27d35c36be53a912d10214cf5",
+  "run_id": "47793012569",
+  "manifests": [
+    {
+      "path": "inbox/deploy-gallery-services-reviews-20261207.json",
+      "name": "Distribute existing gallery photos across relevant services and clean demo review labels",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
