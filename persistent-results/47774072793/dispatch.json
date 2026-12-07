@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f881075ff1c39e83b26ba85b0bfb4fdc36f81372",
+  "run_id": "47774072793",
+  "manifests": [
+    {
+      "path": "inbox/20261207-inspect-project-pages-structure.json",
+      "name": "Read-only inspect project routes, site templates, gallery and styles",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T07:43:47.849016+00:00",
+  "finished_at_utc": "2026-12-07T07:43:50.392436+00:00",
+  "total_duration_seconds": 2.543,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-project-pages-structure",
+      "name": "Inspect routing and reusable portfolio gallery patterns",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 2.533,
+      "started_at_utc": "2026-12-07T07:43:47.857073+00:00",
+      "finished_at_utc": "2026-12-07T07:43:50.391983+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-project-pages-structure\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-project-pages-structure/workspace",
+      "stdout": "tasks/inspect-project-pages-structure/stdout.log",
+      "stderr": "tasks/inspect-project-pages-structure/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
