@@ -1,0 +1,24 @@
+{
+  "id": "reviews-live-preflight-20261207",
+  "name": "Verify Site Files API and capabilities without changing site or database",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 3.813,
+  "started_at_utc": "2026-12-07T10:12:00.539318+00:00",
+  "finished_at_utc": "2026-12-07T10:12:04.353891+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\tasks\\site_handler_preflight.py"
+  ],
+  "workspace": "tasks/reviews-live-preflight-20261207/workspace",
+  "stdout": "tasks/reviews-live-preflight-20261207/stdout.log",
+  "stderr": "tasks/reviews-live-preflight-20261207/stderr.log",
+  "artifacts": [
+    "tasks/reviews-live-preflight-20261207/artifacts/site-handler-preflight.json"
+  ],
+  "error": null
+}
