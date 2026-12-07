@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:13:22.352646+00:00",
+  "finished_at_utc": "2026-12-07T06:13:45.652405+00:00",
+  "total_duration_seconds": 23.299,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-reviews-destination-v2",
+      "name": "Read-only inspect source and destination page structure",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 23.287,
+      "started_at_utc": "2026-12-07T06:13:22.364496+00:00",
+      "finished_at_utc": "2026-12-07T06:13:45.650391+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-reviews-destination-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-reviews-destination-v2/workspace",
+      "stdout": "tasks/inspect-reviews-destination-v2/stdout.log",
+      "stderr": "tasks/inspect-reviews-destination-v2/stderr.log",
+      "artifacts": [
+        "tasks/inspect-reviews-destination-v2/artifacts/reviews-move-inspection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
