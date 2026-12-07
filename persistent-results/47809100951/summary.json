@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T11:21:12.846794+00:00",
+  "finished_at_utc": "2026-12-07T11:21:47.109564+00:00",
+  "total_duration_seconds": 34.262,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-review-cleanup-20261207",
+      "name": "Safely clean review captions and correct homepage review destination",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 34.251,
+      "started_at_utc": "2026-12-07T11:21:12.856891+00:00",
+      "finished_at_utc": "2026-12-07T11:21:47.109564+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\homepage-review-cleanup-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-review-cleanup-20261207/workspace",
+      "stdout": "tasks/homepage-review-cleanup-20261207/stdout.log",
+      "stderr": "tasks/homepage-review-cleanup-20261207/stderr.log",
+      "artifacts": [
+        "tasks/homepage-review-cleanup-20261207/artifacts/homepage-review-cleanup-deployment-report.json",
+        "tasks/homepage-review-cleanup-20261207/artifacts/homepage-reviews-after-cleanup.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
