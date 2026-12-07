@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only inspect rewrite rules and page wrapper for project detail routes",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "inspect-project-url-routing",
+      "name": "Inspect .htaccess, index, shared template and info navigation",
+      "timeout_seconds": 840,
+      "code": "from __future__ import annotations\nimport json, os, sys, hashlib\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nfrom playwright.sync_api import sync_playwright\napi=SiteFilesApiClient.from_environment()\nhandler=api.handler_capabilities()\nping=api.ping()\npaths=[\".htaccess\",\"index.php\",\"page-template.php\",\"site-header.php\"]\nfiles={}\nfor path in paths:\n    raw=api.read_bytes(path)\n    files[path]=raw.decode(\"utf-8-sig\",errors=\"replace\")\nwith sync_playwright() as p:\n    browser=p.chromium.launch(executable_path=r\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\",headless=True)\n    page=browser.new_page(viewport={\"width\":1440,\"height\":1000})\n    page.goto(\"https://stroy-garant1.ru/proekty/\",wait_until=\"domcontentloaded\",timeout=60000)\n    dom={\n      \"status\":200,\n      \"main_html\":page.locator(\"#main\").inner_html()[:6000],\n      \"sidebar_html\":page.locator(\".sg-service-sidebar--info\").inner_html()[:6000],\n      \"hero_classes\":page.locator(\".sg-page-hero, .sg-internal-hero, .sg-hero\").evaluate_all(\"(els)=>els.map(e=>({cls:e.className,html:e.innerHTML.slice(0,1500)}))\"),\n      \"breadcrumb_html\":page.locator(\"nav[aria-label*=breadcrumb],.sg-breadcrumbs\").evaluate_all(\"(els)=>els.map(e=>e.outerHTML.slice(0,3000))\"),\n      \"body_scripts\":page.locator(\"script[src]\").evaluate_all(\"(els)=>els.map(e=>e.src)\")\n    }\n    browser.close()\nout={\"status\":\"success\",\"read_only\":True,\"database_modified\":False,\"site_files_modified\":False,\n     \"handler_ping\":ping,\"files\":{k:{\"sha256\":hashlib.sha256(v.encode()).hexdigest(),\"bytes\":len(v.encode()),\"content\":v} for k,v in files.items()},\n     \"proekty_dom\":dom}\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\n(art/\"routes-and-page-shell.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in files.items():\n    (art/(k.replace(\"/\",\"_\").replace(\".\",\"_\")+\".txt\")).write_text(v,encoding=\"utf-8\")\nprint(json.dumps({\"status\":\"success\",\"read_files\":list(files),\"hashes\":{k:hashlib.sha256(v.encode()).hexdigest() for k,v in files.items()},\"site_files_modified\":False}))\nprint(\"TASK_FINISHED\")"
+    }
+  ]
+}
