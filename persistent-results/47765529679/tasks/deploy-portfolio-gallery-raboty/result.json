@@ -1,0 +1,28 @@
+{
+  "id": "deploy-portfolio-gallery-raboty",
+  "name": "Convert 27 root photos to WebP and build interactive /raboty/ gallery; remove /uslugi/ catalog block",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1400,
+  "duration_seconds": 13.595,
+  "started_at_utc": "2026-12-07T06:40:34.624498+00:00",
+  "finished_at_utc": "2026-12-07T06:40:48.219651+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-portfolio-gallery-raboty\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-portfolio-gallery-raboty/workspace",
+  "stdout": "tasks/deploy-portfolio-gallery-raboty/stdout.log",
+  "stderr": "tasks/deploy-portfolio-gallery-raboty/stderr.log",
+  "artifacts": [
+    "tasks/deploy-portfolio-gallery-raboty/artifacts/internal-pages.css.new",
+    "tasks/deploy-portfolio-gallery-raboty/artifacts/internal-pages.css.original",
+    "tasks/deploy-portfolio-gallery-raboty/artifacts/portfolio-gallery.js",
+    "tasks/deploy-portfolio-gallery-raboty/artifacts/site-page-router.php.new",
+    "tasks/deploy-portfolio-gallery-raboty/artifacts/site-page-router.php.original"
+  ],
+  "error": "Task process exited with code 1."
+}

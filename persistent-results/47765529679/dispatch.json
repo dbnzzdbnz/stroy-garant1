@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4080f1db9d6014b05efa53cc4a078b69916225dc",
+  "run_id": "47765529679",
+  "manifests": [
+    {
+      "path": "inbox/20261207-deploy-portfolio-gallery-raboty.json",
+      "name": "Remove full service catalog block and deploy responsive WebP portfolio photo gallery",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
