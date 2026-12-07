@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect homepage and shared navigation files before controlled update",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "homepage-projects-files-inspection-20261207",
+      "name": "Read exact homepage, global header and available project styles",
+      "code": "import json, os, hashlib, sys\nfrom pathlib import Path\nfrom datetime import datetime, timezone\nART=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); ART.mkdir(parents=True,exist_ok=True)\nsys.path.insert(0,str(Path(__file__).resolve().parents[4]/\"sandbox\"))\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={\"timestamp_utc\":datetime.now(timezone.utc).isoformat(),\"database_accessed\":False,\"database_modified\":False,\"site_files_modified\":False,\"connected\":False,\"files\":{},\"directories\":{}}\ncaps=api.capabilities(refresh=True); result[\"connected\"]=True; result[\"capabilities\"]=caps\nfor d in (\"css\",\"js\",\"assets/portfolio\"):\n try:\n  result[\"directories\"][d]=api.list_dir(d,limit=500,cursor=0).get(\"items\",[])\n except Exception as e: result[\"directories\"][d]={\"error\":type(e).__name__,\"message\":str(e)[:250]}\npaths=(\"index.php\",\"site-header.php\",\"site-footer.php\",\"css/internal-pages.css\",\"css/home.css\",\"css/homepage.css\",\"css/main.css\")\nfor path in paths:\n try:\n  st=api.stat(path); data=api.read_bytes(path); digest=hashlib.sha256(data).hexdigest()\n  (ART/(path.replace(\"/\",\"__\")+\".txt\")).write_bytes(data)\n  text=data.decode(\"utf-8-sig\",errors=\"replace\")\n  selectors=[\"sg-project-grid\",\"sg-project-card\",\"project-grid\",\"projects-grid\",\"sg-internal-content\",\"showcase-section\",\"portfolio-card\",\"sg-internal-page\"]\n  selector_hits={s:text.find(s) for s in selectors if s in text}\n  result[\"files\"][path]={\"exists\":True,\"size\":len(data),\"stat\":st,\"sha256\":digest,\"selectors\":selector_hits,\"text_file\":path.replace(\"/\",\"__\")+\".txt\"}\n except Exception as e:\n  result[\"files\"][path]={\"exists\":False,\"error_type\":type(e).__name__,\"message\":str(e)[:250]}\n(ART/\"inspection.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nprint(\"INSPECTION_FINISHED\")\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
