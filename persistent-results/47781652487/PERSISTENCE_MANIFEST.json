@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47781652487",
+  "run_attempt": 1,
+  "source_commit": "6bbb252800b43f4034072461bce3c6f54462fe8b",
+  "results_branch": "sandbox-results/run-47781652487-attempt-1",
+  "published_at_utc": "2026-12-07T08:35:35.938384+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 350453,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "91f50dc597ad7762c3eb044490a74e28f465686ba3196d83b8e4a68969470e08"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1871,
+      "sha256": "e280e455291f02279b899c7c216a23b860d0e746f95958d447aaf70afe1808d4"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1171,
+      "sha256": "83eb441ef1060e213aaa9987006fd03b07ada352a499f68c361056c8a9e06f58"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/artifacts/css__internal-pages.css.txt",
+      "size_bytes": 41560,
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/artifacts/index.php.txt",
+      "size_bytes": 45015,
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/artifacts/inspection.json",
+      "size_bytes": 10798,
+      "sha256": "b53b61bfd4e73c98d89744e4d2ccf66fa474fbb497c4963d5485bf06347a03f7"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/artifacts/site-footer.php.txt",
+      "size_bytes": 14245,
+      "sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/artifacts/site-header.php.txt",
+      "size_bytes": 221203,
+      "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/result.json",
+      "size_bytes": 1352,
+      "sha256": "78592ea234ffe62e7e85885dbf26269152cb8126d94aa49e8e4ebaf91ad4e43e"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/stdout.log",
+      "size_bytes": 10821,
+      "sha256": "59a5e9480e295ea7b722290eb098e056e10c16be864cc6834318f53c3f6e8d7c"
+    },
+    {
+      "path": "tasks/homepage-projects-files-inspection-20261207/workspace/_cloud_task.py",
+      "size_bytes": 1893,
+      "sha256": "0e4e1ea8e0fb3001fe571a7f92aa0da43b81ec623986a8dba0374a28bae67144"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47781652487"
+}

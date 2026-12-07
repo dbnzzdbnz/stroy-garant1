@@ -1,0 +1,401 @@
+{
+  "timestamp_utc": "2026-12-07T08:35:26.480088+00:00",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "connected": true,
+  "files": {
+    "index.php": {
+      "exists": true,
+      "size": 45015,
+      "stat": {
+        "path": "index.php",
+        "type": "file",
+        "size": 45015,
+        "modified": 1796564125,
+        "permissions": "644"
+      },
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "selectors": {
+        "showcase-section": 17306,
+        "portfolio-card": 18503
+      },
+      "text_file": "index.php.txt"
+    },
+    "site-header.php": {
+      "exists": true,
+      "size": 221203,
+      "stat": {
+        "path": "site-header.php",
+        "type": "file",
+        "size": 221203,
+        "modified": 1796598894,
+        "permissions": "644"
+      },
+      "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "selectors": {
+        "showcase-section": 29304,
+        "portfolio-card": 31020
+      },
+      "text_file": "site-header.php.txt"
+    },
+    "site-footer.php": {
+      "exists": true,
+      "size": 14245,
+      "stat": {
+        "path": "site-footer.php",
+        "type": "file",
+        "size": 14245,
+        "modified": 1796594559,
+        "permissions": "644"
+      },
+      "sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+      "selectors": {},
+      "text_file": "site-footer.php.txt"
+    },
+    "css/internal-pages.css": {
+      "exists": true,
+      "size": 41560,
+      "stat": {
+        "path": "css/internal-pages.css",
+        "type": "file",
+        "size": 41560,
+        "modified": 1796630593,
+        "permissions": "644"
+      },
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521",
+      "selectors": {
+        "sg-project-card": 34950,
+        "sg-internal-content": 1730,
+        "sg-internal-page": 66
+      },
+      "text_file": "css__internal-pages.css.txt"
+    },
+    "css/home.css": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError",
+      "message": "Запрошенный файл или путь не найден."
+    },
+    "css/homepage.css": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError",
+      "message": "Запрошенный файл или путь не найден."
+    },
+    "css/main.css": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError",
+      "message": "Запрошенный файл или путь не найден."
+    }
+  },
+  "directories": {
+    "css": [
+      {
+        "name": "homepage-system.css",
+        "path": "css/homepage-system.css",
+        "type": "file",
+        "size": 16846,
+        "modified": 1796564127
+      },
+      {
+        "name": "internal-pages.css",
+        "path": "css/internal-pages.css",
+        "type": "file",
+        "size": 41560,
+        "modified": 1796630593
+      },
+      {
+        "name": "service-pages.css",
+        "path": "css/service-pages.css",
+        "type": "file",
+        "size": 48384,
+        "modified": 1796596655
+      },
+      {
+        "name": "site-enhancements.css",
+        "path": "css/site-enhancements.css",
+        "type": "file",
+        "size": 10491,
+        "modified": 1796028215
+      },
+      {
+        "name": "site-floating-ui.css",
+        "path": "css/site-floating-ui.css",
+        "type": "file",
+        "size": 6895,
+        "modified": 1795981278
+      },
+      {
+        "name": "style.css",
+        "path": "css/style.css",
+        "type": "file",
+        "size": 13841,
+        "modified": 1793000901
+      }
+    ],
+    "js": [
+      {
+        "name": "contact-ui.js",
+        "path": "js/contact-ui.js",
+        "type": "file",
+        "size": 24963,
+        "modified": 1796594563
+      },
+      {
+        "name": "main.js",
+        "path": "js/main.js",
+        "type": "file",
+        "size": 2367,
+        "modified": 1793000902
+      },
+      {
+        "name": "mobile-navigation.js",
+        "path": "js/mobile-navigation.js",
+        "type": "file",
+        "size": 4545,
+        "modified": 1795969395
+      },
+      {
+        "name": "portfolio-gallery.js",
+        "path": "js/portfolio-gallery.js",
+        "type": "file",
+        "size": 3172,
+        "modified": 1796626586
+      }
+    ],
+    "assets/portfolio": [
+      {
+        "name": "raboty-01.webp",
+        "path": "assets/portfolio/raboty-01.webp",
+        "type": "file",
+        "size": 245406,
+        "modified": 1796626468
+      },
+      {
+        "name": "raboty-02.webp",
+        "path": "assets/portfolio/raboty-02.webp",
+        "type": "file",
+        "size": 265400,
+        "modified": 1796626472
+      },
+      {
+        "name": "raboty-03.webp",
+        "path": "assets/portfolio/raboty-03.webp",
+        "type": "file",
+        "size": 129356,
+        "modified": 1796626476
+      },
+      {
+        "name": "raboty-04.webp",
+        "path": "assets/portfolio/raboty-04.webp",
+        "type": "file",
+        "size": 150776,
+        "modified": 1796626481
+      },
+      {
+        "name": "raboty-05.webp",
+        "path": "assets/portfolio/raboty-05.webp",
+        "type": "file",
+        "size": 124668,
+        "modified": 1796626485
+      },
+      {
+        "name": "raboty-06.webp",
+        "path": "assets/portfolio/raboty-06.webp",
+        "type": "file",
+        "size": 88272,
+        "modified": 1796626489
+      },
+      {
+        "name": "raboty-07.webp",
+        "path": "assets/portfolio/raboty-07.webp",
+        "type": "file",
+        "size": 167536,
+        "modified": 1796626494
+      },
+      {
+        "name": "raboty-08.webp",
+        "path": "assets/portfolio/raboty-08.webp",
+        "type": "file",
+        "size": 101560,
+        "modified": 1796626499
+      },
+      {
+        "name": "raboty-09.webp",
+        "path": "assets/portfolio/raboty-09.webp",
+        "type": "file",
+        "size": 332640,
+        "modified": 1796626503
+      },
+      {
+        "name": "raboty-10.webp",
+        "path": "assets/portfolio/raboty-10.webp",
+        "type": "file",
+        "size": 255268,
+        "modified": 1796626508
+      },
+      {
+        "name": "raboty-11.webp",
+        "path": "assets/portfolio/raboty-11.webp",
+        "type": "file",
+        "size": 143922,
+        "modified": 1796626512
+      },
+      {
+        "name": "raboty-12.webp",
+        "path": "assets/portfolio/raboty-12.webp",
+        "type": "file",
+        "size": 168792,
+        "modified": 1796626516
+      },
+      {
+        "name": "raboty-13.webp",
+        "path": "assets/portfolio/raboty-13.webp",
+        "type": "file",
+        "size": 328804,
+        "modified": 1796626521
+      },
+      {
+        "name": "raboty-14.webp",
+        "path": "assets/portfolio/raboty-14.webp",
+        "type": "file",
+        "size": 177148,
+        "modified": 1796626525
+      },
+      {
+        "name": "raboty-15.webp",
+        "path": "assets/portfolio/raboty-15.webp",
+        "type": "file",
+        "size": 122432,
+        "modified": 1796626529
+      },
+      {
+        "name": "raboty-16.webp",
+        "path": "assets/portfolio/raboty-16.webp",
+        "type": "file",
+        "size": 211306,
+        "modified": 1796626533
+      },
+      {
+        "name": "raboty-17.webp",
+        "path": "assets/portfolio/raboty-17.webp",
+        "type": "file",
+        "size": 205804,
+        "modified": 1796626538
+      },
+      {
+        "name": "raboty-18.webp",
+        "path": "assets/portfolio/raboty-18.webp",
+        "type": "file",
+        "size": 198222,
+        "modified": 1796626542
+      },
+      {
+        "name": "raboty-19.webp",
+        "path": "assets/portfolio/raboty-19.webp",
+        "type": "file",
+        "size": 260652,
+        "modified": 1796626547
+      },
+      {
+        "name": "raboty-20.webp",
+        "path": "assets/portfolio/raboty-20.webp",
+        "type": "file",
+        "size": 189806,
+        "modified": 1796626551
+      },
+      {
+        "name": "raboty-21.webp",
+        "path": "assets/portfolio/raboty-21.webp",
+        "type": "file",
+        "size": 158274,
+        "modified": 1796626555
+      },
+      {
+        "name": "raboty-22.webp",
+        "path": "assets/portfolio/raboty-22.webp",
+        "type": "file",
+        "size": 146374,
+        "modified": 1796626560
+      },
+      {
+        "name": "raboty-23.webp",
+        "path": "assets/portfolio/raboty-23.webp",
+        "type": "file",
+        "size": 287358,
+        "modified": 1796626564
+      },
+      {
+        "name": "raboty-24.webp",
+        "path": "assets/portfolio/raboty-24.webp",
+        "type": "file",
+        "size": 186728,
+        "modified": 1796626569
+      },
+      {
+        "name": "raboty-25.webp",
+        "path": "assets/portfolio/raboty-25.webp",
+        "type": "file",
+        "size": 97418,
+        "modified": 1796626574
+      },
+      {
+        "name": "raboty-26.webp",
+        "path": "assets/portfolio/raboty-26.webp",
+        "type": "file",
+        "size": 186580,
+        "modified": 1796626578
+      },
+      {
+        "name": "raboty-27.webp",
+        "path": "assets/portfolio/raboty-27.webp",
+        "type": "file",
+        "size": 321776,
+        "modified": 1796626583
+      }
+    ]
+  },
+  "capabilities": {
+    "handler_version": "2.5.0",
+    "api_version": 2,
+    "php_version": "8.4.28",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "mysql",
+        "odbc",
+        "sqlite",
+        "pgsql"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": true,
+      "database_initialize": true,
+      "database_export": true,
+      "database_table_backups": true,
+      "database_write": true,
+      "database_group_restore": true,
+      "database_idempotency": true
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  }
+}
