@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T11:07:50.459129+00:00",
+  "finished_at_utc": "2026-12-07T11:08:23.890782+00:00",
+  "total_duration_seconds": 33.432,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-independent-postdeploy-verification-20261207",
+      "name": "Verify live source and backup hashes, scan every sitemap page for mock reviews, and run independent Chrome QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 33.423,
+      "started_at_utc": "2026-12-07T11:07:50.466650+00:00",
+      "finished_at_utc": "2026-12-07T11:08:23.888774+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-independent-postdeploy-verification-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-independent-postdeploy-verification-20261207/workspace",
+      "stdout": "tasks/reviews-independent-postdeploy-verification-20261207/stdout.log",
+      "stderr": "tasks/reviews-independent-postdeploy-verification-20261207/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

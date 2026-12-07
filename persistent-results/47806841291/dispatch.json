@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f22ca32dca15f966e6f10aa70138b8bfb20cb822",
+  "run_id": "47806841291",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-independent-postdeploy-verification.json",
+      "name": "Independent post-deployment verification of review cleanup and homepage links",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

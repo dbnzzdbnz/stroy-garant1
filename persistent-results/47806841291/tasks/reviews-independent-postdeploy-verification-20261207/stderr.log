@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\reviews-independent-postdeploy-verification-20261207\workspace\_cloud_task.py", line 93, in <module>
+    if cards or labels: raise RuntimeError("Homepage still has demo review cards or labels")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Homepage still has demo review cards or labels
