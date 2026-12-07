@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8a611100541c7b03e104c860b952c056eb77c236",
+  "run_id": "47829877082",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-partial-deployment-check.json",
+      "name": "Read-only verification after temporary-file cleanup error",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
