@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "54703c9bf300c6f157bcd94ee0bc2ab1e692108d",
+  "run_id": "47807859587",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-homepage-dom-diagnostic-v2.json",
+      "name": "Read-only diagnostic of homepage remaining review nodes and live served markup",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
