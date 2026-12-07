@@ -1,0 +1,104 @@
+DEMO_REVIEWS_UPDATE=SUCCESS
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "credentials_emitted": false,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true
+    },
+    "database_modified": false
+  },
+  "changes": {
+    "site-page-router.php": {
+      "bytes_before": 5773100,
+      "bytes_after": 5779687,
+      "sha256_before": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898",
+      "sha256_after": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c",
+      "upload": {
+        "upload_id": "49a67412eaf727b963aa93850e17a6c5",
+        "path": "site-page-router.php",
+        "bytes": 5779687,
+        "sha256": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c",
+        "backup": "private-backups/site-page-router.20261207_090458.94a8af9f.php.bak",
+        "committed": true
+      }
+    },
+    "css/internal-pages.css": {
+      "bytes_before": 27799,
+      "bytes_after": 29482,
+      "sha256_before": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e",
+      "sha256_after": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212",
+      "upload": {
+        "upload_id": "9903c7722d35e9c02f13cbdcf749e5d5",
+        "path": "css/internal-pages.css",
+        "bytes": 29482,
+        "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212",
+        "backup": "private-backups/css/internal-pages.20261207_090503.ba4e2cc2.css.bak",
+        "committed": true
+      }
+    }
+  },
+  "backups": {
+    "site-page-router.php": {
+      "path": "private-backups/site-page-router.php.20261207_060441.1cefc74f4c.bak",
+      "sha256": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898"
+    },
+    "css/internal-pages.css": {
+      "path": "private-backups/css_internal-pages.css.20261207_060441.93704153f7.bak",
+      "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e"
+    }
+  },
+  "demo_reviews": {
+    "count": 20,
+    "themed_images": 20,
+    "stars_per_review": 5,
+    "scores_are_explicitly_demonstrational": true,
+    "prominent_disclosure": true,
+    "customer_names_fabricated": false
+  },
+  "browser": {
+    "desktop": {
+      "url": "https://stroy-garant1.ru/uslugi/",
+      "http": 200,
+      "review_count": 20,
+      "rating_count": 20,
+      "stars_count": 20,
+      "stars_text_valid": true,
+      "clear_demo_disclosure": "Демонстрационные отзывы. Тексты и оценки ниже придуманы для показа оформления раздела. Они не являются реальными отзывами клиентов, подтверждёнными заказами или фактическим рейтингом компании.",
+      "image_count": 20,
+      "placeholder_count": 0,
+      "old_review_note_count": 0,
+      "stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-demo-reviews1",
+      "image_http_passed": true,
+      "grid_columns": "280px 830px",
+      "horizontal_overflow": false,
+      "issues": []
+    },
+    "mobile": {
+      "url": "https://stroy-garant1.ru/uslugi/",
+      "http": 200,
+      "review_count": 20,
+      "rating_count": 20,
+      "stars_count": 20,
+      "stars_text_valid": true,
+      "clear_demo_disclosure": "Демонстрационные отзывы. Тексты и оценки ниже придуманы для показа оформления раздела. Они не являются реальными отзывами клиентов, подтверждёнными заказами или фактическим рейтингом компании.",
+      "image_count": 20,
+      "placeholder_count": 0,
+      "old_review_note_count": 0,
+      "stylesheet": "https://stroy-garant1.ru/css/internal-pages.css?v=20261207-demo-reviews1",
+      "image_http_passed": true,
+      "grid_columns": "330px",
+      "horizontal_overflow": false,
+      "issues": []
+    }
+  },
+  "image_http_checks": 40,
+  "image_http_failures": [],
+  "page_errors": [],
+  "failures": [],
+  "database_modified": false
+}

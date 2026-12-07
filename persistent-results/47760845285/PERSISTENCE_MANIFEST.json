@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47760845285",
+  "run_attempt": 1,
+  "source_commit": "bff8926c7e80f865727ae16d4ef51fdddbff31b6",
+  "results_branch": "sandbox-results/run-47760845285-attempt-1",
+  "published_at_utc": "2026-12-07T06:05:31.778135+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 13531725,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "38e14081a5fc8455ce64278802c501e4a948bb94ed2c55e205e0f5ade50490a4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2033,
+      "sha256": "b4ac01da1ec8075b2e0bc90de430ac8543c710b2f70dbae2055cd60b1cba944c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1323,
+      "sha256": "54a6979fd77cc90b29cec5b40c64e1470e2e95020f3df9cc1d0e70d2839e80df"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/css_internal-pages.css.new",
+      "size_bytes": 29482,
+      "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/css_internal-pages.css.original",
+      "size_bytes": 27799,
+      "sha256": "93704153f71f76967c5ebd4856713ee4773e1f5266a4f821fdc3791e344f6a7e"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-desktop.png",
+      "size_bytes": 1607637,
+      "sha256": "b2d5ed35418bbde49dcc5b8a8973faf54a3d6e4a1ede2012d6dadc3bae5c0602"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-mobile.png",
+      "size_bytes": 276612,
+      "sha256": "f61b6ca6a07c86093257945401f1b46a5a7740f899fbd5fbd7928fc7c3b7a363"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-update-report.json",
+      "size_bytes": 4251,
+      "sha256": "e36b7b832dc88a7d364d5ddba72c6a58b03b4e5472d03ade3ad1245030cae133"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/site-page-router.php.new",
+      "size_bytes": 5779687,
+      "sha256": "664cfdcc5229fe08417f3a562937bb748df9bfbc9b2ce036051b139d2d75719c"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/artifacts/site-page-router.php.original",
+      "size_bytes": 5773100,
+      "sha256": "1cefc74f4c90e66ab6fe2d0b69a750dee51e838d977bdb481f102fa147d80898"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/result.json",
+      "size_bytes": 1505,
+      "sha256": "111301e7e5901ba8ce3b5e453609abdb7b105063628f8f0a604d7e0ef09eaf91"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/stdout.log",
+      "size_bytes": 4282,
+      "sha256": "520987766b882e9c470682a66040548423db9eb58354a685fed58594eb309ee7"
+    },
+    {
+      "path": "tasks/publish-20-themed-demo-reviews/workspace/_cloud_task.py",
+      "size_bytes": 23499,
+      "sha256": "7573bb1ddc86faaa1e19251015ab1cfc70dd41a1676559c7de3c82795fda3dd1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47760845285"
+}

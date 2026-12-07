@@ -1,0 +1,30 @@
+{
+  "id": "publish-20-themed-demo-reviews",
+  "name": "Replace illustration listing with 20 themed demonstration reviews, left photo right quote, visible five-star scores and clear demo notice",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 64.406,
+  "started_at_utc": "2026-12-07T06:04:25.968936+00:00",
+  "finished_at_utc": "2026-12-07T06:05:30.378632+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\publish-20-themed-demo-reviews\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-20-themed-demo-reviews/workspace",
+  "stdout": "tasks/publish-20-themed-demo-reviews/stdout.log",
+  "stderr": "tasks/publish-20-themed-demo-reviews/stderr.log",
+  "artifacts": [
+    "tasks/publish-20-themed-demo-reviews/artifacts/css_internal-pages.css.new",
+    "tasks/publish-20-themed-demo-reviews/artifacts/css_internal-pages.css.original",
+    "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-desktop.png",
+    "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-mobile.png",
+    "tasks/publish-20-themed-demo-reviews/artifacts/demo-reviews-update-report.json",
+    "tasks/publish-20-themed-demo-reviews/artifacts/site-page-router.php.new",
+    "tasks/publish-20-themed-demo-reviews/artifacts/site-page-router.php.original"
+  ],
+  "error": null
+}
