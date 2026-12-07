@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "c1a3b2ba71c3f7187cfe42c78f1e8df17f8157b4",
+  "run_id": "47803414759",
+  "manifests": [
+    {
+      "path": "inbox/20261207-reviews-production-cleanup-ascii.json",
+      "name": "Production cleanup of mock reviews and correction of homepage detail links",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

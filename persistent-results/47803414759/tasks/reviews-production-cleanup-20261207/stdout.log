@@ -1,0 +1,25 @@
+REVIEWS_CLEANUP_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://stroy-garant1.ru/",
+  "changes": [],
+  "backups": [],
+  "pre_write": {
+    "index.html": {
+      "size": 171504,
+      "sha256": "600cf61d535f9e554322dabe5da434c3f99fc2d469bcd579886114bd475ccbea"
+    },
+    "site-page-router.php": {
+      "size": 5822595,
+      "sha256": "4e4f1e11ade53946ba357e7353a09b9a506e2fd0206bec1d46dd632a1a87ddd5"
+    }
+  },
+  "post_write": {},
+  "browser_qa": {},
+  "database_accessed": false,
+  "database_modified": false,
+  "rollback_performed": false,
+  "credentials_emitted": false,
+  "error": "RuntimeError: The /otzyvy/ route branch did not match the reviewed demo route.",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-production-cleanup-20261207\\workspace\\_cloud_task.py\", line 200, in <module>\n    raise RuntimeError(\"The /otzyvy/ route branch did not match the reviewed demo route.\")\nRuntimeError: The /otzyvy/ route branch did not match the reviewed demo route.\n"
+}
