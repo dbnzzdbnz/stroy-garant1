@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T11:14:36.047851+00:00",
+  "finished_at_utc": "2026-12-07T11:14:59.738976+00:00",
+  "total_duration_seconds": 23.691,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-homepage-dom-diagnostic",
+      "name": "Compare published source, uncached HTTP HTML and real browser DOM for remaining review-card nodes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 23.668,
+      "started_at_utc": "2026-12-07T11:14:36.070752+00:00",
+      "finished_at_utc": "2026-12-07T11:14:59.738976+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-homepage-dom-diagnostic\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-homepage-dom-diagnostic/workspace",
+      "stdout": "tasks/reviews-homepage-dom-diagnostic/stdout.log",
+      "stderr": "tasks/reviews-homepage-dom-diagnostic/stderr.log",
+      "artifacts": [
+        "tasks/reviews-homepage-dom-diagnostic/artifacts/home-diagnostic.png",
+        "tasks/reviews-homepage-dom-diagnostic/artifacts/reviews-diagnostic.png",
+        "tasks/reviews-homepage-dom-diagnostic/artifacts/reviews-homepage-dom-diagnostic.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
