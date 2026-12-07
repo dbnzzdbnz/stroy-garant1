@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47808608368",
+  "run_attempt": 1,
+  "source_commit": "2e28f6d22572d7a96f618a16fae1efc5571e9a25",
+  "results_branch": "sandbox-results/run-47808608368-attempt-1",
+  "published_at_utc": "2026-12-07T11:18:45.608620+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 4046663,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "5da0dea96966d25fb4875e87370b08ec2bf26c5787025dd8d57061f1b8b29123"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1553,
+      "sha256": "fdc675c0ee1b5b665fff996b715bfc18edba9fc285ae9c35c337140d787bb6f7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 902,
+      "sha256": "f6b4289643041040f599e476217ba1aaea3074783f14bd83041daa301954952d"
+    },
+    {
+      "path": "tasks/current-review-source-audit/artifacts/current-review-source-audit.json",
+      "size_bytes": 154953,
+      "sha256": "8e5284d1fdf9270d9f526bdf7dedb77f443c472eca8b63df29d107d4405c7416"
+    },
+    {
+      "path": "tasks/current-review-source-audit/artifacts/homepage-current-review-source-audit.png",
+      "size_bytes": 3727611,
+      "sha256": "935cbce3d0a67ca1563dc986908ceac37b2554e04407d658d27708a4112fe896"
+    },
+    {
+      "path": "tasks/current-review-source-audit/result.json",
+      "size_bytes": 1045,
+      "sha256": "0a23675253e8a62df9cb85e96c6682b19a3790deaacb570586e3cd491a3127e7"
+    },
+    {
+      "path": "tasks/current-review-source-audit/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/current-review-source-audit/stdout.log",
+      "size_bytes": 154992,
+      "sha256": "c7ae71b15c28a1c819c9b8679d18351a2f6ec83792e756918a2b93c7ef7f9267"
+    },
+    {
+      "path": "tasks/current-review-source-audit/workspace/_cloud_task.py",
+      "size_bytes": 5080,
+      "sha256": "f4edb39a984b7f4b73eeb893b88be8eb48e977d1822fc0d4a016afe7de049ca2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47808608368"
+}

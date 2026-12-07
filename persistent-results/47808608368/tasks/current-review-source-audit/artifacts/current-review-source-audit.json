@@ -1,0 +1,1317 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "files": {
+    "form-handler.php": {
+      "meta": {
+        "path": "form-handler.php",
+        "size": 9126,
+        "sha256": "8c868d4166eb6444ddb766413991b20fe59ba4247e49dac7145ccc9dc68a9a9e"
+      },
+      "readback_sha256": "8c868d4166eb6444ddb766413991b20fe59ba4247e49dac7145ccc9dc68a9a9e",
+      "bytes": 9126
+    },
+    "index.html": {
+      "meta": {
+        "path": "index.html",
+        "size": 159433,
+        "sha256": "7d3355136d4ca4aeb28f18db3e330666c2563764aa5fb15aaa697ff1764a148e"
+      },
+      "readback_sha256": "7d3355136d4ca4aeb28f18db3e330666c2563764aa5fb15aaa697ff1764a148e",
+      "bytes": 159433
+    },
+    "index.php": {
+      "meta": {
+        "path": "index.php",
+        "size": 44062,
+        "sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2"
+      },
+      "readback_sha256": "7b296e38294b7d4dddde565b85e7d56e60ec24a1b789df0e84c08d099299dbd2",
+      "bytes": 44062
+    },
+    "kontakty.php": {
+      "meta": {
+        "path": "kontakty.php",
+        "size": 20447,
+        "sha256": "00c8daa0672c6ee1d2ebc5af0fe90e4914f628d04533531e27b9947381fdc9e3"
+      },
+      "readback_sha256": "00c8daa0672c6ee1d2ebc5af0fe90e4914f628d04533531e27b9947381fdc9e3",
+      "bytes": 20447
+    },
+    "page-template.php": {
+      "meta": {
+        "path": "page-template.php",
+        "size": 4933,
+        "sha256": "c84ab17adeac16bf5ca3f03779ac3f078db060fd4a2182da1068324cc869d44b"
+      },
+      "readback_sha256": "c84ab17adeac16bf5ca3f03779ac3f078db060fd4a2182da1068324cc869d44b",
+      "bytes": 4933
+    },
+    "site-footer.php": {
+      "meta": {
+        "path": "site-footer.php",
+        "size": 14245,
+        "sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc"
+      },
+      "readback_sha256": "b913063b712e3fc7ff35e65f695a7ba5f1f184fbf2cdc5afdeb7d1cca5de45bc",
+      "bytes": 14245
+    },
+    "site-header.php": {
+      "meta": {
+        "path": "site-header.php",
+        "size": 221315,
+        "sha256": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0"
+      },
+      "readback_sha256": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0",
+      "bytes": 221315
+    },
+    "site-page-router.php": {
+      "meta": {
+        "path": "site-page-router.php",
+        "size": 5807846,
+        "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65"
+      },
+      "readback_sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65",
+      "bytes": 5807846
+    },
+    "spasibo.php": {
+      "meta": {
+        "path": "spasibo.php",
+        "size": 2681,
+        "sha256": "5e848f202e1608d03487b37047261757cf8286aadb7ec50abefbc52cafd04837"
+      },
+      "readback_sha256": "5e848f202e1608d03487b37047261757cf8286aadb7ec50abefbc52cafd04837",
+      "bytes": 2681
+    }
+  },
+  "root_listing": [
+    {
+      "name": ".htaccess",
+      "path": ".htaccess",
+      "type": "file"
+    },
+    {
+      "name": "001.png",
+      "path": "001.png",
+      "type": "file"
+    },
+    {
+      "name": "1",
+      "path": "1",
+      "type": "directory"
+    },
+    {
+      "name": "2",
+      "path": "2",
+      "type": "directory"
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file"
+    },
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory"
+    },
+    {
+      "name": "company-information.html",
+      "path": "company-information.html",
+      "type": "file"
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory"
+    },
+    {
+      "name": "css",
+      "path": "css",
+      "type": "directory"
+    },
+    {
+      "name": "favicon.ico",
+      "path": "favicon.ico",
+      "type": "file"
+    },
+    {
+      "name": "form-handler.php",
+      "path": "form-handler.php",
+      "type": "file"
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file"
+    },
+    {
+      "name": "index.php",
+      "path": "index.php",
+      "type": "file"
+    },
+    {
+      "name": "js",
+      "path": "js",
+      "type": "directory"
+    },
+    {
+      "name": "kontakty.php",
+      "path": "kontakty.php",
+      "type": "file"
+    },
+    {
+      "name": "page-checklist-before-sitemap-fix-20261203.html",
+      "path": "page-checklist-before-sitemap-fix-20261203.html",
+      "type": "file"
+    },
+    {
+      "name": "page-checklist.html",
+      "path": "page-checklist.html",
+      "type": "file"
+    },
+    {
+      "name": "page-template.php",
+      "path": "page-template.php",
+      "type": "file"
+    },
+    {
+      "name": "personal-data-consent.html",
+      "path": "personal-data-consent.html",
+      "type": "file"
+    },
+    {
+      "name": "privacy-policy.html",
+      "path": "privacy-policy.html",
+      "type": "file"
+    },
+    {
+      "name": "private-backups",
+      "path": "private-backups",
+      "type": "directory"
+    },
+    {
+      "name": "robots.txt",
+      "path": "robots.txt",
+      "type": "file"
+    },
+    {
+      "name": "seo_standard_stroy_garant.md",
+      "path": "seo_standard_stroy_garant.md",
+      "type": "file"
+    },
+    {
+      "name": "service-pages.json",
+      "path": "service-pages.json",
+      "type": "file"
+    },
+    {
+      "name": "service-terms.html",
+      "path": "service-terms.html",
+      "type": "file"
+    },
+    {
+      "name": "site-footer.php",
+      "path": "site-footer.php",
+      "type": "file"
+    },
+    {
+      "name": "site-header.php",
+      "path": "site-header.php",
+      "type": "file"
+    },
+    {
+      "name": "site-page-router.php",
+      "path": "site-page-router.php",
+      "type": "file"
+    },
+    {
+      "name": "sitemap.xml",
+      "path": "sitemap.xml",
+      "type": "file"
+    },
+    {
+      "name": "spasibo.php",
+      "path": "spasibo.php",
+      "type": "file"
+    },
+    {
+      "name": "styleguide.html",
+      "path": "styleguide.html",
+      "type": "file"
+    },
+    {
+      "name": "Логотип «Стройгарант» с экскаватором.png",
+      "path": "Логотип «Стройгарант» с экскаватором.png",
+      "type": "file"
+    }
+  ],
+  "matches": {
+    "form-handler.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 0,
+        "contexts": []
+      }
+    },
+    "index.html": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 14,
+        "contexts": [
+          {
+            "offset": 31023,
+            "context": "dex:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transparent);transition:left .65s ease;pointer-events:none}.btn--shine:hover::before{left:135%}.btn--shine>span,.btn--shine>svg{position:relative;z-index:1}.btn--shine:hover{box-shadow:0 13px 30px rgba(195,225,38,.34);transform:translateY(-2px)}\r\n.review-track{padding-bottom:20px}.review-card{flex:0 0 calc((100% - 36px)/3);min-width:0;min-height:300px;padding:25px;border:1px solid #e6eee3;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(12,44,25,.06);scroll-snap-align:start}\r\n.review-card__top{display:flex;align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;backgroun"
+          },
+          {
+            "offset": 31237,
+            "context": "::before{left:135%}.btn--shine>span,.btn--shine>svg{position:relative;z-index:1}.btn--shine:hover{box-shadow:0 13px 30px rgba(195,225,38,.34);transform:translateY(-2px)}\r\n.review-track{padding-bottom:20px}.review-card{flex:0 0 calc((100% - 36px)/3);min-width:0;min-height:300px;padding:25px;border:1px solid #e6eee3;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(12,44,25,.06);scroll-snap-align:start}\r\n.review-card__top{display:flex;align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;strok"
+          },
+          {
+            "offset": 31686,
+            "context": ";align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min"
+          },
+          {
+            "offset": 31728,
+            "context": "r{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526"
+          },
+          {
+            "offset": 31807,
+            "context": "px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa"
+          },
+          {
+            "offset": 31959,
+            "context": ",39,25,.14)}\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,.9"
+          },
+          {
+            "offset": 32100,
+            "context": "ound}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);overflow:hidden;border:1px solid #e6eee3;border-radius:28px;background:#fff;box-shadow:0 20px 55px rgba(8,39,25,.09)}\r\n"
+          },
+          {
+            "offset": 32196,
+            "context": "ont-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);overflow:hidden;border:1px solid #e6eee3;border-radius:28px;background:#fff;box-shadow:0 20px 55px rgba(8,39,25,.09)}\r\n.company-visual{position:relative;min-height:460px;overflow:hidden;background:#0c2d1d}.company-v"
+          },
+          {
+            "offset": 34670,
+            "context": "x;height:21px;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--leaf);font-size:12px;font-weight:900}.company-copy .btn{margin-top:2px}\r\n.nav-services>summary{user-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.port"
+          },
+          {
+            "offset": 35281,
+            "context": "iew-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-columns:1fr}.showcase-heading p{font-size:14px}}\r\n@media(prefers-reduced-motion:reduce){.servic"
+          }
+        ]
+      },
+      "review-section": {
+        "count": 3,
+        "contexts": [
+          {
+            "offset": 27390,
+            "context": "sform:skewX(-20deg);background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.1) 72%,transparent 100%)}\r\n.service-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(8,39,25,.16)}.service-card:hover::after{opacity:1;animation:service-card-sweep .9s ease forwards}\r\n@keyframes service-card-sweep{from{left:-72%}to{left:135%}}\r\n.showcase-section,.review-section{padding-top:78px;padding-bottom:82px}.showcase-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:28px}.showcase-heading__copy{max-width:760px}\r\n.showcase-heading h2{margin:9px 0 12px;color:var(--forest);font-size:clamp(29px,3.3vw,44px);line-height:1.08;letter-spacing:-1.5px;font-weight:900}.showcase-heading h2 span{color:var(--leaf)}\r\n.showcase-heading p{max-width:720px;m"
+          },
+          {
+            "offset": 34858,
+            "context": "ser-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card"
+          },
+          {
+            "offset": 130078,
+            "context": "umber\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения территории</p></div></article></div>\r\n<div class=\"showcase-footer\"><span>Листайте стрелками или перетягивайте карточки мышью</span><a class=\"btn btn--shine\" href=\"/raboty/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\n</div></div></section>\r\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\">\n  <div class=\"wrap\">\n    <div class=\"showcase-heading\">\n      <div class=\"showcase-heading__copy\">\n        <div class=\"section-kicker\">Обратная связь</div>\n        <h2 id=\"reviews-title\">Отзывы <span>клиентов</span></h2>\n        <p>Если вы уже сотрудничали с нами, расскажите о своём опыте и поделитесь впечатлениями о выполненных работах.</p>\n      </div>\n      <a class="
+          }
+        ]
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 5,
+        "contexts": [
+          {
+            "offset": 30314,
+            "context": "-size:10px;font-weight:850;letter-spacing:.04em}\r\n.portfolio-card__body{min-height:137px;padding:20px 20px 22px}.portfolio-card__number{display:block;margin-bottom:8px;color:var(--leaf);font-size:11px;font-weight:900;letter-spacing:.12em}.portfolio-card h3{margin:0 0 8px;color:var(--forest);font-size:17px;line-height:1.22;font-weight:900}.portfolio-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}\r\n.showcase-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px}.showcase-footer>span{color:#829087;font-size:12px;line-height:1.5}\r\n.btn--shine{position:relative;isolation:isolate;overflow:hidden}.btn--shine::before{content:\"\";position:absolute;z-index:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transpar"
+          },
+          {
+            "offset": 30418,
+            "context": "px 22px}.portfolio-card__number{display:block;margin-bottom:8px;color:var(--leaf);font-size:11px;font-weight:900;letter-spacing:.12em}.portfolio-card h3{margin:0 0 8px;color:var(--forest);font-size:17px;line-height:1.22;font-weight:900}.portfolio-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}\r\n.showcase-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px}.showcase-footer>span{color:#829087;font-size:12px;line-height:1.5}\r\n.btn--shine{position:relative;isolation:isolate;overflow:hidden}.btn--shine::before{content:\"\";position:absolute;z-index:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transparent);transition:left .65s ease;pointer-events:none}.btn--shine:hover::before{left:135%}.btn--shine>span,"
+          },
+          {
+            "offset": 35186,
+            "context": "h:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-colu"
+          },
+          {
+            "offset": 35248,
+            "context": "-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-columns:1fr}.showcase-heading p{font-size:14px}}\r\n@media(prefers-r"
+          },
+          {
+            "offset": 129776,
+            "context": "rvice-parent-08-engineering-survey-2026.png\" alt=\"Геодезическая съёмка городской строительной площадки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\" draggable=\"false\"><span class=\"portfolio-card__tag\">Визуализация</span></div><div class=\"portfolio-card__body\"><span class=\"portfolio-card__number\">08</span><h3>Инженерный замер</h3><p>Геодезические измерения территории</p></div></article></div>\r\n<div class=\"showcase-footer\"><span>Листайте стрелками или перетягивайте карточки мышью</span><a class=\"btn btn--shine\" href=\"/raboty/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\n</div></div></section>\r\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\">\n  <div class=\"wrap\">\n    <div class=\"showcase-heading\">\n      <div clas"
+          }
+        ]
+      },
+      "href=\"#contacts\"": {
+        "count": 13,
+        "contexts": [
+          {
+            "offset": 80769,
+            "context": "\"mega-heading-4-3\"><h3 id=\"mega-heading-4-3\"><a href=\"#services\">Инженерный замер</a></h3><div class=\"mega-subgroup\"><h4>Геодезия и измерения</h4><ul><li><a href=\"#services\">Инженерный замер</a></li></ul></div></section></div>\r\n          </div>\r\n          <div class=\"mega-menu__bottom\"><span class=\"mega-menu__leaf\" aria-hidden=\"true\">✳</span><span>От подготовки участка до завершённых деталей благоустройства</span><a href=\"#contacts\">Обсудить задачу <span aria-hidden=\"true\">→</span></a></div>\r\n        </div>\r\n      </details>\r\n        <a href=\"#top\">Главная</a>\r\n        <a href=\"#about\">О компании</a>\r\n        <a href=\"#works\">Примеры работ</a>\r\n        <a href=\"#reviews\">Отзывы</a>\r\n        <a href=\"#contacts\">Контакты</a>\r\n      </nav>\r\n      <div class=\"header-action\">\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-tr"
+          },
+          {
+            "offset": 81052,
+            "context": "om\"><span class=\"mega-menu__leaf\" aria-hidden=\"true\">✳</span><span>От подготовки участка до завершённых деталей благоустройства</span><a href=\"#contacts\">Обсудить задачу <span aria-hidden=\"true\">→</span></a></div>\r\n        </div>\r\n      </details>\r\n        <a href=\"#top\">Главная</a>\r\n        <a href=\"#about\">О компании</a>\r\n        <a href=\"#works\">Примеры работ</a>\r\n        <a href=\"#reviews\">Отзывы</a>\r\n        <a href=\"#contacts\">Контакты</a>\r\n      </nav>\r\n      <div class=\"header-action\">\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d"
+          },
+          {
+            "offset": 82994,
+            "context": "v-title\">Меню сайта</h2>\r\n  <p>Выберите нужный раздел или направление работ</p>\r\n </div>\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"#top\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"#about\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"#works\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"#reviews\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"#contacts\">Контакты</a></nav>\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-service-groups\"><details class=\"sg-mobile-service-group\" id=\"sg-mobile-service-1\"><summary>Ландшафтный дизайн</summary><div class=\"sg-mobile-service-panel\"><section class=\"sg-mobile-subcategory\"><h3>Проектирование ландшафта</h3><ul><li><a href=\"#services\" data-service-item=\"Вертикальн"
+          },
+          {
+            "offset": 114882,
+            "context": "\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M20 4C10 4 5 7 4 14c0 3 2 5 5 5 7-1 10-6 11-15Z\"/><path d=\"M4 21c3-6 7-9 13-13\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">01</span><h3>Ландшафтный дизайн</h3><p>Проектирование сада, рельефа и функциональных зон участка.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Ландшафтный дизайн\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-02-landscape-works-2026.png\" alt=\"Земляные работы с компактным экскаватором возле городской многоэтажной застройки\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon"
+          },
+          {
+            "offset": 115647,
+            "context": "и\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M7 17v-5h6l3 5M13 12l3-4 3 2-2 4\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">02</span><h3>Ландшафтные работы</h3><p>Планировка территории, подготовка грунта и устройство газона.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Ландшафтные работы\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-03-engineering-communications-2026.png\" alt=\"Монтаж инженерных и дренажных коммуникаций в траншее городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\""
+          },
+          {
+            "offset": 116397,
+            "context": "городской улицы\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">03</span><h3>Инженерные коммуникации</h3><p>Дренаж, автополив и решения для отвода дождевой воды.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Инженерные коммуникации\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-04-greening-2026.png\" alt=\"Озеленение общественной городской территории и посадка уличного дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidde"
+          },
+          {
+            "offset": 117144,
+            "context": " дерева\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 21V10M12 10C7 9 5 6 5 4c4 0 7 2 7 6ZM12 10c0-4 3-6 7-6 0 4-2 7-7 8Z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">04</span><h3>Озеленение</h3><p>Посадка деревьев, кустарников и создание цветников.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Озеленение\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-05-site-improvement-2026.png\" alt=\"Укладка тротуарной плитки и бордюров на городской пешеходной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"t"
+          },
+          {
+            "offset": 117878,
+            "context": "одной территории\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">05</span><h3>Благоустройство</h3><p>Мощение дорожек, устройство площадок, парковок и отмостки.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Благоустройство\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-06-cleanup-clearing-2026.png\" alt=\"Уборка и расчистка городской строительной площадки после работ\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\""
+          },
+          {
+            "offset": 118624,
+            "context": "\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 18 2 2 12-12-2-2L4 18Z\"/><path d=\"m14 4 2-2 4 4-2 2\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">06</span><h3>Уборка и расчистка</h3><p>Расчистка территории, покос, обрезка и уборка растительных отходов.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Уборка и расчистка\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-07-demolition-2026.png\" alt=\"Контролируемый демонтаж строения на городской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewB"
+          },
+          {
+            "offset": 119345,
+            "context": "дской площадке\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 17h15l2 2H5z\"/><path d=\"M8 17v-4h5l3 4M13 13l4-5 3 2-3 5\"/></svg></span></div><div class=\"service-card__body\"><span class=\"service-card__number\">07</span><h3>Снос и демонтаж</h3><p>Демонтаж старых строений, фундаментов и ограждений.</p><a class=\"round-link\" href=\"#contacts\" aria-label=\"Обсудить услугу: Снос и демонтаж\"><span aria-hidden=\"true\">↗</span></a></div></article>\r\n          <article class=\"service-card\"><div class=\"service-card__image\"><img src=\"assets/urban-service-parent-08-engineering-survey-2026.png\" alt=\"Геодезист выполняет инженерные измерения на городской улице\" loading=\"lazy\" decoding=\"async\" width=\"370\" height=\"498\"><span class=\"service-card__icon\" aria-hidden=\"true\">"
+          }
+        ]
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 130529,
+            "context": "ia-labelledby=\"reviews-title\">\n  <div class=\"wrap\">\n    <div class=\"showcase-heading\">\n      <div class=\"showcase-heading__copy\">\n        <div class=\"section-kicker\">Обратная связь</div>\n        <h2 id=\"reviews-title\">Отзывы <span>клиентов</span></h2>\n        <p>Если вы уже сотрудничали с нами, расскажите о своём опыте и поделитесь впечатлениями о выполненных работах.</p>\n      </div>\n      <a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>\n    </div>\n  </div>\n</section>\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby=\"about-title\"><div class=\"wrap\"><div class=\"company-card\">\r\n<div class=\"company-visual\"><img src=\"assets/urban-feature-hardscaping-2026.png\" alt=\"Городская пешеходная зона с мощёной дорожкой и благоустроенными"
+          }
+        ]
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 0,
+        "contexts": []
+      }
+    },
+    "index.php": {
+      "Макет текста": {
+        "count": 10,
+        "contexts": [
+          {
+            "offset": 23597,
+            "context": "rd\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img s"
+          },
+          {
+            "offset": 24387,
+            "context": "div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><i"
+          },
+          {
+            "offset": 25164,
+            "context": "s=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src="
+          },
+          {
+            "offset": 25935,
+            "context": "=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/rev"
+          },
+          {
+            "offset": 26692,
+            "context": "ass=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src="
+          },
+          {
+            "offset": 27465,
+            "context": "review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><im"
+          },
+          {
+            "offset": 28244,
+            "context": "review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/rev"
+          },
+          {
+            "offset": 29008,
+            "context": "view-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/revi"
+          },
+          {
+            "offset": 29780,
+            "context": "\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src="
+          },
+          {
+            "offset": 30567,
+            "context": "div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте "
+          }
+        ]
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 10,
+        "contexts": [
+          {
+            "offset": 23511,
+            "context": "\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\""
+          },
+          {
+            "offset": 24301,
+            "context": "верждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-c"
+          },
+          {
+            "offset": 25078,
+            "context": "атериалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><d"
+          },
+          {
+            "offset": 25849,
+            "context": "териалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"r"
+          },
+          {
+            "offset": 26606,
+            "context": " материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><d"
+          },
+          {
+            "offset": 27379,
+            "context": "риалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-ca"
+          },
+          {
+            "offset": 28158,
+            "context": "риалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"r"
+          },
+          {
+            "offset": 28922,
+            "context": "алы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"re"
+          },
+          {
+            "offset": 29694,
+            "context": "одтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><d"
+          },
+          {
+            "offset": 30481,
+            "context": "верждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div clas"
+          }
+        ]
+      },
+      "ИИ-иллюстрация": {
+        "count": 10,
+        "contexts": [
+          {
+            "offset": 23299,
+            "context": "t aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее "
+          },
+          {
+            "offset": 24078,
+            "context": "ое проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подго"
+          },
+          {
+            "offset": 24870,
+            "context": "участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учиты"
+          },
+          {
+            "offset": 25642,
+            "context": " и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом рас"
+          },
+          {
+            "offset": 26400,
+            "context": "topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона за"
+          },
+          {
+            "offset": 27166,
+            "context": "еленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинаетс"
+          },
+          {
+            "offset": 27952,
+            "context": "ной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку,"
+          },
+          {
+            "offset": 28714,
+            "context": "\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площа"
+          },
+          {
+            "offset": 29474,
+            "context": "opic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа в"
+          },
+          {
+            "offset": 30267,
+            "context": "отовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, "
+          }
+        ]
+      },
+      "review-card__label": {
+        "count": 10,
+        "contexts": [
+          {
+            "offset": 23577,
+            "context": "cle class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-"
+          },
+          {
+            "offset": 24367,
+            "context": "lass=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"rev"
+          },
+          {
+            "offset": 25144,
+            "context": "le>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-ava"
+          },
+          {
+            "offset": 25915,
+            "context": "e>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img s"
+          },
+          {
+            "offset": 26672,
+            "context": "icle>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-ava"
+          },
+          {
+            "offset": 27445,
+            "context": "\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"revi"
+          },
+          {
+            "offset": 28224,
+            "context": "\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img s"
+          },
+          {
+            "offset": 28988,
+            "context": "\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img sr"
+          },
+          {
+            "offset": 29760,
+            "context": "e class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-ava"
+          },
+          {
+            "offset": 30547,
+            "context": "lass=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры"
+          }
+        ]
+      },
+      "review-card": {
+        "count": 60,
+        "contexts": [
+          {
+            "offset": 23168,
+            "context": " 24 24\" aria-hidden=\"true\"><path d=\"m14.5 5-7 7 7 7\"/></svg></button><button class=\"carousel-arrow\" type=\"button\" data-carousel-next aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Ма"
+          },
+          {
+            "offset": 23193,
+            "context": "\"><path d=\"m14.5 5-7 7 7 7\"/></svg></button><button class=\"carousel-arrow\" type=\"button\" data-carousel-next aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span cl"
+          },
+          {
+            "offset": 23459,
+            "context": "review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённы"
+          },
+          {
+            "offset": 23577,
+            "context": "cle class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\""
+          },
+          {
+            "offset": 23629,
+            "context": "\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-ear"
+          },
+          {
+            "offset": 23809,
+            "context": "=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div"
+          },
+          {
+            "offset": 23953,
+            "context": "то заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__labe"
+          },
+          {
+            "offset": 23978,
+            "context": "</div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><sp"
+          },
+          {
+            "offset": 24248,
+            "context": "Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверж"
+          },
+          {
+            "offset": 24367,
+            "context": "lass=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong><span>ИИ‑иллюстрация · не фото заказчика</span></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div cla"
+          }
+        ]
+      },
+      "review-section": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 21916,
+            "context": "x=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></article></div><div class=\"sg-home-projects-footer\"><p>В каталоге «Проекты» собраны все 13 демонстрационных объектов.</p><a class=\"btn btn--shine\" href=\"/proekty/\"><span>Все проекты</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></div></section>\n\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\"><div class=\"wrap\"><div class=\"showcase-carousel\" id=\"reviews-carousel\" data-carousel>\r\r\r\n<div class=\"showcase-heading\"><div class=\"showcase-heading__copy\"><div class=\"section-kicker\">Доверие начинается с опыта</div><h2 id=\"reviews-title\">Наши отзывы <span>и мнение клиентов</span></h2><p>Здесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.</p"
+          }
+        ]
+      },
+      "reviews-carousel": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 22030,
+            "context": "ome-projects-footer\"><p>В каталоге «Проекты» собраны все 13 демонстрационных объектов.</p><a class=\"btn btn--shine\" href=\"/proekty/\"><span>Все проекты</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></div></section>\n\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\"><div class=\"wrap\"><div class=\"showcase-carousel\" id=\"reviews-carousel\" data-carousel>\r\r\r\n<div class=\"showcase-heading\"><div class=\"showcase-heading__copy\"><div class=\"section-kicker\">Доверие начинается с опыта</div><h2 id=\"reviews-title\">Наши отзывы <span>и мнение клиентов</span></h2><p>Здесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.</p><div class=\"showcase-disclaimer\">Портреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените "
+          }
+        ]
+      },
+      "showcase-footer": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 30938,
+            "context": "pan></div></div><span class=\"review-card__label\">Макет текста</span><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby=\"about-title\"><div class=\"wrap\"><div class=\"company-c"
+          }
+        ]
+      },
+      "href=\"#contacts\"": {
+        "count": 3,
+        "contexts": [
+          {
+            "offset": 15260,
+            "context": "      <div class=\"section-kicker\" style=\"color:var(--lime)\">Целостный результат</div>\r\r\r\n            <h2 id=\"projects-title\">Благоустройство, которое <span>начинается с деталей</span></h2>\r\r\r\n            <p>Ровный рельеф, грамотный дренаж, удобные дорожки и продуманное озеленение дополняют друг друга. Так участок становится красивым, функциональным и комфортным в повседневной жизни.</p>\r\r\r\n            <a class=\"btn\" href=\"#contacts\">Обсудить задачу <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>\r\r\r\n          </div>\r\r\r\n          <div class=\"feature-points\">\r\r\r\n            <div class=\"feature-point\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 12 5 5L20 6\"/></svg>Единая логика территории</div>\r\r\r\n            <div class=\"feature-point\"><svg viewBox=\"0 0 24 24\"><path d=\"m4 12 5 5L20 6\""
+          },
+          {
+            "offset": 31090,
+            "context": "ровки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby=\"about-title\"><div class=\"wrap\"><div class=\"company-card\">\r\r\r\n<div class=\"company-visual\"><img src=\"assets/urban-feature-hardscaping-2026.png\" alt=\"Городская пешеходная зона с мощёной дорожкой и благоустрое"
+          },
+          {
+            "offset": 33745,
+            "context": "true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><span>Мощение и благоустройство</span></div><div><span class=\"company-point-icon\"><svg class=\"sg-inline-icon sg-icon-check\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><span>Озеленение и посадки</span></div></div>\r\r\r\n<a class=\"btn btn--shine\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>    <section class=\"contact-section\" id=\"contacts\" aria-labelledby=\"contacts-title\">\r\r\r\n      <div class=\"wrap\">\r\r\r\n        <div class=\"contact-panel\">\r\r\r\n          <div>\r\r\r\n            <h2 id=\"contacts-title\">Поговорим о вашем участке?</h2>\r\r\r\n            <p>Расскажите, каким "
+          }
+        ]
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 129,
+            "context": "<?php\r\r\n// Главная страница Строй Гарант.\r\r\n// Новые PHP-страницы используют тот же site-header.php и site-footer.php.\r\r\ndefine('SG_SITE_BOOTSTRAPPED', true);\r\r\n$pageTitle = 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$pageDescription = 'Ландшафтный дизайн, земляные работы, дренаж, инженерные коммуникации, озеленение и благоустройство территории под ключ.';\r\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/';\n$pageStylesheetUrl = '/css/home-projects.css?v=20261207-1';\r\r\nrequire __DIR__ . '/site-header.php';\r\r\n?>\r\r\n<!-- SG_PHP_HOME_V1 -->"
+          }
+        ]
+      }
+    },
+    "kontakty.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 142,
+            "context": "<?php\r\n// Страница контактов Строй Гарант.\r\n// Общие шапка, выезжающая панель и модальное окно подключаются через page-template.php.\r\ndefine('SG_SITE_BOOTSTRAPPED', true);\r\n$pageTitle = 'Контакты — Строй Гарант | Телефоны, почта и форма связи';\r\n$pageDescription = 'Контакты Строй Гарант: телефоны, электронная почта, мессенджеры, форма сообщения, реквизиты и карта юридического адреса.';\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/kontakty/';\r\n$pageStylesheetUrl = '/css/internal-pages.css?v=20261129-2';\r\n$pageHeroImage = '/assets/city-landscaping-hero.webp';\r\n$pageHeroEyebro"
+          }
+        ]
+      }
+    },
+    "page-template.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 56,
+            "context": "<?php\n// Общий шаблон внутренних страниц.\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\n    http_response_code(404);\n    exit;\n}\n$pageTitle = (isset($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl))"
+          },
+          {
+            "offset": 82,
+            "context": "<?php\n// Общий шаблон внутренних страниц.\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\n    http_response_code(404);\n    exit;\n}\n$pageTitle = (isset($pageTitle) && is_string($pageTitle)) ? $pageTitle : 'Строй Гарант — благоустройство участков';\n$pageDescription = (isset($pageDescription) && is_string($pageDescription)) ? $pageDescription : 'Земляные работы и благоустройство территории.';\n$pageCanonicalUrl = (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl)) ? $pageCanonicalUrl : 'ht"
+          }
+        ]
+      }
+    },
+    "site-footer.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 1916,
+            "context": "i-raschistka/\">Уборка и расчистка</a></li>\r\n<li><a href=\"/uslugi/snos-i-demontazh/\">Снос и демонтаж</a></li>\r\n<li><a href=\"/uslugi/inzhenernyy-zamer/\">Инженерный замер</a></li>\r\n</ul></div>\r\n<div class=\"footer-col\"><h3>Навигация по сайту</h3><ul><li><a href=\"/o-kompanii/\">О компании</a></li><li><a href=\"/uslugi/\">Услуги</a></li><li><a href=\"/raboty/\">Наши работы</a></li><li><a href=\"/proekty/\">Проекты</a></li><li><a href=\"/otzyvy/\">Отзывы</a></li><li><a href=\"/faq/\">Вопросы и ответы</a></li><li><a href=\"/kontakty/\">Контакты</a></li></ul></div>\r\n<div class=\"footer-col\"><h3>Правовая информация</h3><ul>\r\n<li><a href=\"/company-information/\">Сведения об исполнителе</a></li>\r\n<li><a href=\"/privacy-policy/\">Политика обработки персональных данных</a></li>\r\n<li><a href=\"/personal-data-consent/\">Согласие на обработку персональных данных</a></li>\r\n<li><a"
+          }
+        ]
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 71,
+            "context": "<?php\r\n// Общий подвал и завершающие подключения сайта.\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\n    http_response_code(404);\r\n    exit;\r\n}\r\n?>\r\n\r\n\r\n  <footer class=\"site-footer\">\r\n<div class=\"wrap\">\r\n<div class=\"footer-grid\">\r\n<div class=\"footer-brand-block\">\r\n<a class=\"footer-brand-link\" href=\"/\" aria-label=\"Строй Гарант — наверх\">\r\n<span class=\"brand-logo-frame\" aria-hidden=\"true\"><img class=\"brand-logo-image\" src=\"/assets/logo-excavator-symbol.png?v=20261129-3\" alt=\"\" "
+          },
+          {
+            "offset": 97,
+            "context": "<?php\r\n// Общий подвал и завершающие подключения сайта.\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\n    http_response_code(404);\r\n    exit;\r\n}\r\n?>\r\n\r\n\r\n  <footer class=\"site-footer\">\r\n<div class=\"wrap\">\r\n<div class=\"footer-grid\">\r\n<div class=\"footer-brand-block\">\r\n<a class=\"footer-brand-link\" href=\"/\" aria-label=\"Строй Гарант — наверх\">\r\n<span class=\"brand-logo-frame\" aria-hidden=\"true\"><img class=\"brand-logo-image\" src=\"/assets/logo-excavator-symbol.png?v=20261129-3\" alt=\"\" width=\"1024\" height=\"1024\""
+          }
+        ]
+      }
+    },
+    "site-header.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 14,
+        "contexts": [
+          {
+            "offset": 32967,
+            "context": "ex:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transparent);transition:left .65s ease;pointer-events:none}.btn--shine:hover::before{left:135%}.btn--shine>span,.btn--shine>svg{position:relative;z-index:1}.btn--shine:hover{box-shadow:0 13px 30px rgba(195,225,38,.34);transform:translateY(-2px)}\r\r\n.review-track{padding-bottom:20px}.review-card{flex:0 0 calc((100% - 36px)/3);min-width:0;min-height:300px;padding:25px;border:1px solid #e6eee3;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(12,44,25,.06);scroll-snap-align:start}\r\r\n.review-card__top{display:flex;align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;backgrou"
+          },
+          {
+            "offset": 33182,
+            "context": "before{left:135%}.btn--shine>span,.btn--shine>svg{position:relative;z-index:1}.btn--shine:hover{box-shadow:0 13px 30px rgba(195,225,38,.34);transform:translateY(-2px)}\r\r\n.review-track{padding-bottom:20px}.review-card{flex:0 0 calc((100% - 36px)/3);min-width:0;min-height:300px;padding:25px;border:1px solid #e6eee3;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(12,44,25,.06);scroll-snap-align:start}\r\r\n.review-card__top{display:flex;align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stro"
+          },
+          {
+            "offset": 33632,
+            "context": "align-items:center;gap:14px}.review-avatar{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{mi"
+          },
+          {
+            "offset": 33674,
+            "context": "{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#52"
+          },
+          {
+            "offset": 33753,
+            "context": "x solid rgba(91,158,22,.24);border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 25%,#8abf40,#174b2a 76%);box-shadow:0 6px 16px rgba(8,39,25,.14)}\r\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9a"
+          },
+          {
+            "offset": 33906,
+            "context": "9,25,.14)}\r\r\n.review-avatar svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,."
+          },
+          {
+            "offset": 34047,
+            "context": "und}.review-card__person{display:grid;gap:4px}.review-card__person strong{color:var(--forest);font-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);overflow:hidden;border:1px solid #e6eee3;border-radius:28px;background:#fff;box-shadow:0 20px 55px rgba(8,39,25,.09)}\r"
+          },
+          {
+            "offset": 34143,
+            "context": "nt-size:14px;font-weight:900}.review-card__person span{color:#8a958d;font-size:10px}\r\r\n.review-stars{margin:19px 0 10px;color:#c5a94f;font-size:25px;line-height:1;letter-spacing:3px}.review-card__topic{display:inline-flex;padding:6px 10px;border-radius:999px;color:#477a1a;background:#f0f7e7;font-size:10px;font-weight:850}.review-card>p{min-height:48px;margin:14px 0 11px;color:#526357;font-size:14px;line-height:1.55}.review-card__note{display:block;color:#9aa59d;font-size:10px;line-height:1.45}\r\r\n.company-section{padding-top:82px;padding-bottom:84px}.company-card{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);overflow:hidden;border:1px solid #e6eee3;border-radius:28px;background:#fff;box-shadow:0 20px 55px rgba(8,39,25,.09)}\r\r\n.company-visual{position:relative;min-height:460px;overflow:hidden;background:#0c2d1d}.company"
+          },
+          {
+            "offset": 36625,
+            "context": "height:21px;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--leaf);font-size:12px;font-weight:900}.company-copy .btn{margin-top:2px}\r\r\n.nav-services>summary{user-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.por"
+          },
+          {
+            "offset": 37237,
+            "context": "iew-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-columns:1fr}.showcase-heading p{font-size:14px}}\r\r\n@media(prefers-reduced-motion:reduce){.serv"
+          }
+        ]
+      },
+      "review-section": {
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 29322,
+            "context": "rm:skewX(-20deg);background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.1) 72%,transparent 100%)}\r\r\n.service-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(8,39,25,.16)}.service-card:hover::after{opacity:1;animation:service-card-sweep .9s ease forwards}\r\r\n@keyframes service-card-sweep{from{left:-72%}to{left:135%}}\r\r\n.showcase-section,.review-section{padding-top:78px;padding-bottom:82px}.showcase-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:28px}.showcase-heading__copy{max-width:760px}\r\r\n.showcase-heading h2{margin:9px 0 12px;color:var(--forest);font-size:clamp(29px,3.3vw,44px);line-height:1.08;letter-spacing:-1.5px;font-weight:900}.showcase-heading h2 span{color:var(--leaf)}\r\r\n.showcase-heading p{max-width:720px"
+          },
+          {
+            "offset": 36814,
+            "context": "r-select:none}.nav-services:hover>.mega-menu,.nav-services[open]>.mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}\r\r\n@media(max-width:1080px){.portfolio-card{flex-basis:calc((100% - 18px)/2)}.review-card{flex-basis:calc((100% - 18px)/2)}.company-visual{min-height:420px}}\r\r\n@media(max-width:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card"
+          }
+        ]
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 4,
+        "contexts": [
+          {
+            "offset": 32256,
+            "context": "ize:10px;font-weight:850;letter-spacing:.04em}\r\r\n.portfolio-card__body{min-height:137px;padding:20px 20px 22px}.portfolio-card__number{display:block;margin-bottom:8px;color:var(--leaf);font-size:11px;font-weight:900;letter-spacing:.12em}.portfolio-card h3{margin:0 0 8px;color:var(--forest);font-size:17px;line-height:1.22;font-weight:900}.portfolio-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}\r\r\n.showcase-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px}.showcase-footer>span{color:#829087;font-size:12px;line-height:1.5}\r\r\n.btn--shine{position:relative;isolation:isolate;overflow:hidden}.btn--shine::before{content:\"\";position:absolute;z-index:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transpa"
+          },
+          {
+            "offset": 32360,
+            "context": "x 22px}.portfolio-card__number{display:block;margin-bottom:8px;color:var(--leaf);font-size:11px;font-weight:900;letter-spacing:.12em}.portfolio-card h3{margin:0 0 8px;color:var(--forest);font-size:17px;line-height:1.22;font-weight:900}.portfolio-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}\r\r\n.showcase-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px}.showcase-footer>span{color:#829087;font-size:12px;line-height:1.5}\r\r\n.btn--shine{position:relative;isolation:isolate;overflow:hidden}.btn--shine::before{content:\"\";position:absolute;z-index:0;top:-60%;bottom:-60%;left:-72%;width:43%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transparent);transition:left .65s ease;pointer-events:none}.btn--shine:hover::before{left:135%}.btn--shine>span"
+          },
+          {
+            "offset": 37142,
+            "context": "h:760px){.feature-points .feature-point{padding:11px 12px;font-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-col"
+          },
+          {
+            "offset": 37204,
+            "context": "-size:12px}.showcase-section,.review-section,.company-section{padding-top:58px;padding-bottom:60px}.showcase-heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}.carousel-controls{align-self:flex-end}.carousel-arrow{width:43px;height:43px}.portfolio-card__visual{height:220px}.portfolio-card__body{min-height:130px;padding:17px}.showcase-footer{align-items:flex-start;flex-direction:column}.showcase-footer .btn{width:auto}.review-card{min-height:286px;padding:20px}.company-card{grid-template-columns:1fr;border-radius:22px}.company-visual{min-height:340px}.company-copy{padding:29px 25px 32px}.company-copy p{font-size:14px}}\r\r\n@media(max-width:560px){.portfolio-card,.review-card{flex-basis:88%}.company-visual{min-height:300px}.company-points{grid-template-columns:1fr}.showcase-heading p{font-size:14px}}\r\r\n@media(prefers"
+          }
+        ]
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 122403,
+            "context": "etAttribute('data-mega-tab'));\n    });\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initTwoColumnMegaMenu, { once: true });\n  } else {\n    initTwoColumnMegaMenu();\n  }\n})();\n</script>\n\r\r\n        <a href=\"/\">Главная</a>\r\r\n        <a href=\"/o-kompanii/\">О компании</a>\r\r\n        <a href=\"/raboty/\">Примеры работ</a>\n        <a href=\"/proekty/\">Проекты</a>\r\r\n        <a href=\"/otzyvy/\">Отзывы</a>\r\r\n        <a href=\"/kontakty/\">Контакты</a>\r\r\n      </nav>\r\r\n      <div class=\"header-action\">\r\r\n        <button class=\"contact-mini sg-contact-trigger\" id=\"sg-contact-trigger\" type=\"button\" aria-controls=\"sg-contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты Строй Гарант\">\r\r\n          <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stro"
+          },
+          {
+            "offset": 124412,
+            "context": "еню сайта</h2>\r\r\n  <p>Выберите нужный раздел или направление работ</p>\r\r\n </div>\r\r\n <nav class=\"sg-mobile-nav-primary\" aria-label=\"Основные разделы сайта\"><a class=\"sg-mobile-nav-link\" href=\"/\">Главная</a><a class=\"sg-mobile-nav-link\" href=\"/o-kompanii/\">О компании</a><a class=\"sg-mobile-nav-link\" href=\"/raboty/\">Примеры работ</a><a class=\"sg-mobile-nav-link\" href=\"/proekty/\">Проекты</a><a class=\"sg-mobile-nav-link\" href=\"/otzyvy/\">Отзывы</a><a class=\"sg-mobile-nav-link\" href=\"/kontakty/\">Контакты</a></nav>\r\r\n <div class=\"sg-mobile-nav-catalog\"><p class=\"sg-mobile-nav-kicker\">УСЛУГИ И НАПРАВЛЕНИЯ</p><div class=\"sg-mobile-mega-intro\">Нажмите на направление — справа появятся фотография и подкатегории</div><div class=\"mega-menu__layout sg-mobile-mega-layout\" data-mega-menu><div class=\"mega-menu__sidebar\" role=\"tablist\" aria-label=\"Родительские ка"
+          }
+        ]
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 3,
+        "contexts": [
+          {
+            "offset": 51,
+            "context": "<?php\r\r\n// Общая шапка. Страница должна определить SG_SITE_BOOTSTRAPPED и SEO-переменные до подключения.\r\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\r\n    http_response_code(404);\r\r\n    exit;\r\r\n}\r\r\n$sgPageTitle = (isset($pageTitle) && is_string($pageTitle))\r\r\n    ? $pageTitle\r\r\n    : 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$sgPageDescription = (isset($pageDescription) && is_string($pageDescription))\r\r\n    ? $pageDescription\r"
+          },
+          {
+            "offset": 121,
+            "context": "<?php\r\r\n// Общая шапка. Страница должна определить SG_SITE_BOOTSTRAPPED и SEO-переменные до подключения.\r\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\r\n    http_response_code(404);\r\r\n    exit;\r\r\n}\r\r\n$sgPageTitle = (isset($pageTitle) && is_string($pageTitle))\r\r\n    ? $pageTitle\r\r\n    : 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$sgPageDescription = (isset($pageDescription) && is_string($pageDescription))\r\r\n    ? $pageDescription\r\r\n    : 'Земляные работы, ландшафтный дизайн, инженерные коммуникации "
+          },
+          {
+            "offset": 147,
+            "context": "<?php\r\r\n// Общая шапка. Страница должна определить SG_SITE_BOOTSTRAPPED и SEO-переменные до подключения.\r\r\nif (!defined('SG_SITE_BOOTSTRAPPED') || SG_SITE_BOOTSTRAPPED !== true) {\r\r\n    http_response_code(404);\r\r\n    exit;\r\r\n}\r\r\n$sgPageTitle = (isset($pageTitle) && is_string($pageTitle))\r\r\n    ? $pageTitle\r\r\n    : 'Строй Гарант — земляные работы и благоустройство участков под ключ';\r\r\n$sgPageDescription = (isset($pageDescription) && is_string($pageDescription))\r\r\n    ? $pageDescription\r\r\n    : 'Земляные работы, ландшафтный дизайн, инженерные коммуникации и благоустройство участков"
+          }
+        ]
+      }
+    },
+    "site-page-router.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 3604,
+            "context": "']) . '\"' . $serviceCurrent . '>' . sgp_escape($service['title']) . '</a></li>';\n\n\n                    }\n\n\n                    $out .= '</ul>';\n\n\n                }\n\n\n                $out .= '</div>';\n\n\n            }\n\n\n            $out .= '</div></details></section>';\n\n\n        }\n\n\n        $out .= '</nav><div class=\"sg-service-sidebar__extra\"><a href=\"/o-kompanii/\">О компании</a><a href=\"/raboty/\">Примеры работ</a><a href=\"/otzyvy/\">Отзывы</a><a href=\"/faq/\">Вопросы и ответы</a><a href=\"/kontakty/\">Контакты</a></div></aside>';\n\n\n        return $out;\n\n\n    }\n\n\n}\n\n\n\n\n\nif (!function_exists('sgp_info_sidebar')) {\n\n\n\n\n\n    function sgp_info_sidebar(array $items): string {\n\n\n\n\n\n        $out = '<aside class=\"sg-service-sidebar sg-service-sidebar--info\" aria-label=\"Навигация по сайту\"><div class=\"sg-service-sidebar__heading\"><span class=\"sg-eyebrow sg-"
+          }
+        ]
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 4048509,
+            "context": "iewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a></div></article>';\n                $projectGrid .= $cardGrid;\n            }\n            $projectGrid .= '</div>';\n            $main = '<section class=\"sg-project-catalog\" aria-label=\"Демонстрационные проекты\">' . $projectNotice . $projectGrid . '</section>';\n            $sidebar = sgp_info_sidebar($infoItems);\n        }\n    }\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Отзывы клиентов — Строй Гарант';\n        $pageDescription = 'Как поделиться впечатлениями о выполненных работах Строй Гарант. Контакты для обратной связи.';\n        $pageHeroTitle = 'Отзывы клиентов';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ОБРАТНАЯ СВЯЗЬ';\n        $pageHeroIntro = 'Если вы уже сотрудничали с нами, расскажите о своём опыте. Для обратной связи воспользуйтесь контактами комп"
+          }
+        ]
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 4050867,
+            "context": "ss=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+          },
+          {
+            "offset": 4050899,
+            "context": "an><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+          }
+        ]
+      }
+    },
+    "spasibo.php": {
+      "Макет текста": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ‑иллюстрация · не фото заказчика": {
+        "count": 0,
+        "contexts": []
+      },
+      "ИИ-иллюстрация": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card__label": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-card": {
+        "count": 0,
+        "contexts": []
+      },
+      "review-section": {
+        "count": 0,
+        "contexts": []
+      },
+      "reviews-carousel": {
+        "count": 0,
+        "contexts": []
+      },
+      "showcase-footer": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"#contacts\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "href=\"/otzyvy/\"": {
+        "count": 0,
+        "contexts": []
+      },
+      "sg-demo-reviews": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'otzyvy')": {
+        "count": 0,
+        "contexts": []
+      },
+      "if ($slug === 'index')": {
+        "count": 0,
+        "contexts": []
+      },
+      "SG_SITE_BOOTSTRAPPED": {
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 71,
+            "context": "<?php\r\n// Страница подтверждения успешной отправки обращения.\r\ndefine('SG_SITE_BOOTSTRAPPED', true);\r\n$pageTitle = 'Спасибо за обращение — Строй Гарант';\r\n$pageDescription = 'Ваше обращение отправлено в Строй Гарант. Мы свяжемся с вами в ближайшее время.';\r\n$pageCanonicalUrl = 'https://stroy-garant1.ru/spasibo/';\n$pageRobots = 'noindex,follow';\r\n$pageStylesheetUrl = '/css/internal-pages.css?v=20261129-2';\r\n$pageHeroImage = '/assets/contacts-hero-ai.webp';\r\n$pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ОБРАЩЕНИЕ ПОЛУЧ"
+          }
+        ]
+      }
+    }
+  },
+  "live_home": {
+    "status": 200,
+    "title": "Строй Гарант — земляные работы и благоустройство участков под ключ",
+    "review_sections": [
+      {
+        "tag": "SECTION",
+        "id": "reviews",
+        "classes": "section section--soft review-section",
+        "cards": 10,
+        "labels": 10,
+        "buttons": [
+          {
+            "text": "Подробнее",
+            "href": "#contacts"
+          }
+        ],
+        "text": "ДОВЕРИЕ НАЧИНАЕТСЯ С ОПЫТА\nНаши отзывы\nи мнение клиентов\n\nЗдесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.\n\nПортреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывами; фотографии клиентов размещайте только с их согласия.\nЕлена М.\nИИ‑иллюстрация · не фото заказчика\nМакет текстаЛандшафтное проектирование\n\nПример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nАндрей К.\nИИ‑иллюстрация · не фото заказчика\nМакет текстаПодготовка участка и земляные работы\n\nПример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nОльга С.\nИИ‑иллюстрация · не фото заказчика\nМакет текстаДренаж и водоотведение\n\nПример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.\nСергей П.\nИИ‑иллюстрация · не фото заказчика\nМакет текстаАвтоматический полив\n\nПример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»\n\nТекст и портрет — демонстрационные материалы, не подтверждённый от"
+      }
+    ],
+    "review_card_total": 10,
+    "mock_label_total": 10,
+    "demo_label_text_total": 10,
+    "links": [
+      {
+        "text": "Все проекты",
+        "href": "/proekty/"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      }
+    ]
+  }
+}
