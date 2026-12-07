@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler preflight before production review-page cleanup",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "reviews-live-preflight-20261207",
+      "name": "Verify Site Files API and capabilities without changing site or database",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "script": "sandbox/tasks/site_handler_preflight.py"
+    }
+  ]
+}
