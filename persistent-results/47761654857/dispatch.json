@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2a37b10330951e39d5af89715b467d824cb3b052",
+  "run_id": "47761654857",
+  "manifests": [
+    {
+      "path": "inbox/20261207-move-reviews-site-preflight.json",
+      "name": "Read-only Site Handler preflight before moving demo reviews",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

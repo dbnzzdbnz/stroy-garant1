@@ -1,0 +1,24 @@
+{
+  "id": "site-handler-preflight-20261207",
+  "name": "Run required read-only Site Handler preflight",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 2.251,
+  "started_at_utc": "2026-12-07T06:10:42.851039+00:00",
+  "finished_at_utc": "2026-12-07T06:10:45.102593+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\sandbox\\tasks\\site_handler_preflight.py"
+  ],
+  "workspace": "tasks/site-handler-preflight-20261207/workspace",
+  "stdout": "tasks/site-handler-preflight-20261207/stdout.log",
+  "stderr": "tasks/site-handler-preflight-20261207/stderr.log",
+  "artifacts": [
+    "tasks/site-handler-preflight-20261207/artifacts/site-handler-preflight.json"
+  ],
+  "error": null
+}
