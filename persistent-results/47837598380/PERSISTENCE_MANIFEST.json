@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47837598380",
+  "run_attempt": 1,
+  "source_commit": "fcf41ffa1d927641e9a8702340c7f8f33cc466ed",
+  "results_branch": "sandbox-results/run-47837598380-attempt-1",
+  "published_at_utc": "2026-12-07T14:05:32.041245+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 26080,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 495,
+      "sha256": "a2e763a99e4fe349f2abd8224c06b55ec19717925df37a4138c6c1170f771d93"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1333,
+      "sha256": "2a9426f0c40e2c0a6f9e352b816c6f6a6325af67c92645837ffdb7f781ef45a1"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 705,
+      "sha256": "43b66e31d429c060a671dda18570c3f5ee4b0e0c105461235740cb1b0e02e874"
+    },
+    {
+      "path": "tasks/fast-root-paths/artifacts/site-root-quick-check.json",
+      "size_bytes": 10890,
+      "sha256": "edc1130874baac5a51286cc9a689e0ef85edbd5c6dbc9a3a18220ebcbceda604"
+    },
+    {
+      "path": "tasks/fast-root-paths/result.json",
+      "size_bytes": 830,
+      "sha256": "822a401836d6b2868a4f87e6ac4dabaf66bfc923f34ccc0aaba26d37e3da02e8"
+    },
+    {
+      "path": "tasks/fast-root-paths/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fast-root-paths/stdout.log",
+      "size_bytes": 10907,
+      "sha256": "11d0a8e404b70540c168ccbbecfa1c4954979c907c23991ca22e9ec9e2117cc4"
+    },
+    {
+      "path": "tasks/fast-root-paths/workspace/_cloud_task.py",
+      "size_bytes": 920,
+      "sha256": "e1e6ded3fd95bb67c9641454d3d1c5c71efd90e8ffe7343e6a4d4b128abba54b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47837598380"
+}
