@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only verification of live source hashes after Site Handler timeout",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "reviews-site-state-after-timeout",
+      "name": "Verify live site hashes and saved backups; no file changes",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\nimport json, os, sys, traceback\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nresult = {\"status\":\"running\",\"database_accessed\":False,\"database_modified\":False,\"site_files_modified_by_this_check\":False,\"files\":{},\"errors\":[]}\npaths = [\n \"index.html\",\n \"site-page-router.php\",\n \"private-backups/production-review-cleanup-index-html-20261207.bak\",\n \"private-backups/production-review-cleanup-site-page-router-php-20261207.bak\",\n \"private-backups/production-review-cleanup-index-html-20261207-2.bak\",\n \"private-backups/production-review-cleanup-site-page-router-php-20261207-2.bak\"\n]\nfor path in paths:\n    item = {}\n    try:\n        h = api.hash(path)\n        item[\"hash\"] = h\n    except Exception as exc:\n        item[\"hash_error\"] = type(exc).__name__ + \": \" + str(exc)[:300]\n        result[\"errors\"].append({\"path\":path,\"operation\":\"hash\",\"error\":item[\"hash_error\"]})\n    try:\n        s = api.stat(path)\n        item[\"stat\"] = s\n    except Exception as exc:\n        item[\"stat_error\"] = type(exc).__name__ + \": \" + str(exc)[:300]\n        result[\"errors\"].append({\"path\":path,\"operation\":\"stat\",\"error\":item[\"stat_error\"]})\n    result[\"files\"][path] = item\ntry:\n    caps = api.capabilities(refresh=True)\n    result[\"handler\"]={\"reachable\":True,\"version\":caps.get(\"version\"),\"features\":caps.get(\"features\",{})}\nexcept Exception as exc:\n    result[\"handler\"]={\"reachable\":False,\"error\":type(exc).__name__+\": \"+str(exc)[:300]}\nresult[\"status\"]=\"success\" if result[\"handler\"].get(\"reachable\") else \"unavailable\"\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"reviews-site-state-after-timeout.json\").write_text(json.dumps(result,ensure_ascii=True,indent=2),encoding=\"utf-8\")\nprint(\"REVIEWS_SITE_STATE_CHECK=\"+result[\"status\"].upper())\nprint(json.dumps(result,ensure_ascii=True,indent=2))\nif not result[\"handler\"].get(\"reachable\"):\n    raise RuntimeError(\"Site Handler is still unreachable; no writes were performed by this verification.\")\n"
+    }
+  ]
+}
