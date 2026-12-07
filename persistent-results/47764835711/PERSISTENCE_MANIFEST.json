@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47764835711",
+  "run_attempt": 1,
+  "source_commit": "de1ce19e851b7f5cf5a06c95ac89589a8e93d48f",
+  "results_branch": "sandbox-results/run-47764835711-attempt-1",
+  "published_at_utc": "2026-12-07T06:35:28.645595+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 201358,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "ec88cac3be11f8598b96949efee7b8cbbbadcab0561d865998650082f6316872"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1522,
+      "sha256": "54af1566c3815b7823e6d77c9e49e8ceef354ee9afbe43f39ca2cbe54b889e69"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 869,
+      "sha256": "ec7c5b8c1a4622d28fdbac39e9f6e6b1b17db9204e5c031c4025e38c4960a15e"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/artifacts/image-samples/Благоустройство.jpg",
+      "size_bytes": 174236,
+      "sha256": "89be0f0dace983ec43a16085dd8b4c841dbd16529d71dac15218318f119d7e18"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/artifacts/root-photo-folder-comparison.json",
+      "size_bytes": 10338,
+      "sha256": "66f964d8d7bd3186f58a37f3bac49ce112855bcfdeaab753c97ea236fa1fe583"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/result.json",
+      "size_bytes": 1015,
+      "sha256": "e0e40cc443c3cb023c6f9c73aae754e791496ca15b3e8baf9d1286d83c0f812e"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/stdout.log",
+      "size_bytes": 10371,
+      "sha256": "e41020b76e6e8f40aee9694438f106d6043e71c05d8298812cd2ad2b4f7ccdc1"
+    },
+    {
+      "path": "tasks/inspect-root-photo-folders-12/workspace/_cloud_task.py",
+      "size_bytes": 2499,
+      "sha256": "51a81ce06d6d7def541da8a0b4647e8eab93eefc3e134b81d86a1cb1901059e5"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47764835711"
+}

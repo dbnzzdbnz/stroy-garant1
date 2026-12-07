@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:35:17.109377+00:00",
+  "finished_at_utc": "2026-12-07T06:35:27.031794+00:00",
+  "total_duration_seconds": 9.923,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-root-photo-folders-12",
+      "name": "Compare image files in root folders 1 and 2",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 9.913,
+      "started_at_utc": "2026-12-07T06:35:17.117438+00:00",
+      "finished_at_utc": "2026-12-07T06:35:27.030231+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-root-photo-folders-12\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-root-photo-folders-12/workspace",
+      "stdout": "tasks/inspect-root-photo-folders-12/stdout.log",
+      "stderr": "tasks/inspect-root-photo-folders-12/stderr.log",
+      "artifacts": [
+        "tasks/inspect-root-photo-folders-12/artifacts/root-photo-folder-comparison.json",
+        "tasks/inspect-root-photo-folders-12/artifacts/image-samples/Благоустройство.jpg"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+ROOT_PHOTO_COMPARISON=SUCCESS
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "api_reachable": true,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true,
+      "driver": "mysql"
+    },
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "root_images": [
+    {
+      "name": "001.png",
+      "path": "001.png",
+      "type": "file",
+      "size": 2473566,
+      "modified": 1795862802
+    },
+    {
+      "name": "Логотип «Стройгарант» с экскаватором.png",
+      "path": "Логотип «Стройгарант» с экскаватором.png",
+      "type": "file",
+      "size": 1709982,
+      "modified": 1795889162
+    }
+  ],
+  "folders": {
+    "1": [
+      {
+        "name": "Благоустройство.jpg",
+        "path": "1/Благоустройство.jpg",
+        "type": "file",
+        "size": 174236,
+        "modified": 1793008670,
+        "depth": 1
+      },
+      {
+        "name": "Инженерные коммуникации.jpg",
+        "path": "1/Инженерные коммуникации.jpg",
+        "type": "file",
+        "size": 153149,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Инженерный замер.jpg",
+        "path": "1/Инженерный замер.jpg",
+        "type": "file",
+        "size": 164044,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтные работы.jpg",
+        "path": "1/Ландшафтные работы.jpg",
+        "type": "file",
+        "size": 159358,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтный дизайн.jpg",
+        "path": "1/Ландшафтный дизайн.jpg",
+        "type": "file",
+        "size": 155971,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Мощение тротуарной плитки.jpg",
+        "path": "1/Мощение тротуарной плитки.jpg",
+        "type": "file",
+        "size": 686491,
+        "modified": 1793008673,
+        "depth": 1
+      },
+      {
+        "name": "Озеленение.jpg",
+        "path": "1/Озеленение.jpg",
+        "type": "file",
+        "size": 271339,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Снос и демонтаж.jpg",
+        "path": "1/Снос и демонтаж.jpg",
+        "type": "file",
+        "size": 149275,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Уборка и расчистка.jpg",
+        "path": "1/Уборка и расчистка.jpg",
+        "type": "file",
+        "size": 124150,
+        "modified": 1793008675,
+        "depth": 1
+      },
+      {
+        "name": "шапка.png",
+        "path": "1/шапка.png",
+        "type": "file",
+        "size": 3159352,
+        "modified": 1793008669,
+        "depth": 1
+      }
+    ],
+    "2": [
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.24 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.24 (1).jpeg",
+        "type": "file",
+        "size": 275601,
+        "modified": 1796624879,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.24.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.24.jpeg",
+        "type": "file",
+        "size": 298636,
+        "modified": 1796624879,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.25 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.25 (1).jpeg",
+        "type": "file",
+        "size": 146177,
+        "modified": 1796624880,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.25 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.25 (2).jpeg",
+        "type": "file",
+        "size": 176682,
+        "modified": 1796624880,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.25.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.25.jpeg",
+        "type": "file",
+        "size": 145019,
+        "modified": 1796624881,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.26 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.26 (1).jpeg",
+        "type": "file",
+        "size": 120946,
+        "modified": 1796624882,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.26 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.26 (2).jpeg",
+        "type": "file",
+        "size": 198402,
+        "modified": 1796624882,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.26 (3).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.26 (3).jpeg",
+        "type": "file",
+        "size": 133002,
+        "modified": 1796624883,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.26.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.26.jpeg",
+        "type": "file",
+        "size": 370231,
+        "modified": 1796624883,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.27 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.27 (1).jpeg",
+        "type": "file",
+        "size": 290249,
+        "modified": 1796624884,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.27 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.27 (2).jpeg",
+        "type": "file",
+        "size": 166265,
+        "modified": 1796624884,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.27 (3).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.27 (3).jpeg",
+        "type": "file",
+        "size": 189961,
+        "modified": 1796624885,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.27.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.27.jpeg",
+        "type": "file",
+        "size": 365814,
+        "modified": 1796624885,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.28 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.28 (1).jpeg",
+        "type": "file",
+        "size": 211494,
+        "modified": 1796624886,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.28 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.28 (2).jpeg",
+        "type": "file",
+        "size": 162426,
+        "modified": 1796624886,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.28 (3).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.28 (3).jpeg",
+        "type": "file",
+        "size": 243066,
+        "modified": 1796624887,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.28.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.28.jpeg",
+        "type": "file",
+        "size": 236999,
+        "modified": 1796624887,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.29 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.29 (1).jpeg",
+        "type": "file",
+        "size": 221979,
+        "modified": 1796624888,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.29 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.29 (2).jpeg",
+        "type": "file",
+        "size": 302420,
+        "modified": 1796624888,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.29.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.29.jpeg",
+        "type": "file",
+        "size": 214111,
+        "modified": 1796624889,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.30 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.30 (1).jpeg",
+        "type": "file",
+        "size": 178932,
+        "modified": 1796624889,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.30 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.30 (2).jpeg",
+        "type": "file",
+        "size": 172081,
+        "modified": 1796624890,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.30 (3).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.30 (3).jpeg",
+        "type": "file",
+        "size": 320057,
+        "modified": 1796624891,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.30.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.30.jpeg",
+        "type": "file",
+        "size": 212966,
+        "modified": 1796624891,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.31 (1).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.31 (1).jpeg",
+        "type": "file",
+        "size": 137960,
+        "modified": 1796624892,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.31 (2).jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.31 (2).jpeg",
+        "type": "file",
+        "size": 231100,
+        "modified": 1796624892,
+        "depth": 1
+      },
+      {
+        "name": "WhatsApp Image 2026-12-06 at 16.33.31.jpeg",
+        "path": "2/WhatsApp Image 2026-12-06 at 16.33.31.jpeg",
+        "type": "file",
+        "size": 370600,
+        "modified": 1796624893,
+        "depth": 1
+      }
+    ]
+  },
+  "image_dimensions_sample": {
+    "1/Благоустройство.jpg": {
+      "identify": "JPEG 1200x511 srgb  3.0 174236B",
+      "stderr": "",
+      "bytes": 174236
+    }
+  },
+  "magick_exists": true
+}
