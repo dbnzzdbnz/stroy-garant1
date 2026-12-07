@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 664, in _finish_upload
+    chunk_result = self.call(
+                   ^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 218, in post_json
+    raise SiteHandlerError(
+site_handler.SiteHandlerError: Could not reach PHP handler (URLError).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\remove-demo-site-content\workspace\_cloud_task.py", line 207, in <module>
+    result=api.upload_file(path,stage_dir/path,overwrite=True,expected_target_sha256=original_sha[path],create_parents=False,chunk_bytes=1024*1024)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 738, in upload_file
+    return self._finish_upload(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\stroy-garant1\stroy-garant1\sandbox\site_handler.py", line 682, in _finish_upload
+    raise SiteUploadInterruptedError(
+site_handler.SiteUploadInterruptedError: Upload was interrupted (SiteHandlerError); resume it with upload_id=87abc7d7c19432bb2aa07fda7bd36326.

@@ -1,0 +1,34 @@
+{
+  "id": "remove-demo-site-content",
+  "name": "Safely remove fabricated project/review content and verify live pages",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 52.564,
+  "started_at_utc": "2026-12-07T14:18:12.654113+00:00",
+  "finished_at_utc": "2026-12-07T14:19:05.218389+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\remove-demo-site-content\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/remove-demo-site-content/workspace",
+  "stdout": "tasks/remove-demo-site-content/stdout.log",
+  "stderr": "tasks/remove-demo-site-content/stderr.log",
+  "artifacts": [
+    "tasks/remove-demo-site-content/artifacts/cleanup-final-report.json",
+    "tasks/remove-demo-site-content/artifacts/cleanup-staging-report.json",
+    "tasks/remove-demo-site-content/artifacts/prechange-source-backup.zip",
+    "tasks/remove-demo-site-content/artifacts/prechange/index.php",
+    "tasks/remove-demo-site-content/artifacts/prechange/site-page-router.php",
+    "tasks/remove-demo-site-content/artifacts/prechange/styleguide.html",
+    "tasks/remove-demo-site-content/artifacts/staged/index.php",
+    "tasks/remove-demo-site-content/artifacts/staged/site-page-router.php",
+    "tasks/remove-demo-site-content/artifacts/staged/styleguide.html",
+    "tasks/remove-demo-site-content/artifacts/prechange/css/internal-pages.css",
+    "tasks/remove-demo-site-content/artifacts/staged/css/internal-pages.css"
+  ],
+  "error": "Task process exited with code 1."
+}

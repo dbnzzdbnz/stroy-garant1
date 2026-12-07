@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e1fc741fed7c88d136dbc2e7f7aa1698e132cd62",
+  "run_id": "47840134515",
+  "manifests": [
+    {
+      "path": "inbox/remove-demo-site-content-20261207.json",
+      "name": "Remove all fabricated demonstration content from public site pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
