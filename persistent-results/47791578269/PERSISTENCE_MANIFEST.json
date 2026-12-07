@@ -1,0 +1,245 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47791578269",
+  "run_attempt": 1,
+  "source_commit": "5b014947fea32bc73260058c4df38ba862dff013",
+  "results_branch": "sandbox-results/run-47791578269-attempt-1",
+  "published_at_utc": "2026-12-07T09:38:56.185675+00:00",
+  "persisted_file_count": 45,
+  "persisted_bytes": 15076131,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 539,
+      "sha256": "a58f3bad32f89b4b512eb04e86021fe42a0105a77e5f5ba9e4e735f1b3adbff0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 5701,
+      "sha256": "dfa2acfba00baeb5ac6230438eff0e61d8fb68e6107e083de7feac63ac9f0d94"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 4632,
+      "sha256": "cff7bf6ed790daa23d760ef244516d8cfd461e77567cb8a3fae17eaeae2d088d"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/.htaccess.txt",
+      "size_bytes": 2169,
+      "sha256": "df1b167dd74bff3570350ef5eb120e29570c467dcbf75b67d430d96b0cffddd8"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/css__internal-pages.css.txt",
+      "size_bytes": 42474,
+      "sha256": "3d6f1edbd01272d04c4c28284c04041144bbc2b3683628ff5f31ee53a0839b91"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/css__service-pages.css.txt",
+      "size_bytes": 49439,
+      "sha256": "ee5be9e46bb1231e4758c1156c1313fcef8d98aca3cb42df27971deff77fc6a4"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/gallery-contact-sheet.jpg",
+      "size_bytes": 326958,
+      "sha256": "f97c1f8038286de009720292b1a8d90518efaefc5007c02f352660f8d5050ef4"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/home.html",
+      "size_bytes": 278697,
+      "sha256": "974a19879e90d26ba467a0b927cd4db037f9b0b19aa7cf4504ab75a2b3d8394e"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/index.php.txt",
+      "size_bytes": 44150,
+      "sha256": "eb2911f7c0194220663dd988c3abeacfe3bdbaa668bb9b2f1365cfa0631cd5d9"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/inspection-report-fixed.json",
+      "size_bytes": 955402,
+      "sha256": "d1dc29e760c0de0b0c9b5737d56c84ca90ae227b75e22b227328bc05da8f33c4"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/js__portfolio-gallery.js.txt",
+      "size_bytes": 3236,
+      "sha256": "980d4fde22abfb273c006ce01dd5f76552b5854f57a378fb71bae028a299d746"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/otzyvy.html",
+      "size_bytes": 266033,
+      "sha256": "3f01331b3cf43c04b6c66979f527b41a2a18ba7895774825a12eeca2e4d9a97e"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/page-template.php.txt",
+      "size_bytes": 5008,
+      "sha256": "55d289e5a8fd19a998fe4878f7e88a917abec525fc6d965e292625472b5c0662"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/raboty.html",
+      "size_bytes": 256470,
+      "sha256": "a5a0f4b7cdb9cb36a23c656b19fa994cc7444898b67c20c518c3e5b729ffb19c"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/review-avatar-contact-sheet.jpg",
+      "size_bytes": 192373,
+      "sha256": "659a61e94d974e31cb8f72b02f218d6e23cca365a1dde327959d6ad8bd4a799f"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service-pages.json.txt",
+      "size_bytes": 48469,
+      "sha256": "6bf98a68e6618f0ab44be513cafdab36baf5ccb6cd0cbfac008833ce35ae417a"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_dorozhki-iz-shchebnya.html",
+      "size_bytes": 286143,
+      "sha256": "2952f13c9d7d8fb24e1c142a5acbcd7870cf72470da0141d26b0a25e74093cb6"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_kopka-transhei.html",
+      "size_bytes": 286941,
+      "sha256": "cdacb9b01960da64a4b28c2b19bbf7695af0c883c9b8cfd212e4cd13fa27e662"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_moshchenie-dorozhek-s-ustroystvom-peschanogo-osnovaniya.html",
+      "size_bytes": 286859,
+      "sha256": "372df6d01a64e77cacb3178d59e68ea22e6f596e4a5479bef0b9af3f29849a91"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_otsypka-uchastka-gruntom.html",
+      "size_bytes": 287339,
+      "sha256": "1aaf68cb6bb5f06d083536534084489a9ebace8d0518831db91b69a52100d45f"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_parkovka-pod-mashinu.html",
+      "size_bytes": 283581,
+      "sha256": "2b174c98b282f306b3a20b8e1791eca64b926d8943a2c70ffe0cc53f7c4994f5"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_podnyatie-zemelnogo-uchastka.html",
+      "size_bytes": 288063,
+      "sha256": "ade0ca357e513aee5081293f0f2c247ee097b43426059adcaf69c30f793215ee"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_raskorchyovka-uchastka.html",
+      "size_bytes": 285903,
+      "sha256": "a27ce32f37962479d54079d79ce273050dbb7ae4cd5a15c3e8e7181e6b3a5ee6"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_shcheben-i-graviy.html",
+      "size_bytes": 284166,
+      "sha256": "3fe4d6e06ab49479d8b7303505ad60d6da4090e0777c6a9a03df6ffd36b9fb7c"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_stoyanka-iz-shchebnya.html",
+      "size_bytes": 283764,
+      "sha256": "72fc451231c32e2f0a47b60093c601280656576248b9cdedc95bfacb8b5817b8"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_tseny-na-vyravnivanie-uchastka.html",
+      "size_bytes": 284294,
+      "sha256": "c10edc99b510ba063dc011f2cdadf2f96c1be30ba33f30d1b9a5549bdc1a2154"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_uborka-i-raschistka-uchastka.html",
+      "size_bytes": 286328,
+      "sha256": "f7ba468995c120b2ad1cf59b2d5e1c83654dc7be07d340152c68cfce803f627b"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukladka-bordyurnogo-kamnya.html",
+      "size_bytes": 283998,
+      "sha256": "dc37537300bb7aa9bdba236083d340801d555e05a044990daaffead8d508f0c6"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukladka-dorozhek-na-dache.html",
+      "size_bytes": 286087,
+      "sha256": "2f4a38349aa84dd675c8894bcb6f4235ceb10a2f4324a4a24ee49c0e7786b4b1"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukladka-dorozhnogo-bordyura.html",
+      "size_bytes": 284742,
+      "sha256": "d3ea764849c35eebdb52120e10c6d2138880c41606f9e91f734205aef1c8335e"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukladka-trotuarnoy-plitki-na-betonnoe-osnovanie.html",
+      "size_bytes": 287754,
+      "sha256": "6b47779fd6f47d5574ef1cbe3d569eb386d1f093bcdfae4e82db81e2f5904064"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukladka-trotuarnoy-plitki-na-gotovoe-osnovanie.html",
+      "size_bytes": 286264,
+      "sha256": "569555d07209b41db8e810c51a2578e4bcc09ecf107ada12d928d15816399d7f"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ukreplenie-otkosov.html",
+      "size_bytes": 287970,
+      "sha256": "891c5f8eea9553cf6aee89af5c5df997a84b66806b6a3330e43bc108709a246b"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_ustroystvo-zaezda-na-uchastok.html",
+      "size_bytes": 286173,
+      "sha256": "1871dbc8a3edb0316ac8ca870e4c64ce0bbbc394ce236af38a7d37b5775f6e7f"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_vyravnivanie-uchastka-traktorom.html",
+      "size_bytes": 287664,
+      "sha256": "5dfd157a94e5ada6e18a82283e73af962ead3d2b44a7b4bb82e4f9e9cfc602a3"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_vyravnivanie-uchastka.html",
+      "size_bytes": 286801,
+      "sha256": "8b01da7180047438bccf5ed59266f634fc211f25b9c859ad202f4b6e8b5549d5"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/service_zemlyanye-raboty-vruchnuyu.html",
+      "size_bytes": 283982,
+      "sha256": "78b0deb49b4892701669689d3b15c3d54ac91a576b9fddc63d52e5021256fbcd"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/site-footer.php.txt",
+      "size_bytes": 14425,
+      "sha256": "77ff5f4c8e33429151c6acbb2e5199152316ca7fd3a9ac4df02f7ea8291f7a6c"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/site-header.php.txt",
+      "size_bytes": 223184,
+      "sha256": "9780e53e40877a0ccf3d0fbaa48ffc458e275386df1975eb2749740ea0a33dc8"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/site-page-router.php.txt",
+      "size_bytes": 5836261,
+      "sha256": "a4809c2ae9dfc5f441c30c07e25d51761e083a2cfb3fba3eb3ced8d4413d3244"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/artifacts/uslugi.html",
+      "size_bytes": 245688,
+      "sha256": "a99736b6fb86945a1c5a705efbc582ff4dde4841f910fd7be24de7384be169f6"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/result.json",
+      "size_bytes": 5048,
+      "sha256": "460b0acab8d7fb1d5f882528b3c458aa86d3830863d1f00123e6d826d143a62a"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/stdout.log",
+      "size_bytes": 252688,
+      "sha256": "44ebc794347668827f60a3905906fa3bbcb094d2824aef61a5c0ad4533873228"
+    },
+    {
+      "path": "tasks/gallery-services-reviews-inspection-fixed-20261207/workspace/_cloud_task.py",
+      "size_bytes": 12271,
+      "sha256": "fc91e3147d2d86a99c72fbe7e3d2f8e798834c768f9fc20d30a0e3b89f68cf9f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47791578269"
+}
