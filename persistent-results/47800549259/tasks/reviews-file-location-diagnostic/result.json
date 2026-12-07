@@ -1,0 +1,24 @@
+{
+  "id": "reviews-file-location-diagnostic",
+  "name": "Inspect Site Files API paths, root inventory, review path and homepage CTA markup in bounded chunks",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 11.087,
+  "started_at_utc": "2026-12-07T10:29:37.674384+00:00",
+  "finished_at_utc": "2026-12-07T10:29:48.762589+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\reviews-file-location-diagnostic\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-file-location-diagnostic/workspace",
+  "stdout": "tasks/reviews-file-location-diagnostic/stdout.log",
+  "stderr": "tasks/reviews-file-location-diagnostic/stderr.log",
+  "artifacts": [
+    "tasks/reviews-file-location-diagnostic/artifacts/reviews-file-location-diagnostic.json"
+  ],
+  "error": null
+}
