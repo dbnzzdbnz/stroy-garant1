@@ -1,0 +1,556 @@
+{
+  "status": "failed",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true,
+      "driver": "mysql"
+    },
+    "credentials_emitted": false,
+    "database_modified": false
+  },
+  "source_photos": {
+    "folder": "2/",
+    "count": 27,
+    "files": [
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.24 (1).jpeg",
+        "bytes": 275601,
+        "sha256": "bd5e8bea68e5a100ad7f347f3b68922802373e9ae648a5be7f6b1e352ffbbb05"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.24.jpeg",
+        "bytes": 298636,
+        "sha256": "6af646e95be38004c78bf4c47c1e6903c7b5e815f43cc28e556e042d77aef5f9"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.25 (1).jpeg",
+        "bytes": 146177,
+        "sha256": "dd4b58e3065f297d6b0c36920e73785b00e879c1f3ea654e07d81efb77258b63"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.25 (2).jpeg",
+        "bytes": 176682,
+        "sha256": "41708207ccc5911e869a95a69e10dfcca86583ded263fa55e78220acca2a5576"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.25.jpeg",
+        "bytes": 145019,
+        "sha256": "1073b056aa6f4b7d4e9362954a7b181eace1370ce917bce97ac79a93296e9961"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.26 (1).jpeg",
+        "bytes": 120946,
+        "sha256": "b6726ad22d44e805e34f0fd45f7d5f2623abdd34bc8519febb8cff172bd4856a"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.26 (2).jpeg",
+        "bytes": 198402,
+        "sha256": "e472f56f0a8cfc07b076c5b35974b8ebefc3e024095c05b6e8e4ba79d8d899cf"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.26 (3).jpeg",
+        "bytes": 133002,
+        "sha256": "7f9a1df6d6d249a5a01dbc800b9687a467c7d35177e6697e9e10c2ca8bd122d6"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.26.jpeg",
+        "bytes": 370231,
+        "sha256": "cc96ba32b828a7f839db0e6e5a4a191d26300de38b94282ef4208cf1c3b0f02f"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.27 (1).jpeg",
+        "bytes": 290249,
+        "sha256": "cf18d42a8962824564bac950a37b3a9cba6d7ed7cfd5691506c5c611b8896ad6"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.27 (2).jpeg",
+        "bytes": 166265,
+        "sha256": "f2afadc66bb0918d4b9495c0b6e8ecf97e0a900f78ce10905eebf54ab2a2239b"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.27 (3).jpeg",
+        "bytes": 189961,
+        "sha256": "eecc1bae3d8fd6d3e6bea084f4c3ed704ce74ab68c70a5cf5bfe5320e5ff6909"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.27.jpeg",
+        "bytes": 365814,
+        "sha256": "afc0518bdaa21b15de0734b9a053af004eafec8cc6a92d75f3ccba4175125629"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.28 (1).jpeg",
+        "bytes": 211494,
+        "sha256": "f187b61bef522640efd0fd20e7c4ec1d80e181a61d4e858210b04405da885faa"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.28 (2).jpeg",
+        "bytes": 162426,
+        "sha256": "07328fb4aa6a54ec030d0cac3da167c948082e2c2c35e8eaecda87bfeab3c227"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.28 (3).jpeg",
+        "bytes": 243066,
+        "sha256": "ac7caa473ea6aef8eb4849c6666ebfa1e7d8f9134b6500a0ca18dc4e99c1ca30"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.28.jpeg",
+        "bytes": 236999,
+        "sha256": "5a88f7a33de3df8fae686f719c9207bb7f15bcfa1b6bd63a305bc5d16543c726"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.29 (1).jpeg",
+        "bytes": 221979,
+        "sha256": "b191486c43a5ca64e52d1cec41e4ff0dbe1dbc378655a40083e7b34225ee5c05"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.29 (2).jpeg",
+        "bytes": 302420,
+        "sha256": "b411d4fb82182c792c050cdea204f83e88b5b4709ace80d1a01fb4b31279da6a"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.29.jpeg",
+        "bytes": 214111,
+        "sha256": "812ef68d92690ce9588b8650249ff248d57be310467cf462a431ea4904807eee"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.30 (1).jpeg",
+        "bytes": 178932,
+        "sha256": "4d68014d7ce439f63c03dd5d1f74b077055370b8331156010bf564775fcde439"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.30 (2).jpeg",
+        "bytes": 172081,
+        "sha256": "4c8b14af741448022b8d400537e9a74a88bcb7ea074cae9150b39656b325e70b"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.30 (3).jpeg",
+        "bytes": 320057,
+        "sha256": "2a17456d7adb6eb79d77586ae59062dc09d08e2859719f3316d52f8ff3709684"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.30.jpeg",
+        "bytes": 212966,
+        "sha256": "c78b034104b0625684e03622d83aa239e0dfb6d816f4f8ffbbd8349138c360bb"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.31 (1).jpeg",
+        "bytes": 137960,
+        "sha256": "9336c8365002a04cbff67fb85a2af29ef8b4306aee6d4b63e9717aa6341f625d"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.31 (2).jpeg",
+        "bytes": 231100,
+        "sha256": "4f1fc812d7dc611762d42075a821b20b8a2fb75e895e1fe7511d7273af4df7f8"
+      },
+      {
+        "source": "2/WhatsApp Image 2026-12-06 at 16.33.31.jpeg",
+        "bytes": 370600,
+        "sha256": "7e0f13443c4719b25475f7a3dcbb562d754ca48b0d600872fada4d2736e998f0"
+      }
+    ],
+    "total_bytes": 6093176
+  },
+  "webp_gallery": {
+    "folder": "assets/portfolio/",
+    "count": 27,
+    "files": [
+      {
+        "destination": "assets/portfolio/raboty-01.webp",
+        "bytes": 339996,
+        "sha256": "4911f876ba8fc80da8a8cbb0dc1cff527c948c89a31651fa8c163211aa3a1bda",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 275601
+      },
+      {
+        "destination": "assets/portfolio/raboty-02.webp",
+        "bytes": 373576,
+        "sha256": "d35eee4c04138f11f428693a02e7a0ef0032e0bc5711f30ae4597e8db0940fae",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 298636
+      },
+      {
+        "destination": "assets/portfolio/raboty-03.webp",
+        "bytes": 171238,
+        "sha256": "67d655e683c2b4d7caee9ba211cba0c10003b1ba51bdf56799282c7b19fb292e",
+        "format": "WEBP",
+        "width": 576,
+        "height": 1280,
+        "source_bytes": 146177
+      },
+      {
+        "destination": "assets/portfolio/raboty-04.webp",
+        "bytes": 201770,
+        "sha256": "7088cb104c0bda9613fe3a7456784f0d2bd9a615fbb496f1f92ef2b1b9ac6c56",
+        "format": "WEBP",
+        "width": 719,
+        "height": 1280,
+        "source_bytes": 176682
+      },
+      {
+        "destination": "assets/portfolio/raboty-05.webp",
+        "bytes": 177944,
+        "sha256": "11fe6ce7089e305e7d0124e6d16ce5c857cf014433136c4d30c93e496d26a153",
+        "format": "WEBP",
+        "width": 576,
+        "height": 1280,
+        "source_bytes": 145019
+      },
+      {
+        "destination": "assets/portfolio/raboty-06.webp",
+        "bytes": 126622,
+        "sha256": "734c697773a001a218ec33d17e387c0213c56bada322d6babd74b61f51bb5469",
+        "format": "WEBP",
+        "width": 1280,
+        "height": 720,
+        "source_bytes": 120946
+      },
+      {
+        "destination": "assets/portfolio/raboty-07.webp",
+        "bytes": 235946,
+        "sha256": "3021ceb9b881d22156aec943f4aced588ddde06b8c8f88428d1898984e0a53b9",
+        "format": "WEBP",
+        "width": 1280,
+        "height": 720,
+        "source_bytes": 198402
+      },
+      {
+        "destination": "assets/portfolio/raboty-08.webp",
+        "bytes": 139546,
+        "sha256": "97806d4ff1eb29bd75b95e049dbbb223ea71d51025fc167b409714d94c55950d",
+        "format": "WEBP",
+        "width": 1280,
+        "height": 720,
+        "source_bytes": 133002
+      },
+      {
+        "destination": "assets/portfolio/raboty-09.webp",
+        "bytes": 500100,
+        "sha256": "a9e010da83416b041bf5168516a89758d6769fc6d59f624ce7201e95a3aa0881",
+        "format": "WEBP",
+        "width": 1280,
+        "height": 963,
+        "source_bytes": 370231
+      },
+      {
+        "destination": "assets/portfolio/raboty-10.webp",
+        "bytes": 350502,
+        "sha256": "5e4dafb02446bf22d18e2160aaf265ecf2e8c1e3825e401e084499441ce30258",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 290249
+      },
+      {
+        "destination": "assets/portfolio/raboty-11.webp",
+        "bytes": 202548,
+        "sha256": "d4e7e73a7701f78bd2f78d82c54f9ffd6cce7e4ab4769ea6779891f0e0cd255b",
+        "format": "WEBP",
+        "width": 780,
+        "height": 1040,
+        "source_bytes": 166265
+      },
+      {
+        "destination": "assets/portfolio/raboty-12.webp",
+        "bytes": 242106,
+        "sha256": "0b7b46b941b75d6dbbdf35e88492b9df22fc9d832a8b38ddf478cd1c4637e0e5",
+        "format": "WEBP",
+        "width": 780,
+        "height": 1040,
+        "source_bytes": 189961
+      },
+      {
+        "destination": "assets/portfolio/raboty-13.webp",
+        "bytes": 492632,
+        "sha256": "eca1ca1ec262593559d5079f19a1842d8e0da69b5ea2e6b95a48a5fe546bd73a",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 365814
+      },
+      {
+        "destination": "assets/portfolio/raboty-14.webp",
+        "bytes": 237438,
+        "sha256": "6f7d3a852605a9b427a3d1064ba9de5d4c823b032d4a0d17bd1a55d0a11211f0",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 211494
+      },
+      {
+        "destination": "assets/portfolio/raboty-15.webp",
+        "bytes": 169910,
+        "sha256": "d527cd25d47a46a7d94aaf30a8c6d60206e6e3e1b0b980ed4d5204fe4061a3d9",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 162426
+      },
+      {
+        "destination": "assets/portfolio/raboty-16.webp",
+        "bytes": 294202,
+        "sha256": "c192cbcb968b20ba528993633b324a39d8be2171b9fb9be1000240e961534c67",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 243066
+      },
+      {
+        "destination": "assets/portfolio/raboty-17.webp",
+        "bytes": 270274,
+        "sha256": "689017ad34be3431209bb36d1ec9b91091fb83e0dd6c4391b7e30f761f1f63a0",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 236999
+      },
+      {
+        "destination": "assets/portfolio/raboty-18.webp",
+        "bytes": 288634,
+        "sha256": "b552ffdbcc426b6592414d4e1b4b6b00948446d0b264b4f697b16ba1979113c3",
+        "format": "WEBP",
+        "width": 720,
+        "height": 1280,
+        "source_bytes": 221979
+      },
+      {
+        "destination": "assets/portfolio/raboty-19.webp",
+        "bytes": 380126,
+        "sha256": "ef0f485a31beac56e751abf82c3aa7154568690951605881917b8731f35c0fed",
+        "format": "WEBP",
+        "width": 960,
+        "height": 1280,
+        "source_bytes": 302420
+      },
+      {
+        "destination": "assets/portfolio/raboty-20.webp",
+        "bytes": 276726,
+        "sha256": "b8eb3fe78dbafe11d83853d85c63117e147f6ddbb0c89dd7fe8884d93fbd39a6",
+        "format": "WEBP",
+        "width": 720,
+        "height": 1280,
+        "source_bytes": 214111
+      },
+      {
+        "destination": "assets/portfolio/raboty-21.webp",
+        "bytes": 226698,
+        "sha256": "cadade9713492dcdf7cfbac02cb0bee2a59f4c3de9fc21226b5a2540d391775e",
+        "format": "WEBP",
+        "width": 576,
+        "height": 1280,
+        "source_bytes": 178932
+      },
+      {
+        "destination": "assets/portfolio/raboty-22.webp",
+        "bytes": 201882,
+        "sha256": "d4054968eb62344dfff7d8dcb8db70ed46e98e0b79e2b2e9b683988ca5848227",
+        "format": "WEBP",
+        "width": 961,
+        "height": 1280,
+        "source_bytes": 172081
+      },
+      {
+        "destination": "assets/portfolio/raboty-23.webp",
+        "bytes": 405122,
+        "sha256": "67eddf5ab4f8c6d5f620db47c6ee9f8adf1c37f96d9364235610c6b9023dc5f3",
+        "format": "WEBP",
+        "width": 961,
+        "height": 1280,
+        "source_bytes": 320057
+      },
+      {
+        "destination": "assets/portfolio/raboty-24.webp",
+        "bytes": 268398,
+        "sha256": "8b2950ad63f8cb28220c6b484e77e6a16372fd3257bf6a4bd5b26cdac86e1ad5",
+        "format": "WEBP",
+        "width": 1280,
+        "height": 720,
+        "source_bytes": 212966
+      },
+      {
+        "destination": "assets/portfolio/raboty-25.webp",
+        "bytes": 141354,
+        "sha256": "bf13503f7d5114ffe1bec58bcf3acc0bd5bf690035f686aa9356715bf76ee9db",
+        "format": "WEBP",
+        "width": 961,
+        "height": 1280,
+        "source_bytes": 137960
+      },
+      {
+        "destination": "assets/portfolio/raboty-26.webp",
+        "bytes": 252386,
+        "sha256": "84f8e0ba5643562e48421732f8f5ce6ee4d37035b64409c90e21d613654eeb62",
+        "format": "WEBP",
+        "width": 961,
+        "height": 1280,
+        "source_bytes": 231100
+      },
+      {
+        "destination": "assets/portfolio/raboty-27.webp",
+        "bytes": 479784,
+        "sha256": "b9641d2d8ee92bc7964884bb317ea07f9a6e0e5cefb35caae526b9f869f39dd3",
+        "format": "WEBP",
+        "width": 961,
+        "height": 1280,
+        "source_bytes": 370600
+      }
+    ],
+    "total_bytes": 7447460,
+    "reduction_percent": -22.2
+  },
+  "site_changes": {
+    "removed_from_uslugi": [
+      ".sg-catalog-full"
+    ],
+    "site-page-router.php": {
+      "sha256_before": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279",
+      "sha256_after": "d2b7b735f7a0714523335e6cd081d0fdf2a8a989ef7a7ee2ff4b7dc21b567766",
+      "backup": "private-backups/site-page-router.php.20261207_064615.a314b66fd1.bak"
+    },
+    "css/internal-pages.css": {
+      "sha256_before": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212",
+      "sha256_after": "82f24304e2dd689a862137a76d1ce5b94d14e887ae6aa8e59e8bdc3b5e05abbc",
+      "backup": "private-backups/css_internal-pages.css.20261207_064615.66d46228e4.bak"
+    },
+    "js/portfolio-gallery.js": {
+      "sha256": "eb7819a857365f9fe81808b31a44011855d08f65262995ec1b838e8d17acd2e0",
+      "new_file": true
+    }
+  },
+  "gallery_interactions": {
+    "lightbox": true,
+    "previous_next_arrows": true,
+    "keyboard_arrows": true,
+    "mouse_drag": true,
+    "touch_pointer_swipe": true
+  },
+  "browser": {
+    "desktop:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 4,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "desktop:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "desktop:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    },
+    "mobile:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 2,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "mobile:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "mobile:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    }
+  },
+  "screenshots": {
+    "desktop": "raboty-desktop.png",
+    "mobile": "raboty-mobile.png"
+  },
+  "browser_page_errors": [],
+  "browser_request_failures": [],
+  "database_modified": false,
+  "errors": [
+    "desktop: counter_after_drag expected 2 / 27, got 4 / 27"
+  ]
+}

@@ -1,0 +1,256 @@
+PORTFOLIO_GALLERY_STATUS=FAILED
+{
+  "source_photos": {
+    "count": 27,
+    "bytes": 6093176
+  },
+  "webp_gallery": {
+    "count": 27,
+    "bytes": 7447460,
+    "reduction_percent": -22.2
+  },
+  "browser": {
+    "desktop:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 4,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "desktop:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "desktop:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    },
+    "mobile:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 2,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "mobile:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "mobile:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    }
+  },
+  "errors": [
+    "desktop: counter_after_drag expected 2 / 27, got 4 / 27"
+  ]
+}
+PORTFOLIO_GALLERY_STATUS=FAILED
+{
+  "status": "failed",
+  "error": "Post-deployment browser QA failed: desktop: counter_after_drag expected 2 / 27, got 4 / 27",
+  "php_uploaded": true,
+  "css_uploaded": true,
+  "js_uploaded": true,
+  "backup_php": "private-backups/site-page-router.php.20261207_064615.a314b66fd1.bak",
+  "backup_css": "private-backups/css_internal-pages.css.20261207_064615.66d46228e4.bak",
+  "rollback": {
+    "attempted": true,
+    "succeeded": true,
+    "deleted_assets": 27,
+    "errors": []
+  },
+  "browser": {
+    "desktop:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 4,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "desktop:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "desktop:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    },
+    "mobile:/raboty/": {
+      "http": 200,
+      "title": "Примеры выполненных работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 27,
+      "portfolio_image_count": 27,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "portfolio_image_failures": [],
+      "grid_columns": 2,
+      "gallery_script_loaded": true,
+      "gallery_script_response": {
+        "status": 200,
+        "bytes": 3145
+      },
+      "dialog_open_after_click": true,
+      "counter_after_open": "1 / 27",
+      "counter_after_arrow": "2 / 27",
+      "counter_after_keyboard": "3 / 27",
+      "counter_after_drag": "4 / 27",
+      "lightbox_image_loaded": true,
+      "dialog_closed": true
+    },
+    "mobile:/uslugi/": {
+      "http": 200,
+      "title": "Каталог услуг — Строй Гарант",
+      "h1": [
+        "Каталог услуг"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 8,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 0,
+      "horizontal_overflow": false,
+      "service_grid_present": true
+    },
+    "mobile:/otzyvy/": {
+      "http": 200,
+      "title": "Демонстрационные отзывы о работах — Строй Гарант",
+      "h1": [
+        "Отзывы о работах"
+      ],
+      "catalog_full_count": 0,
+      "service_card_count": 0,
+      "portfolio_card_count": 0,
+      "portfolio_image_count": 0,
+      "review_card_count": 20,
+      "horizontal_overflow": false,
+      "demo_disclosure_present": true
+    }
+  },
+  "database_modified": false
+}

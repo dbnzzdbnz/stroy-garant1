@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T06:44:58.871778+00:00",
+  "finished_at_utc": "2026-12-07T06:50:37.244394+00:00",
+  "total_duration_seconds": 338.363,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-portfolio-gallery-raboty-v2",
+      "name": "Convert 27 root photos to WebP and build interactive /raboty/ gallery; remove /uslugi/ catalog block",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1400,
+      "duration_seconds": 338.352,
+      "started_at_utc": "2026-12-07T06:44:58.879848+00:00",
+      "finished_at_utc": "2026-12-07T06:50:37.242376+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-portfolio-gallery-raboty-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-portfolio-gallery-raboty-v2/workspace",
+      "stdout": "tasks/deploy-portfolio-gallery-raboty-v2/stdout.log",
+      "stderr": "tasks/deploy-portfolio-gallery-raboty-v2/stderr.log",
+      "artifacts": [
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/internal-pages.css.new",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/internal-pages.css.original",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery-deployment-report.json",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery-failure.json",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery.js",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/raboty-desktop.png",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/raboty-mobile.png",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/site-page-router.php.new",
+        "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/site-page-router.php.original"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

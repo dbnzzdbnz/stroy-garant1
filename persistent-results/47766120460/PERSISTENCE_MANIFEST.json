@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47766120460",
+  "run_attempt": 1,
+  "source_commit": "01a36b8d1a42059769ed77b85369660e7284d8c5",
+  "results_branch": "sandbox-results/run-47766120460-attempt-1",
+  "published_at_utc": "2026-12-07T06:50:39.204597+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 15412435,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 528,
+      "sha256": "906ee28381242b6efb7834b997a03da2ce94ab9ffa2d9ece549307fc04924b43"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2241,
+      "sha256": "6d88e46c0572421f675c078ef8f8bd4f021d6045eb014f5240b403907047a065"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1519,
+      "sha256": "c216a3c6e59d7588cc97ba00d93c2503a70c853eb28a587f9a8a97806916765a"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/internal-pages.css.new",
+      "size_bytes": 34128,
+      "sha256": "82f24304e2dd689a862137a76d1ce5b94d14e887ae6aa8e59e8bdc3b5e05abbc"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/internal-pages.css.original",
+      "size_bytes": 29482,
+      "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery-deployment-report.json",
+      "size_bytes": 18972,
+      "sha256": "35158a7f33588c7a155aa7240bbe8009ff769d2ed7c173a0dc5761614fe8e516"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery-failure.json",
+      "size_bytes": 4111,
+      "sha256": "17e50cce3f091a75a32dfd81e9746339d0bdb707f8767d8aca99ce776688d279"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/portfolio-gallery.js",
+      "size_bytes": 3172,
+      "sha256": "eb7819a857365f9fe81808b31a44011855d08f65262995ec1b838e8d17acd2e0"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/raboty-desktop.png",
+      "size_bytes": 2603180,
+      "sha256": "b80670ec389167b2197493ab50ce14b880b171abeffee0a7e9340139f828f48b"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/raboty-mobile.png",
+      "size_bytes": 1106530,
+      "sha256": "7de72fd70d604585f64683ef7d8813a67ce0885d6d8cde27e5b8dbf9ef70840c"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/site-page-router.php.new",
+      "size_bytes": 5784853,
+      "sha256": "d2b7b735f7a0714523335e6cd081d0fdf2a8a989ef7a7ee2ff4b7dc21b567766"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/artifacts/site-page-router.php.original",
+      "size_bytes": 5780811,
+      "sha256": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/result.json",
+      "size_bytes": 1705,
+      "sha256": "3daadaf9e2a53923b5b5673a99a87b972427a3db076d86c7d95c4f58a2753bf5"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/stderr.log",
+      "size_bytes": 479,
+      "sha256": "46004fd9733dea68d550e7ca6fcdd0c9f6d17499924139a8b912629f2ac1d229"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/stdout.log",
+      "size_bytes": 8016,
+      "sha256": "6eb13389cb7425e917b4c8eb2f30e3cf409e2163e27d1a82622911d3404596f5"
+    },
+    {
+      "path": "tasks/deploy-portfolio-gallery-raboty-v2/workspace/_cloud_task.py",
+      "size_bytes": 32708,
+      "sha256": "3955a6b091d5ccda0d458773270b8a237188ed5090674d79bf8d51cc537cb2c2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47766120460"
+}

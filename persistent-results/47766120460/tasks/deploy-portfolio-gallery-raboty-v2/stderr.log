@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\deploy-portfolio-gallery-raboty-v2\workspace\_cloud_task.py", line 478, in <module>
+    if errors: raise RuntimeError("Post-deployment browser QA failed: "+"; ".join(errors))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Post-deployment browser QA failed: desktop: counter_after_drag expected 2 / 27, got 4 / 27

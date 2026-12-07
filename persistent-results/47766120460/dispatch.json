@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "01a36b8d1a42059769ed77b85369660e7284d8c5",
+  "run_id": "47766120460",
+  "manifests": [
+    {
+      "path": "inbox/20261207-deploy-portfolio-gallery-raboty-v2.json",
+      "name": "Deploy responsive WebP portfolio photo gallery with directory-list checks",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
