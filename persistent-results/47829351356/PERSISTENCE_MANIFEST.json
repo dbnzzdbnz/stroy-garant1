@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47829351356",
+  "run_attempt": 1,
+  "source_commit": "9238ebb553365cbafdc6aff7f4fb8ce5085cc201",
+  "results_branch": "sandbox-results/run-47829351356-attempt-1",
+  "published_at_utc": "2026-12-07T13:22:03.765418+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 11750740,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 529,
+      "sha256": "be2182d5e25f5e20b1b1da4b68bdc74d9a4785d90f15c94dcc7d8bff6c22e4e2"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1932,
+      "sha256": "ff9386aa4658df47ff395fc24a58c2e3ce6d87563b5054172332db350250312d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1249,
+      "sha256": "49ea413996334826599d840742f12abf46730255490dc401f0495ef2a8815a66"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/artifacts/css-internal-pages.css.original",
+      "size_bytes": 41560,
+      "sha256": "7620efdb368d8a7fe0441785e4856b5fc01e258dde337e17f2b3338a84ddd521"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/artifacts/css_internal-pages.css.new",
+      "size_bytes": 43653,
+      "sha256": "96e74610c47b46dde4adbddfbc70a0162ce3a74712faa54892cc1eadbae1decd"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/artifacts/reviews-page-restoration-report.json",
+      "size_bytes": 2725,
+      "sha256": "0996defe6d3fca7743031e2b3e9b95c4b83c254d76c00341d4b686204a128a2f"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/artifacts/site-page-router.php.new",
+      "size_bytes": 5823336,
+      "sha256": "19815422f38c88c8f527c2713a20195f8ef3a962c22f9254e6c125584217a461"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/artifacts/site-page-router.php.original",
+      "size_bytes": 5807846,
+      "sha256": "ac493186a884f6cd0366bae565e9a7bd615d2a7a3474e7eeae82b2b06819ad65"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/result.json",
+      "size_bytes": 1413,
+      "sha256": "24f6da7f259f9620ad4cb9fa3e096b6df5c3dfaad60789e7a4fe356ca50ce994"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/stderr.log",
+      "size_bytes": 475,
+      "sha256": "e3e9015965ad4e524dbbe26954d459c5be99351662934a93329ba82c8556f436"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/stdout.log",
+      "size_bytes": 2760,
+      "sha256": "8871c1eff66b7398718a53763f12a1d6a1d39ca21de5839cf9b3e8126846a475"
+    },
+    {
+      "path": "tasks/restore-20-text-only-reviews-v4-20261207/workspace/_cloud_task.py",
+      "size_bytes": 23262,
+      "sha256": "938f8f7ecd2b5807fe09a89a8c985b106226a8d6f7a648d0f294ba7252c8d493"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47829351356"
+}
