@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect gallery destination folders using read-only directory listing",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-portfolio-destination-paths",
+      "name": "Read-only inspect js and assets directory listings",
+      "code": "from __future__ import annotations\nimport json,os,sys,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nh=api.handler_capabilities();p=api.ping();c=api.capabilities(refresh=True);f=c.get(\"features\",{})\ndb={\"configured\":f.get(\"database\") is True,\"checked\":False,\"connected\":None}\nif db[\"configured\"]:\n x=api.db_ping();db.update({\"checked\":True,\"connected\":x.get(\"connected\") is True})\ndef listing(path):\n try:\n  r=api.list_dir(path,limit=500)\n  return {\"ok\":True,\"items\":r.get(\"items\",[])}\n except Exception as e:\n  return {\"ok\":False,\"error_type\":type(e).__name__,\"message\":str(e),\"error_code\":getattr(e,\"error_code\",None),\"http_status\":getattr(e,\"http_status\",None)}\ndata={\"preflight\":{\"handler_version\":(h.get(\"capabilities\",{}).get(\"handler\",{}) or {}).get(\"version\"),\"ping\":bool(p),\"database\":db,\"credentials_emitted\":False,\"database_modified\":False,\"site_files_modified\":False},\n \"root\":listing(\"\"),\"js\":listing(\"js\"),\"assets\":listing(\"assets\"),\"assets_portfolio\":listing(\"assets/portfolio\")}\nfor path in [\"site-page-router.php\",\"css/internal-pages.css\"]:\n try:\n  b=api.read_bytes(path);data[path]={\"bytes\":len(b),\"sha256\":hashlib.sha256(b).hexdigest()}\n except Exception as e:data[path]={\"error\":str(e)}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);out.mkdir(parents=True,exist_ok=True)\n(out/\"portfolio-destination-path-diagnostic.json\").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"PORTFOLIO_PATH_DIAGNOSTIC=SUCCESS\")\nprint(json.dumps(data,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 150
+    }
+  ]
+}
