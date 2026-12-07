@@ -1,0 +1,24 @@
+{
+  "id": "inspect-demo-reviews-insertion",
+  "name": "Read-only preflight and extract current illustration gallery source and hashes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 15.822,
+  "started_at_utc": "2026-12-07T06:02:19.606113+00:00",
+  "finished_at_utc": "2026-12-07T06:02:35.428975+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-demo-reviews-insertion\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-demo-reviews-insertion/workspace",
+  "stdout": "tasks/inspect-demo-reviews-insertion/stdout.log",
+  "stderr": "tasks/inspect-demo-reviews-insertion/stderr.log",
+  "artifacts": [
+    "tasks/inspect-demo-reviews-insertion/artifacts/demo-reviews-current-source-audit.json"
+  ],
+  "error": null
+}
