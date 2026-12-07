@@ -1,0 +1,550 @@
+{
+  "status": "success",
+  "inventory_count": 1022,
+  "files_scanned": 228,
+  "bytes_scanned": 1592614,
+  "matches_count": 72,
+  "matches": [
+    {
+      "path": "css/internal-pages.css",
+      "term": "DEMO_REVIEW",
+      "offset": 27701,
+      "snippet": "items: flex-start; flex-direction: column; }\n  .sg-about__benefits,\n  .sg-about__steps,\n  .sg-about__directions { grid-template-columns: 1fr; }\n  .sg-about__equipment { padding: 20px; }\n  .sg-object-gallery__header h2,\n  .sg-client-review-note h2 { font-size: 24px; }\n}\n\n\n\n\n/* SG_DEMO_REVIEWS_20261207 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 27730,
+      "snippet": "tion: column; }\n  .sg-about__benefits,\n  .sg-about__steps,\n  .sg-about__directions { grid-template-columns: 1fr; }\n  .sg-about__equipment { padding: 20px; }\n  .sg-object-gallery__header h2,\n  .sg-client-review-note h2 { font-size: 24px; }\n}\n\n\n\n\n/* SG_DEMO_REVIEWS_20261207 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  marg"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 27774,
+      "snippet": "-about__steps,\n  .sg-about__directions { grid-template-columns: 1fr; }\n  .sg-about__equipment { padding: 20px; }\n  .sg-object-gallery__header h2,\n  .sg-client-review-note h2 { font-size: 24px; }\n}\n\n\n\n\n/* SG_DEMO_REVIEWS_20261207 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 27843,
+      "snippet": "}\n  .sg-about__equipment { padding: 20px; }\n  .sg-object-gallery__header h2,\n  .sg-client-review-note h2 { font-size: 24px; }\n}\n\n\n\n\n/* SG_DEMO_REVIEWS_20261207 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  co"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28000,
+      "snippet": "07 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: m"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28062,
+      "snippet": "iews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28264,
+      "snippet": " -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  l"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28321,
+      "snippet": "olor: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28403,
+      "snippet": ";\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28521,
+      "snippet": "ne-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28669,
+      "snippet": ", 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28753,
+      "snippet": "s: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28878,
+      "snippet": "\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28910,
+      "snippet": "eight: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-obj"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 28991,
+      "snippet": "ont-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review__quote {\n  margin: 0;\n  padding: 0;\n  border: 0;\n  color: #5d6e63;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-object-row__content {\n    padding: 2px 6px 8px;\n  }\n  .sg-demo-review__stars {\n    f"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 29109,
+      "snippet": "3;\n  font-size: 14px;\n  line-height: 1.65;\n}\n.sg-demo-review__quote::before,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-object-row__content {\n    padding: 2px 6px 8px;\n  }\n  .sg-demo-review__stars {\n    font-size: 18px;\n  }\n}\n\n\n\n/* SG_PORTFOLIO_GALLERY_20261207 */\n.sg-portfolio { margin: 30px 0 42px; }\n.sg-portfolio__int"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 29180,
+      "snippet": "fore,\n.sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-object-row__content {\n    padding: 2px 6px 8px;\n  }\n  .sg-demo-review__stars {\n    font-size: 18px;\n  }\n}\n\n\n\n/* SG_PORTFOLIO_GALLERY_20261207 */\n.sg-portfolio { margin: 30px 0 42px; }\n.sg-portfolio__intro { max-width: 860px; margin: 0 0 20px; }\n.sg-portfolio__intro h2 {\n  "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 29252,
+      "snippet": "th: 820px) {\n  .sg-demo-review {\n    grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-object-row__content {\n    padding: 2px 6px 8px;\n  }\n  .sg-demo-review__stars {\n    font-size: 18px;\n  }\n}\n\n\n\n/* SG_PORTFOLIO_GALLERY_20261207 */\n.sg-portfolio { margin: 30px 0 42px; }\n.sg-portfolio__intro { max-width: 860px; margin: 0 0 20px; }\n.sg-portfolio__intro h2 {\n  margin: 8px 0 10px; color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 29326,
+      "snippet": "240px) minmax(0, 1fr);\n  }\n}\n@media (max-width: 640px) {\n  .sg-demo-review {\n    grid-template-columns: 1fr;\n    gap: 12px;\n  }\n  .sg-demo-review .sg-object-row__image {\n    aspect-ratio: 16 / 9;\n  }\n  .sg-demo-review .sg-object-row__content {\n    padding: 2px 6px 8px;\n  }\n  .sg-demo-review__stars {\n    font-size: 18px;\n  }\n}\n\n\n\n/* SG_PORTFOLIO_GALLERY_20261207 */\n.sg-portfolio { margin: 30px 0 42px; }\n.sg-portfolio__intro { max-width: 860px; margin: 0 0 20px; }\n.sg-portfolio__intro h2 {\n  margin: 8px 0 10px; color: #173a28;\n  font-size: clamp(24px, 3vw, 32px); line-height: 1.18; letter-spacing: -.025em;\n}\n.sg-portfolio__intro p { ma"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 41505,
+      "snippet": "ject-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }\n}\n@media (prefers-reduced-motion: reduce) {\n  .sg-project-card__media img, .sg-project-card__button, .sg-project-photo img { transition: none; }\n}\n\n\n\n\n/* SG_RESTORED_TEXT_ONLY_REVIEWS_20261207 */\n.sg-demo-review--text {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr);\n  min-height: 0;\n  align-items: stretch;\n  border: 1px solid #e1eadf;\n  border-radius: 18px;\n  background: #fff;\n  box-shadow: 0 10px 28px rgba(18, 54, 31, .06);\n}\n.sg-demo-review--text .sg-object-row__content {\n  min-width: 0;\n  padding: clamp(18px, 2.8vw, 28px);\n}\n.sg-demo-review_"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 41751,
+      "snippet": "TEXT_ONLY_REVIEWS_20261207 */\n.sg-demo-review--text {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr);\n  min-height: 0;\n  align-items: stretch;\n  border: 1px solid #e1eadf;\n  border-radius: 18px;\n  background: #fff;\n  box-shadow: 0 10px 28px rgba(18, 54, 31, .06);\n}\n.sg-demo-review--text .sg-object-row__content {\n  min-width: 0;\n  padding: clamp(18px, 2.8vw, 28px);\n}\n.sg-demo-review__meta {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 41854,
+      "snippet": "0, 1fr);\n  min-height: 0;\n  align-items: stretch;\n  border: 1px solid #e1eadf;\n  border-radius: 18px;\n  background: #fff;\n  box-shadow: 0 10px 28px rgba(18, 54, 31, .06);\n}\n.sg-demo-review--text .sg-object-row__content {\n  min-width: 0;\n  padding: clamp(18px, 2.8vw, 28px);\n}\n.sg-demo-review__meta {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-it"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42009,
+      "snippet": ", 54, 31, .06);\n}\n.sg-demo-review--text .sg-object-row__content {\n  min-width: 0;\n  padding: clamp(18px, 2.8vw, 28px);\n}\n.sg-demo-review__meta {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42118,
+      "snippet": "w, 28px);\n}\n.sg-demo-review__meta {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: bl"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42140,
+      "snippet": "eview__meta {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42259,
+      "snippet": "\n  margin-bottom: 14px;\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11p"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42281,
+      "snippet": ";\n}\n.sg-demo-review__index {\n  color: #76916a;\n  font-size: 11px;\n  font-weight: 900;\n  letter-spacing: .14em;\n}\n.sg-demo-review--text .sg-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42419,
+      "snippet": "-demo-review__rating {\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a3"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42441,
+      "snippet": "\n  display: inline-flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0;\n}\n.sg-demo-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42543,
+      "snippet": "-review--text .sg-demo-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  displa"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42565,
+      "snippet": "-review__stars {\n  display: inline-flex;\n  align-items: center;\n  gap: 3px;\n  color: #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42649,
+      "snippet": " #d3a13a;\n  font-size: 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-d"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42671,
+      "snippet": " 0;\n  line-height: 1;\n}\n.sg-demo-review--text .sg-demo-review__stars svg {\n  display: block;\n  width: 15px;\n  height: 15px;\n  fill: currentColor;\n}\n.sg-demo-review--text .sg-demo-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  "
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42849,
+      "snippet": "-review__score {\n  color: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review_"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42871,
+      "snippet": "or: #7b897d;\n  font-size: 11px;\n  font-weight: 750;\n}\n.sg-demo-review--text .sg-demo-review__topic {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-de"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 42987,
+      "snippet": ";\n  align-items: center;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--te"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43009,
+      "snippet": "r;\n  gap: 10px;\n  margin: 0 0 13px;\n  color: #254a30;\n  font-size: 16px;\n  font-weight: 850;\n  line-height: 1.35;\n}\n.sg-demo-review--text .sg-demo-review__topic svg {\n  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__con"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43176,
+      "snippet": "  display: block;\n  flex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43198,
+      "snippet": "ex: 0 0 20px;\n  width: 20px;\n  height: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43230,
+      "snippet": "eight: 20px;\n  color: #6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43252,
+      "snippet": "#6b9657;\n}\n.sg-demo-review--text .sg-demo-review__quote {\n  margin: 0;\n  padding: 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43333,
+      "snippet": " 0 0 0 17px;\n  border: 0;\n  border-left: 3px solid #dce9d5;\n  color: #53665a;\n  font-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43416,
+      "snippet": "t-size: 14px;\n  line-height: 1.7;\n}\n.sg-demo-review--text .sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43475,
+      "snippet": "sg-demo-review__quote::before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "css/internal-pages.css",
+      "term": "demo-review",
+      "offset": 43497,
+      "snippet": ":before,\n.sg-demo-review--text .sg-demo-review__quote::after {\n  content: none;\n}\n@media (max-width: 640px) {\n  .sg-demo-review--text .sg-object-row__content {\n    padding: 18px 17px 20px;\n  }\n  .sg-demo-review__meta {\n    align-items: flex-start;\n  }\n  .sg-demo-review--text .sg-demo-review__topic {\n    font-size: 15px;\n  }\n}\n"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 17830,
+      "snippet": "ion-kicker\">Портфолио объектов</div><h2 id=\"works-title\">Наши работы <span>и идеи для участка</span></h2><p>Посмотрите примеры земляных, дорожных и благоустроительных работ — с фотографиями и описанием каждого объекта.</p><p class=\"sg-home-projects__note\">В каталоге представлены демонстрационные примеры: названия объектов и локации используются как образцы оформления проектных страниц.</p></div></div><div class=\"sg-home-projects-grid\"><article class=\"sg-home-project-card\" data-project-slug=\"asfaltovyy-vyezd-petrovskoe\"><a class=\"sg-home-project-card__media\" href=\"/proekty/asfaltovyy-vyezd-petrovskoe/\" aria-label=\"Подробнее о проек"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 21670,
+      "snippet": "я.</p><a class=\"sg-home-project-card__button\" href=\"/proekty/betonnye-borty-deulino/\">Подробнее<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></article></div><div class=\"sg-home-projects-footer\"><p>В каталоге «Проекты» собраны все 13 демонстрационных объектов.</p><a class=\"btn btn--shine\" href=\"/proekty/\"><span>Все проекты</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div></div></section>\n\n<section class=\"section section--soft review-section\" id=\"reviews\" aria-labelledby=\"reviews-title\"><div class=\"wrap\"><div class=\"showcase-carousel\" id"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 22414,
+      "snippet": "iv class=\"section-kicker\">Доверие начинается с опыта</div><h2 id=\"reviews-title\">Наши отзывы <span>и мнение клиентов</span></h2><p>Здесь соберём реальные впечатления о сотрудничестве, фотографии и оценки клиентов.</p><div class=\"showcase-disclaimer\">Портреты созданы ИИ, тексты — демонстрационные макеты. Перед публикацией замените их подтверждёнными отзывами; фотографии клиентов размещайте только с их согласия.</div></div>\r\r\r\n<div class=\"carousel-controls\" aria-label=\"Управление каруселью отзывов\"><button class=\"carousel-arrow\" type=\"button\" data-carousel-prev aria-label=\"Предыдущие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"tru"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 23118,
+      "snippet": "el-arrow\" type=\"button\" data-carousel-next aria-label=\"Следующие отзывы\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9.5 5 7 7-7 7\"/></svg></button></div></div>\r\r\r\n<div class=\"carousel-track review-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__pers"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 23321,
+      "snippet": "view-track\" data-carousel-track tabindex=\"0\" role=\"group\" aria-label=\"Десять демонстрационных макетов отзывов\"><article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-01-landscape-design.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «ландшафтное проектирование»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Елена М.</strong></div></div><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в "
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 23747,
+      "snippet": "ard__person\"><strong>Елена М.</strong></div></div><span class=\"review-card__topic\">Ландшафтное проектирование</span><p>Пример формулировки: «Для участка важно заранее связать планировку, дорожки и зоны посадок в единую схему.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loadin"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 24001,
+      "snippet": "__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-02-earthworks.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «подготовка участка и земляные работы»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Андрей К.</strong></div></div><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть рабо"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 24442,
+      "snippet": "person\"><strong>Андрей К.</strong></div></div><span class=\"review-card__topic\">Подготовка участка и земляные работы</span><p>Пример формулировки: «Подготовка рельефа и основания — важная часть работ до начала благоустройства.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decodin"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 24694,
+      "snippet": "rd__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-03-drainage.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «дренаж и водоотведение»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Ольга С.</strong></div></div><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности г"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 25113,
+      "snippet": "w-card__person\"><strong>Ольга С.</strong></div></div><span class=\"review-card__topic\">Дренаж и водоотведение</span><p>Пример формулировки: «При устройстве водоотведения учитывают уклоны, точки сбора воды и особенности грунта.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decodin"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 25367,
+      "snippet": "__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-04-irrigation.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «автоматический полив»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Сергей П.</strong></div></div><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 25774,
+      "snippet": "ass=\"review-card__person\"><strong>Сергей П.</strong></div></div><span class=\"review-card__topic\">Автоматический полив</span><p>Пример формулировки: «Систему полива планируют с учётом растений, зон участка и режима увлажнения.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding="
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 26026,
+      "snippet": "rd__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-05-planting.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «озеленение и посадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Мария В.</strong></div></div><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ух"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 26443,
+      "snippet": "w-card__person\"><strong>Мария В.</strong></div></div><span class=\"review-card__topic\">Озеленение и посадки</span><p>Пример формулировки: «Подбор растений и устройство газона зависят от почвы, освещённости и дальнейшего ухода.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decodi"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 26693,
+      "snippet": "card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-06-paving.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «укладка тротуарной плитки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Дмитрий Н.</strong></div></div><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правиль"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 27123,
+      "snippet": "person\"><strong>Дмитрий Н.</strong></div></div><span class=\"review-card__topic\">Укладка тротуарной плитки</span><p>Пример формулировки: «Качество мощения начинается с подготовки основания, геометрии и правильного отвода воды.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decodi"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 27380,
+      "snippet": "ote\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-07-curbs-parking.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «бордюры и парковки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Наталья Р.</strong></div></div><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><s"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 27786,
+      "snippet": "ss=\"review-card__person\"><strong>Наталья Р.</strong></div></div><span class=\"review-card__topic\">Бордюры и парковки</span><p>Пример формулировки: «Для парковки заранее учитывают нагрузку, примыкания, бордюры и дождевые стоки.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" deco"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 28043,
+      "snippet": "ote\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-08-site-clearing.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «расчистка территории»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Алексей Т.</strong></div></div><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 28450,
+      "snippet": "ass=\"review-card__person\"><strong>Алексей Т.</strong></div></div><span class=\"review-card__topic\">Расчистка территории</span><p>Пример формулировки: «Расчистка помогает подготовить площадку и оценить объём последующих этапов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"laz"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 28704,
+      "snippet": "__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-09-demolition.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «демонтаж и подготовка площадки»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок "
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 29135,
+      "snippet": "rd__person\"><strong>Екатерина Л.</strong></div></div><span class=\"review-card__topic\">Демонтаж и подготовка площадки</span><p>Пример формулировки: «До демонтажа важно уточнить границы, объём работ и порядок вывоза материалов.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loadin"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 29398,
+      "snippet": "екст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article>\r\r\r\n<article class=\"review-card\"><div class=\"review-card__top\"><div class=\"review-avatar\"><img src=\"assets/review-avatar-10-complex-improvement.png\" alt=\"ИИ-иллюстрация автора демонстрационного отзыва по теме «комплексное благоустройство»\" width=\"256\" height=\"256\" loading=\"lazy\" decoding=\"async\"></div><div class=\"review-card__person\"><strong>Михаил Д.</strong></div></div><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой,"
+    },
+    {
+      "path": "index.php",
+      "term": "демонстр",
+      "offset": 29839,
+      "snippet": "strong>Михаил Д.</strong></div></div><span class=\"review-card__topic\">Комплексное благоустройство</span><p>Пример формулировки: «Когда земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h"
+    },
+    {
+      "path": "index.php",
+      "term": "Демонстр",
+      "offset": 29971,
+      "snippet": "да земляные работы, мощение и озеленение согласованы между собой, территория выглядит цельно.»</p><span class=\"review-card__note\">Текст и портрет — демонстрационные материалы, не подтверждённый отзыв реального клиента.</span></article></div>\r\r\r\n<div class=\"showcase-footer\"><span>Демонстрационные примеры. Используйте подтверждённые отзывы и согласованные фотографии клиентов.</span><a class=\"btn btn--shine\" href=\"/otzyvy/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a></div>\r\r\r\n</div></div></section>\r\r\r\n<section class=\"section company-section\" id=\"about\" aria-labelledby="
+    },
+    {
+      "path": "styleguide.html",
+      "term": "Демонстр",
+      "offset": 18392,
+      "snippet": "     <div style=\"background: #a4e113; color: #1a1a1a; padding: 16px; border-radius: 8px;\">Черный на лаймовом</div>\n                </div>\n            </section>\n\n            <section id=\"overlays\" class=\"sg-section\">\n                <h2>21. Модальные окна</h2>\n                <p>Демонстрация работы модального окна.</p>\n                <button id=\"modal-trigger\" class=\"btn btn-primary\">Открыть модальное окно</button>\n            </section>\n\n            <section id=\"cookies\" class=\"sg-section\">\n                <h2>22. Cookie consent</h2>\n                <p>Баннер согласия на использование cookie реализован на главной странице.</p>\n "
+    },
+    {
+      "path": "styleguide.html",
+      "term": "демонстр",
+      "offset": 19357,
+      "snippet": "odal-overlay\" id=\"modal-overlay\">\n        <div class=\"modal\">\n            <button class=\"modal-close\" id=\"modal-close\">×</button>\n            <h3 style=\"margin-bottom: 16px; color: var(--color-primary);\">Пример модального окна</h3>\n            <p style=\"margin-bottom: 24px;\">Это демонстрация работы оверлеев. Нажмите Esc или кликните вне окна, чтобы закрыть.</p>\n            <button class=\"btn btn-primary\" id=\"modal-close-btn\" onclick=\"document.getElementById('modal-overlay').classList.remove('active')\">Понятно</button>\n        </div>\n    </div>\n\n    <script src=\"js/main.js\"></script>\n</body>\n</html>\n"
+    }
+  ],
+  "unreadable_count": 1,
+  "unreadable": [
+    {
+      "path": "site-page-router.php",
+      "reason": "over_5MB",
+      "size": 5823336
+    }
+  ],
+  "handler_features": null,
+  "site_features": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": true,
+    "database_initialize": true,
+    "database_export": true,
+    "database_table_backups": true,
+    "database_write": true,
+    "database_group_restore": true,
+    "database_idempotency": true
+  },
+  "inventory_sample": [
+    {
+      "name": ".htaccess",
+      "path": ".htaccess",
+      "type": "file",
+      "size": 2133,
+      "modified": 1796630692,
+      "depth": 1
+    },
+    {
+      "name": "001.png",
+      "path": "001.png",
+      "type": "file",
+      "size": 2473566,
+      "modified": 1795862802,
+      "depth": 1
+    },
+    {
+      "name": "1",
+      "path": "1",
+      "type": "directory",
+      "size": null,
+      "modified": 1793008675,
+      "depth": 1
+    },
+    {
+      "name": "Благоустройство.jpg",
+      "path": "1/Благоустройство.jpg",
+      "type": "file",
+      "size": 174236,
+      "modified": 1793008670,
+      "depth": 2
+    },
+    {
+      "name": "Инженерные коммуникации.jpg",
+      "path": "1/Инженерные коммуникации.jpg",
+      "type": "file",
+      "size": 153149,
+      "modified": 1793008671,
+      "depth": 2
+    },
+    {
+      "name": "Инженерный замер.jpg",
+      "path": "1/Инженерный замер.jpg",
+      "type": "file",
+      "size": 164044,
+      "modified": 1793008671,
+      "depth": 2
+    },
+    {
+      "name": "Ландшафтные работы.jpg",
+      "path": "1/Ландшафтные работы.jpg",
+      "type": "file",
+      "size": 159358,
+      "modified": 1793008672,
+      "depth": 2
+    },
+    {
+      "name": "Ландшафтный дизайн.jpg",
+      "path": "1/Ландшафтный дизайн.jpg",
+      "type": "file",
+      "size": 155971,
+      "modified": 1793008672,
+      "depth": 2
+    },
+    {
+      "name": "Мощение тротуарной плитки.jpg",
+      "path": "1/Мощение тротуарной плитки.jpg",
+      "type": "file",
+      "size": 686491,
+      "modified": 1793008673,
+      "depth": 2
+    },
+    {
+      "name": "Озеленение.jpg",
+      "path": "1/Озеленение.jpg",
+      "type": "file",
+      "size": 271339,
+      "modified": 1793008674,
+      "depth": 2
+    }
+  ]
+}
+TASK_FINISHED

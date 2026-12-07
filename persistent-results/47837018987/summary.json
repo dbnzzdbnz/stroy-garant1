@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T14:02:17.675048+00:00",
+  "finished_at_utc": "2026-12-07T14:04:47.340700+00:00",
+  "total_duration_seconds": 149.663,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-demonstration-terms",
+      "name": "Inventory and search website files without changing anything",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 149.653,
+      "started_at_utc": "2026-12-07T14:02:17.683117+00:00",
+      "finished_at_utc": "2026-12-07T14:04:47.338690+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\audit-demonstration-terms\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-demonstration-terms/workspace",
+      "stdout": "tasks/audit-demonstration-terms/stdout.log",
+      "stderr": "tasks/audit-demonstration-terms/stderr.log",
+      "artifacts": [
+        "tasks/audit-demonstration-terms/artifacts/live-site-content-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
