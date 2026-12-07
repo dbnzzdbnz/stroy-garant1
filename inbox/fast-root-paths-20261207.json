@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Fast read-only check of website root and known review files",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "fast-root-paths",
+      "name": "List the site root and identify live PHP entry files",
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nroot=api.list_dir(\"\",limit=1000,cursor=0)\ncandidates=[\"index.php\",\"site-page-router.php\",\"reviews.php\",\"otzyvy.php\",\".htaccess\",\"robots.txt\",\"sitemap.xml\",\"site-map.php\",\"page-router.php\"]\nstats={}\nfor p in candidates:\n    try: stats[p]=api.stat(p)\n    except Exception as e: stats[p]={\"error\":type(e).__name__,\"detail\":str(e)[:200]}\nresult={\"status\":\"success\",\"root_listing\":root,\"candidate_stats\":stats,\"handler\":api.handler_capabilities(),\"capabilities\":api.capabilities(refresh=True)}\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"],\"site-root-quick-check.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2)[:25000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
