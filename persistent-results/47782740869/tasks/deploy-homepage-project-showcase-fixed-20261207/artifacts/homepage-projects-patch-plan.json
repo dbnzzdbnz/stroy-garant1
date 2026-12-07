@@ -1,0 +1,92 @@
+{
+  "started_utc": "2026-12-07T08:42:28.124543+00:00",
+  "status": "starting",
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "files": {
+    "index.php": {
+      "old_sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "size": 45015
+    },
+    "site-header.php": {
+      "old_sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43",
+      "size": 221203
+    },
+    "project_images": [
+      {
+        "path": "assets/portfolio/raboty-25.webp",
+        "size": 97418
+      },
+      {
+        "path": "assets/portfolio/raboty-18.webp",
+        "size": 198222
+      },
+      {
+        "path": "assets/portfolio/raboty-13.webp",
+        "size": 328804
+      },
+      {
+        "path": "assets/portfolio/raboty-10.webp",
+        "size": 255268
+      }
+    ]
+  },
+  "backup_paths": {
+    "index.php": "private-backups/homepage-projects-index.php-20261207_084236.bak",
+    "site-header.php": "private-backups/homepage-projects-site-header.php-20261207_084236.bak"
+  },
+  "changes": {
+    "homepage_section_replaced": true,
+    "project_cards": [
+      {
+        "slug": "asfaltovyy-vyezd-petrovskoe",
+        "title": "Асфальтирование въездной дороги к частному дому",
+        "description": "Подготовка въездной зоны и устройство аккуратного асфальтового покрытия.",
+        "image": "/assets/portfolio/raboty-25.webp",
+        "alt": "Готовый асфальтированный въезд к частному дому"
+      },
+      {
+        "slug": "shchebenochnyy-proezd-sosny",
+        "title": "Щебёночный проезд и площадка",
+        "description": "Формирование въезда и площадки с подготовкой и уплотнением основания.",
+        "image": "/assets/portfolio/raboty-18.webp",
+        "alt": "Подготовленный щебёночный проезд и площадка на участке"
+      },
+      {
+        "slug": "pesochnoe-osnovanie-tashirovo",
+        "title": "Формирование песчаного основания дороги",
+        "description": "Послойное распределение и уплотнение песка при подготовке проезда.",
+        "image": "/assets/portfolio/raboty-13.webp",
+        "alt": "Подготовка песчаного основания дороги с выравниванием поверхности"
+      },
+      {
+        "slug": "betonnye-borty-deulino",
+        "title": "Монтаж бетонных бортов на внутреннем проезде",
+        "description": "Установка бетонных бортов и подготовка границ будущего покрытия.",
+        "image": "/assets/portfolio/raboty-10.webp",
+        "alt": "Бетонные борта по краям подготовленного внутреннего проезда"
+      }
+    ],
+    "desktop_primary_nav_projects_added": true,
+    "mobile_primary_nav_projects_added": true,
+    "contact_anchor_changed": false,
+    "stylesheet_created": "css/home-projects.css",
+    "old_sha256": {
+      "index.php": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8",
+      "site-header.php": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43"
+    },
+    "new_sha256": {
+      "index.php": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af",
+      "site-header.php": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0",
+      "css/home-projects.css": "839bd6ff48ee27c008d24f2eb3c0d17542472d861989ce561d4564c8178858ab"
+    },
+    "private_backups": {
+      "index.php": "private-backups/homepage-projects-index.php-20261207_084236.bak",
+      "site-header.php": "private-backups/homepage-projects-site-header.php-20261207_084236.bak"
+    }
+  },
+  "qa": {},
+  "rollback": {},
+  "site_handler_connected": true
+}

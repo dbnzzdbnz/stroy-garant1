@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\deploy-homepage-project-showcase-fixed-20261207\workspace\_cloud_task.py", line 418, in <module>
+    "modified_files":{k:v.get("new_sha256") for k,v in report["files"].items()},
+                        ^^^^^
+AttributeError: 'list' object has no attribute 'get'

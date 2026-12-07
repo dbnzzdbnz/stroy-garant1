@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T08:42:28.009247+00:00",
+  "finished_at_utc": "2026-12-07T08:43:41.512624+00:00",
+  "total_duration_seconds": 73.503,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-homepage-project-showcase-fixed-20261207",
+      "name": "Safely update homepage showcase and desktop/mobile navigation; full QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1500,
+      "duration_seconds": 73.491,
+      "started_at_utc": "2026-12-07T08:42:28.017058+00:00",
+      "finished_at_utc": "2026-12-07T08:43:41.510602+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\deploy-homepage-project-showcase-fixed-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-homepage-project-showcase-fixed-20261207/workspace",
+      "stdout": "tasks/deploy-homepage-project-showcase-fixed-20261207/stdout.log",
+      "stderr": "tasks/deploy-homepage-project-showcase-fixed-20261207/stderr.log",
+      "artifacts": [
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/css__home-projects.css.new",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-deployment-report.json",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-desktop.png",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-mobile.png",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-patch-plan.json",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.lint.php",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.new",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.original.bak",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.lint.php",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.new",
+        "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.original.bak"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

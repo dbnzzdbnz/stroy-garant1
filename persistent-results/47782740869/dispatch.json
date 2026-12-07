@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "1546873dc0b1b2bbb663f0d11a0d50d4b0b11f99",
+  "run_id": "47782740869",
+  "manifests": [
+    {
+      "path": "inbox/deploy-homepage-project-showcase-fixed-20261207.json",
+      "name": "Publish homepage project showcase and add Projects navigation (corrected menu validation)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

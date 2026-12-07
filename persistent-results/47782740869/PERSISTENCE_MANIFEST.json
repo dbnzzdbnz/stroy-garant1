@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/stroy-garant1",
+  "run_id": "47782740869",
+  "run_attempt": 1,
+  "source_commit": "1546873dc0b1b2bbb663f0d11a0d50d4b0b11f99",
+  "results_branch": "sandbox-results/run-47782740869-attempt-1",
+  "published_at_utc": "2026-12-07T08:43:43.380200+00:00",
+  "persisted_file_count": 18,
+  "persisted_bytes": 6633184,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 548,
+      "sha256": "76be8a1426c4cf6ac4796d8e24e821772897b9694902fccabd889065ac600165"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2598,
+      "sha256": "67f26ca4c8eeef205f072eddcc1adad40992ddb41b1da48cd3aa20e50a8fd4c3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1842,
+      "sha256": "829cbf982085c07d10402ea4c53f16609b814e03ad9f2f469f7e10298b5d8158"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/css__home-projects.css.new",
+      "size_bytes": 3270,
+      "sha256": "839bd6ff48ee27c008d24f2eb3c0d17542472d861989ce561d4564c8178858ab"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-deployment-report.json",
+      "size_bytes": 498460,
+      "sha256": "6897e8a2d783cb2216a2236803320000d74f429f5110774e9db9590690a8e70a"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-desktop.png",
+      "size_bytes": 3682648,
+      "sha256": "a0b006772b317d09bebf4597d66f81ed88c6442377bca1a08955a30486142470"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-mobile.png",
+      "size_bytes": 1612274,
+      "sha256": "5c43b77421c2e9abe9fdb8cbe1b92e04989856b2247ea623d76fcaa7ed99d1f1"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/homepage-projects-patch-plan.json",
+      "size_bytes": 4174,
+      "sha256": "97f73537ffde71f3b4f97b16c233f9546de3bd248a7a0f13bd33695b5d70c84a"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.lint.php",
+      "size_bytes": 43999,
+      "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.new",
+      "size_bytes": 43999,
+      "sha256": "53fc037c5c4e6bcd2849b365783baa055712d7ad97b631c215bca0aa540fd3af"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/index.php.original.bak",
+      "size_bytes": 45015,
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.lint.php",
+      "size_bytes": 221315,
+      "sha256": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.new",
+      "size_bytes": 221315,
+      "sha256": "603f86da3ed9953349d7c90965ae65efd4d79bbf892a600345327e326acee6e0"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/artifacts/site-header.php.original.bak",
+      "size_bytes": 221203,
+      "sha256": "d1fe44e6438a6e64799611d0451de73b07718508d3c4edcb871a460891654d43"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/result.json",
+      "size_bytes": 2055,
+      "sha256": "303dab34e597dbc3fc9b1dc76cf65d6132dfd76e8eeb393dc0088426453e3cf2"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/stderr.log",
+      "size_bytes": 369,
+      "sha256": "5dd98ad42232100b8adf796d810f3de99692b8568f30cd5b2a3f5f95c80c36ce"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-homepage-project-showcase-fixed-20261207/workspace/_cloud_task.py",
+      "size_bytes": 28100,
+      "sha256": "a1ecfadc4b456dfd4ed8229e80a534be584ef8f73cb91f443ccd8c19be5848c7"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47782740869"
+}
