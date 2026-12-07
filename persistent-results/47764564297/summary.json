@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T06:33:09.483786+00:00",
+  "finished_at_utc": "2026-12-07T06:33:39.496125+00:00",
+  "total_duration_seconds": 30.013,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-root-photos-raboty",
+      "name": "Inventory photo folder and inspect gallery destination",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 30.004,
+      "started_at_utc": "2026-12-07T06:33:09.490261+00:00",
+      "finished_at_utc": "2026-12-07T06:33:39.496125+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\stroy-garant1\\stroy-garant1\\cloud-sandbox-output\\tasks\\inspect-root-photos-raboty\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-root-photos-raboty/workspace",
+      "stdout": "tasks/inspect-root-photos-raboty/stdout.log",
+      "stderr": "tasks/inspect-root-photos-raboty/stderr.log",
+      "artifacts": [
+        "tasks/inspect-root-photos-raboty/artifacts/work-gallery-inspection.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

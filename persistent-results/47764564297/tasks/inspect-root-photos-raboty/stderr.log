@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\stroy-garant1\stroy-garant1\cloud-sandbox-output\tasks\inspect-root-photos-raboty\workspace\_cloud_task.py", line 63, in <module>
+    print(json.dumps({"preflight":data["preflight"],"root_item_names":[x.get("name") for x in data["root"]["items"]],"root_images":data["root_images"],"folder_1_item_count":len(folder),"folder_1_images":images,"folder_1_items":folder,"files":data["files"],"browser":{k:{kk:vv for kk,vv in v.items() if kk!="body_text"} for k,v in data["browser"].items()},"image_tooling":pil},ensure_ascii=False,indent=2))
+                                                                                                                                   ~~~~^^^^^^^^^^^^^^^
+KeyError: 'root_images'

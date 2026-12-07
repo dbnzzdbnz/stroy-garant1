@@ -1,0 +1,549 @@
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database": {
+      "configured": true,
+      "checked": true,
+      "connected": true,
+      "driver": "mysql"
+    },
+    "features": [
+      "backup_list_restore",
+      "database",
+      "database_export",
+      "database_group_restore",
+      "database_idempotency",
+      "database_initialize",
+      "database_table_backups",
+      "database_write",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "root": {
+    "items": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size": 2023,
+        "modified": 1796023084
+      },
+      {
+        "name": "001.png",
+        "path": "001.png",
+        "type": "file",
+        "size": 2473566,
+        "modified": 1795862802
+      },
+      {
+        "name": "1",
+        "path": "1",
+        "type": "directory",
+        "size": null,
+        "modified": 1793008675
+      },
+      {
+        "name": "2",
+        "path": "2",
+        "type": "directory",
+        "size": null,
+        "modified": 1796624899
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 157,
+        "modified": 1793000903
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size": null,
+        "modified": 1796598263
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796130243
+      },
+      {
+        "name": "company-information.html",
+        "path": "company-information.html",
+        "type": "file",
+        "size": 9325,
+        "modified": 1795956645
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796127213
+      },
+      {
+        "name": "css",
+        "path": "css",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623503
+      },
+      {
+        "name": "favicon.ico",
+        "path": "favicon.ico",
+        "type": "file",
+        "size": 123058,
+        "modified": 1795961165
+      },
+      {
+        "name": "form-handler.php",
+        "path": "form-handler.php",
+        "type": "file",
+        "size": 9126,
+        "modified": 1796046166
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size": 171504,
+        "modified": 1795972460
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 45015,
+        "modified": 1796564125
+      },
+      {
+        "name": "js",
+        "path": "js",
+        "type": "directory",
+        "size": null,
+        "modified": 1796594563
+      },
+      {
+        "name": "kontakty.php",
+        "path": "kontakty.php",
+        "type": "file",
+        "size": 20447,
+        "modified": 1796024776
+      },
+      {
+        "name": "page-checklist-before-sitemap-fix-20261203.html",
+        "path": "page-checklist-before-sitemap-fix-20261203.html",
+        "type": "file",
+        "size": 95224,
+        "modified": 1796307232
+      },
+      {
+        "name": "page-checklist.html",
+        "path": "page-checklist.html",
+        "type": "file",
+        "size": 95086,
+        "modified": 1796307234
+      },
+      {
+        "name": "page-template.php",
+        "path": "page-template.php",
+        "type": "file",
+        "size": 4933,
+        "modified": 1796046160
+      },
+      {
+        "name": "personal-data-consent.html",
+        "path": "personal-data-consent.html",
+        "type": "file",
+        "size": 10813,
+        "modified": 1795956644
+      },
+      {
+        "name": "privacy-policy.html",
+        "path": "privacy-policy.html",
+        "type": "file",
+        "size": 15031,
+        "modified": 1795956642
+      },
+      {
+        "name": "private-backups",
+        "path": "private-backups",
+        "type": "directory",
+        "size": null,
+        "modified": 1796624300
+      },
+      {
+        "name": "robots.txt",
+        "path": "robots.txt",
+        "type": "file",
+        "size": 113,
+        "modified": 1796046169
+      },
+      {
+        "name": "seo_standard_stroy_garant.md",
+        "path": "seo_standard_stroy_garant.md",
+        "type": "file",
+        "size": 78270,
+        "modified": 1796063969
+      },
+      {
+        "name": "service-pages.json",
+        "path": "service-pages.json",
+        "type": "file",
+        "size": 47433,
+        "modified": 1796023078
+      },
+      {
+        "name": "service-terms.html",
+        "path": "service-terms.html",
+        "type": "file",
+        "size": 9827,
+        "modified": 1795956646
+      },
+      {
+        "name": "site-footer.php",
+        "path": "site-footer.php",
+        "type": "file",
+        "size": 14245,
+        "modified": 1796594559
+      },
+      {
+        "name": "site-header.php",
+        "path": "site-header.php",
+        "type": "file",
+        "size": 221203,
+        "modified": 1796598894
+      },
+      {
+        "name": "site-page-router.php",
+        "path": "site-page-router.php",
+        "type": "file",
+        "size": 5780811,
+        "modified": 1796624339
+      },
+      {
+        "name": "sitemap.xml",
+        "path": "sitemap.xml",
+        "type": "file",
+        "size": 19653,
+        "modified": 1796117578
+      },
+      {
+        "name": "spasibo.php",
+        "path": "spasibo.php",
+        "type": "file",
+        "size": 2681,
+        "modified": 1796047001
+      },
+      {
+        "name": "styleguide.html",
+        "path": "styleguide.html",
+        "type": "file",
+        "size": 22507,
+        "modified": 1793000903
+      },
+      {
+        "name": "Логотип «Стройгарант» с экскаватором.png",
+        "path": "Логотип «Стройгарант» с экскаватором.png",
+        "type": "file",
+        "size": 1709982,
+        "modified": 1795889162
+      }
+    ],
+    "image_files": [
+      {
+        "name": "001.png",
+        "path": "001.png",
+        "type": "file",
+        "size": 2473566,
+        "modified": 1795862802
+      },
+      {
+        "name": "Логотип «Стройгарант» с экскаватором.png",
+        "path": "Логотип «Стройгарант» с экскаватором.png",
+        "type": "file",
+        "size": 1709982,
+        "modified": 1795889162
+      }
+    ]
+  },
+  "folder_1": {
+    "item_count": 10,
+    "items": [
+      {
+        "name": "Благоустройство.jpg",
+        "path": "1/Благоустройство.jpg",
+        "type": "file",
+        "size": 174236,
+        "modified": 1793008670,
+        "depth": 1
+      },
+      {
+        "name": "Инженерные коммуникации.jpg",
+        "path": "1/Инженерные коммуникации.jpg",
+        "type": "file",
+        "size": 153149,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Инженерный замер.jpg",
+        "path": "1/Инженерный замер.jpg",
+        "type": "file",
+        "size": 164044,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтные работы.jpg",
+        "path": "1/Ландшафтные работы.jpg",
+        "type": "file",
+        "size": 159358,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтный дизайн.jpg",
+        "path": "1/Ландшафтный дизайн.jpg",
+        "type": "file",
+        "size": 155971,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Мощение тротуарной плитки.jpg",
+        "path": "1/Мощение тротуарной плитки.jpg",
+        "type": "file",
+        "size": 686491,
+        "modified": 1793008673,
+        "depth": 1
+      },
+      {
+        "name": "Озеленение.jpg",
+        "path": "1/Озеленение.jpg",
+        "type": "file",
+        "size": 271339,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Снос и демонтаж.jpg",
+        "path": "1/Снос и демонтаж.jpg",
+        "type": "file",
+        "size": 149275,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Уборка и расчистка.jpg",
+        "path": "1/Уборка и расчистка.jpg",
+        "type": "file",
+        "size": 124150,
+        "modified": 1793008675,
+        "depth": 1
+      },
+      {
+        "name": "шапка.png",
+        "path": "1/шапка.png",
+        "type": "file",
+        "size": 3159352,
+        "modified": 1793008669,
+        "depth": 1
+      }
+    ],
+    "images": [
+      {
+        "name": "Благоустройство.jpg",
+        "path": "1/Благоустройство.jpg",
+        "type": "file",
+        "size": 174236,
+        "modified": 1793008670,
+        "depth": 1
+      },
+      {
+        "name": "Инженерные коммуникации.jpg",
+        "path": "1/Инженерные коммуникации.jpg",
+        "type": "file",
+        "size": 153149,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Инженерный замер.jpg",
+        "path": "1/Инженерный замер.jpg",
+        "type": "file",
+        "size": 164044,
+        "modified": 1793008671,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтные работы.jpg",
+        "path": "1/Ландшафтные работы.jpg",
+        "type": "file",
+        "size": 159358,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Ландшафтный дизайн.jpg",
+        "path": "1/Ландшафтный дизайн.jpg",
+        "type": "file",
+        "size": 155971,
+        "modified": 1793008672,
+        "depth": 1
+      },
+      {
+        "name": "Мощение тротуарной плитки.jpg",
+        "path": "1/Мощение тротуарной плитки.jpg",
+        "type": "file",
+        "size": 686491,
+        "modified": 1793008673,
+        "depth": 1
+      },
+      {
+        "name": "Озеленение.jpg",
+        "path": "1/Озеленение.jpg",
+        "type": "file",
+        "size": 271339,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Снос и демонтаж.jpg",
+        "path": "1/Снос и демонтаж.jpg",
+        "type": "file",
+        "size": 149275,
+        "modified": 1793008674,
+        "depth": 1
+      },
+      {
+        "name": "Уборка и расчистка.jpg",
+        "path": "1/Уборка и расчистка.jpg",
+        "type": "file",
+        "size": 124150,
+        "modified": 1793008675,
+        "depth": 1
+      },
+      {
+        "name": "шапка.png",
+        "path": "1/шапка.png",
+        "type": "file",
+        "size": 3159352,
+        "modified": 1793008669,
+        "depth": 1
+      }
+    ],
+    "non_images": []
+  },
+  "files": {
+    "site-page-router.php": {
+      "bytes": 5780811,
+      "sha256": "a314b66fd1ff19c3739f3e965d4cdbdb4961191ce118dad1a14f59464feb6279"
+    },
+    "css/internal-pages.css": {
+      "bytes": 29482,
+      "sha256": "66d46228e4ba3dab3648c7877e8a9f58351241693d70dba1ccccbf7705331212"
+    },
+    "index.php": {
+      "bytes": 45015,
+      "sha256": "7ce0c03a02044fc0f69715e3f11a27a4ac5972d0cfed751f1bbe3c88a36de0c8"
+    }
+  },
+  "router_snippets": [
+    {
+      "term": "if ($slug === 'o-kompanii')",
+      "found": true,
+      "offset": 4010505,
+      "context": "сти. Обращение с остатками должно соответствовать инструкции средства и местным правилам.</p></details>\n<details><summary>Какие данные нужны для выбора метода?</summary><p>Нужны размеры и число пней, порода при наличии сведений, расположение воды и посадок, тип почвы и планируемое использование площадки.</p></details>\n</section>\n<section class=\"sg-cta\"><span class=\"sg-kicker\" style=\"color:#b8e3dc\">ОБСУДИМ ВАШ ОБЪЕКТ</span><h2>Нужен расчёт работ?</h2><p>Для предварительной оценки укажите количество и размеры пней, их расположение относительно посадок, газона, колодцев и водоёмов, а также планируемое использование участка. Сообщите, требуется ли быстро освободить площадку или допустим длительный срок естественного разложения древесины. Выбор способа и любые действия с препаратами должны выполняться квалифицированным специалистом с учётом инструкции производителя и действующих требований. Для предварительной оценки подготовьте адрес или населённый пункт, краткое описание задачи, примерные размеры или объём работ, сведения о текущем состоянии объекта и особые условия доступа. При наличии можно приложить план или исходные материалы — они помогут уточнить задачу, но изображения на этой странице не используются.</p><a class=\"sg-cta-link\" href=\"/kontakty/\"><svg class=\"sg-svg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20 7 10 17l-5-5\"/><path d=\"M21 12a9 9 0 1 1-5.7-8.4\"/></svg><span>Связаться и обсудить объект</span></a></section>\n</div>\nSGTEXTONLYPAGE;\n    }\n\n    $pageBodyHtml = $category === null\n\n\n        ? '<div class=\"sg-service-layout sg-service-layout--catalog\"><div class=\"sg-service-main sg-service-main--full\">' . $main . '</div></div>'\n\n\n        : '<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n} elseif ($section==='info') {\n\n\n\n\n\n    $slug=isset($_GET['slug']) && is_string($_GET['slug']) ? $_GET['slug'] : '';\n\n\n\n\n\n    if (!isset($infoItems[$slug])) { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\n    $title=$infoItems[$slug]; $pageTitle=$title . ' — Строй Гарант'; $pageHeroTitle=$title;\n\n\n\n\n\n    $pageDescription='Раздел «' . $title . '» компании Строй Гарант. Страница подготовлена к наполнению.';\n\n\n\n\n\n    $pageCanonicalUrl='https://' . $host . '/' . $slug . '/'; $pageBreadcrumbs[]=['label'=>$title];\n\n\n\n\n\n    $sidebar=sgp_info_sidebar($infoItems);\n\n\n\n\n\n    \n    if ($slug === 'o-kompanii') {\n        $pageTitle = 'О компании — земляные работы и благоустройство участков | Строй Гарант';\n        $pageDescription = 'Строй Гарант: земляные работы, ландшафтный дизайн, инженерные коммуникации, озеленение и благоустройство участков. Подход к организации работ и этапы взаимодействия.';\n        $pageHeroTitle = 'О компании';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · НАШ ПОДХОД';\n        $pageHeroIntro = 'Помогаем продумать участок целиком — от подготовки грунта и инженерных решений до газона, посадок, дорожек и удобных площадок.';\n        $pageRobots = 'index,follow,max-image-preview:large';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n        $main = <<<'SGABOUTPAGE'\n<section class=\"sg-about\" aria-label=\"О компании Строй Гарант\">\n  <section class=\"sg-about__lead\">\n    <span class=\"sg-eyebrow sg-eyebrow--dark\">КОМПЛЕКСНЫЙ ПОДХОД К УЧАСТКУ</span>\n    <h2>Участок складывается из деталей. Мы связываем их в единую систему.</h2>\n    <p>Земляные работы, инженерные сети, водоотведение, газон, посадки и мощение влияют друг на друга. Поэтому при планировании важно учитывать не только отдельную операцию, но и то, как она вписывается в будущую территорию.</p>\n    <p>Строй Гарант объединяет направления, которые помогают подготовить участок, организовать его пространство и привести разные элементы к согласованному результату. Состав работ определяется задачей, исходным состоянием территории и условиями доступа.</p>\n    <a class=\"sg-about__button\" href=\"/kontakty/\">Обсудить ваш участок <span aria-hidden=\"true\">→</span></a>\n  </section>\n\n  <section class=\"sg-about__section\">\n    <div class=\"sg-about__section-heading\">\n      <span class=\"sg-eyebrow sg-eyebrow--dark\">ЧТО ВАЖНО В РАБОТЕ</span>\n      <h2>Понятная организация на каждом этапе</h2>\n      <p>Рабочее решение должно учитывать особенности объекта и быть объяснимым заказчику — от объёма подготовки до финальных деталей.</p>\n    </div>\n    <div class=\"sg-about__benefits\">\n      <article class=\"sg-about__benefit\">\n        <span class=\"sg-about__icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 5h16M4 12h10M4 19h16\"/><path d=\"m17 9 3 3-3 3\"/></svg></span>\n        <h3>Состав работ по задаче</h3>\n        <p>Разбираем, что действительно нужно объекту, и не добавляем операции без понятной причины.</p>\n      </article>\n      <article class=\"sg-ab"
+    },
+    {
+      "term": "$contentMap=[",
+      "found": true,
+      "offset": 4027366,
+      "context": "ти и понимания, где проходят существующие коммуникации. До начала работ важно определить границы зоны и согласовать способ разработки грунта.',\n            'Хвойные растения помогают сохранить выразительность сада в течение всего года. При подборе посадок важно учитывать освещённость, размеры взрослых растений и расстояния между ними.',\n            'Комплексное благоустройство удобнее рассматривать как связанную последовательность: подготовка территории, инженерные решения, покрытия, газон и посадки. Тогда отдельные элементы не конфликтуют друг с другом.',\n        ];\n\n        $visualGallery = '<section class=\"sg-demo-reviews\" aria-labelledby=\"sg-demo-reviews-title\"><div class=\"sg-demo-reviews__header\"><span class=\"sg-eyebrow sg-eyebrow--dark\">ДЕМОНСТРАЦИОННЫЙ РАЗДЕЛ</span><h2 id=\"sg-demo-reviews-title\">Примеры отзывов по направлениям работ</h2><p>Ниже показано, как могут выглядеть отзывы о разных задачах: с тематическим изображением, текстом и оценкой.</p></div><p class=\"sg-demo-reviews__notice\"><strong>Демонстрационные отзывы.</strong> Тексты и оценки ниже придуманы для показа оформления раздела. Они не являются реальными отзывами клиентов, подтверждёнными заказами или фактическим рейтингом компании.</p><div class=\"sg-demo-reviews__list\">';\n        foreach ($objectVisuals as $index => $object) {\n            $number = str_pad((string)($index + 1), 2, '0', STR_PAD_LEFT);\n            $review = $demoReviewTexts[$index] ?? '';\n            $alt = 'Демонстрационная ИИ-визуализация: ' . $object['title'];\n            $visualGallery .= '<article class=\"sg-object-row sg-demo-review\"><figure class=\"sg-object-row__image\"><img src=\"' . sgp_escape($object['image']) . '\" alt=\"' . sgp_escape($alt) . '\" width=\"256\" height=\"205\" loading=\"lazy\" decoding=\"async\"><figcaption>Демонстрационная иллюстрация</figcaption></figure><div class=\"sg-object-row__content\"><span class=\"sg-object-row__eyebrow\">ДЕМОНСТРАЦИОННЫЙ ПРИМЕР · ' . $number . '</span><div class=\"sg-demo-review__rating\" aria-label=\"Пять из пяти, условная демонстрационная оценка\"><span class=\"sg-demo-review__stars\" aria-hidden=\"true\">★★★★★</span><span class=\"sg-demo-review__score\">5/5 · условная оценка</span></div><h3>' . sgp_escape($object['title']) . '</h3><blockquote class=\"sg-demo-review__quote\">«' . sgp_escape($review) . '»</blockquote></div></article>';\n        }\n        $visualGallery .= '</div></section>';\n\n\n\n    $contentMap=[\n\n\n\n\n\n        'o-kompanii'=>['О компании и направления деятельности','Преимущества и подход к работе','Команда, техника и оборудование','Реквизиты и сведения об исполнителе'],\n\n\n\n\n\n        'raboty'=>['Галерея выполненных работ','Описание объектов и задач','Этапы и результаты'],\n\n\n\n\n\n        'proekty'=>['Каталог проектов','Карточки и фотографии проектов','Описание проектных решений'],\n\n\n\n\n\n        'otzyvy'=>['Отзывы клиентов','Истории и рекомендации','Площадки с отзывами'],\n\n\n\n\n\n        'faq'=>['Частые вопросы','Вопросы об услугах и сроках','Вопросы по стоимости и организации работ']\n\n\n\n\n\n    ];\n\n\n\n\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n        $main = $visualGallery;\n    } elseif ($slug !== 'o-kompanii') foreach ($contentMap[$slug] as $item) $main .= sgp_placeholder_section($item,($slug==='raboty'||$slug==='proekty')?'gallery':'text');\n\n\n\n\n\n    $main .= '<div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+    },
+    {
+      "term": "$pageBodyHtml='<div class=\"sg-service-layout\"",
+      "found": true,
+      "offset": 4029204,
+      "context": "v class=\"sg-object-row__content\"><span class=\"sg-object-row__eyebrow\">ДЕМОНСТРАЦИОННЫЙ ПРИМЕР · ' . $number . '</span><div class=\"sg-demo-review__rating\" aria-label=\"Пять из пяти, условная демонстрационная оценка\"><span class=\"sg-demo-review__stars\" aria-hidden=\"true\">★★★★★</span><span class=\"sg-demo-review__score\">5/5 · условная оценка</span></div><h3>' . sgp_escape($object['title']) . '</h3><blockquote class=\"sg-demo-review__quote\">«' . sgp_escape($review) . '»</blockquote></div></article>';\n        }\n        $visualGallery .= '</div></section>';\n\n\n\n    $contentMap=[\n\n\n\n\n\n        'o-kompanii'=>['О компании и направления деятельности','Преимущества и подход к работе','Команда, техника и оборудование','Реквизиты и сведения об исполнителе'],\n\n\n\n\n\n        'raboty'=>['Галерея выполненных работ','Описание объектов и задач','Этапы и результаты'],\n\n\n\n\n\n        'proekty'=>['Каталог проектов','Карточки и фотографии проектов','Описание проектных решений'],\n\n\n\n\n\n        'otzyvy'=>['Отзывы клиентов','Истории и рекомендации','Площадки с отзывами'],\n\n\n\n\n\n        'faq'=>['Частые вопросы','Вопросы об услугах и сроках','Вопросы по стоимости и организации работ']\n\n\n\n\n\n    ];\n\n\n\n\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n        $main = $visualGallery;\n    } elseif ($slug !== 'o-kompanii') foreach ($contentMap[$slug] as $item) $main .= sgp_placeholder_section($item,($slug==='raboty'||$slug==='proekty')?'gallery':'text');\n\n\n\n\n\n    $main .= '<div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+    },
+    {
+      "term": "sgp_placeholder_section($item",
+      "found": true,
+      "offset": 4028840,
+      "context": "рационная ИИ-визуализация: ' . $object['title'];\n            $visualGallery .= '<article class=\"sg-object-row sg-demo-review\"><figure class=\"sg-object-row__image\"><img src=\"' . sgp_escape($object['image']) . '\" alt=\"' . sgp_escape($alt) . '\" width=\"256\" height=\"205\" loading=\"lazy\" decoding=\"async\"><figcaption>Демонстрационная иллюстрация</figcaption></figure><div class=\"sg-object-row__content\"><span class=\"sg-object-row__eyebrow\">ДЕМОНСТРАЦИОННЫЙ ПРИМЕР · ' . $number . '</span><div class=\"sg-demo-review__rating\" aria-label=\"Пять из пяти, условная демонстрационная оценка\"><span class=\"sg-demo-review__stars\" aria-hidden=\"true\">★★★★★</span><span class=\"sg-demo-review__score\">5/5 · условная оценка</span></div><h3>' . sgp_escape($object['title']) . '</h3><blockquote class=\"sg-demo-review__quote\">«' . sgp_escape($review) . '»</blockquote></div></article>';\n        }\n        $visualGallery .= '</div></section>';\n\n\n\n    $contentMap=[\n\n\n\n\n\n        'o-kompanii'=>['О компании и направления деятельности','Преимущества и подход к работе','Команда, техника и оборудование','Реквизиты и сведения об исполнителе'],\n\n\n\n\n\n        'raboty'=>['Галерея выполненных работ','Описание объектов и задач','Этапы и результаты'],\n\n\n\n\n\n        'proekty'=>['Каталог проектов','Карточки и фотографии проектов','Описание проектных решений'],\n\n\n\n\n\n        'otzyvy'=>['Отзывы клиентов','Истории и рекомендации','Площадки с отзывами'],\n\n\n\n\n\n        'faq'=>['Частые вопросы','Вопросы об услугах и сроках','Вопросы по стоимости и организации работ']\n\n\n\n\n\n    ];\n\n\n\n\n\n    if ($slug === 'otzyvy') {\n        $pageTitle = 'Демонстрационные отзывы о работах — Строй Гарант';\n        $pageDescription = 'Подборка демонстрационных примеров отзывов по направлениям работ. Тексты и оценки предназначены для показа оформления раздела и не являются реальными отзывами клиентов.';\n        $pageHeroTitle = 'Отзывы о работах';\n        $pageHeroEyebrow = 'СТРОЙ ГАРАНТ · ДЕМОНСТРАЦИОННЫЕ ОТЗЫВЫ';\n        $pageHeroIntro = 'Ниже собраны демонстрационные примеры по разным направлениям работ. Каждый пример сопровождается тематической иллюстрацией и условной оценкой.';\n        $pageHeroImage = '';\n        $pageRobots = 'noindex,follow';\n        $pageStylesheetUrl = '/css/internal-pages.css?v=20261207-demo-reviews1';\n        $main = $visualGallery;\n    } elseif ($slug !== 'o-kompanii') foreach ($contentMap[$slug] as $item) $main .= sgp_placeholder_section($item,($slug==='raboty'||$slug==='proekty')?'gallery':'text');\n\n\n\n\n\n    $main .= '<div class=\"sg-service-page-cta\"><div><span class=\"sg-eyebrow\">СТРОЙ ГАРАНТ</span><strong>Свяжитесь с нами, чтобы обсудить вашу задачу</strong></div><a href=\"/kontakty/\">Контакты и заявка ' . sgp_icon('arrow-right', 'sg-arrow-icon') . '</a></div>';\n\n\n\n\n\n    $pageBodyHtml='<div class=\"sg-service-layout\">' . $sidebar . '<div class=\"sg-service-main\">' . $main . '</div></div>';\n\n\n\n\n\n} else { http_response_code(404); exit('Страница не найдена.'); }\n\n\n\n\n\nif (!defined('SG_SITE_BOOTSTRAPPED')) define('SG_SITE_BOOTSTRAPPED',true);\n\n\n\n\n\nrequire __DIR__ . '/page-template.php';\n\n\n\n\n\n?>"
+    }
+  ],
+  "css_snippets": [
+    {
+      "term": ".sg-demo-reviews",
+      "found": true,
+      "offset": 27726,
+      "context": "x-shadow: 0 14px 34px rgba(12, 45, 28, .15);\n}\n.sg-about__cta .sg-eyebrow {\n  color: #dcebbf;\n}\n.sg-about__cta h2 {\n  color: #fff;\n}\n.sg-about__cta p {\n  margin: 0;\n  color: rgba(255,255,255,.84);\n}\n.sg-about__cta .sg-about__button {\n  flex: 0 0 auto;\n  margin: 0;\n}\n@media (max-width: 820px) {\n  .sg-object-row { grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); gap: 16px; }\n  .sg-about__equipment { grid-template-columns: 1fr; gap: 8px; }\n}\n@media (max-width: 640px) {\n  .sg-object-row { grid-template-columns: 1fr; gap: 12px; }\n  .sg-object-row__image { aspect-ratio: 16 / 9; }\n  .sg-object-row__content { padding: 2px 6px 8px; }\n  .sg-client-review-note,\n  .sg-about__cta { align-items: flex-start; flex-direction: column; }\n  .sg-about__benefits,\n  .sg-about__steps,\n  .sg-about__directions { grid-template-columns: 1fr; }\n  .sg-about__equipment { padding: 20px; }\n  .sg-object-gallery__header h2,\n  .sg-client-review-note h2 { font-size: 24px; }\n}\n\n\n\n\n/* SG_DEMO_REVIEWS_20261207 */\n.sg-demo-reviews {\n  margin: 44px 0 34px;\n}\n.sg-demo-reviews__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-demo-reviews__header h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-demo-reviews__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-demo-reviews__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-demo-reviews__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-demo-review {\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n}\n.sg-demo-review__rating {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 9px;\n  margin: 0 0 9px;\n}\n.sg-demo-review__stars {\n  color: #e4a927;\n  font-size: 20px;\n  font-weight: 900;\n  letter-spacing: 2px;\n  line-height: 1;\n  white-space: nowrap;\n}\n.sg-demo-review__score {\n  color: #647367;\n  font-size: 11px;"
+    },
+    {
+      "term": ".sg-object-row",
+      "found": true,
+      "offset": 20234,
+      "context": ":100%;flex-direction:column}.sg-contact-bottom__actions .sg-button{width:100%}}\n@media(prefers-reduced-motion:reduce){.sg-contact-info-card,.sg-contact-social-list>a,.sg-contact-submit,.sg-contact-map-link{transition:none}.sg-contact-info-card:hover,.sg-contact-social-list>a:hover,.sg-contact-submit:hover{transform:none}}\n\n\n\n\n/* SG_SERVICE_COMPANY_VISUALS_20261207 */\n.sg-object-gallery {\n  margin: 44px 0 34px;\n}\n.sg-object-gallery__header {\n  max-width: 860px;\n  margin: 0 0 18px;\n}\n.sg-object-gallery__header h2,\n.sg-client-review-note h2 {\n  margin: 8px 0 10px;\n  color: #173a28;\n  font-size: clamp(24px, 3vw, 32px);\n  line-height: 1.18;\n  letter-spacing: -.025em;\n}\n.sg-object-gallery__header p {\n  margin: 0;\n  color: #5c6e62;\n}\n.sg-object-gallery__notice {\n  margin: 18px 0;\n  padding: 14px 17px;\n  border: 1px solid #dbe8d9;\n  border-radius: 13px;\n  background: #f3f8f1;\n  color: #50644f;\n  font-size: 13px;\n  line-height: 1.55;\n}\n.sg-object-gallery__list {\n  display: grid;\n  gap: 14px;\n}\n.sg-object-row {\n  display: grid;\n  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);\n  gap: 22px;\n  align-items: center;\n  min-width: 0;\n  padding: 13px;\n  border: 1px solid #e0e9df;\n  border-radius: 18px;\n  background: #fff;\n  box-shadow: 0 8px 24px rgba(23, 58, 40, .055);\n}\n.sg-object-row__image {\n  position: relative;\n  min-width: 0;\n  aspect-ratio: 5 / 4;\n  margin: 0;\n  overflow: hidden;\n  border-radius: 13px;\n  background: #eef4ea;\n}\n.sg-object-row__image img {\n  display: block;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n}\n.sg-object-row__image figcaption {\n  position: absolute;\n  left: 9px;\n  bottom: 9px;\n  padding: 5px 9px;\n  border: 1px solid rgba(255,255,255,.32);\n  border-radius: 999px;\n  color: #fff;\n  background: rgba(15, 40, 25, .72);\n  font-size: 10px;\n  font-weight: 750;\n  line-height: 1.3;\n}\n.sg-object-row__content {\n  min-width: 0;\n  padding: 6px 12px 6px 0;\n}\n.sg-object-row__eyebrow {\n  display: inline-flex;\n  margin: 0 0 8px;\n  color: #5b8c3d;\n  f"
+    },
+    {
+      "term": ".sg-gallery",
+      "found": false,
+      "offset": -1,
+      "context": ""
+    },
+    {
+      "term": ".sg-lightbox",
+      "found": false,
+      "offset": -1,
+      "context": ""
+    }
+  ],
+  "image_tooling": {
+    "pillow": {
+      "available": false,
+      "error": "ModuleNotFoundError"
+    },
+    "imagemagick_paths": [
+      "C:\\Program Files\\ImageMagick-7.1.2-Q16-HDRI\\magick.exe"
+    ]
+  },
+  "browser": {
+    "desktop": {
+      "http": 200,
+      "title": "Примеры работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\nГлавная\nО компании\nПримеры работ\nОтзывы\nКонтакты\n+7 (903) 725-20-15\nНажмите для контактов\nВызвать мастера\n\nСТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nПримеры работ\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n Примеры работ\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\n\nИНФОРМАЦИЯ О КОМПАНИИ\n\nПримеры работ\n\nСтраница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.\n\nГалерея выполненных работ\n\nРаздел подготовлен к наполнению.\n\nОписание объектов и задач\n\nРаздел подготовлен к наполнению.\n\nЭтапы и результаты\n\nРаздел подготовлен к наполнению.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с нами, чтобы обсудить вашу задачу\nКонтакты и заявка \nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "placeholder_count": 3,
+      "horizontal_overflow": false
+    },
+    "mobile": {
+      "http": 200,
+      "title": "Примеры работ — Строй Гарант",
+      "h1": [
+        "Примеры работ"
+      ],
+      "body_text": "Перейти к содержанию\nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nСТРОЙ ГАРАНТ · РАЗДЕЛ ГОТОВИТСЯ\n\nПримеры работ\n\nСтраница создана и подготовлена для последующего наполнения.\n\nГлавная\n Примеры работ\nРАЗДЕЛЫ САЙТА\nО компании\nПримеры работ\nПроекты\nОтзывы\nВопросы и ответы\nКаталог услуг\nКонтакты\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\n\nИНФОРМАЦИЯ О КОМПАНИИ\n\nПримеры работ\n\nСтраница подготовлена к наполнению. Основные блоки уже размечены для последующего добавления материалов.\n\nГалерея выполненных работ\n\nРаздел подготовлен к наполнению.\n\nОписание объектов и задач\n\nРаздел подготовлен к наполнению.\n\nЭтапы и результаты\n\nРаздел подготовлен к наполнению.\n\nСТРОЙ ГАРАНТ\nСвяжитесь с нами, чтобы обсудить вашу задачу\nКонтакты и заявка \nСтрой Гарант\nЗемляные работы и благоустройство участков\n\nОт подготовки участка и инженерных систем до озеленения и чистового благоустройства.\n\nРаздел юридической информации содержит проекты документов. Перед использованием заполните реквизиты исполнителя и подтвердите фактические процессы обработки данных.\n\nОсновные направления\nЛандшафтный дизайн\nЛандшафтные работы\nИнженерные коммуникации\nОзеленение\nБлагоустройство\nУборка и расчистка\nСнос и демонтаж\nИнженерный замер\nНавигация по сайту\nО компании\nУслуги\nНаши работы\nПроекты\nОтзывы\nВопросы и ответы\nКонтакты\nПравовая информация\nСведения об исполнителе\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nУсловия оказания услуг\nПроекты документов\n\n© 2026 Строй Гарант. Информация на сайте носит ознакомительный характер.\n\nРеквизиты исполнителя\nПолитика ПДн\nСогласие ПДн\nВаши настройки cookie\n\nСайт может сохранять технические cookie и локальные настройки браузера для корректной работы. Выберите подходящий вариант. Подробности — в документах:\n\nПолитика обработки персональных данных\nСогласие на обработку персональных данных\nТолько необходимые\nПринять",
+      "placeholder_count": 3,
+      "horizontal_overflow": false
+    }
+  }
+}
